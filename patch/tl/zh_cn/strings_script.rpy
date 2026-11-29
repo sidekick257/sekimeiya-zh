@@ -3390,7 +3390,7 @@ translate zh_cn strings:
     new "同一座山，同一条窄路，或许还是同一片被雪覆盖的平地与草地。"
 
     old "It seemed pointless to think much of it; we hadn't been there for more than a decade, but back in the day, it was the perfect hidden place for us to go spend our time.{w} Not once had we seen anyone else there, but eventually, going to the mountains just to play was seen as rude by the people who tried to make a daily living on them."
-    new "再多想也没什么用；我们已经十多年没去过那里了，可当年，那正是我们消磨时光的绝佳藏身处。{w} 我们在那儿从没见过别人，但后来，那些靠山谋生的人渐渐觉得，只为了玩就上山是一件失礼的事。"
+    new "再多想也没什么用；我们已经十多年没去过那里了，可当年，那正是我们消磨时光的绝佳藏身处。{w} 我们在那儿从没碰见过别人，可后来，那些靠山吃饭的人不喜欢我们上去玩。"
 
     old "Admittedly, we also didn't want to have anything to do with the strangers on the mountain, which decreased the frequency of our visits until we finally stopped going altogether. The final visit was something we hadn't even realized was final."
     new "平心而论，我们也不想和山上的陌生人有什么牵扯，于是去的次数越来越少，最后干脆不去了。那最后一次，我们当时甚至没意识到那就是最后一次。"
