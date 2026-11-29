@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(HERE, "patch", "tl", "zh_cn", "zz_tagged_strings.rpy")
 
 TIME_TAG = re.compile(r"\{time=([^}]*)\}")
+_ANY_TAG = re.compile(r"\{[^}]*\}")
 
 
 def render_time(arg, fmt24):
@@ -69,6 +70,12 @@ def main():
         zh = e["new"]
         if ZERO_WIDTH.search(en):
             table[ZERO_WIDTH.sub("", en)] = zh
+        # {tip=}/{creator_pov} 这类自定义标签会让 translate_string 先 token 化，
+        # 用「整句去标签」的纯文本作为 key 兜底
+        if "{" in en:
+            plain = _ANY_TAG.sub("", en)
+            if plain != en:
+                table[plain] = zh
         if not TIME_TAG.search(en):
             continue
         for fmt24 in (True, False):
