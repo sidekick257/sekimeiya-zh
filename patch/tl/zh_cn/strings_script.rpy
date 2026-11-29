@@ -2898,7 +2898,7 @@ translate zh_cn strings:
     new "Sai 肯定注意到了这一点。Katei 当时根本没想到门会被锁上。"
 
     old "He was quick to make up a lie. He said that since it's an important room, he thought it appropriate to lock it before going outside to inspect things."
-    new "他立刻就编了个谎。他说既然这是重要房间，出去查看情况前把它锁上比较妥当。"
+    new "他马上编了个谎。按他的说法，这房间很重要，出去查看情况之前先锁上比较妥当。"
 
     old "He even claimed to have done it because the room contained the single way to communicate with the outside, but later, he showed us that you could only enable it with a password that only the security staff knew."
     new "他甚至声称，锁门是因为那间屋子里有唯一能和外界联系的手段；可后来他又当面演示，那套设备必须输入只有安保人员才知道的密码才能启用。"
@@ -2931,10 +2931,10 @@ translate zh_cn strings:
     new "如果他真的一次都没进过监控室，有个关键问题就必须问清楚：Katei 的衣服没有沾上烟渍，可他知道烟雾的事。是 Erina 他们告诉了他，他再装作是从监控里看到的？还是他远远地看见了？又或者，他另有别的途径，不必亲眼看到也能知道？"
 
     old "To maintain his claim of seeing the smoke appear through the cameras, it's possible he knew it would appear and quickly left the security room with a mask and spare clothes right before the alarm sounded. Like this, he would've been able to lie about his location the whole time. After all, it would have been too risky for him to leave before the smoke was released."
-    new "为了保住「从监控里看见烟雾冒出」这个说法，也可能他早就知道烟雾会出现，赶在警报响起前带着面罩和换洗衣物迅速离开监控室。这样一来，他就可以一直谎报自己的位置。毕竟，在烟雾释放之前离开，风险实在太大了。"
+    new "也可能他早就知道烟雾会出现。为了让「我从监控里看到烟雾冒出」这个说法可信，他得在烟冒出来的那一刻还待在监控室，然后赶在警报响起之前，戴着面罩、带上换洗衣物离开。这样一来，之后他就能一直咬定自己待在监控室里。毕竟，烟还没放他就走，楼里所有人都还清醒着，太容易被看到，风险太大。"
 
     old "If this is what he did, he must've used the time we were unconscious to do something. What's for certain is that aside from seeing the smoke through the cameras, if he wasn't in the room by the time the alarm went off, all his other claims become impossible."
-    new "如果真是这样，他一定趁我们昏迷的那段时间做了什么。可以确定的是：除了「透过监控看到烟雾」之外，只要警报响起时他不在监控室里，他其余的说法就全都无法成立。"
+    new "如果真是这样，他一定趁我们昏迷的那段时间做了什么。既然如此，就能确定一件事：他直到警报响起都不在房间里——那除了「透过监控看到烟雾」这一条，其余说法就全都说不通。"
 
     old "...But he also might not have been on this floor during the attack. If he showed up later, that could explain why he found Erina's group before ours. They told him what had happened, and he made up a lie accordingly. This would mean that everything he's told us has been a fabrication."
     new "……不过，袭击发生时他也许根本不在这一层。如果他出现得比较晚，那就能解释为什么是他先找到 Erina 他们，而不是先找到我们。他们把发生的事告诉了他，他再据此编出一套谎话。若果真如此，他告诉我们的每一句话就都是捏造的。"
@@ -3024,7 +3024,7 @@ translate zh_cn strings:
     new "有一种再简单不过的解释：这计划本就出自他手。他清楚烟雾的效果，却没细想，如果自己真的在监控室里，这些效果意味着什么。"
 
     old "I didn't want to believe that. Not because I trusted a stranger by default, but because I wasn't sure if I was only deluding myself by believing it."
-    new "我不愿相信这一点。并非因为我天生就信任陌生人，而是因为我不确定，这样相信是不是只是在自欺欺人。"
+    new "我不愿认定就是这样。倒不是因为我天生容易轻信陌生人，而是因为我不确定接受这个解释是不是只是在自欺欺人。"
 
     old "I went back to my previous thought. Could Katei have still been inside the security room until he'd left it before the alarm had played? That would've made him a bit more trustworthy, even if it wasn't much."
     new "我又回到先前的想法上。会不会 Katei 一直待在监控室里，只是在警报响起前才离开？若真如此，他多少还值得一点信任——尽管并不多。"
@@ -3327,7 +3327,7 @@ translate zh_cn strings:
     new "对许多人来说，进山四处寻宝成了一场成功的赌博。11 月 27 日，就有一个人这样做，结果发现了 Sekimeiya。"
 
     old "Another common practice upon finding a rare or valuable gem is informing the Ashiya family with hopes that they'll be interested in it. For this reason, we were the first ones to be informed of the Sekimeiya."
-    new "发现稀有或贵重宝石后，另一种常见做法是通知芦屋家，希望他们能感兴趣。正因如此，我们是最先得知 Sekimeiya 的人。"
+    new "发现稀有或贵重的宝石之后，常见的做法是通知芦屋家，看看他们感不感兴趣。也正因如此，Sekimeiya 的消息，我们是最先知道的。"
 
     old "A unique-looking gemstone worked perfectly for Ashiya. Regardless of its actual value, it did look special, so that was enough to work as the bait they needed."
     new "一块外形独特的宝石对芦屋家来说再合适不过。不管它实际价值如何，看上去确实特别，这就足够充当他们需要的诱饵了。"
@@ -3369,7 +3369,7 @@ translate zh_cn strings:
     new "它是在塔后群山相当高的地方被发现的，那里气温本来就极低。应芦屋家的要求，对方也把发现地点告诉了他们。"
 
     old "A vast mountain range surrounds Yushibana, which I'm sure you see daily. On Airun, a mountain close to this building, there is a little upward path that was much more visible a few years ago.{w} That part of the range has almost been abandoned. Over time, many fewer gemstones have been found on Airun than the others."
-    new "丰花四周环绕着广阔的山脉，你们每天应该都看得见。离这栋楼不远的艾伦山上，有一条向上延伸的小路，几年前比现在显眼得多。{w} 那一片山区几乎已经没人去了。久而久之，在艾伦山发现的宝石也比别的山少得多。"
+    new "丰花四周都是广阔的山脉，你们每天应该都看得见。离这栋楼不远的艾伦山上，有一条往上延伸的小路，在几年前要明显得多。{w} 那一带现在已经很少有人去了；长期以来，在艾伦山找到的宝石也一直比别的山少得多。"
 
     old "Eventually, up that mountain is a small field that's pretty well-hidden. It's not easy to spot, and you have to deviate onto a smaller path. All I was told was that it's fairly tucked away."
     new "沿山而上，最后会到一小片相当隐蔽的平地。那里不容易发现，得岔到一条更窄的小路上去。我只听说那地方藏得相当深。"
@@ -3390,7 +3390,7 @@ translate zh_cn strings:
     new "同一座山，同一条窄路，或许还是同一片被雪覆盖的平地与草地。"
 
     old "It seemed pointless to think much of it; we hadn't been there for more than a decade, but back in the day, it was the perfect hidden place for us to go spend our time.{w} Not once had we seen anyone else there, but eventually, going to the mountains just to play was seen as rude by the people who tried to make a daily living on them."
-    new "再多想也没什么用；我们已经十多年没去过那里了，可当年，那正是我们消磨时光的绝佳藏身处。{w} 我们在那儿从没碰见过别人，可后来，那些靠山吃饭的人不喜欢我们上去玩。"
+    new "我们在那儿从没见过别人，但后来，那些靠山谋生的人不喜欢看到我们上去玩。"
 
     old "Admittedly, we also didn't want to have anything to do with the strangers on the mountain, which decreased the frequency of our visits until we finally stopped going altogether. The final visit was something we hadn't even realized was final."
     new "平心而论，我们也不想和山上的陌生人有什么牵扯，于是去的次数越来越少，最后干脆不去了。那最后一次，我们当时甚至没意识到那就是最后一次。"
@@ -3405,7 +3405,7 @@ translate zh_cn strings:
     new "是啊。我们那时候在那里玩得很开心。"
 
     old "Reminiscing evoked a very particular feeling within me. When the weather was ideal, we would spend entire afternoons in our unreachable hidden place, playing all sorts of different games. We brought things from home every day we went to make it ours."
-    new "回忆让我心里涌起一种很特别的感觉。天气好的时候，我们会在那个谁也到不了的秘密基地里待上一整个下午，玩各种各样的游戏。每次去，我们都会从家里带些东西过去，把那地方变成我们自己的。"
+    new "回忆让我心里涌起一种很特别的感觉。天气好的时候，我们会在那个谁也到不了的秘密基地里待上一整个下午，玩各种各样的游戏。每次去，我们都会从家里带些东西过去，把那地方变成只属于我们两个人的。"
 
     old "Even though if you were to look at Shiroya, you might not have believed it, her usual self was a very cheerful one, so remembering some of those early memories was bittersweet."
     new "光看现在的 Shiroya，或许很难相信，可她平时其实非常开朗，所以回想起那些早年的往事，心里五味杂陈。"
@@ -3456,7 +3456,7 @@ translate zh_cn strings:
     new "与其像 Sai 那样，不停毫无根据地指控身边每一个人，不如留意周围有没有人举动可疑，等出去之后再把他揪出来，这才是更重要的。"
 
     old "Anyway... weren't you all supposed to be investigating the building? I think it's time for that. We keep repeating this, but Naomi's disappearance gets weirder by the second."
-    new "总之……你们不是该去调查这栋楼了吗？我看差不多该动手了。这话我们说了又说，可 Naomi 的失踪一秒比一秒更离奇。"
+    new "总之……我看你们也差不多该调查这栋楼了，这话你们都说了多少遍了，而且 Naomi 的失踪也越来越奇怪了。"
 
     old "Yeah, we should go."
     new "嗯，我们走吧。"
@@ -3483,13 +3483,13 @@ translate zh_cn strings:
     new "Erina 望向监控室前面的那间水晶展室。就是地图上标着「A1」的那间。"
 
     old "Given the floor's layout, if there was someone who wanted to avoid being seen, as long as we didn't split up, they could easily achieve that."
-    new "照这一层的格局，要是有人想避开我们的视线，只要我们不分开，对方就能轻易做到。"
+    new "照这一层的格局，只要我们不分开，想躲开我们视线的人就可以轻易做到。"
 
     old "There were three different ways to make it from one hallway to the other, so we would never be able to rule out a sneaky moving culprit."
     new "从一条走廊到另一条有三条路可走，所以我们始终无法排除有人暗中转移的可能。"
 
     old "Taking that same possibility in mind, though, the thought of splitting up was distressing. It was better to investigate together and hope that wouldn't happen."
-    new "可正因为有这个可能，分头行动的念头才让人不安。还是一起调查，但愿不会发生那种事。"
+    new "但是分头行动实在让人心里发慌。还是一起调查吧，只希望不会有人躲着我们走。"
 
     old "We were in front of the room we'd start with. Katei opened it, and yet again, I felt the same recurring sensation of stepping into a different world."
     new "我们站在要搜查的第一个房间门前。Katei 推开门，我又一次涌起那种熟悉的感觉，仿佛踏进了另一个世界。"
@@ -3501,7 +3501,7 @@ translate zh_cn strings:
     new "为什么都盖着？"
 
     old "As Isla said, the interior of the cabinets wasn't visible. Velvet curtains, as pretty as the Sekimeiya's had once been, were neatly placed over all of them."
-    new "正如 Isla 所说，看不见展示柜里面。所有柜子都整齐地罩着天鹅绒遮布，漂亮得就像当年盖着 Sekimeiya 的那块一样。"
+    new "正如 Isla 所说，看不见展示柜里面。所有柜子都整齐地罩着天鹅绒遮布，和之前盖在 Sekimeiya 上的那块一样漂亮。"
 
     old "Oh, yes, this is something that we do every morning. Except on Sundays, when the tower is closed."
     new "哦，对，这是我们每天早上都要做的事。周日闭馆时除外。"
@@ -3552,7 +3552,7 @@ translate zh_cn strings:
     new "真的很喜欢。要是能亲手找到一颗这样的，哪天进山一趟也无妨。"
 
     old "I'm sure it wouldn't be easy, but it'd be worth the effort."
-    new "我想那肯定不容易，不过值得费这番功夫。"
+    new "我想那肯定不容易，不过值得费一番功夫。"
 
     old "After talking about going back to our personal playground, I started to really look forward to the time where we'd visit it again, spending a day trying to find a gem as pretty as that one."
     new "聊起要回我们自己的那片私人乐园后，我便开始真心期待再次前往的那一天——花上一整天，找一颗和那颗一样漂亮的宝石。"
@@ -3576,7 +3576,7 @@ translate zh_cn strings:
     new "……不过，这名字是怎么回事？"
 
     old "Hm? Tanya? That's you! It's for tanzanite."
-    new "嗯？坦桑娅？就是你呀！是从坦桑石来的。"
+    new "咦？坦桑娅？说的就是你呀！是照着坦桑石起的！"
 
     old "I'll admit I'm a bit fascinated by these myself."
     new "我得承认，我自己也有点被这些宝石迷住了。"

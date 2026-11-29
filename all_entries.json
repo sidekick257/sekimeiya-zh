@@ -13870,7 +13870,7 @@
     {
       "id": "script_rpy_L003270_1_8e898e29",
       "text": "He was quick to make up a lie. He said that since it's an important room, he thought it appropriate to lock it before going outside to inspect things.",
-      "new": "他立刻就编了个谎。他说既然这是重要房间，出去查看情况前把它锁上比较妥当。",
+      "new": "他马上编了个谎。按他的说法，这房间很重要，出去查看情况之前先锁上比较妥当。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -13958,7 +13958,7 @@
     {
       "id": "script_rpy_L003292_1_85d4aa9f",
       "text": "To maintain his claim of seeing the smoke appear through the cameras, it's possible he knew it would appear and quickly left the security room with a mask and spare clothes right before the alarm sounded. Like this, he would've been able to lie about his location the whole time. After all, it would have been too risky for him to leave before the smoke was released.",
-      "new": "为了保住「从监控里看见烟雾冒出」这个说法，也可能他早就知道烟雾会出现，赶在警报响起前带着面罩和换洗衣物迅速离开监控室。这样一来，他就可以一直谎报自己的位置。毕竟，在烟雾释放之前离开，风险实在太大了。",
+      "new": "也可能他早就知道烟雾会出现。为了让「我从监控里看到烟雾冒出」这个说法可信，他得在烟冒出来的那一刻还待在监控室，然后赶在警报响起之前，戴着面罩、带上换洗衣物离开。这样一来，之后他就能一直咬定自己待在监控室里。毕竟，烟还没放他就走，楼里所有人都还清醒着，太容易被看到，风险太大。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -13966,7 +13966,7 @@
     {
       "id": "script_rpy_L003293_1_9ce8a91e",
       "text": "If this is what he did, he must've used the time we were unconscious to do something. What's for certain is that aside from seeing the smoke through the cameras, if he wasn't in the room by the time the alarm went off, all his other claims become impossible.",
-      "new": "如果真是这样，他一定趁我们昏迷的那段时间做了什么。可以确定的是：除了「透过监控看到烟雾」之外，只要警报响起时他不在监控室里，他其余的说法就全都无法成立。",
+      "new": "如果真是这样，他一定趁我们昏迷的那段时间做了什么。既然如此，就能确定一件事：他直到警报响起都不在房间里——那除了「透过监控看到烟雾」这一条，其余说法就全都说不通。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -14206,7 +14206,7 @@
     {
       "id": "script_rpy_L003378_1_a6be03fb",
       "text": "I didn't want to believe that. Not because I trusted a stranger by default, but because I wasn't sure if I was only deluding myself by believing it.",
-      "new": "我不愿相信这一点。并非因为我天生就信任陌生人，而是因为我不确定，这样相信是不是只是在自欺欺人。",
+      "new": "我不愿认定就是这样。倒不是因为我天生容易轻信陌生人，而是因为我不确定接受这个解释是不是只是在自欺欺人。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -15038,7 +15038,7 @@
     {
       "id": "script_rpy_L003733_1_70338958",
       "text": "Another common practice upon finding a rare or valuable gem is informing the Ashiya family with hopes that they'll be interested in it. For this reason, we were the first ones to be informed of the Sekimeiya.",
-      "new": "发现稀有或贵重宝石后，另一种常见做法是通知芦屋家，希望他们能感兴趣。正因如此，我们是最先得知 Sekimeiya 的人。",
+      "new": "发现稀有或贵重的宝石之后，常见的做法是通知芦屋家，看看他们感不感兴趣。也正因如此，Sekimeiya 的消息，我们是最先知道的。",
       "speaker": "k",
       "source_file": "script.rpy",
       "group": "story"
@@ -15150,7 +15150,7 @@
     {
       "id": "script_rpy_L003761_1_0514d877",
       "text": "A vast mountain range surrounds Yushibana, which I'm sure you see daily. On Airun, a mountain close to this building, there is a little upward path that was much more visible a few years ago.{w} That part of the range has almost been abandoned. Over time, many fewer gemstones have been found on Airun than the others.",
-      "new": "丰花四周环绕着广阔的山脉，你们每天应该都看得见。离这栋楼不远的艾伦山上，有一条向上延伸的小路，几年前比现在显眼得多。{w} 那一片山区几乎已经没人去了。久而久之，在艾伦山发现的宝石也比别的山少得多。",
+      "new": "丰花四周都是广阔的山脉，你们每天应该都看得见。离这栋楼不远的艾伦山上，有一条往上延伸的小路，在几年前要明显得多。{w} 那一带现在已经很少有人去了；长期以来，在艾伦山找到的宝石也一直比别的山少得多。",
       "speaker": "k",
       "source_file": "script.rpy",
       "group": "story"
@@ -15206,7 +15206,7 @@
     {
       "id": "script_rpy_L003782_1_87a8164b",
       "text": "It seemed pointless to think much of it; we hadn't been there for more than a decade, but back in the day, it was the perfect hidden place for us to go spend our time.{w} Not once had we seen anyone else there, but eventually, going to the mountains just to play was seen as rude by the people who tried to make a daily living on them.",
-      "new": "再多想也没什么用；我们已经十多年没去过那里了，可当年，那正是我们消磨时光的绝佳藏身处。{w} 我们在那儿从没碰见过别人，可后来，那些靠山吃饭的人不喜欢我们上去玩。",
+      "new": "我们在那儿从没见过别人，但后来，那些靠山谋生的人不喜欢看到我们上去玩。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -15246,7 +15246,7 @@
     {
       "id": "script_rpy_L003794_1_a61e50d3",
       "text": "Reminiscing evoked a very particular feeling within me. When the weather was ideal, we would spend entire afternoons in our unreachable hidden place, playing all sorts of different games. We brought things from home every day we went to make it ours.",
-      "new": "回忆让我心里涌起一种很特别的感觉。天气好的时候，我们会在那个谁也到不了的秘密基地里待上一整个下午，玩各种各样的游戏。每次去，我们都会从家里带些东西过去，把那地方变成我们自己的。",
+      "new": "回忆让我心里涌起一种很特别的感觉。天气好的时候，我们会在那个谁也到不了的秘密基地里待上一整个下午，玩各种各样的游戏。每次去，我们都会从家里带些东西过去，把那地方变成只属于我们两个人的。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -15390,7 +15390,7 @@
     {
       "id": "script_rpy_L003846_1_468e52bd",
       "text": "Anyway... weren't you all supposed to be investigating the building? I think it's time for that. We keep repeating this, but Naomi's disappearance gets weirder by the second.",
-      "new": "总之……你们不是该去调查这栋楼了吗？我看差不多该动手了。这话我们说了又说，可 Naomi 的失踪一秒比一秒更离奇。",
+      "new": "总之……我看你们也差不多该调查这栋楼了，这话你们都说了多少遍了，而且 Naomi 的失踪也越来越奇怪了。",
       "speaker": "k",
       "source_file": "script.rpy",
       "group": "story"
@@ -15462,7 +15462,7 @@
     {
       "id": "script_rpy_L003899_1_89208624",
       "text": "Given the floor's layout, if there was someone who wanted to avoid being seen, as long as we didn't split up, they could easily achieve that.",
-      "new": "照这一层的格局，要是有人想避开我们的视线，只要我们不分开，对方就能轻易做到。",
+      "new": "照这一层的格局，只要我们不分开，想躲开我们视线的人就可以轻易做到。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -15478,7 +15478,7 @@
     {
       "id": "script_rpy_L003901_1_51d48c3c",
       "text": "Taking that same possibility in mind, though, the thought of splitting up was distressing. It was better to investigate together and hope that wouldn't happen.",
-      "new": "可正因为有这个可能，分头行动的念头才让人不安。还是一起调查，但愿不会发生那种事。",
+      "new": "但是分头行动实在让人心里发慌。还是一起调查吧，只希望不会有人躲着我们走。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -15510,7 +15510,7 @@
     {
       "id": "script_rpy_L003921_1_8b9c14c5",
       "text": "As Isla said, the interior of the cabinets wasn't visible. Velvet curtains, as pretty as the Sekimeiya's had once been, were neatly placed over all of them.",
-      "new": "正如 Isla 所说，看不见展示柜里面。所有柜子都整齐地罩着天鹅绒遮布，漂亮得就像当年盖着 Sekimeiya 的那块一样。",
+      "new": "正如 Isla 所说，看不见展示柜里面。所有柜子都整齐地罩着天鹅绒遮布，和之前盖在 Sekimeiya 上的那块一样漂亮。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -15646,7 +15646,7 @@
     {
       "id": "script_rpy_L003980_1_6fa5c17e",
       "text": "I'm sure it wouldn't be easy, but it'd be worth the effort.",
-      "new": "我想那肯定不容易，不过值得费这番功夫。",
+      "new": "我想那肯定不容易，不过值得费一番功夫。",
       "speaker": "s",
       "source_file": "script.rpy",
       "group": "story"
@@ -15718,7 +15718,7 @@
     {
       "id": "script_rpy_L004016_1_1e9918d7",
       "text": "Hm? Tanya? That's you! It's for tanzanite.",
-      "new": "嗯？坦桑娅？就是你呀！是从坦桑石来的。",
+      "new": "咦？坦桑娅？说的就是你呀！是照着坦桑石起的！",
       "speaker": "il",
       "source_file": "script.rpy",
       "group": "story"
