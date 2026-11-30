@@ -363,7 +363,7 @@ translate zh_cn strings:
     new "心跳慢了下来，渐渐听不见了。我知道反抗毫无意义，便闭上眼睛，只盼能快进到苏醒的那一刻。想到自己可能死在这里，实在窝囊，可事到如今别无选择，我只能听天由命。"
 
     old "Before all my senses faded, the silence was broken by a loud alarm, which had taken a while to be broadcast after the appearance of the smoke. Further in the background, I briefly perceived a much fainter and rougher sound that I couldn't identify."
-    new "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约捕捉到另一种声音，微弱而粗粝，辨不出是什么。"
+    new "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约捕捉到另一种声音，微弱得多，也很粗粝，辨不出是什么。"
 
     old "I lay on the floor of that smoky room with three other people, completely powerless and clueless."
     new "我躺在那间烟雾弥漫的房间里，身边还有另外三个人，全然无能为力，也毫无头绪。"
@@ -3711,7 +3711,7 @@ translate zh_cn strings:
     new "为什么？"
 
     old "When I heard the alarm, there was another sound too, much fainter. I just realized that must've been the shutter closing, because it was pretty rough and came from the lobby.{w} That means there was no delay, and there was a louder sound at the end when it hit the floor. I'm almost certain it went the whole time without stopping."
-    new "听到警报的时候，我还听见另一个声音，轻得多。我刚意识到，那一定是卷帘门落下的声音——很粗重，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。"
+    new "听到警报的时候，我还听见另一个声音，微弱得多。我刚意识到，那一定是卷帘门落下的声音——很粗粝，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。"
 
     old "If that's true, it confirms Naomi's still here."
     new "如果真是这样，那就证实 Naomi 还在这里。"
