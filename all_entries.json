@@ -6894,7 +6894,7 @@
     {
       "id": "script_rpy_L000489_1_457bd6b9",
       "text": "Before all my senses faded, the silence was broken by a loud alarm, which had taken a while to be broadcast after the appearance of the smoke. Further in the background, I briefly perceived a much fainter and rougher sound that I couldn't identify.",
-      "new": "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约捕捉到另一种声音，微弱得多，也很粗粝，辨不出是什么。",
+      "new": "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约听到另一种声音，很轻，也很粗粝，辨不出是什么。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -16086,7 +16086,7 @@
     {
       "id": "script_rpy_L004204_1_0b36175c",
       "text": "When I heard the alarm, there was another sound too, much fainter. I just realized that must've been the shutter closing, because it was pretty rough and came from the lobby.{w} That means there was no delay, and there was a louder sound at the end when it hit the floor. I'm almost certain it went the whole time without stopping.",
-      "new": "听到警报的时候，我还听见另一个声音，微弱得多。我刚意识到，那一定是卷帘门落下的声音——很粗粝，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。",
+      "new": "听到警报的时候，我还听见另一个声音，轻得多。我这才反应过来，那一定是卷帘门落下的声音——很粗粝，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。",
       "speaker": "a",
       "source_file": "script.rpy",
       "group": "story"
