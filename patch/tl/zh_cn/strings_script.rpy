@@ -3624,7 +3624,7 @@ translate zh_cn strings:
     new "你是说，那些宝石很可能只是用来分散注意力的幌子，对吧？"
 
     old "I agree. If this supposed theft is over or already failed, it could be that some kind of trick was used to get the gems outside and make Ashiya think they were the goal. Once their guard is lowered, steal the actual target: the Sekimeiya."
-    new "我同意。如果这场所谓的失窃已经结束，或者本来就失败了，那也许是有人用了某种手法，把宝石弄到外面，让芦屋以为宝石才是目标。等他们放松警惕，再偷走真正的目标——Sekimeiya。"
+    new "我同意。如果这场所谓的失窃已经结束，或者本来就失败了，那也许是有人用了某种手法，把那些宝石弄到外面，让芦屋以为它们才是目标。等他们放松警惕，再偷走真正的目标——Sekimeiya。"
 
     old "Yeah, something like that, even though I can't really visualize how the plan would work."
     new "嗯，差不多是这样，只是我实在想不出这计划要怎么实施。"
@@ -3636,7 +3636,7 @@ translate zh_cn strings:
     new "……是什么情况？"
 
     old "Well... the two side hallways and the event room were put out of commission with the smoke. If the gems were the goal, it could be assumed that the event room was, for some reason, only attacked because it's the only way to go from the middle of one hallway to the other."
-    new "嗯……两条侧廊和活动室都被烟雾弄得无法通行。如果目标真是宝石，那就只能推测：他们对活动室下手，是因为要从一条走廊的中段走到另一条走廊，就只能从那里经过。"
+    new "嗯……两条侧廊和活动室都被烟雾弄得无法通行。如果目标真是那些宝石，那就只能推测：他们对活动室下手，是因为要从一条走廊的中段走到另一条走廊，就只能从那里经过。"
 
     old "However, that has a flaw. Even though the smoke certainly disabled the security cameras, the room those gems were stolen from wasn't ever subjected to the smoke, according to what Katei told us."
     new "可这个说法有个破绽。烟雾确实让监控摄像头失了效，但按 Katei 告诉我们的，那些宝石失窃的房间根本没有被烟雾波及过。"
@@ -3648,7 +3648,7 @@ translate zh_cn strings:
     new "我的意思是，偷走那些宝石根本不需要在活动室放烟雾，也不需要用到遮住监控镜头的东西。"
 
     old "If being spotted by the security cameras in the room of the robbery wasn't an issue, it means the only other goal of the smoke was to provide a clear route to the outside. The event room and the opposite hallway wouldn't have been needed, and there would be no point in disabling the cameras. This immediately indicates that the gems were never the goal, which shatters any illusion with them."
-    new "如果无须担心被失窃房间的监控拍到，那就意味着，烟雾剩下的唯一目的，就是清出一条通往外面的路。活动室和对面那条走廊都用不上，让摄像头失灵也毫无意义。这就直接说明，宝石从来不是目标，围绕宝石的假象也就不攻自破。"
+    new "如果无须担心被失窃房间的监控拍到，那就意味着，烟雾剩下的唯一目的，就是清出一条通往外面的路。活动室和对面那条走廊都用不上，让摄像头失灵也毫无意义。这就直接说明，那些宝石从来不是目标，围绕那些宝石的假象也就不攻自破。"
 
     old "Maybe you're right... If they were the goal, only one hallway and that very room would've been attacked."
     new "也许你说得对……如果那些宝石才是目标，被袭击的应该只有一条走廊和那个房间才对。"
@@ -3663,10 +3663,10 @@ translate zh_cn strings:
     new "是啊，结果那人紧接着就被抓了。我实在想不明白这一连串到底是怎么回事，尤其是 Sekimeiya 现在还留在这里。"
 
     old "The people outside think the gems were the goal and that the robbery was a failure. However, part of that relies on them not knowing the exact rooms that were covered in the smoke.{w} I'm sure more people will conclude what I'm saying once they enter the tower. If the culprit intended to use those gems as a feint, this plan is lacking."
-    new "外面的人认为宝石才是目标，抢劫已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。"
+    new "外面的人认为那些宝石才是目标，抢劫已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。"
 
     old "There's no way it ends with someone sneaking the Sekimeiya out as soon as the exit opens, right? That would be beyond stupid. Not to mention that stealing the gems would be rendered useless since Ashiya would quickly notice that the Sekimeiya has been stolen too. Then, the gems would ultimately return to Ashiya, and the person who had them would be arrested."
-    new "总不可能等出口一开，就有人把 Sekimeiya 偷偷带出去吧？那也太蠢了。更何况，偷走宝石也毫无意义——芦屋很快就会发现 Sekimeiya 也失窃了。到头来，宝石还是得回到芦屋手里，而拿着它的人只会被逮捕。"
+    new "总不可能等出口一开，就有人把 Sekimeiya 偷偷带出去吧？那也太蠢了。更何况，偷走那些宝石也毫无意义——芦屋很快就会发现 Sekimeiya 也失窃了。到头来，那些宝石还是得回到芦屋手里，而拿着它的人只会被逮捕。"
 
     old "I hadn't taken those gemstones into consideration for any of my thoughts, but he was right."
     new "我此前所有推想都没把那些宝石算进去，可他说得没错。"

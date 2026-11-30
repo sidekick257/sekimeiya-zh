@@ -15854,7 +15854,7 @@
     {
       "id": "script_rpy_L004102_1_5dad6f71",
       "text": "I agree. If this supposed theft is over or already failed, it could be that some kind of trick was used to get the gems outside and make Ashiya think they were the goal. Once their guard is lowered, steal the actual target: the Sekimeiya.",
-      "new": "我同意。如果这场所谓的失窃已经结束，或者本来就失败了，那也许是有人用了某种手法，把宝石弄到外面，让芦屋以为宝石才是目标。等他们放松警惕，再偷走真正的目标——Sekimeiya。",
+      "new": "我同意。如果这场所谓的失窃已经结束，或者本来就失败了，那也许是有人用了某种手法，把那些宝石弄到外面，让芦屋以为它们才是目标。等他们放松警惕，再偷走真正的目标——Sekimeiya。",
       "speaker": "ak",
       "source_file": "script.rpy",
       "group": "story"
@@ -15886,7 +15886,7 @@
     {
       "id": "script_rpy_L004118_1_43f7e191",
       "text": "Well... the two side hallways and the event room were put out of commission with the smoke. If the gems were the goal, it could be assumed that the event room was, for some reason, only attacked because it's the only way to go from the middle of one hallway to the other.",
-      "new": "嗯……两条侧廊和活动室都被烟雾弄得无法通行。如果目标真是宝石，那就只能推测：他们对活动室下手，是因为要从一条走廊的中段走到另一条走廊，就只能从那里经过。",
+      "new": "嗯……两条侧廊和活动室都被烟雾弄得无法通行。如果目标真是那些宝石，那就只能推测：他们对活动室下手，是因为要从一条走廊的中段走到另一条走廊，就只能从那里经过。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -15918,7 +15918,7 @@
     {
       "id": "script_rpy_L004136_1_831f8a91",
       "text": "If being spotted by the security cameras in the room of the robbery wasn't an issue, it means the only other goal of the smoke was to provide a clear route to the outside. The event room and the opposite hallway wouldn't have been needed, and there would be no point in disabling the cameras. This immediately indicates that the gems were never the goal, which shatters any illusion with them.",
-      "new": "如果无须担心被失窃房间的监控拍到，那就意味着，烟雾剩下的唯一目的，就是清出一条通往外面的路。活动室和对面那条走廊都用不上，让摄像头失灵也毫无意义。这就直接说明，宝石从来不是目标，围绕宝石的假象也就不攻自破。",
+      "new": "如果无须担心被失窃房间的监控拍到，那就意味着，烟雾剩下的唯一目的，就是清出一条通往外面的路。活动室和对面那条走廊都用不上，让摄像头失灵也毫无意义。这就直接说明，那些宝石从来不是目标，围绕那些宝石的假象也就不攻自破。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -15958,7 +15958,7 @@
     {
       "id": "script_rpy_L004152_1_a2d4ed1b",
       "text": "The people outside think the gems were the goal and that the robbery was a failure. However, part of that relies on them not knowing the exact rooms that were covered in the smoke.{w} I'm sure more people will conclude what I'm saying once they enter the tower. If the culprit intended to use those gems as a feint, this plan is lacking.",
-      "new": "外面的人认为宝石才是目标，抢劫已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。",
+      "new": "外面的人认为那些宝石才是目标，抢劫已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -15966,7 +15966,7 @@
     {
       "id": "script_rpy_L004157_1_1bbf98b3",
       "text": "There's no way it ends with someone sneaking the Sekimeiya out as soon as the exit opens, right? That would be beyond stupid. Not to mention that stealing the gems would be rendered useless since Ashiya would quickly notice that the Sekimeiya has been stolen too. Then, the gems would ultimately return to Ashiya, and the person who had them would be arrested.",
-      "new": "总不可能等出口一开，就有人把 Sekimeiya 偷偷带出去吧？那也太蠢了。更何况，偷走宝石也毫无意义——芦屋很快就会发现 Sekimeiya 也失窃了。到头来，宝石还是得回到芦屋手里，而拿着它的人只会被逮捕。",
+      "new": "总不可能等出口一开，就有人把 Sekimeiya 偷偷带出去吧？那也太蠢了。更何况，偷走那些宝石也毫无意义——芦屋很快就会发现 Sekimeiya 也失窃了。到头来，那些宝石还是得回到芦屋手里，而拿着它的人只会被逮捕。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
