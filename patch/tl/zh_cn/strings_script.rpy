@@ -3759,7 +3759,7 @@ translate zh_cn strings:
     new "这东西不可能属于这里。我知道这栋楼年头久了，有些钥匙不在我手上，但这把肯定是开别的东西的。{w} 塔里并不禁止携带钥匙。也许是有人掉了却没发觉。"
 
     old "How would you not notice it? If you drop it here, it would make a noise when it hit the floor."
-    new "怎么会没发觉？掉在这种地方，砸到地上总会有声音吧。"
+    new "怎么会没发觉？掉在这种地方，落到地上总会有声音吧。"
 
     old "For sure. Which means that whoever dropped it knew they did and then didn't pick it back up."
     new "确实。也就是说，掉钥匙的人知道自己掉了，却没有回头捡。"
@@ -3807,7 +3807,7 @@ translate zh_cn strings:
     new "……表面上看，这套说法无懈可击，但还是有办法绕开它，而且这办法跟我之前想到的一件事有关。"
 
     old "We didn't know for a fact the smoke in hallway A had been released at the same time as in the other two places. There was no reason to believe it hadn't been, but it also would've allowed one of Katei's claims be the truth.{w} One part of me wanted to directly ask Katei, but I held off."
-    new "我们并不能确定 A 走廊的烟雾和另外两处是同时放出来的。虽然没有理由认为不是，但要不是同时，Katei 的某个说法就有可能是真的。{w} 我有点想直接去问 Katei，但最后忍住了。"
+    new "我们没法确定 A 走廊的烟和另外两处是不是同时放的。虽然找不到任何依据，但「不同时」这种可能性也就排除不掉——如果真的不是同时的话，Katei 的某个说法就说得通了。{w} 我一度很想直接去问他，最后还是忍住了。"
 
     old "If someone had heard yells coming from the lobby or seen smoke coming through the door of the event room, they might've rushed out without stopping to retrieve their key...{w} I recalled that I'd heard only silence when we were about to fall unconscious."
     new "若是有人听见大厅传来的喊声，或是看见烟雾从活动室的门缝里涌出，也许就会慌忙跑出去，顾不上取回自己的钥匙……{w} 可我记得，就在我们即将失去意识的时候，听到的只有一片寂静。"
@@ -3915,7 +3915,7 @@ translate zh_cn strings:
     new "我是说，他很可能就是最初发现 Sekimeiya 的那个人。他事先并不知道 Suripo 告诉我们的那些事。否则，他早就全盘说出来博取信任了。{w} 等他听说了 Suripo 那套有据可查的说法之后，便把自己的见闻和它拼在一起，好让我们相信他真的在塔里工作。"
 
     old "The way he detailed some things was very questionable. He knew the exact location where the Sekimeiya was found, and everything he told us was information the person who found it would've known after hearing Suripo's story."
-    new "他描述某些细节的方式很可疑。他知道 Sekimeiya 被发现的准确位置，而他告诉我们的每一件事，都是一个发现者在听过 Suripo 的说法之后就能掌握的信息。"
+    new "他描述某些细节的方式很可疑。他知道 Sekimeiya 被发现的准确位置，而且他告诉我们的每一件事，都是一个发现者在听过 Suripo 的说法之后就能掌握的信息。"
 
     old "...That might be true, but it sounds like a pretty big assumption, and didn't he say the seller was already paid?"
     new "……也许吧，但这听起来是个很大的假设。再说，他不是说卖家已经拿到钱了吗？"
@@ -3930,7 +3930,7 @@ translate zh_cn strings:
     new "没错。我们当时没法确认时间，但确实在那里等了几个小时。"
 
     old "All right. So at approximately {time=8}, I saw Katei in the lobby. The reason why I started questioning him so quickly was because when I first saw him, he was wearing normal clothes."
-    new "好。大约在 {time=8}，我在大厅里看见了 Katei。我之所以那么快就开始质问他，是因为我第一次看见他的时候，他穿的是便服。"
+    new "好。大约在 {time=8}，我在大厅里看见 Katei 的时候，他穿的是便服。我刚才之所以那么快就开始质问他，就是因为这个。"
 
     old "Of course, back then, I didn't think anything of it. I don't know what he did either. I just saw him for a few seconds, and I'm certain he was never actually in line."
     new "当然，那时我并没多想，也不知道他做了什么。我只看见他几秒，而且可以肯定，他从来没真正排过队。"
@@ -3963,25 +3963,25 @@ translate zh_cn strings:
     new "他装作偶然发现了我们，又扮演起保安的角色，好让自己待在塔里显得名正言顺。"
 
     old "Naomi... It's possible he hid her body while she was unconscious. He'd have a good reason for it, because Naomi would've revealed that he doesn't work in the tower."
-    new "Naomi……他有可能趁她昏迷时把她藏了起来。他这么做有充分的理由——Naomi 一旦开口，就会戳穿他根本不在塔里工作。"
+    new "Naomi……他有可能趁她昏迷时把她藏了起来。因为 Naomi 一旦开口，就会戳穿他根本不在塔里工作。"
 
     old "By saying everything is confidential, he's managed to avoid explaining anything he doesn't know. He lied about spending any time in the security room since he'd been carrying out this plan of his. That's why he knew things only a person inside the room with all the monitors would've known without actually being there."
     new "他一句「一切保密」，就避开了所有自己答不上来的事。他谎称自己在监控室待过，而这正是他计划中的一环。因此，他明明没进过监控室，却知道一些只有守着满墙监视器的人才可能知道的事。"
 
     old "Suripo clearly told us that security staff would stay in the room and relay information through the installed microphone. But Katei told us that he left it because he didn't know about that before talking to Suripo. He said he used the microphone while we were unconscious, but I'm sure he was lying."
-    new "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说他离开了监控室，因为想亲眼看看出了什么事；他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。"
+    new "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说他离开了监控室。他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。"
 
     old "I don't know why he let us talk to the outside, but it's possible he had something to gain from that. Maybe he wanted everyone outside to think that Katei Kuiji really is in the tower and that everything here is going well.{w} Maybe he wanted to make sure the bait gemstones worked and tricked Ashiya. This is so messy that it almost feels unrelated to what he did, but that can't be it."
-    new "我不知道他为什么让我们和外界通话，但也许他能从中得到什么好处。也许他想让外面的人都相信 Katei Kuiji 确实在塔里，这里一切顺利。{w} 也许他想确认那些诱饵宝石起了作用，骗过了芦屋。整件事太乱了，简直像跟他做的事无关，但不可能只是这样。"
+    new "我不知道他为什么让我们和外界通话，但也许他能从中得到什么好处。也许他想让外面的人都相信 Katei Kuiji 确实在塔里，这里一切顺利。{w} 也许他想确认那些诱饵宝石起了作用，骗过了芦屋。这里发生的事情太乱了，但肯定和他脱不开关系。"
 
     old "Anyway, it all comes down to this: he had no way to get the Sekimeiya out without spending twelve hours here, so he's intentionally spending twelve hours here."
     new "总之，一切归结起来就是：他若不在这里耗满十二个小时，就没法把 Sekimeiya 带出去，所以他是有意在这里待满十二个小时的。"
 
     old "I don't know how this plan ends. I have no idea how he intends to get the Sekimeiya out once the exit opens, but consider the following. If he manages to do it, nobody will miss him—none of us will know who he actually was. I'm only speculating that he originally found the Sekimeiya to give an easy explanation for all the knowledge he's had since the start."
-    new "我不知道这个计划最终会怎样收场，也想不出出口一开，他打算怎么把 Sekimeiya 带出去。但请想一想：如果他真做成了，没有人会发现少了他——我们谁都不会知道他到底是谁。我只能推测，他最初发现 Sekimeiya，不过是为了给自己从一开始就掌握的那些知识找个现成的解释。"
+    new "我不知道这个计划最终会怎样收场，也想不出出口一开，他打算怎么把 Sekimeiya 带出去。但请想一想：如果他真做成了，没有人会发现少了他——我们谁都不会知道他到底是谁。我只能推测，Sekimeiya 从头到尾就是他策划的——他得有个说得过去的由头才能名正言顺地卷入其中。"
 
     old "Once he makes it out, only the Sekimeiya will be missing. Katei Kuiji will still be here, since he's where that guy talking to Isla right now hid him. This ghost of a person will have escaped with the real target."
-    new "等他一出去，失踪的只会是 Sekimeiya。Katei Kuiji 仍会留在这里——那个正和 Isla 说话的家伙，就把他藏在了这里。这个连身份都不存在的幽灵，将带着真正的目标扬长而去。"
+    new "等他一出去，失踪的只会是 Sekimeiya。因为和 Isla 说话的那个冒牌货把真正的 Katei Kuiji 藏在了塔里。而他——连身份都不存在的幽灵，将带着真正的目标扬长而去。"
 
     old "...After saying it all out loud, I know it sounds pretty absurd, but whatever this plan is, it has to be far from over. There are a lot of things that don't make sense, and somehow, the Sekimeiya is still in its cabinet as if nothing happened."
     new "……全部说出来之后，我自己也知道听起来相当荒唐。但不管这个计划是什么，它都远没有结束。说不通的地方太多了，而 Sekimeiya 竟然还好端端地待在展示柜里，像什么都没发生过一样。"
@@ -4020,7 +4020,7 @@ translate zh_cn strings:
     new "所有线索都指向 Katei，而且能拼出好几种解释。如果他真是保安，布置这一切大概轻而易举；如果他不是，Sai 的推理也同样成立。他无疑是这里最可疑的人。"
 
     old "Unless I choose to doubt Sai, it's almost a guarantee that Katei lied about being in the security room during the attack. There could be many reasons behind the lie, though. If Katei is actually innocent, a similar plan could be adapted around anyone who got trapped."
-    new "除非我连 Sai 也一并怀疑，否则几乎可以肯定，Katei 说袭击时自己待在监控室里是谎话。不过，他说谎的理由可以有很多。若 Katei 真是清白的，那么同样的计划，也可以套用在任何被困在这里的人身上。"
+    new "除非我连 Sai 也一并怀疑，否则几乎可以肯定，Katei 说袭击时自己待在监控室是在撒谎，不过原因倒是有很多。但若 Katei 真是清白的，那这计划套在任何一个被困在这里的人身上都成立。"
 
     old "Of course, I can rule myself and Shiroya out. We've come here innocently and never expected anything like this to happen. Shiroya and I have spent our entire lives together, and I know she'd never think of doing such a thing, not even with her being less than fond of Ashiya."
     new "当然，我和 Shiroya 可以排除。我们来这里问心无愧，从没料到会发生这种事。Shiroya 和我从小到大都在一起，我知道她绝不会动这种念头——哪怕她对芦屋没什么好感。"
@@ -4035,7 +4035,7 @@ translate zh_cn strings:
     new "也许他是在拖时间，好让自己的计划完成。可他本就跟我们格格不入，也难怪会被我和 Sai 拿来当作这套推论的靶子。"
 
     old "The same could be said for Erina and Isla, even though it sounds less likely. It's too naïve to rule them out because of Isla's age. A well-constructed plan could take advantage of that to lower our guard."
-    new "Erina 和 Isla 也一样，尽管听起来可能性小些。因为 Isla 年纪小就把她排除在外，未免太天真了——一个周全的计划，完全可以利用这一点让我们放松警惕。"
+    new "Erina 和 Isla 也一样，尽管听起来可能性小些。如果就因为 Isla 年纪小而把她排除在外，那未免太天真了——一个周全的计划，完全可以利用这一点让我们放松警惕。"
 
     old "Out of the six of us that were waiting for the event, only they have their early arrival justified... Isla's the only one who seemed to care about the event, but I can only truly rule out Shiroya and myself."
     new "在我们六个等待活动开始的人里，只有她们的早到有正当理由……真正在意这场活动的只有 Isla，而我能完全排除的，也只有 Shiroya 和我自己。"
@@ -4062,13 +4062,13 @@ translate zh_cn strings:
     new "她为什么要那样做？难道是想让一切看起来像是设备故障，好让别的异常也能一并归到故障上？而且，警报恰好是在 Naomi 用钥匙打开展示柜之后响起的，这也让我觉得触发警报的必定另有其物。"
 
     old "However, this also could have been done purposely to make the three of us confirm that by the time the alarm was set off, there was no reason to force the cabinet open. After all, there's no way Naomi could've known I'd stay conscious for enough time to hear the alarm."
-    new "不过，这也可能是刻意安排的，好让我们三个人认定：警报响起时，根本没有必要去强行打开展示柜。毕竟，Naomi 不可能知道我还能保持清醒，撑到听见警报。"
+    new "不过，这也有可能是故意安排的——让警报恰好在展示柜解锁之后才响，好让我们三个作证：警报响起时，柜子已经被打开了。但 Naomi 不可能断定有人能一直清醒直到听见警报。"
 
     old "But if Naomi is innocent, is there more than one option behind her disappearance? Unless she woke up ahead of time and saw the culprit, the only person with a clear motive would've been Katei. She could still be trapped and walking around, but I'm not sure why she wouldn't have shown herself already if she has nothing to do with the attack..."
     new "可如果 Naomi 是清白的，她失踪的原因就不止一种了。除非她提前醒来，看见了犯人，否则唯一动机明确的人就是 Katei。她也可能只是被困住，还在某处走动——但如果她与这场袭击毫无关系，我想不出她为什么至今不肯露面……"
 
     old "Is it actually possible Naomi is currently outside the tower? This would mean that the alarm had a delayed effect and Naomi's not innocent at all. I'm pretty sure what I heard in the event room was the shutter, but I can't be totally certain."
-    new "Naomi 真的有可能此刻已经在塔外吗？若真是这样，就说明警报有延迟，而 Naomi 也绝非清白。我相当确定自己在活动室听到的是卷帘门的声音，但没法完全肯定。"
+    new "Naomi 真的有可能此刻已经在塔外吗？若真是这样，就说明警报有延迟，而 Naomi 也绝非清白。我很确定那是卷帘门的声音，但是却又没法百分之百肯定。"
 
     old "The only way she could be outside is if Naomi is a culprit. Otherwise, Suripo surely would've said that she was outside when we brought up her name. The only way this wouldn't have happened is if Naomi was the \"individual\" with the suitcase whose identity was kept a secret."
     new "如果 Naomi 真在塔外，那只可能说明她本人就是犯人。否则，我们提到她的名字时，Suripo 一定会说她就在外面。他没这么说，唯一的解释就是 Naomi 正是那个被隐去身份、带着手提箱的「某人」。"
@@ -4128,7 +4128,7 @@ translate zh_cn strings:
     new "他穿着警服，坐在塔旁的车里，周围的人却对他视而不见。如果那是真实的视频画面，他就是货真价实的警察。要是 Xyn 和警方有牵连，一切不就说得通了吗？"
 
     old "That program hidden deep within the computer's folders could've been another factor of this plan designed by Xyn. They knew Ashiya were working on a mechanism to defeat them, so they created this plan to keep their superiority. Assuming part of what he told us was the truth."
-    new "藏在电脑文件夹深处的那段程序，也许就是 Xyn 这个计划里的另一环。他们知道芦屋正在开发对付他们的手段，于是布下这个计划来保住优势。当然，前提是他告诉我们的话有一部分是真的。"
+    new "也许我们用于通话、在电脑文件夹深处的那个程序，就是 Xyn 这个计划里的另一环。他们知道芦屋正在开发对付他们的手段，于是利用这个程序来保住优势。当然，前提是他告诉我们的话有一部分是真的。"
 
     old "As soon as he began to explain things, my suspicions about Katei immediately lessened. After all, what that policeman was saying matched up well with the information Katei gave us. Now, if they were working together, made-up details would appear like the absolute truth, and they'd make all of Katei's subsequent claims sound authentic."
     new "他一开口解释，我对 Katei 的怀疑立刻就淡了。毕竟那个警察说的和 Katei 给我们的信息对得上。可要是他们本就是一伙的，编造的细节也会显得千真万确，还能让 Katei 之后说的每一句话都显得可信。"
@@ -4185,7 +4185,7 @@ translate zh_cn strings:
     new "这个房间检查完毕，什么也没少。我们又默默走向下一个房间。"
 
     old "After not talking for two weeks, my voice had easily come out in front of Sai. As I'd thought, it was only Shiroya who I had difficulty talking to."
-    new "两周没开口，我的声音却在 Sai 面前很自然地发了出来。果然，让我难以开口的只有 Shiroya。"
+    new "明明我这两周和 Shiroya 在一起都没怎么说过话，但刚才和 Sai 却很自然地讨论了起来。果然，我确实有点不知道该怎么面对 Shiroya。"
 
     old "At the same time, the incident had given me something else to think about after so long. It was likely I was trying to fill up my mind with it, as I knew what would fill it otherwise."
     new "同时，这起事件也让我在这么久之后，终于有了别的事情可想。我多半是在用这件事填满脑子，因为我知道，若不这样，脑子里就会被别的东西占满。"
@@ -4341,7 +4341,7 @@ translate zh_cn strings:
     new "可这一间的形状完全不同。"
 
     old "To tell you the truth, it all threw me off. The mere sight of the screens displaying nothing but black was disconcerting because they're equipped with night vision and I'd never seen them like that. I wasn't really thinking about the number of crystal rooms."
-    new "老实说，那情形把我弄懵了。光是看到屏幕上只剩一片黑，就足够叫人心慌——它们都装了夜视功能，我从没见过那样的画面。我根本没心思去数水晶展室的数目。"
+    new "老实说，那情形把我弄懵了。光是看到屏幕上只剩一片黑，就足够叫人心慌——它们都装了夜视功能，我从没见过那样的画面。我根本没心思去数那堆黑屏里有几块是水晶展室的——走廊的摄像头也全是黑的，根本数不清。"
 
     old "Katei's explanation was unconvincing, but there was nothing Sai could use to object to it. At least, not without the computer's sleep mode timer, which Sai didn't appear to be using for his argument."
     new "Katei 的解释难以服人，但 Sai 也拿不出能反驳它的东西。至少，不借助电脑的休眠计时器，Sai 就驳不倒他——可 Sai 似乎并不打算把这当作论据。"
@@ -4428,7 +4428,7 @@ translate zh_cn strings:
     new "临时改口？这种话也要我们听？"
 
     old "Well, I don't know why that would've been done, but you can't deny it just because you find it unlikely.{w} It could very well be that it happened after I left the security room. The rooms all look very similar, so maybe I did see this one when I looked through the cameras. Now I'm not sure. I don't know which of the two possibilities I'm presenting is the correct one."
-    new "这个嘛，我也不知道为什么要那么做，但你不能只因为觉得不太可能就否定它。{w}完全有可能是在我离开监控室之后才发生的。这些房间看起来都差不多，说不定我看监控时确实看到了这一间。现在我也说不准了。我提出的两种可能性，到底哪一种是正确的，我自己也不知道。"
+    new "这个嘛，我也说不清他们为什么要拖到那时候才动手，但你不能只因为觉得不太可能就否定它。{w}完全有可能是在我离开监控室之后才放的烟——这些房间看起来都差不多，说不定我看监控时确实看到了这一间。"
 
     old "You know very well they're both incorrect. But yes, I can deny the second one."
     new "你心里很清楚，两种都不对。不过，没错，第二种我确实可以否定。"
@@ -4473,7 +4473,7 @@ translate zh_cn strings:
     new "对。我认为 Xyn 几乎不可能在制定计划时考虑到它。"
 
     old "If so, that means the smoke here couldn't have been released after you left the security room. That would only have been done if they already knew the exit was getting locked down."
-    new "这样的话，这里的烟雾就不可能是你离开监控室之后才放的。只有已经知道出口即将封锁，才会那么做。"
+    new "如果真是这样，那这里的烟雾就不可能是你离开监控室之后才放的。只有早就知道出口会被封死的人，才敢不慌不忙地分先后放烟，不然为什么不快点逃出去呢。"
 
     old "I believe you're right. If they didn't know about the alarm, they would not have staggered the smoke in this room. It would've been released everywhere at once."
     new "你说得对。如果不知道警报的事，他们不会让这个房间的烟雾晚一步放出，而是会在各处同时释放。"

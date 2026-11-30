@@ -16222,7 +16222,7 @@
     {
       "id": "script_rpy_L004246_1_25826427",
       "text": "How would you not notice it? If you drop it here, it would make a noise when it hit the floor.",
-      "new": "怎么会没发觉？掉在这种地方，砸到地上总会有声音吧。",
+      "new": "怎么会没发觉？掉在这种地方，落到地上总会有声音吧。",
       "speaker": "aki",
       "source_file": "script.rpy",
       "group": "story"
@@ -16350,7 +16350,7 @@
     {
       "id": "script_rpy_L004298_1_50b44a74",
       "text": "We didn't know for a fact the smoke in hallway A had been released at the same time as in the other two places. There was no reason to believe it hadn't been, but it also would've allowed one of Katei's claims be the truth.{w} One part of me wanted to directly ask Katei, but I held off.",
-      "new": "我们并不能确定 A 走廊的烟雾和另外两处是同时放出来的。虽然没有理由认为不是，但要不是同时，Katei 的某个说法就有可能是真的。{w} 我有点想直接去问 Katei，但最后忍住了。",
+      "new": "我们没法确定 A 走廊的烟和另外两处是不是同时放的。虽然找不到任何依据，但「不同时」这种可能性也就排除不掉——如果真的不是同时的话，Katei 的某个说法就说得通了。{w} 我一度很想直接去问他，最后还是忍住了。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -16638,7 +16638,7 @@
     {
       "id": "script_rpy_L004389_1_cd35a894",
       "text": "The way he detailed some things was very questionable. He knew the exact location where the Sekimeiya was found, and everything he told us was information the person who found it would've known after hearing Suripo's story.",
-      "new": "他描述某些细节的方式很可疑。他知道 Sekimeiya 被发现的准确位置，而他告诉我们的每一件事，都是一个发现者在听过 Suripo 的说法之后就能掌握的信息。",
+      "new": "他描述某些细节的方式很可疑。他知道 Sekimeiya 被发现的准确位置，而且他告诉我们的每一件事，都是一个发现者在听过 Suripo 的说法之后就能掌握的信息。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16678,7 +16678,7 @@
     {
       "id": "script_rpy_L004400_1_15b19af1",
       "text": "All right. So at approximately {time=8}, I saw Katei in the lobby. The reason why I started questioning him so quickly was because when I first saw him, he was wearing normal clothes.",
-      "new": "好。大约在 {time=8}，我在大厅里看见了 Katei。我之所以那么快就开始质问他，是因为我第一次看见他的时候，他穿的是便服。",
+      "new": "好。大约在 {time=8}，我在大厅里看见 Katei 的时候，他穿的是便服。我刚才之所以那么快就开始质问他，就是因为这个。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16766,7 +16766,7 @@
     {
       "id": "script_rpy_L004419_1_6923e4bc",
       "text": "Naomi... It's possible he hid her body while she was unconscious. He'd have a good reason for it, because Naomi would've revealed that he doesn't work in the tower.",
-      "new": "Naomi……他有可能趁她昏迷时把她藏了起来。他这么做有充分的理由——Naomi 一旦开口，就会戳穿他根本不在塔里工作。",
+      "new": "Naomi……他有可能趁她昏迷时把她藏了起来。因为 Naomi 一旦开口，就会戳穿他根本不在塔里工作。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16782,7 +16782,7 @@
     {
       "id": "script_rpy_L004425_1_a9b2ee69",
       "text": "Suripo clearly told us that security staff would stay in the room and relay information through the installed microphone. But Katei told us that he left it because he didn't know about that before talking to Suripo. He said he used the microphone while we were unconscious, but I'm sure he was lying.",
-      "new": "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说他离开了监控室，因为想亲眼看看出了什么事；他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。",
+      "new": "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说他离开了监控室。他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16790,7 +16790,7 @@
     {
       "id": "script_rpy_L004426_1_48ef992f",
       "text": "I don't know why he let us talk to the outside, but it's possible he had something to gain from that. Maybe he wanted everyone outside to think that Katei Kuiji really is in the tower and that everything here is going well.{w} Maybe he wanted to make sure the bait gemstones worked and tricked Ashiya. This is so messy that it almost feels unrelated to what he did, but that can't be it.",
-      "new": "我不知道他为什么让我们和外界通话，但也许他能从中得到什么好处。也许他想让外面的人都相信 Katei Kuiji 确实在塔里，这里一切顺利。{w} 也许他想确认那些诱饵宝石起了作用，骗过了芦屋。整件事太乱了，简直像跟他做的事无关，但不可能只是这样。",
+      "new": "我不知道他为什么让我们和外界通话，但也许他能从中得到什么好处。也许他想让外面的人都相信 Katei Kuiji 确实在塔里，这里一切顺利。{w} 也许他想确认那些诱饵宝石起了作用，骗过了芦屋。这里发生的事情太乱了，但肯定和他脱不开关系。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16806,7 +16806,7 @@
     {
       "id": "script_rpy_L004428_1_91e885a3",
       "text": "I don't know how this plan ends. I have no idea how he intends to get the Sekimeiya out once the exit opens, but consider the following. If he manages to do it, nobody will miss him—none of us will know who he actually was. I'm only speculating that he originally found the Sekimeiya to give an easy explanation for all the knowledge he's had since the start.",
-      "new": "我不知道这个计划最终会怎样收场，也想不出出口一开，他打算怎么把 Sekimeiya 带出去。但请想一想：如果他真做成了，没有人会发现少了他——我们谁都不会知道他到底是谁。我只能推测，他最初发现 Sekimeiya，不过是为了给自己从一开始就掌握的那些知识找个现成的解释。",
+      "new": "我不知道这个计划最终会怎样收场，也想不出出口一开，他打算怎么把 Sekimeiya 带出去。但请想一想：如果他真做成了，没有人会发现少了他——我们谁都不会知道他到底是谁。我只能推测，Sekimeiya 从头到尾就是他策划的——他得有个说得过去的由头才能名正言顺地卷入其中。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16814,7 +16814,7 @@
     {
       "id": "script_rpy_L004431_1_592fb425",
       "text": "Once he makes it out, only the Sekimeiya will be missing. Katei Kuiji will still be here, since he's where that guy talking to Isla right now hid him. This ghost of a person will have escaped with the real target.",
-      "new": "等他一出去，失踪的只会是 Sekimeiya。Katei Kuiji 仍会留在这里——那个正和 Isla 说话的家伙，就把他藏在了这里。这个连身份都不存在的幽灵，将带着真正的目标扬长而去。",
+      "new": "等他一出去，失踪的只会是 Sekimeiya。因为和 Isla 说话的那个冒牌货把真正的 Katei Kuiji 藏在了塔里。而他——连身份都不存在的幽灵，将带着真正的目标扬长而去。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16926,7 +16926,7 @@
     {
       "id": "script_rpy_L004476_1_bee33135",
       "text": "Unless I choose to doubt Sai, it's almost a guarantee that Katei lied about being in the security room during the attack. There could be many reasons behind the lie, though. If Katei is actually innocent, a similar plan could be adapted around anyone who got trapped.",
-      "new": "除非我连 Sai 也一并怀疑，否则几乎可以肯定，Katei 说袭击时自己待在监控室里是谎话。不过，他说谎的理由可以有很多。若 Katei 真是清白的，那么同样的计划，也可以套用在任何被困在这里的人身上。",
+      "new": "除非我连 Sai 也一并怀疑，否则几乎可以肯定，Katei 说袭击时自己待在监控室是在撒谎，不过原因倒是有很多。但若 Katei 真是清白的，那这计划套在任何一个被困在这里的人身上都成立。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -16966,7 +16966,7 @@
     {
       "id": "script_rpy_L004494_1_8c3451df",
       "text": "The same could be said for Erina and Isla, even though it sounds less likely. It's too naïve to rule them out because of Isla's age. A well-constructed plan could take advantage of that to lower our guard.",
-      "new": "Erina 和 Isla 也一样，尽管听起来可能性小些。因为 Isla 年纪小就把她排除在外，未免太天真了——一个周全的计划，完全可以利用这一点让我们放松警惕。",
+      "new": "Erina 和 Isla 也一样，尽管听起来可能性小些。如果就因为 Isla 年纪小而把她排除在外，那未免太天真了——一个周全的计划，完全可以利用这一点让我们放松警惕。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -17038,7 +17038,7 @@
     {
       "id": "script_rpy_L004520_1_9687e14d",
       "text": "However, this also could have been done purposely to make the three of us confirm that by the time the alarm was set off, there was no reason to force the cabinet open. After all, there's no way Naomi could've known I'd stay conscious for enough time to hear the alarm.",
-      "new": "不过，这也可能是刻意安排的，好让我们三个人认定：警报响起时，根本没有必要去强行打开展示柜。毕竟，Naomi 不可能知道我还能保持清醒，撑到听见警报。",
+      "new": "不过，这也有可能是故意安排的——让警报恰好在展示柜解锁之后才响，好让我们三个作证：警报响起时，柜子已经被打开了。但 Naomi 不可能断定有人能一直清醒直到听见警报。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -17054,7 +17054,7 @@
     {
       "id": "script_rpy_L004524_1_8d90a26c",
       "text": "Is it actually possible Naomi is currently outside the tower? This would mean that the alarm had a delayed effect and Naomi's not innocent at all. I'm pretty sure what I heard in the event room was the shutter, but I can't be totally certain.",
-      "new": "Naomi 真的有可能此刻已经在塔外吗？若真是这样，就说明警报有延迟，而 Naomi 也绝非清白。我相当确定自己在活动室听到的是卷帘门的声音，但没法完全肯定。",
+      "new": "Naomi 真的有可能此刻已经在塔外吗？若真是这样，就说明警报有延迟，而 Naomi 也绝非清白。我很确定那是卷帘门的声音，但是却又没法百分之百肯定。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -17214,7 +17214,7 @@
     {
       "id": "script_rpy_L004579_1_1979cb4e",
       "text": "That program hidden deep within the computer's folders could've been another factor of this plan designed by Xyn. They knew Ashiya were working on a mechanism to defeat them, so they created this plan to keep their superiority. Assuming part of what he told us was the truth.",
-      "new": "藏在电脑文件夹深处的那段程序，也许就是 Xyn 这个计划里的另一环。他们知道芦屋正在开发对付他们的手段，于是布下这个计划来保住优势。当然，前提是他告诉我们的话有一部分是真的。",
+      "new": "也许我们用于通话、在电脑文件夹深处的那个程序，就是 Xyn 这个计划里的另一环。他们知道芦屋正在开发对付他们的手段，于是利用这个程序来保住优势。当然，前提是他告诉我们的话有一部分是真的。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -17366,7 +17366,7 @@
     {
       "id": "script_rpy_L004624_1_6712fa55",
       "text": "After not talking for two weeks, my voice had easily come out in front of Sai. As I'd thought, it was only Shiroya who I had difficulty talking to.",
-      "new": "两周没开口，我的声音却在 Sai 面前很自然地发了出来。果然，让我难以开口的只有 Shiroya。",
+      "new": "明明我这两周和 Shiroya 在一起都没怎么说过话，但刚才和 Sai 却很自然地讨论了起来。果然，我确实有点不知道该怎么面对 Shiroya。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -17814,7 +17814,7 @@
     {
       "id": "script_rpy_L004813_1_40b04ae6",
       "text": "To tell you the truth, it all threw me off. The mere sight of the screens displaying nothing but black was disconcerting because they're equipped with night vision and I'd never seen them like that. I wasn't really thinking about the number of crystal rooms.",
-      "new": "老实说，那情形把我弄懵了。光是看到屏幕上只剩一片黑，就足够叫人心慌——它们都装了夜视功能，我从没见过那样的画面。我根本没心思去数水晶展室的数目。",
+      "new": "老实说，那情形把我弄懵了。光是看到屏幕上只剩一片黑，就足够叫人心慌——它们都装了夜视功能，我从没见过那样的画面。我根本没心思去数那堆黑屏里有几块是水晶展室的——走廊的摄像头也全是黑的，根本数不清。",
       "speaker": "k",
       "source_file": "script.rpy",
       "group": "story"
@@ -18054,7 +18054,7 @@
     {
       "id": "script_rpy_L004881_1_c1328011",
       "text": "Well, I don't know why that would've been done, but you can't deny it just because you find it unlikely.{w} It could very well be that it happened after I left the security room. The rooms all look very similar, so maybe I did see this one when I looked through the cameras. Now I'm not sure. I don't know which of the two possibilities I'm presenting is the correct one.",
-      "new": "这个嘛，我也不知道为什么要那么做，但你不能只因为觉得不太可能就否定它。{w}完全有可能是在我离开监控室之后才发生的。这些房间看起来都差不多，说不定我看监控时确实看到了这一间。现在我也说不准了。我提出的两种可能性，到底哪一种是正确的，我自己也不知道。",
+      "new": "这个嘛，我也说不清他们为什么要拖到那时候才动手，但你不能只因为觉得不太可能就否定它。{w}完全有可能是在我离开监控室之后才放的烟——这些房间看起来都差不多，说不定我看监控时确实看到了这一间。",
       "speaker": "k",
       "source_file": "script.rpy",
       "group": "story"
@@ -18174,7 +18174,7 @@
     {
       "id": "script_rpy_L004926_1_b4c6dd35",
       "text": "If so, that means the smoke here couldn't have been released after you left the security room. That would only have been done if they already knew the exit was getting locked down.",
-      "new": "这样的话，这里的烟雾就不可能是你离开监控室之后才放的。只有已经知道出口即将封锁，才会那么做。",
+      "new": "如果真是这样，那这里的烟雾就不可能是你离开监控室之后才放的。只有早就知道出口会被封死的人，才敢不慌不忙地分先后放烟，不然为什么不快点逃出去呢。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
