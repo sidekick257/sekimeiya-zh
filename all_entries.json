@@ -16782,7 +16782,7 @@
     {
       "id": "script_rpy_L004425_1_a9b2ee69",
       "text": "Suripo clearly told us that security staff would stay in the room and relay information through the installed microphone. But Katei told us that he left it because he didn't know about that before talking to Suripo. He said he used the microphone while we were unconscious, but I'm sure he was lying.",
-      "new": "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说，他在和 Suripo 谈过之前并不知道这回事，所以才离开了监控室。他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。",
+      "new": "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说他离开了监控室，因为想亲眼看看出了什么事；他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"

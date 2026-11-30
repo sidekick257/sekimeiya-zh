@@ -3969,7 +3969,7 @@ translate zh_cn strings:
     new "他一句「一切保密」，就避开了所有自己答不上来的事。他谎称自己在监控室待过，而这正是他计划中的一环。因此，他明明没进过监控室，却知道一些只有守着满墙监视器的人才可能知道的事。"
 
     old "Suripo clearly told us that security staff would stay in the room and relay information through the installed microphone. But Katei told us that he left it because he didn't know about that before talking to Suripo. He said he used the microphone while we were unconscious, but I'm sure he was lying."
-    new "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说，他在和 Suripo 谈过之前并不知道这回事，所以才离开了监控室。他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。"
+    new "Suripo 明确告诉过我们，保安应当留在房间里，通过装好的麦克风传递消息。可 Katei 说他离开了监控室，因为想亲眼看看出了什么事；他还说在我们昏迷时用过那支麦克风——我敢肯定他在撒谎。"
 
     old "I don't know why he let us talk to the outside, but it's possible he had something to gain from that. Maybe he wanted everyone outside to think that Katei Kuiji really is in the tower and that everything here is going well.{w} Maybe he wanted to make sure the bait gemstones worked and tricked Ashiya. This is so messy that it almost feels unrelated to what he did, but that can't be it."
     new "我不知道他为什么让我们和外界通话，但也许他能从中得到什么好处。也许他想让外面的人都相信 Katei Kuiji 确实在塔里，这里一切顺利。{w} 也许他想确认那些诱饵宝石起了作用，骗过了芦屋。整件事太乱了，简直像跟他做的事无关，但不可能只是这样。"
