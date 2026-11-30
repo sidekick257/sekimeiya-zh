@@ -15734,7 +15734,7 @@
     {
       "id": "script_rpy_L004031_1_006d058b",
       "text": "I'll admit I'm a bit fascinated by these myself.",
-      "new": "我得承认，我自己也有点被那些宝石迷住了。",
+      "new": "我得承认，我自己也有点被这些宝石迷住了。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -15750,7 +15750,7 @@
     {
       "id": "script_rpy_L004037_1_c8cddc87",
       "text": "I came here of my own volition, after all. We shouldn't spend so much time doing this in the next rooms, though. We have other priorities.",
-      "new": "我本来就是来看那些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。",
+      "new": "我本来就是来看这些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"

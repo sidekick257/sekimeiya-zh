@@ -3579,13 +3579,13 @@ translate zh_cn strings:
     new "咦？坦桑娅？说的就是你呀！是照着坦桑石起的！"
 
     old "I'll admit I'm a bit fascinated by these myself."
-    new "我得承认，我自己也有点被那些宝石迷住了。"
+    new "我得承认，我自己也有点被这些宝石迷住了。"
 
     old "Sai's voice sounded from behind us as he peeked over my shoulder."
     new "Sai 的声音从身后传来，他正越过我的肩膀探头看过来。"
 
     old "I came here of my own volition, after all. We shouldn't spend so much time doing this in the next rooms, though. We have other priorities."
-    new "我本来就是来看那些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。"
+    new "我本来就是来看这些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。"
 
     old "Yes. Sorry, Isla, but once we're done, we'll have more than enough time to revisit every room."
     new "嗯。抱歉，Isla，不过等我们办完事，回来看遍每个房间的时间多得是。"
