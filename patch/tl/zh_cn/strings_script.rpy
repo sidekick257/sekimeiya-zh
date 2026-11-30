@@ -363,7 +363,7 @@ translate zh_cn strings:
     new "心跳慢了下来，渐渐听不见了。我知道反抗毫无意义，便闭上眼睛，只盼能快进到苏醒的那一刻。想到自己可能死在这里，实在窝囊，可事到如今别无选择，我只能听天由命。"
 
     old "Before all my senses faded, the silence was broken by a loud alarm, which had taken a while to be broadcast after the appearance of the smoke. Further in the background, I briefly perceived a much fainter and rougher sound that I couldn't identify."
-    new "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约听到另一种声音，很轻，也很粗粝，辨不出是什么。"
+    new "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约听到另一种声音，很轻，也很粗重，辨不出是什么。"
 
     old "I lay on the floor of that smoky room with three other people, completely powerless and clueless."
     new "我躺在那间烟雾弥漫的房间里，身边还有另外三个人，全然无能为力，也毫无头绪。"
@@ -1971,7 +1971,7 @@ translate zh_cn strings:
     new "以前的案子？你指什么？"
 
     old "I read about it not too long ago, in Yushinews. About how Ashiya Tower had suffered another robbery yet again by a group called Xyn, I believe."
-    new "我不久前在 Yushinews 上读到过。说的是芦屋塔又一次遭到一个叫 Xyn 的团伙抢劫。"
+    new "我不久前在 Yushinews 上读到过。说的是芦屋塔又一次遭窃，作案的是一个叫 Xyn 的团伙。"
 
     old "Yushinews was a monthly newspaper that released a compilation of every notable recent event. Given our town wasn't very big, it was a popular way to keep oneself updated, but it wasn't something I often looked at."
     new "Yushinews 是一份月刊，专门汇总近期发生的各种要闻。我们镇子不大，想了解近况的人常看它，不过我本人很少翻。"
@@ -1980,7 +1980,7 @@ translate zh_cn strings:
     new "正是。芦屋家和 Xyn 之间积怨已久。芦屋在这一带被视为极有势力的一方，可一旦有人盯上他们的生意，竞争者和仇敌也就不可避免地随之而来。"
 
     old "That's when Xyn started moving in. They're a long-running group that specializes in robberies of valuable objects, alongside similar criminal activities. When the Ashiya family became an established and wealthy entity, they also became a perfect target for Xyn. The fact they had developed in such a calm environment meant their security measures weren't adequate."
-    new "就是从那时起，Xyn 开始动手了。这是个活动多年的团伙，专门抢劫贵重物品，也干别的类似的勾当。芦屋家成了根基稳固的富户之后，自然成了 Xyn 最合适的目标。因为芦屋家一路都是在这样安稳的地方发展起来的，安保肯定算不上严密。"
+    new "就是从那时起，Xyn 开始动手了。这是个活动多年的团伙，专门盗窃贵重物品，也干别的类似的勾当。芦屋家成了根基稳固的富户之后，自然成了 Xyn 最合适的目标。因为芦屋家一路都是在这样安稳的地方发展起来的，安保肯定算不上严密。"
 
     old "It's rumored that Xyn is a small group of people who work together and put a great deal of effort into their plans. None of them have ever been caught, which evidently gave them a reputation among plenty of people."
     new "据说 Xyn 人数不多，彼此配合，在筹划上极费心思。他们至今无一人落网，名声自然也就传开了。"
@@ -3585,7 +3585,7 @@ translate zh_cn strings:
     new "Sai 的声音从身后传来，他正越过我的肩膀探头看过来。"
 
     old "I came here of my own volition, after all. We shouldn't spend so much time doing this in the next rooms, though. We have other priorities."
-    new "我本来就是来看这些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。"
+    new "我本来就是来看这些宝石的。不过接下来那几个房间不能再花这么多时间看了——我们还有更要紧的事。"
 
     old "Yes. Sorry, Isla, but once we're done, we'll have more than enough time to revisit every room."
     new "嗯。抱歉，Isla，不过等我们办完事，回来看遍每个房间的时间多得是。"
@@ -3663,7 +3663,7 @@ translate zh_cn strings:
     new "是啊，结果那人紧接着就被抓了。我实在想不明白这一连串到底是怎么回事，尤其是 Sekimeiya 现在还留在这里。"
 
     old "The people outside think the gems were the goal and that the robbery was a failure. However, part of that relies on them not knowing the exact rooms that were covered in the smoke.{w} I'm sure more people will conclude what I'm saying once they enter the tower. If the culprit intended to use those gems as a feint, this plan is lacking."
-    new "外面的人认为那些宝石才是目标，抢劫已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。"
+    new "外面的人认为那些宝石才是目标，这次盗窃已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。"
 
     old "There's no way it ends with someone sneaking the Sekimeiya out as soon as the exit opens, right? That would be beyond stupid. Not to mention that stealing the gems would be rendered useless since Ashiya would quickly notice that the Sekimeiya has been stolen too. Then, the gems would ultimately return to Ashiya, and the person who had them would be arrested."
     new "总不可能等出口一开，就有人把 Sekimeiya 偷偷带出去吧？那也太蠢了。更何况，偷走那些宝石也毫无意义——芦屋很快就会发现 Sekimeiya 也失窃了。到头来，那些宝石还是得回到芦屋手里，而拿着它的人只会被逮捕。"
@@ -3711,7 +3711,7 @@ translate zh_cn strings:
     new "为什么？"
 
     old "When I heard the alarm, there was another sound too, much fainter. I just realized that must've been the shutter closing, because it was pretty rough and came from the lobby.{w} That means there was no delay, and there was a louder sound at the end when it hit the floor. I'm almost certain it went the whole time without stopping."
-    new "听到警报的时候，我还听见另一个声音，轻得多。我这才反应过来，那一定是卷帘门落下的声音——很粗粝，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。"
+    new "听到警报的时候，我还听见另一个声音，轻得多。我这才反应过来，那一定是卷帘门落下的声音——很粗重，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。"
 
     old "If that's true, it confirms Naomi's still here."
     new "如果真是这样，那就证实 Naomi 还在这里。"
@@ -4026,7 +4026,7 @@ translate zh_cn strings:
     new "当然，我和 Shiroya 可以排除。我们来这里问心无愧，从没料到会发生这种事。Shiroya 和我从小到大都在一起，我知道她绝不会动这种念头——哪怕她对芦屋没什么好感。"
 
     old "I myself don't suffer from memory loss or split personalities, nor do I have a particular interest in ruining my life after failing a robbery attempt."
-    new "至于我自己，既没有失忆，也没有多重人格，更不至于在抢劫未遂之后，还一心想把人生彻底毁掉。"
+    new "至于我自己，既没有失忆，也没有多重人格，更不至于在盗窃未遂之后，还一心想把人生彻底毁掉。"
 
     old "Akaro was the last person in our group. Out of us seven, I feel he's the easiest person to suspect after Katei. He claimed not to care much about today's event but was here from the very beginning. Earlier, his behavior was clearly off, but it's gotten better since we woke up."
     new "我们这群人里，最后一个是 Akaro。七个人当中，我觉得除 Katei 之外就数他最值得怀疑。他嘴上说对今天的活动没什么兴趣，却从最开始就待在这里。先前他的举动明显不对劲，不过我们醒来之后，他倒是正常多了。"
@@ -4683,7 +4683,7 @@ translate zh_cn strings:
     new "这说法未免太蠢了。录像还在继续拍，我不觉得她会在意我们有没有看到她。何况，她若是在我们醒来后才把行李箱放在那里，就等于告诉我们她还在这里。"
 
     old "...The culprit must've wanted to get rid of the suitcase as soon as possible since it's linked to the robbery attempt. Suripo did tell us an \"individual\" was found outside with a black suitcase, so being seen with one wouldn't be desirable."
-    new "……犯人一定想尽快处理掉那个行李箱，因为它和那起抢劫未遂事件有关。Suripo 确实说过，外面发现过一个带着黑色行李箱的「人」，所以被人看到拿着行李箱总归不妙。"
+    new "……犯人一定想尽快处理掉那个行李箱，因为它和那起盗窃未遂事件有关。Suripo 确实说过，外面发现过一个带着黑色行李箱的「人」，所以被人看到拿着行李箱总归不妙。"
 
     old "If Katei is telling the truth, it means that whoever left it here could've only been Naomi or an unknown culprit. ...There's technically another possibility, but it's too ridiculous to consider it seriously."
     new "如果 Katei 说的是真话，那么把行李箱留在这里的人，只可能是 Naomi，或者某个我们不知道的犯人。……严格来说，还有一种可能，但实在荒谬，没必要当真。"
@@ -26208,7 +26208,7 @@ translate zh_cn strings:
     new "这局面在你看来像什么？"
 
     old "\"Failed robbery attempt\", right?"
-    new "「抢劫未遂」，对吧？"
+    new "「盗窃未遂」，对吧？"
 
     old "They might've purposely acted out a failed attack since they're desperate to publicly say they won once against Xyn. I'm immediately noticing a bunch of odd details that point to that."
     new "他们可能故意演了一出失败的袭击，因为他们急着向公众宣称自己赢过 Xyn 一次。我一眼就能挑出不少古怪的细节，都指向这一点。"

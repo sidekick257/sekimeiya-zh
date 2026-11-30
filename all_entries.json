@@ -6894,7 +6894,7 @@
     {
       "id": "script_rpy_L000489_1_457bd6b9",
       "text": "Before all my senses faded, the silence was broken by a loud alarm, which had taken a while to be broadcast after the appearance of the smoke. Further in the background, I briefly perceived a much fainter and rougher sound that I couldn't identify.",
-      "new": "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约听到另一种声音，很轻，也很粗粝，辨不出是什么。",
+      "new": "就在所有感官彻底消退之前，一阵刺耳的警报划破了寂静——烟雾出现之后过了好一会儿，警报才响起来。更远的背景里，我隐约听到另一种声音，很轻，也很粗重，辨不出是什么。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
@@ -11334,7 +11334,7 @@
     {
       "id": "script_rpy_L002285_1_1684b1f8",
       "text": "I read about it not too long ago, in Yushinews. About how Ashiya Tower had suffered another robbery yet again by a group called Xyn, I believe.",
-      "new": "我不久前在 Yushinews 上读到过。说的是芦屋塔又一次遭到一个叫 Xyn 的团伙抢劫。",
+      "new": "我不久前在 Yushinews 上读到过。说的是芦屋塔又一次遭窃，作案的是一个叫 Xyn 的团伙。",
       "speaker": "s",
       "source_file": "script.rpy",
       "group": "story"
@@ -11358,7 +11358,7 @@
     {
       "id": "script_rpy_L002290_1_d3687aae",
       "text": "That's when Xyn started moving in. They're a long-running group that specializes in robberies of valuable objects, alongside similar criminal activities. When the Ashiya family became an established and wealthy entity, they also became a perfect target for Xyn. The fact they had developed in such a calm environment meant their security measures weren't adequate.",
-      "new": "就是从那时起，Xyn 开始动手了。这是个活动多年的团伙，专门抢劫贵重物品，也干别的类似的勾当。芦屋家成了根基稳固的富户之后，自然成了 Xyn 最合适的目标。因为芦屋家一路都是在这样安稳的地方发展起来的，安保肯定算不上严密。",
+      "new": "就是从那时起，Xyn 开始动手了。这是个活动多年的团伙，专门盗窃贵重物品，也干别的类似的勾当。芦屋家成了根基稳固的富户之后，自然成了 Xyn 最合适的目标。因为芦屋家一路都是在这样安稳的地方发展起来的，安保肯定算不上严密。",
       "speaker": "su",
       "source_file": "script.rpy",
       "group": "story"
@@ -15750,7 +15750,7 @@
     {
       "id": "script_rpy_L004037_1_c8cddc87",
       "text": "I came here of my own volition, after all. We shouldn't spend so much time doing this in the next rooms, though. We have other priorities.",
-      "new": "我本来就是来看这些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。",
+      "new": "我本来就是来看这些宝石的。不过接下来那几个房间不能再花这么多时间看了——我们还有更要紧的事。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -15958,7 +15958,7 @@
     {
       "id": "script_rpy_L004152_1_a2d4ed1b",
       "text": "The people outside think the gems were the goal and that the robbery was a failure. However, part of that relies on them not knowing the exact rooms that were covered in the smoke.{w} I'm sure more people will conclude what I'm saying once they enter the tower. If the culprit intended to use those gems as a feint, this plan is lacking.",
-      "new": "外面的人认为那些宝石才是目标，抢劫已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。",
+      "new": "外面的人认为那些宝石才是目标，这次盗窃已经失败。不过这种看法能成立，部分是因为他们并不知道烟雾究竟覆盖了哪些房间。{w} 我相信等更多人进入塔里，就会得出和我相同的结论。如果犯人本想用那些宝石作幌子，这个计划未免太不高明。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -16086,7 +16086,7 @@
     {
       "id": "script_rpy_L004204_1_0b36175c",
       "text": "When I heard the alarm, there was another sound too, much fainter. I just realized that must've been the shutter closing, because it was pretty rough and came from the lobby.{w} That means there was no delay, and there was a louder sound at the end when it hit the floor. I'm almost certain it went the whole time without stopping.",
-      "new": "听到警报的时候，我还听见另一个声音，轻得多。我这才反应过来，那一定是卷帘门落下的声音——很粗粝，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。",
+      "new": "听到警报的时候，我还听见另一个声音，轻得多。我这才反应过来，那一定是卷帘门落下的声音——很粗重，而且是从大厅方向传来的。{w} 也就是说根本没有延迟。最后它砸到地面时，声音还更响了一些。我几乎可以确定，它全程都没停过。",
       "speaker": "a",
       "source_file": "script.rpy",
       "group": "story"
@@ -16942,7 +16942,7 @@
     {
       "id": "script_rpy_L004480_1_f4c5331c",
       "text": "I myself don't suffer from memory loss or split personalities, nor do I have a particular interest in ruining my life after failing a robbery attempt.",
-      "new": "至于我自己，既没有失忆，也没有多重人格，更不至于在抢劫未遂之后，还一心想把人生彻底毁掉。",
+      "new": "至于我自己，既没有失忆，也没有多重人格，更不至于在盗窃未遂之后，还一心想把人生彻底毁掉。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -18742,7 +18742,7 @@
     {
       "id": "script_rpy_L005212_1_30abd25a",
       "text": "...The culprit must've wanted to get rid of the suitcase as soon as possible since it's linked to the robbery attempt. Suripo did tell us an \"individual\" was found outside with a black suitcase, so being seen with one wouldn't be desirable.",
-      "new": "……犯人一定想尽快处理掉那个行李箱，因为它和那起抢劫未遂事件有关。Suripo 确实说过，外面发现过一个带着黑色行李箱的「人」，所以被人看到拿着行李箱总归不妙。",
+      "new": "……犯人一定想尽快处理掉那个行李箱，因为它和那起盗窃未遂事件有关。Suripo 确实说过，外面发现过一个带着黑色行李箱的「人」，所以被人看到拿着行李箱总归不妙。",
       "speaker": "n",
       "source_file": "script.rpy",
       "group": "story"
@@ -78526,7 +78526,7 @@
     {
       "id": "script_rpy_L029746_1_edf05d20",
       "text": "\"Failed robbery attempt\", right?",
-      "new": "「抢劫未遂」，对吧？",
+      "new": "「盗窃未遂」，对吧？",
       "speaker": "ak",
       "source_file": "script.rpy",
       "group": "story"
