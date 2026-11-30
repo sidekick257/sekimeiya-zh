@@ -54654,7 +54654,7 @@ translate zh_cn strings:
     new "也就是说，我几乎能传送到任何想去的地方，对吧？{w}我只要想好自己未来会在哪里就行。限制只在于，那个地点必须能在规定时间内抵达。是这样吗？"
 
     old "I went to the kitchen and briefly put the Past Sekimeiya in the refrigerator. Once it had stored energy for thirty seconds, I touched it."
-    new "我去了厨房，把过去Sekimeiya 放进冰箱里待了一会儿。等它蓄能三十秒后，我碰了它。"
+    new "我去了厨房，把过去 Sekimeiya 放进冰箱里待了一会儿。等它蓄能三十秒后，我碰了它。"
 
     old "Once more, I appeared in the living room, where I'd wanted to appear.{w} I looked at my hands, but they were empty."
     new "我再一次出现在客厅，也就是我想出现的地方。{w}我看了看自己的手，手上空无一物。"
@@ -54666,7 +54666,7 @@ translate zh_cn strings:
     new "在碰 Sekimeiya 之前，我想的是：我会出现在客厅，手里拿着一块巧克力。只要我带着巧克力出现在那里，未来我就能拥有它，好让它出现在过去。{w}大概正因为在那几秒之内我根本不可能拿到那块巧克力，这招才没有奏效。于是等够时间后，我又回到厨房。"
 
     old "Once again, I touched the Past Sekimeiya after it had gathered energy for thirty seconds."
-    new "等过去Sekimeiya 完成三十秒蓄能，我再一次碰了它。"
+    new "等过去 Sekimeiya 完成三十秒蓄能，我再一次碰了它。"
 
     old "After I appeared in the living room, I looked at my hands.{w} I was holding a pen."
     new "出现在客厅后，我看了看自己的手。{w}手里握着一支笔。"
@@ -54690,7 +54690,7 @@ translate zh_cn strings:
     new "这个概念很有意思，也强得惊人。仅仅是意识到这样一条规则，Sekimeiya 的用处就一下子大了许多。"
 
     old "If I touch the Past Sekimeiya while I'm holding the pen now, I'll appear with it in the past. However, that's possible only as long as I have it in the proportional future."
-    new "如果我现在拿着笔去触碰过去Sekimeiya，我就会带着它出现在过去。但前提是：在与之对应的未来，我仍然持有它。"
+    new "如果我现在拿着笔去触碰过去 Sekimeiya，我就会带着它出现在过去。但前提是：在与之对应的未来，我仍然持有它。"
 
     old "So when I touch the Sekimeiya, if I either think that I'll let go of the pen before the time expires or otherwise wouldn't have it, I won't appear with it. I would be instantly annihilating the pen without having to actually get rid of it. Even though I should appear with it, I wouldn't."
     new "所以，触碰 Sekimeiya 时，只要我认定自己会在时间结束前松手，或者认定自己届时不会持有它，我就不会带着它出现。这样一来，我不必真的把笔丢掉，就能让它当场湮灭。明明本该带着它出现，结果却没有。"
@@ -54741,7 +54741,7 @@ translate zh_cn strings:
     new "也许他是带着它一起出现的。关键的一点是，它当时处于关闭状态。{w} 如果他在未来把一个关掉的 Sekimeiya 藏进腰包，那他穿越回过去时就有可能带着它出现。"
 
     old "Trying it was simple. First, I used the Past Sekimeiya to travel nine seconds to the past."
-    new "验证起来很简单。我先用 过去Sekimeiya 穿越到九秒之前。"
+    new "验证起来很简单。我先用 过去 Sekimeiya 穿越到九秒之前。"
 
     old "In the living room, I waited eighteen seconds before I reentered the kitchen."
     new "我在客厅里等了十八秒，才重新走进厨房。"
@@ -54750,7 +54750,7 @@ translate zh_cn strings:
     new "这样一来，Sekimeiya 会关闭一阵子。"
 
     old "I took the Future Sekimeiya out of the refrigerator and grabbed the disabled Past Sekimeiya.{w} Half a minute later, I left it on the countertop and touched the Future Sekimeiya."
-    new "我从冰箱里取出 未来Sekimeiya，再拿起那个已经无法使用的 过去Sekimeiya。{w} 半分钟后，我把它放在台面上，触碰了 未来Sekimeiya。"
+    new "我从冰箱里取出 未来 Sekimeiya，再拿起那个已经无法使用的 过去 Sekimeiya。{w} 半分钟后，我把它放在台面上，触碰了 未来 Sekimeiya。"
 
     old "I appeared in the kitchen nine seconds in the future. Then, I glanced at my hands."
     new "我出现在九秒后的厨房，然后低头看了看自己的手。"
@@ -54762,13 +54762,13 @@ translate zh_cn strings:
     new "我真的把它复制出来了吗……？"
 
     old "I looked at the marble, where I'd left the Past Sekimeiya before traveling."
-    new "我望向那张大理石台面——穿越之前，我把 过去Sekimeiya 放在了那里。"
+    new "我望向那张大理石台面——穿越之前，我把 过去 Sekimeiya 放在了那里。"
 
     old "What!? It's not there!"
     new "什么！？它不在那儿！"
 
     old "The Future Sekimeiya was where I'd touched it, and it was gray. That proved I'd traveled to the future. However, the original Past Sekimeiya was gone: I hadn't duplicated it."
-    new "未来Sekimeiya 仍在我触碰它的地方，颜色是灰的。这证明我确实穿越到了未来。可是，原本那个 过去Sekimeiya 却不见了——我并没有把它复制出来。"
+    new "未来 Sekimeiya 仍在我触碰它的地方，颜色是灰的。这证明我确实穿越到了未来。可是，原本那个 过去 Sekimeiya 却不见了——我并没有把它复制出来。"
 
     old "What the hell? Can the Sekimeiya not be duplicated?{w} It seems like the original one disappeared when I appeared with it in the future and disallowed the duplication. There's no way anyone came and took it during the nine seconds I wasn't here, right?"
     new "搞什么？难道 Sekimeiya 不能被复制？{w} 看来，我带着它在未来出现之后，复制就没能成立，原本那一个也跟着消失了。总不可能有人趁我不在的那九秒里把它拿走吧？"
@@ -54777,31 +54777,31 @@ translate zh_cn strings:
     new "这很离奇，但我能带着它一起出现，这点值得注意。它确实算是我过去持有的物品之一。"
 
     old "While I was thinking, the Past Sekimeiya powered on."
-    new "就在我思考的时候，过去Sekimeiya 启动了。"
+    new "就在我思考的时候，过去 Sekimeiya 启动了。"
 
     old "It's still working.{w} I wonder if the fact that it was powered off mattered at all."
     new "它还能用。{w} 不知道它当时关着到底有没有影响。"
 
     old "I repeated the same process but held the powered Past Sekimeiya with my sleeves for half a minute.{w} Then, I left it in the refrigerator to avoid overlapping ranges and went nine seconds to the future."
-    new "我又按同样的步骤做了一遍，只是这次隔着袖子，把启动中的过去Sekimeiya 握了半分钟。{w} 然后，为了避免范围重叠，我把它放进冰箱，再穿越到九秒后。"
+    new "我又按同样的步骤做了一遍，只是这次隔着袖子，把启动中的过去 Sekimeiya 握了半分钟。{w} 然后，为了避免范围重叠，我把它放进冰箱，再穿越到九秒后。"
 
     old "...{w}I didn't appear with the Sekimeiya. My hands looked to be holding something that wasn't there."
     new "……{w}我没有带着 Sekimeiya 出现。两手还保持着握东西的姿势，可手里空无一物。"
 
     old "I opened the refrigerator and saw the Past Sekimeiya where I'd just left it."
-    new "我打开冰箱，看见过去Sekimeiya 还在我刚放下的地方。"
+    new "我打开冰箱，看见过去 Sekimeiya 还在我刚放下的地方。"
 
     old "So it did matter that it wasn't active. When it isn't, its powers fade temporarily, and it acts as a normal object."
     new "看来它没有启动，这一点确实有影响。未启动时，它的力量会暂时消退，变得和普通物品一样。"
 
     old "What would happen if I did the reverse of this? Wouldn't the past change?{w} If I go to the past holding the powered-off Future Sekimeiya, I would appear with it in the past, so the \"original\" one would disappear. That means that I couldn't hold it anymore when I'm traveling to the past, thereby changing it."
-    new "如果把顺序反过来，会怎么样？过去不就会被改变吗？{w} 如果我拿着关闭状态的 未来Sekimeiya 回到过去，我就会带着它在过去出现，那么「原本」那一个就会消失。也就是说，我穿越回过去时不可能还拿着它——过去就这样被改写了。"
+    new "如果把顺序反过来，会怎么样？过去不就会被改变吗？{w} 如果我拿着关闭状态的 未来 Sekimeiya 回到过去，我就会带着它在过去出现，那么「原本」那一个就会消失。也就是说，我穿越回过去时不可能还拿着它——过去就这样被改写了。"
 
     old "I tried it out of curiosity. Holding the Future Sekimeiya that I'd powered off, I went nine seconds to the past."
-    new "出于好奇，我试了一次。我拿着那个被我关掉的 未来Sekimeiya，穿越到九秒之前。"
+    new "出于好奇，我试了一次。我拿着那个被我关掉的 未来 Sekimeiya，穿越到九秒之前。"
 
     old "In the living room, however, I didn't have the Future Sekimeiya between my hands."
-    new "可我在客厅现身时，两手之间并没有未来Sekimeiya。"
+    new "可我在客厅现身时，两手之间并没有未来 Sekimeiya。"
 
     old "It didn't work? I thought that I would stay here for eighteen seconds with the Sekimeiya, so that's strange."
     new "没成功？我明明打算带着 Sekimeiya 在这里待满十八秒，真是奇怪。"
@@ -54816,7 +54816,7 @@ translate zh_cn strings:
     new "可是为什么？我想不通。{w}……等等，不对，我或许有点头绪。"
 
     old "I think it's due to the infinite loop concept I thought of.{w} If I had appeared with the powered-off Future Sekimeiya in the past, eighteen seconds later, it would've been closer to powering on. Once the infinite loop is applied, the Sekimeiya could've never appeared powered off, and when it's powered on, it doesn't count as a normal object. I believe that's why it didn't travel."
-    new "我想，这跟先前设想的无限循环有关。{w}如果关掉的未来Sekimeiya 随我一起出现在过去，那么十八秒后，它就更接近启动状态。套用无限循环后，Sekimeiya 就绝不可能以关闭状态出现；而启动状态下，它又不算普通物体。我认为这就是它没有跟着我穿越的原因。"
+    new "我想，这跟先前设想的无限循环有关。{w}如果关掉的未来 Sekimeiya 随我一起出现在过去，那么十八秒后，它就更接近启动状态。套用无限循环后，Sekimeiya 就绝不可能以关闭状态出现；而启动状态下，它又不算普通物体。我认为这就是它没有跟着我穿越的原因。"
 
     old "...What exactly would happen if I wait in the middle of the living room for a few seconds, move the sofa to where I'd been standing, and then travel to the future?"
     new "……如果我站在客厅中央等上几秒，把沙发挪到我刚才站的位置，再穿越到未来，究竟会发生什么？"
@@ -54843,7 +54843,7 @@ translate zh_cn strings:
     new "他离开之后，再没有回来。从此没人见过活着的他。"
 
     old "Unaware of what awaited him, he touched the Future Sekimeiya that had been hidden in the attic."
-    new "他并不知道等待自己的是什么，伸手碰了那个藏在阁楼里的未来Sekimeiya。"
+    new "他并不知道等待自己的是什么，伸手碰了那个藏在阁楼里的未来 Sekimeiya。"
 
     old "For a prolonged period of time, he had been sitting against a door in a crystal room. However, when he appeared there in the future, that door had been opened..."
     new "他曾在水晶展室里靠着一扇门坐了很久。可当他穿越到未来、出现在那里时，那扇门已经被人打开了……"
@@ -54945,7 +54945,7 @@ translate zh_cn strings:
     new "不过，如果我稍作改动呢？"
 
     old "Let's say I take the Past Sekimeiya out of the refrigerator. Two minutes later, I touch it and go 45 seconds back. I'm not even sure if this first travel would be needed, but it might be."
-    new "假设我把过去Sekimeiya 从冰箱里拿出来。两分钟后，我碰它一下，回到 45 秒前。我还不确定这第一次穿越有没有必要，但也许有必要。"
+    new "假设我把过去 Sekimeiya 从冰箱里拿出来。两分钟后，我碰它一下，回到 45 秒前。我还不确定这第一次穿越有没有必要，但也许有必要。"
 
     old "Then, 45 seconds later, my original self will disappear, and I'll spend two hours testing with both Sekimeiya to come up with the right formula. Once I have it, I'll go back in time to a point before I traveled the 45 seconds and write down the formula."
     new "接着，45 秒之后，原本的我会消失，而我将用两个小时，拿两个 Sekimeiya 反复试验，推出正确的公式。一旦得到公式，我就回到进行那 45 秒穿越之前的某个时刻，把公式写下来。"
@@ -54954,7 +54954,7 @@ translate zh_cn strings:
     new "在穿越那 45 秒之前，我会先读那张写着公式的纸条。然后回到 45 秒前，把它写下来，好让原本的我能看到。{w}这样一来，我岂不是能花两个小时找出公式，却又不必真的耗掉那两个小时？"
 
     old "There was no point in assuming an answer because it was easy to test. I readied myself to perform the loop and started to store time with the Past Sekimeiya.{w} However, when I looked at the drawer where I wanted the note to be hidden, it was empty."
-    new "凭空假定答案没有意义，因为这件事一试便知。我做好准备，要执行这个循环，便用过去Sekimeiya 开始蓄能。{w}然而，当我看向那个准备用来藏纸条的抽屉时，里面空无一物。"
+    new "凭空假定答案没有意义，因为这件事一试便知。我做好准备，要执行这个循环，便用过去 Sekimeiya 开始蓄能。{w}然而，当我看向那个准备用来藏纸条的抽屉时，里面空无一物。"
 
     old "Huh, okay. ...Why did it not work?"
     new "咦，好吧。……可为什么没成功呢？"
@@ -54981,7 +54981,7 @@ translate zh_cn strings:
     new "……不过，假如时间充裕，我能不能把假想世界利用起来？能不能用掉无数个小时，而现实中一个小时都不必花？{w}……我想，或许有办法验证这一点。"
 
     old "I took the Past Sekimeiya out and pressed \"play\" on the recorder. Following that, I went to the living room with the Past Sekimeiya and the recorder and closed the door to the kitchen."
-    new "我取出 过去Sekimeiya，按下录音笔的播放键。随后，我带着 过去Sekimeiya 和录音笔去了客厅，关上了通往厨房的门。"
+    new "我取出 过去 Sekimeiya，按下录音笔的播放键。随后，我带着 过去 Sekimeiya 和录音笔去了客厅，关上了通往厨房的门。"
 
     old "I had to think very thoroughly about it. Instead of using a single hypothetical world, what if I used multiple at once by making it recursive?"
     new "这件事得仔细想清楚。与其只用一个假想世界，能不能让它递归起来，一次用上多个假想世界？"
@@ -54993,7 +54993,7 @@ translate zh_cn strings:
     new "一：如果上面写着公式，我就回到二十分钟前，拿到那本笔记本，把公式抄下来，再放回走廊。"
 
     old "2: If I don't find a notepad, I'll go twenty minutes to the past, and using the Future Sekimeiya in the kitchen, I'll start to work toward finding the formula. Before twenty minutes pass, I'll obtain a notepad from the bedrooms, and in the top left corner of the first page, I'll write a \"1\" along with the progress I made in those twenty minutes. Then, I'll leave it in the hallway."
-    new "二：如果没找到笔记本，我就回到二十分钟前，用厨房里的 未来Sekimeiya 开始推算公式。二十分钟结束前，我从卧室取来一本笔记本，在第一页左上角写上一个“1”，再写下这二十分钟里取得的进展，然后把笔记本留在走廊。"
+    new "二：如果没找到笔记本，我就回到二十分钟前，用厨房里的 未来 Sekimeiya 开始推算公式。二十分钟结束前，我从卧室取来一本笔记本，在第一页左上角写上一个“1”，再写下这二十分钟里取得的进展，然后把笔记本留在走廊。"
 
     old "3: If I find a notepad that doesn't contain the formula, it will have my current progress along with a number in the top left corner of the first page, which will indicate the amount of iterations that have occurred so far.{w} I'll go back to the past, and using the information I read in the notepad, I'll start working to find the formula. Before the twenty minutes pass, I'll write down the updated progress in a notepad from the bedrooms, increase the number I saw in the top left corner by one, and then leave the notepad in the hallway."
     new "三：如果找到的笔记本上没有公式，那上面会写着我当前的进展，第一页左上角还有一个数字，代表到目前为止已经重复了多少轮。{w}我就回到过去，依据笔记本上读到的内容继续推算公式。二十分钟结束前，我把更新后的进展写进一本从卧室拿来的笔记本，再把左上角的数字加一，然后把笔记本留在走廊。"
@@ -55038,10 +55038,10 @@ translate zh_cn strings:
     new "看来 Shiroya 和 Akaro 没有说谎……蓄能一个小时之后再碰 Sekimeiya，真的会把人送到几个星期之外，而且我还能算出具体的数值。"
 
     old "Before that, though, I had to travel to the past. Less than twenty seconds remained until the fifteen-minute mark. When the timer hit it, I touched the Past Sekimeiya."
-    new "不过在那之前，我得先回到过去。距离十五分钟还差不到二十秒。计时一到，我便碰了 过去Sekimeiya。"
+    new "不过在那之前，我得先回到过去。距离十五分钟还差不到二十秒。计时一到，我便碰了 过去 Sekimeiya。"
 
     old "As expected, I appeared in the hallway, right next to the kitchen, which was closed. I had gone twenty minutes back, but the Past Sekimeiya had only stored energy for fifteen. During the first five minutes, I had no access to the kitchen because my past self was there. In the hypothetical loops, that time would've been used to check the progress made until the previous iteration."
-    new "不出所料，我出现在走廊上，就在关着门的厨房旁边。我回到了二十分钟前，可 过去Sekimeiya 只蓄了十五分钟的能量。最初五分钟里我进不了厨房，因为过去的我还在里面。在假想的循环中，这段时间本该用来查看截至上一轮取得的进展。"
+    new "不出所料，我出现在走廊上，就在关着门的厨房旁边。我回到了二十分钟前，可 过去 Sekimeiya 只蓄了十五分钟的能量。最初五分钟里我进不了厨房，因为过去的我还在里面。在假想的循环中，这段时间本该用来查看截至上一轮取得的进展。"
 
     old "I went to the right bedroom and took a notepad from a drawer. I recalled all the numbers that had comprised the formula and wrote them down."
     new "我走进右边的卧室，从抽屉里取出一本笔记本，把构成公式的那些数字一一回忆出来，写在了上面。"
@@ -55056,7 +55056,7 @@ translate zh_cn strings:
     new "我一声不响地站着，直到听见过去的我离开厨房。"
 
     old "The Future Sekimeiya's in the refrigerator..."
-    new "未来Sekimeiya 在冰箱里……"
+    new "未来 Sekimeiya 在冰箱里……"
 
     old "I had a slight doubt. I understood the formula, but a certain factor wasn't part of it."
     new "我心里还有一点疑问。公式我看懂了，但其中少了一个因素。"
@@ -55065,13 +55065,13 @@ translate zh_cn strings:
     new "真的就这些？没有别的变量会影响结果？"
 
     old "I stepped over to the sink and set the plug for the drain. Then, I filled it with water very slowly so that I didn't make noise. Once it reached the top, I took the Future Sekimeiya out and put it in the water."
-    new "我走到水槽边，堵好排水口，然后极慢地放水，以免发出声响。等水满到边缘，我取出 未来Sekimeiya，把它放进水里。"
+    new "我走到水槽边，堵好排水口，然后极慢地放水，以免发出声响。等水满到边缘，我取出 未来 Sekimeiya，把它放进水里。"
 
     old "I set the oven to count for ten minutes. When only five had passed, I put my hand in the water and touched the Sekimeiya."
     new "我把烤箱定时十分钟。只过了五分钟，我就把手伸进水里，碰了 Sekimeiya。"
 
     old "I appeared in the kitchen and immediately saw the disabled Future Sekimeiya under the water. Then I looked at the oven and saw the amount of time I'd gone to the future.{w} The timer was at 4:31, immediately ticking down to 4:30."
-    new "我出现在厨房，立刻看见水里那个已经停摆的未来Sekimeiya。接着我看向烤箱，看看自己往未来跳了多久。{w}计时器显示 4:31，转眼就跳成了 4:30。"
+    new "我出现在厨房，立刻看见水里那个已经停摆的未来 Sekimeiya。接着我看向烤箱，看看自己往未来跳了多久。{w}计时器显示 4:31，转眼就跳成了 4:30。"
 
     old "29 seconds. I have gone 29 seconds forward.{w} So I was right. There's another factor:{w} the temperature."
     new "29 秒。我向前跳了 29 秒。{w}果然，我没猜错。还有一个因素：{w}温度。"
@@ -55116,13 +55116,13 @@ translate zh_cn strings:
     new "我听见客厅里的自己走向走廊。紧接着，那个我便触碰了 Sekimeiya，回到了过去。"
 
     old "I retrieved the Past Sekimeiya and the recorder, then stepped back into the kitchen."
-    new "我取回过去Sekimeiya 和录音笔，随后走回厨房。"
+    new "我取回过去 Sekimeiya 和录音笔，随后走回厨房。"
 
     old "I put both Sekimeiya in the refrigerator and took out the Past Sekimeiya as I began a new recording."
-    new "我把两个 Sekimeiya 都放进冰箱，又取出过去Sekimeiya，开始新一轮录音。"
+    new "我把两个 Sekimeiya 都放进冰箱，又取出过去 Sekimeiya，开始新一轮录音。"
 
     old "I moved to the hallway; I had appeared right outside the kitchen, so I had to be there in twenty minutes. By leaving the door open, I could make sure the Future Sekimeiya was safe in the refrigerator."
-    new "我走向走廊。我出现的位置就在厨房门外，所以二十分钟后我必须待在那里。只要把门敞着，我就能确认未来Sekimeiya 在冰箱里安然无恙。"
+    new "我走向走廊。我出现的位置就在厨房门外，所以二十分钟后我必须待在那里。只要把门敞着，我就能确认未来 Sekimeiya 在冰箱里安然无恙。"
 
     old "...Is there anything else? Is there any mystery that I can't explain?"
     new "……还有别的吗？还有什么我解释不了的谜团吗？"
@@ -55278,7 +55278,7 @@ translate zh_cn strings:
     new "我曾设想，Sai 会不会把它放在腰包里；可他进房间时我看得清清楚楚，他那时还没有 Sekimeiya。"
 
     old "It wasn't the same Sekimeiya. The first mystery regarding its whereabouts already pointed at the truth that more than one Sekimeiya existed.{w} ...After all, when Sai left the storeroom, he made me touch it, and nothing happened.{w} It was definitely the third Sekimeiya—the one that had disappeared from the event room the first time. The Past Sekimeiya was in room B4 since we'd regained consciousness, so we never actually found the one that disappeared first."
-    new "那不是同一个 Sekimeiya。最初关于它下落的谜团，其实早已指向一个事实：Sekimeiya 不止一块。{w} ……毕竟，Sai 离开储藏室时让我碰过它，却什么也没发生。{w} 那肯定就是第三个 Sekimeiya——最初从活动室消失的那一块。自我们醒来后，过去Sekimeiya 就一直在 B4 房间里；也就是说，我们从未真正找到最初消失的那一块。"
+    new "那不是同一个 Sekimeiya。最初关于它下落的谜团，其实早已指向一个事实：Sekimeiya 不止一块。{w} ……毕竟，Sai 离开储藏室时让我碰过它，却什么也没发生。{w} 那肯定就是第三个 Sekimeiya——最初从活动室消失的那一块。自我们醒来后，过去 Sekimeiya 就一直在 B4 房间里；也就是说，我们从未真正找到最初消失的那一块。"
 
     old "Who hid the third Sekimeiya in the storeroom? That happened before Shiroya, Akaro, and I walked down from the sixth floor.{w} I don't believe it was Katei because he's likely the one who hid the two working Sekimeiya. If he wanted to also hide the third, which was originally in the event room, he would have done so while we were asleep.{w} I don't believe the other Naomi would have wanted to leave it there either."
     new "是谁把第三个 Sekimeiya 藏进了储藏室？那是发生在我、Shiroya 和 Akaro 从六楼下来之前的事。{w} 我不认为是 Katei。藏起那两块还能用的 Sekimeiya 的人，多半就是他。若他还想连原本放在活动室的第三块也一并藏起来，趁我们睡着时动手就行了。{w} 我也不认为另一个 Naomi 会愿意把它留在那里。"
@@ -55305,7 +55305,7 @@ translate zh_cn strings:
     new "活动室和 A 走廊都没有监控。他选了同样没有摄像头的储藏室。后来他又装出是在那里发现它的样子，所以我觉得，他并不打算把它留在手里。{w} 是出于好玩，还是另有更充分的理由？无论如何，他恐怕早就知道自己会把矛头指向 Katei——毕竟他一开口便指控了 Katei。"
 
     old "So, going back a little, when we found the Past Sekimeiya in room B4, we thought it was the one that disappeared from the event room. After putting it in the cabinet, we split up and searched both hallways for the person who'd made a sound. During that time, the Past Sekimeiya was hidden somewhere else while the third Sekimeiya was in the storeroom."
-    new "那么，稍微往前回溯一下：我们在 B4 房间发现过去Sekimeiya 时，还以为它就是活动室里消失的那个。把它放回展示柜后，我们分头去两条走廊寻找发出声响的人。就在那段时间里，过去Sekimeiya 被藏到了别处，而第三个 Sekimeiya 则在储藏室里。"
+    new "那么，稍微往前回溯一下：我们在 B4 房间发现过去 Sekimeiya 时，还以为它就是活动室里消失的那个。把它放回展示柜后，我们分头去两条走廊寻找发出声响的人。就在那段时间里，过去 Sekimeiya 被藏到了别处，而第三个 Sekimeiya 则在储藏室里。"
 
     old "It must've been Sai again. The only choices were the people in hallway B."
     new "那一定又是 Sai。可选的人只有当时在 B 走廊的那几个。"
@@ -55383,7 +55383,7 @@ translate zh_cn strings:
     new "在先前那次搜查中，他查看过那个房间。他知道那里还有另一个设定为 0 °C 的展示柜。{w} 另一块真正的 Sekimeiya 就在里面，而这正是他需要的。他只要藏起一块就够了，可一时也想不出多少合适的地方。"
 
     old "He took the Future Sekimeiya out of the cabinet. When he did, it turned gray immediately, but nothing happened to him. Did it really have time travel powers? He had a hard time believing that, but it had just changed colors before him."
-    new "他把 未来Sekimeiya 从展示柜里取了出来。刚一拿出，它就立刻变成了灰色，可他身上什么也没发生。它真的拥有时间穿越的力量吗？他实在难以相信，可它刚刚就在他眼前变了颜色。"
+    new "他把 未来 Sekimeiya 从展示柜里取了出来。刚一拿出，它就立刻变成了灰色，可他身上什么也没发生。它真的拥有时间穿越的力量吗？他实在难以相信，可它刚刚就在他眼前变了颜色。"
 
     old "In a rush, he chose to hide it in the men's bathroom. Inside the water tank seemed like a good idea."
     new "匆忙之下，他决定把它藏进男洗手间。水箱里面似乎是个不错的地方。"
@@ -55428,7 +55428,7 @@ translate zh_cn strings:
     new "杀害 Naomi 后，凶手启动了它。我已经跑开了，所以并没有跟着一起穿越。"
 
     old "They traveled to the future. After all, I'm pretty sure the Past Sekimeiya was in one of hallway B's crystal rooms, which is where Shiroya and I later traveled from.{w} Maybe I should've pieced together the reason why no Sekimeiya was found in the bathroom..."
-    new "凶手穿越到了未来。毕竟，我很确定 过去Sekimeiya 就在 B 走廊的某间水晶展室里，而我和 Shiroya 后来正是从那里出发穿越的。{w}或许我早该想到，为什么洗手间里找不到任何 Sekimeiya……"
+    new "凶手穿越到了未来。毕竟，我很确定 过去 Sekimeiya 就在 B 走廊的某间水晶展室里，而我和 Shiroya 后来正是从那里出发穿越的。{w}或许我早该想到，为什么洗手间里找不到任何 Sekimeiya……"
 
     old "A while later, right after I couldn't find anything inside, I heard a sound coming from hallway A. It was Sai."
     new "过了一会儿，我在里面什么也没找到，就听见 A 走廊那边传来声音。是 Sai。"
@@ -55437,7 +55437,7 @@ translate zh_cn strings:
     new "他是从未来穿越过来的，腰包里还放着一个关闭状态的 Sekimeiya——他自己并不知道。"
 
     old "He appeared with it—if that was the Future Sekimeiya, the one in the bathroom would've disappeared! It would have instantly teleported. I should've made that connection."
-    new "他是带着它出现的——如果那就是 未来Sekimeiya，洗手间里的那个应该已经消失了！它会瞬间传送走。我早该把这两件事联系起来。"
+    new "他是带着它出现的——如果那就是 未来 Sekimeiya，洗手间里的那个应该已经消失了！它会瞬间传送走。我早该把这两件事联系起来。"
 
     old "So, the person who traveled to the future... who was it? Who killed Naomi?{w} Knowing all of that, the answer has to be Akaro..."
     new "那么，那个穿越到未来的人……究竟是谁？是谁杀了 Naomi？{w}既然已经知道这些，答案只能是 Akaro……"
@@ -55467,7 +55467,7 @@ translate zh_cn strings:
     new "这一切唯一的解释，就是他穿越回到了过去。后来他甚至承认自己碰过 Sekimeiya。{w}这样就说得通了。如果 Sai 把它藏在了那间水晶展室——我和 Shiroya 后来就是从那里出发穿越的——那我们就会回到比四十分钟前更早的时间。"
 
     old "That makes me think that Akaro saw through Sai. Maybe he was aware that more than one Sekimeiya existed.{w} If that was the case, from his point of view, only Sai could've hidden the Past Sekimeiya. He knew the one we found in the storeroom wasn't the same one, so it wouldn't have been too hard to find out where it was. I remember that Shiroya found it quickly because she noticed a slight bump in one of the gem cabinets."
-    new "这让我觉得，Akaro 看穿了 Sai。也许他知道 Sekimeiya 不止一个。{w}若果真如此，在他看来，能藏起过去Sekimeiya 的人就只有 Sai。他知道我们在储藏室找到的那个并不是同一个，因此要查出它藏在哪里并不算难。我记得 Shiroya 很快就找到了它，因为她注意到其中一个宝石展示柜有轻微的凸起。"
+    new "这让我觉得，Akaro 看穿了 Sai。也许他知道 Sekimeiya 不止一个。{w}若果真如此，在他看来，能藏起过去 Sekimeiya 的人就只有 Sai。他知道我们在储藏室找到的那个并不是同一个，因此要查出它藏在哪里并不算难。我记得 Shiroya 很快就找到了它，因为她注意到其中一个宝石展示柜有轻微的凸起。"
 
     old "He traveled to the past, which is why we didn't find him. I'm not sure what led him to do it, but that reset the Sekimeiya's timer, allowing Shiroya and I to only travel forty minutes back when we found it."
     new "他穿越回到了过去，所以我们才找不到他。我不清楚他为什么这么做，但那次穿越重置了 Sekimeiya 的计时，使我和 Shiroya 找到它时，只回到了四十分钟前。"
@@ -55476,7 +55476,7 @@ translate zh_cn strings:
     new "后来，Akaro 说他一碰到 Sekimeiya 就传送了。但他向我们保证自己并没有时间穿越。{w}他说看见我们在楼层里搜寻，可他指的应该是几分钟前的那次搜查。"
 
     old "Specifically, when we went up the floors and the three elevator trips happened. It's also the time where he I think he stored the Future Sekimeiya in the bathroom, so seeing his past self might have drawn him there."
-    new "具体来说，就是我们逐层上楼、电梯往返三次的那段时间。我想，他也是在那个时候把未来Sekimeiya 藏进了洗手间；所以，他也许是因为看见过去的自己，才被引到了那里。"
+    new "具体来说，就是我们逐层上楼、电梯往返三次的那段时间。我想，他也是在那个时候把未来 Sekimeiya 藏进了洗手间；所以，他也许是因为看见过去的自己，才被引到了那里。"
 
     old "I don't know why he killed Naomi, but this has to be the truth. ...Was murdering her the cause of the state we found him in?{w} When we saw him, the first thing he did was ask Sai for the time, and when he heard it, he said that he hadn't traveled through time—that he'd only teleported."
     new "我不知道他为什么要杀 Naomi，但真相一定就是这样。……杀害她，是不是就是我们发现他时那副状态的原因？{w}我们见到他时，他做的第一件事就是向 Sai 询问时间；听到答案后，他说自己并没有时间穿越——只是传送了而已。"
@@ -55569,7 +55569,7 @@ translate zh_cn strings:
     new "听完之后，我和 Shiroya 独自离开了阁楼。我们逐层往下时，遇到了正往上走的 Akaro。接着，在水晶层，我们发现留在活动室的 Sekimeiya 已经不见了。{w} 有人把第三个 Sekimeiya 从展示柜里取走了。……谁会想这么做？{w} 乍看之下，Akaro 似乎是唯一的人选。可我知道，当时还有另一个人在。"
 
     old "Shiroya and I found the Past Sekimeiya in a hallway B crystal room, unaware that it wasn't the same one that had just disappeared. That's most likely where Sai chose to hide it a while earlier.{w} What stands out to me is that he chose a room with functional cameras after previously leaving it in the storeroom. I wonder if he was forced to or if he had a reason, because it happened when we were searching both hallways..."
-    new "我和 Shiroya 在 B 走廊的一间水晶展室里找到了过去Sekimeiya，却没意识到它并不是刚刚消失的那一个。那多半是 Sai 早些时候藏东西的地方。{w} 让我在意的是，他之前把东西放在储藏室，这次却选了一间监控还在运作的展室。我猜不透他是迫不得已，还是另有原因——毕竟他这么做的时候，我们正在同时搜索两条走廊……"
+    new "我和 Shiroya 在 B 走廊的一间水晶展室里找到了过去 Sekimeiya，却没意识到它并不是刚刚消失的那一个。那多半是 Sai 早些时候藏东西的地方。{w} 让我在意的是，他之前把东西放在储藏室，这次却选了一间监控还在运作的展室。我猜不透他是迫不得已，还是另有原因——毕竟他这么做的时候，我们正在同时搜索两条走廊……"
 
     old "It had been there since the previous time the Sekimeiya had disappeared, so it's worth noting that it wasn't found when we looked for Akaro, especially since he would've left the glass open after traveling.{w} ...Recalling how that search went, though, I'm pretty sure I get why that happened."
     new "早在 Sekimeiya 上一次消失时，它就已经在那里了。因此，我们寻找 Akaro 时没有发现它，这一点值得注意——尤其是 Akaro 穿越之后，柜子的玻璃本该敞开着。{w} ……不过回想那次搜索的经过，我大致明白为什么会这样了。"
@@ -55590,7 +55590,7 @@ translate zh_cn strings:
     new "他究竟是怎样在我和 Shiroya 回来之前完成穿越的？其他人说他一直待在那里。{w} ……可真是这样吗？{w} Shiroya 把她旁听他们谈话时听到的内容告诉了我。"
 
     old "That was all Sai needed to trick the others.{w} Everyone went to the bathroom, so when it was his turn, he could've gone to the crystal floor. He had hidden the Past Sekimeiya, so he traveled after us when it had already gathered a lot of energy.{w} There was something curious about Sai's behavior. He kept insisting that he hadn't traveled to the past, and he was in a rush. He tried to run away from me twice.{w} That's probably because he had to be ready to go back to the attic. As soon as his past self \"went to the bathroom\", he returned as if nothing had happened, which made the others say that he never left the attic."
-    new "对 Sai 来说，骗过其他人只需要做到这一点。{w} 所有人都去洗手间，轮到他时，他就能去水晶展室。他事先藏好了过去Sekimeiya，等它积蓄了足够多的能量，才在我们之后穿越。{w} Sai 的行为有一点奇怪。他一直坚称自己没有回到过去，而且显得很匆忙。他两次想甩开我逃走。{w} 这大概是因为他必须准备好回到阁楼。等他过去的自己一“去洗手间”，他便若无其事地回来了，所以其他人才会说，他从没离开过阁楼。"
+    new "对 Sai 来说，骗过其他人只需要做到这一点。{w} 所有人都去洗手间，轮到他时，他就能去水晶展室。他事先藏好了过去 Sekimeiya，等它积蓄了足够多的能量，才在我们之后穿越。{w} Sai 的行为有一点奇怪。他一直坚称自己没有回到过去，而且显得很匆忙。他两次想甩开我逃走。{w} 这大概是因为他必须准备好回到阁楼。等他过去的自己一“去洗手间”，他便若无其事地回来了，所以其他人才会说，他从没离开过阁楼。"
 
     old "I don't know about the actual specifics. Shiroya said it was possible she missed him when she was inspecting the office rooms, but when we returned to the attic, we didn't see Sai's footprints in the living room...{w} That's strange, since I don't think he could've taken the elevator back up. The key was in the attic's door, and he wouldn't have appeared with it, so he couldn't have activated the floor 7 button. Furthermore, it should have been disabled in the attic anyway."
     new "具体经过我并不清楚。Shiroya 说，她在检查办公室时可能漏看了他，可我们回到阁楼后，并没有在客厅里看到 Sai 的脚印……{w} 这很奇怪，因为我不认为他能乘电梯上去。钥匙插在阁楼门上，而他穿越时不可能带着钥匙出现，所以无法按下七楼的按钮。况且，七楼按钮在阁楼里本来就该是禁用状态。"
@@ -55608,10 +55608,10 @@ translate zh_cn strings:
     new "他到底想做什么？他藏起了一个还能用的 Sekimeiya，所以我猜，他是想知道自己是否真能靠它穿越时间。{w} 明明是他替我们找到了第三个 Sekimeiya，却把它从展示柜里拿走了……"
 
     old "And the Future Sekimeiya... He appeared with it in his hip pack. I think he was genuinely surprised about that."
-    new "还有未来Sekimeiya……他出现时，它就在他腰包里。我想他对此是真的感到意外。"
+    new "还有未来 Sekimeiya……他出现时，它就在他腰包里。我想他对此是真的感到意外。"
 
     old "Then, when he ran away from me, he hid the Past Sekimeiya somewhere else. He knew I'd traveled through time, meaning that I was aware of its whereabouts."
-    new "后来他从我面前逃走时，把过去Sekimeiya 藏到了别处。他知道我穿越过时间，也就明白我清楚它被藏在哪里。"
+    new "后来他从我面前逃走时，把过去 Sekimeiya 藏到了别处。他知道我穿越过时间，也就明白我清楚它被藏在哪里。"
 
     old "There is one detail I'm still struggling to understand."
     new "还有一个细节，我始终没能想通。"
@@ -55713,10 +55713,10 @@ translate zh_cn strings:
     new "……这倒不难。那道谜题里剩下的几处空白，其实都属于同一块拼图。"
 
     old "When we came down, we saw that the cleaning cart had disappeared. What was strange was that the Sekimeiya was in one of the buckets which had been below it.{w} But that wasn't the Future Sekimeiya; it wasn't working.{w} Why was the third Sekimeiya there? Had it also been in the cart when we'd traveled? Shiroya said something else was there, but would the third Sekimeiya not have disappeared with the cart? ...And she said it was a dark object.{w} I'm not sure, but I think I can guess what happened to the Future Sekimeiya."
-    new "下楼时，我们发现清洁车不见了。奇怪的是，Sekimeiya 就在原本位于车下的一个水桶里。{w}可那不是未来Sekimeiya，它没在工作。{w}第三个 Sekimeiya 怎么会在这儿？我们穿越时它也在车上吗？Shiroya 说当时那里还有别的什么，可第三个 Sekimeiya 不是该跟车一起消失吗？……而且她说那是个深色的东西。{w}我没有把握，不过未来Sekimeiya 的去向，我大概猜得到。"
+    new "下楼时，我们发现清洁车不见了。奇怪的是，Sekimeiya 就在原本位于车下的一个水桶里。{w}可那不是未来 Sekimeiya，它没在工作。{w}第三个 Sekimeiya 怎么会在这儿？我们穿越时它也在车上吗？Shiroya 说当时那里还有别的什么，可第三个 Sekimeiya 不是该跟车一起消失吗？……而且她说那是个深色的东西。{w}我没有把握，不过未来 Sekimeiya 的去向，我大概猜得到。"
 
     old "When Shiroya used it, the Future Sekimeiya remained in the cleaning room, but we only found the third Sekimeiya, which we decided to leave in Naomi's locker before going to the lobby."
-    new "Shiroya 使用它的时候，未来Sekimeiya 留在了清洁间，可我们只找到了第三个 Sekimeiya；我们决定把它放进 Naomi 的储物柜，然后去大厅。"
+    new "Shiroya 使用它的时候，未来 Sekimeiya 留在了清洁间，可我们只找到了第三个 Sekimeiya；我们决定把它放进 Naomi 的储物柜，然后去大厅。"
 
     old "There, Sai explained what happened while we were absent."
     new "在那里，Sai 说明了我们不在时发生的事。"
@@ -55728,7 +55728,7 @@ translate zh_cn strings:
     new "反应最大的是 Sai，他闷哼一声，走向那间房。{w} 他推开门，在门口一动不动地站了好一会儿，随后才走进那个狭小的空间。其他人还没来得及琢磨他在做什么，他就已经出来，说里面空无一人。"
 
     old "The powered-off Sekimeiya was there, and he put it in his hip pack. That's why he had appeared with it in the past...{w} In the cleaning room, the others were distracted by the missing cart, and Sai pointed out the third Sekimeiya in the bucket.{w} I'm still having trouble understanding the cause behind some of these details, though. He was only able to obtain the Future Sekimeiya like that because he had appeared with it and had hidden it in the cleaning room... This seems to be an event with no origin, so perhaps it's an indication that something else happened on top of it."
-    new "那个已经断电的 Sekimeiya 就在里面，他把它收进了腰包。所以他才会带着它出现在过去……{w}在清洁间里，其他人都在为不见的清洁车分神，Sai 则指出了水桶里的第三个 Sekimeiya。{w}不过这些细节背后的原因，我到现在还是没想明白。他能那样拿到未来Sekimeiya，是因为他曾带着它出现，并把它藏在了清洁间……这件事似乎没有起因，或许说明还有别的事情叠在它上面。"
+    new "那个已经断电的 Sekimeiya 就在里面，他把它收进了腰包。所以他才会带着它出现在过去……{w}在清洁间里，其他人都在为不见的清洁车分神，Sai 则指出了水桶里的第三个 Sekimeiya。{w}不过这些细节背后的原因，我到现在还是没想明白。他能那样拿到未来 Sekimeiya，是因为他曾带着它出现，并把它藏在了清洁间……这件事似乎没有起因，或许说明还有别的事情叠在它上面。"
 
     old "\"It was Sai who first questioned its status, as it somewhat contradicted a few things they'd concluded earlier. It was white, instead of the gray color they thought it'd become after teleporting two people and a whole cleaning cart.\""
     new "「最先对它的状态起疑的是 Sai，因为这和之前的几点结论有些出入。它是白色的，而不是他们以为的灰色——按说传送了两个人再加一整辆清洁车，它应该变灰才对。」"
@@ -55740,7 +55740,7 @@ translate zh_cn strings:
     new "剩下的人把水晶层的每个房间都搜了一遍，却没有找到我们。{w}就在他们准备上楼时，Isla 走到了水晶展室 A5。她就是在那里跌进展示柜，消失不见的。"
 
     old "...I wonder what happened.{w} The cabinet she looked into is one that can be seen from the stairs, where she and Erina were waiting.{w} During the period Sai and Akaro investigated the rooms, I'm sure Sai quickly disposed of the Future Sekimeiya. That makes me think Isla saw him do that through the door's gap..."
-    new "……她身上到底发生了什么？{w}她看的那台展示柜，从楼梯那边正好看得见，而她和 Erina 当时就在楼梯那儿等着。{w}在 Sai 和 Akaro 查看房间的那段时间里，Sai 肯定很快就把未来Sekimeiya 处理掉了。这么一想，Isla 会不会是透过门缝看见了……"
+    new "……她身上到底发生了什么？{w}她看的那台展示柜，从楼梯那边正好看得见，而她和 Erina 当时就在楼梯那儿等着。{w}在 Sai 和 Akaro 查看房间的那段时间里，Sai 肯定很快就把未来 Sekimeiya 处理掉了。这么一想，Isla 会不会是透过门缝看见了……"
 
     old "What happened to her, though? I don't really have any good idea."
     new "可她究竟出了什么事？我实在没什么头绪。"
@@ -55800,10 +55800,10 @@ translate zh_cn strings:
     new "我不明白。我不知道 Isla 到底出了什么事。{w} 难道那件事里还有我完全没想到的另一层因素？是不是还发生了别的、我一无所知的事？"
 
     old "Isla disappeared from the cabinet, but how? Did she go to the future? ...The Future Sekimeiya should've been powered off since we had just used it.{w} Even if that happened, did she reappear in that same cabinet, where she'd gone to look?{w} Why, though? She wasn't there in the past, was she? And why did she die?"
-    new "Isla 从展示柜里消失了，可这是怎么做到的？她去了未来吗？……未来Sekimeiya 应该已经断电了，因为我们刚用过它。{w} 就算真是那样，她难道会重新出现在她刚才查看的那个展示柜里吗？{w} 可为什么？过去那里并没有她，对吧？而且她为什么会死？"
+    new "Isla 从展示柜里消失了，可这是怎么做到的？她去了未来吗？……未来 Sekimeiya 应该已经断电了，因为我们刚用过它。{w} 就算真是那样，她难道会重新出现在她刚才查看的那个展示柜里吗？{w} 可为什么？过去那里并没有她，对吧？而且她为什么会死？"
 
     old "Right, she yelled before falling in. What the hell does that mean? Did she go to the past?{w} Before, Sai had kept walking toward hallway A—perhaps he put the Future Sekimeiya where he had the past one, for whatever reason. Since the future one should've been powered off, Isla would've actually traveled back in time and not changed worlds. I can't know if the search took long enough for it to power back on, though."
-    new "对，她在掉进去之前喊了一声。那到底是什么意思？她去了过去吗？{w} 之前 Sai 一直朝 A 走廊走去——也许他不知出于什么原因，把未来Sekimeiya 放到了原本放着过去Sekimeiya 的位置。既然未来Sekimeiya 应该已经断电，那 Isla 应该就是穿越回了过去，而没有触发世界切换。不过，我没法确定那次搜寻是否持续得足够久，让它重新启动。"
+    new "对，她在掉进去之前喊了一声。那到底是什么意思？她去了过去吗？{w} 之前 Sai 一直朝 A 走廊走去——也许他不知出于什么原因，把未来 Sekimeiya 放到了原本放着过去 Sekimeiya 的位置。既然未来 Sekimeiya 应该已经断电，那 Isla 应该就是穿越回了过去，而没有触发世界切换。不过，我没法确定那次搜寻是否持续得足够久，让它重新启动。"
 
     old "But... that still doesn't make sense, does it? If she saw herself, what happened to her other body? Why the hell was it even there? And if both Sekimeiya were active, she should've changed worlds... Also, I know Sai could only put one in his hip pack, so the other would've been seen."
     new "可是……这仍然说不通，对吧？如果她看见了自己，那她的另一具身体又怎么了？那具身体究竟为什么会出现在那里？而且，如果两个 Sekimeiya 都处于启动状态，她应该已经完成世界切换了……另外，我知道 Sai 的腰包里只能装下一个，所以另一个一定会被人看见。"
@@ -55812,7 +55812,7 @@ translate zh_cn strings:
     new "最重要的是，后来 Sekimeiya 又出现在了那个展示柜里。……是有人动了手脚吗？{w} 还是说，这一切都只是意外，与谋杀无关？"
 
     old "It's possible someone killed her, but who? Who would've had a motive to do that? Who could've done that?{w} There was a whole search, and the Future Sekimeiya had just been used. It's possible a killer with an elaborate plan carried this out, but that's completely out of place."
-    new "也许有人杀了她，可那个人是谁？谁会有这种动机？又有谁能做到？{w} 当时我们展开了全面搜索，而未来Sekimeiya 也刚被用过。一个精心谋划的凶手或许能办到，但这完全不合常理。"
+    new "也许有人杀了她，可那个人是谁？谁会有这种动机？又有谁能做到？{w} 当时我们展开了全面搜索，而未来 Sekimeiya 也刚被用过。一个精心谋划的凶手或许能办到，但这完全不合常理。"
 
     old "...I don't believe she was killed. Her cause of death was one of the strangest details."
     new "……我不认为她是被杀的。她的死因是最离奇的细节之一。"
@@ -55857,16 +55857,16 @@ translate zh_cn strings:
     new "出现在 Isla 尸体旁的那个 Sekimeiya 正在运转……"
 
     old "I think it was the Past Sekimeiya."
-    new "我想那是过去Sekimeiya。"
+    new "我想那是过去 Sekimeiya。"
 
     old "That's because I put it in the Sekimeiya cabinet, and when we locked ourselves in the attic, it was still there."
     new "因为是我把它放进了存放 Sekimeiya 的展示柜，而我们把自己锁进阁楼时，它还在那里。"
 
     old "We were told that when Sai and Akaro escaped, Akaro forced Sai to tell him where he'd stashed one of the Sekimeiya. At that point, he touched it and appeared in January, meaning that the one in the event room was the Past Sekimeiya."
-    new "我们听说，Sai 和 Akaro 逃跑时，Akaro 逼 Sai 说出他把其中一个 Sekimeiya 藏在了哪里。随后他碰了那个 Sekimeiya，出现在了一月，也就是说水晶展室里的那个是过去Sekimeiya。"
+    new "我们听说，Sai 和 Akaro 逃跑时，Akaro 逼 Sai 说出他把其中一个 Sekimeiya 藏在了哪里。随后他碰了那个 Sekimeiya，出现在了一月，也就是说水晶展室里的那个是过去 Sekimeiya。"
 
     old "And there is something strange about this. If I'm right, Sai hid the Future Sekimeiya immediately after Isla's disappearance. This means that when Akaro touched it, it had already gathered energy for a ridiculously long time. A lot more than what I believe he needed to travel 21 days."
-    new "这里有一点很奇怪。如果我没猜错，Isla 消失后，Sai 立刻就把未来Sekimeiya 藏了起来。也就是说，Akaro 碰到它时，它积蓄能量的时间已经长得离谱，远远超过我估计他穿越 21 天所需的能量。"
+    new "这里有一点很奇怪。如果我没猜错，Isla 消失后，Sai 立刻就把未来 Sekimeiya 藏了起来。也就是说，Akaro 碰到它时，它积蓄能量的时间已经长得离谱，远远超过我估计他穿越 21 天所需的能量。"
 
     old "After Katei and Sai left the lobby, Shiroya and I came across an empty cabinet in room B4 that was set to 0 °C. That's what reset the stored time."
     new "Katei 和 Sai 离开大厅后，Shiroya 和我在 B4 房间发现了一个空展示柜，温度设定为 0 °C。正是它重置了蓄积的时间。"
@@ -55887,7 +55887,7 @@ translate zh_cn strings:
     new "Katei 手里有那把生锈的钥匙，而它正好能插进那扇门的锁孔。他肯定知道那扇门的存在。"
 
     old "And immediately after that, Erina proposed that we confine ourselves. That's what led us to wait in the attic's bedroom, leaving the Past Sekimeiya behind in the event room."
-    new "紧接着，Erina 提议我们把自己关起来。于是我们便在阁楼的卧室里等待，把过去Sekimeiya 留在了水晶展室。"
+    new "紧接着，Erina 提议我们把自己关起来。于是我们便在阁楼的卧室里等待，把过去 Sekimeiya 留在了水晶展室。"
 
     old "That marked the halfway point of our imprisonment. From there, though, everything only got crazier."
     new "那时，我们被囚禁的时间刚过去一半。可从那之后，一切却变得越来越疯狂。"
@@ -55950,7 +55950,7 @@ translate zh_cn strings:
     new "我回想着我们在塔里的最后几分钟，就在 {time=21.} 之前。{w}究竟是什么引发了那次时间穿越？"
 
     old "One of the Sekimeiya was kept cold in the event room, which means that it was likely the Past Sekimeiya. The Future Sekimeiya must have been somewhere else, and it made us travel through time."
-    new "其中一个 Sekimeiya 被冷藏保存在活动室，所以它很可能是过去Sekimeiya。未来Sekimeiya 应该在别处，正是它让我们穿越了时间。"
+    new "其中一个 Sekimeiya 被冷藏保存在活动室，所以它很可能是过去 Sekimeiya。未来 Sekimeiya 应该在别处，正是它让我们穿越了时间。"
 
     old "But the replicated locations don't make any sense...!"
     new "可那些被复制出来的地点根本说不通……！"
@@ -55998,16 +55998,16 @@ translate zh_cn strings:
     new "这似乎不可能。一个 Sekimeiya 刚被拿出展示柜，另一个又刚被放进去。根本来不及积蓄足够能量，完成 21 天的时间穿越。"
 
     old "If the Future Sekimeiya was put in a hot place during those minutes, it could've gathered enough energy. However, that wouldn't explain the replicated location: I wasn't in the tower on November 24th.{w} So there is necessarily an answer that explains both mysteries at once."
-    new "如果 未来Sekimeiya 在那几分钟里被放到高温处，它或许能积攒足够的能量。可那解释不了被复制的地点：11 月 24 日我并不在塔里。{w}因此，一定存在一个能同时解释这两个谜团的答案。"
+    new "如果 未来 Sekimeiya 在那几分钟里被放到高温处，它或许能积攒足够的能量。可那解释不了被复制的地点：11 月 24 日我并不在塔里。{w}因此，一定存在一个能同时解释这两个谜团的答案。"
 
     old "Could it really be what I'm imagining...?{w} Before the exit unlocked, the Future Sekimeiya was activated. I believe the location where that happened is a very important detail."
-    new "难道真如我所想……？{w}出口解锁前，未来Sekimeiya 被启动了。我认为，它被启动的地点是个非常关键的细节。"
+    new "难道真如我所想……？{w}出口解锁前，未来 Sekimeiya 被启动了。我认为，它被启动的地点是个非常关键的细节。"
 
     old "It was in the mechanical room. That's where the Future Sekimeiya was at {time=21.}{w} And it was Erina who activated it. She was in the mechanical room when the lights went off."
-    new "它就在机械室。{time=21.} 时，未来Sekimeiya 正是在那里。{w}而启动它的正是 Erina。灯灭的时候，她就在机械室里。"
+    new "它就在机械室。{time=21.} 时，未来 Sekimeiya 正是在那里。{w}而启动它的正是 Erina。灯灭的时候，她就在机械室里。"
 
     old "She still wanted to go to the past; she never stopped saying that. It was her last chance to do so.{w} Before then, she used the Sekimeiya we left in the cabinet. However, when she came back to the lobby and asked us the time, she had gone to the future instead. Based on what happened later, that had to be the Future Sekimeiya."
-    new "她仍想回到过去，这话她一直挂在嘴边。那是她最后的机会。{w}在此之前，她用过了我们留在展示柜里的那个 Sekimeiya。可当她回到大厅、问我们时间时，她其实是去了未来。结合后来发生的事，那个必定是未来Sekimeiya。"
+    new "她仍想回到过去，这话她一直挂在嘴边。那是她最后的机会。{w}在此之前，她用过了我们留在展示柜里的那个 Sekimeiya。可当她回到大厅、问我们时间时，她其实是去了未来。结合后来发生的事，那个必定是未来 Sekimeiya。"
 
     old "Even so late into the day, Sai was still trying to keep the Sekimeiya hidden. He knew one was in the security room, and when Erina traveled to the future, it was his chance to take care of the other."
     new "即便时间已经这么晚了，Sai 仍在设法藏住 Sekimeiya。他知道有一个在监控室，而 Erina 穿越到未来时，正是他处理另一个的机会。"
@@ -56022,7 +56022,7 @@ translate zh_cn strings:
     new "我走到她身边，可走廊里并没有什么引人注意的东西。"
 
     old "...What she saw was Sai going through the mechanical room. That's where he left the Future Sekimeiya."
-    new "「……她看到的是 Sai 穿过机械室的身影。他就是在那儿留下了未来Sekimeiya。」"
+    new "「……她看到的是 Sai 穿过机械室的身影。他就是在那儿留下了未来 Sekimeiya。」"
 
     old "But that's not all. Before, Erina noticed the mechanical room had been opened. That makes me think Sai was down there and came out when we went to the event room.{w} He knew I'd purposely left the cabinet unlocked. If he later hid the Sekimeiya in the mechanical room, he was probably scoping it out ahead of time."
     new "「但不止如此。Erina 之前就注意到机械室被人打开过。这让我觉得，Sai 当时就在下面，趁我们去活动室时溜了出来。{w}他知道我故意没锁展示柜。若他后来把 Sekimeiya 藏进机械室，那他多半事先就踩过点了。」"
@@ -56031,7 +56031,7 @@ translate zh_cn strings:
     new "「之后，我在 A 走廊搜寻时，Sai 没有半点动摇。他知道我会找到一个 Sekimeiya，但不会是他刚藏起来的那个。」"
 
     old "Once I put the Past Sekimeiya in the cabinet, all of us, including Shiroya, went back to the lobby and kept waiting where we'd been before."
-    new "「我把过去Sekimeiya 放进展示柜后，我们所有人——包括 Shiroya——都回到大厅，继续在原先的位置等待。」"
+    new "「我把过去 Sekimeiya 放进展示柜后，我们所有人——包括 Shiroya——都回到大厅，继续在原先的位置等待。」"
 
     old "Erina didn't speak once. She knew the Sekimeiya Sai had hidden was still under us, and she was waiting for it to gather energy."
     new "「Erina 一句话也没说。她知道 Sai 藏起来的那个 Sekimeiya 仍在我们脚下，她在等它积蓄能量。」"
@@ -56097,7 +56097,7 @@ translate zh_cn strings:
     new "我们在阁楼的时候，他穿越到了未来，但有一点我怎么也想不通。"
 
     old "If I'm right, and the version of Isla who was there ended up being the \"friend\", she likely traveled before we left the bedroom. We weren't there for too long of a time, though, and we'd left the Past Sekimeiya in the cabinet."
-    new "如果我没猜错，当时在场的那个 Isla 后来成了那位「朋友」，那她很可能是在我们离开卧室之前就穿越了。可我们在那里待的时间并不长，而且我们把 过去Sekimeiya 留在了展示柜里。"
+    new "如果我没猜错，当时在场的那个 Isla 后来成了那位「朋友」，那她很可能是在我们离开卧室之前就穿越了。可我们在那里待的时间并不长，而且我们把 过去 Sekimeiya 留在了展示柜里。"
 
     old "Akaro traveled to the future after he and Sai escaped, but since Isla was still there, she went to the past afterward.{w} Would there have been enough time to store the needed energy to go so far back?"
     new "Akaro 和 Sai 逃脱之后，Akaro 穿越到了未来；而 Isla 当时仍在原地，随后便去了过去。{w}要回到那么远的过去，所需能量来得及蓄够吗？"
@@ -56106,13 +56106,13 @@ translate zh_cn strings:
     new "她能回到那么多天以前，原因是……"
 
     old "Actually, yes. It was due to a bed sheet that the world C group had obtained in world A. When it was brought to world B, they wrapped it around the Past Sekimeiya and world switched back to world C. However, the sheet remained around the Sekimeiya in world B.{w} When it powered back on, the sheet was still very hot. That's why it took a short time to reach the needed amount of energy."
-    new "没错，那是因为 C 世界那组人在 A 世界拿到了一条床单。他们把床单带到 B 世界，裹在 过去Sekimeiya 上，然后世界切换回 C 世界。然而，那条床单留在了 B 世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
+    new "没错，那是因为 C 世界那组人在 A 世界拿到了一条床单。他们把床单带到 B 世界，裹在 过去 Sekimeiya 上，然后世界切换回 C 世界。然而，那条床单留在了 B 世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
 
     old "That's wrong. It was due to a bed sheet that the world C group had obtained in world A. When it was brought to world B, they wrapped it around the Past Sekimeiya and world switched back to world C. However, the sheet remained around the Sekimeiya in world B.{w} When it powered back on, the sheet was still very hot. That's why it took a short time to reach the needed amount of energy."
-    new "不对。那是因为 C 世界那组人在 A 世界拿到了一条床单。他们把床单带到 B 世界，裹在 过去Sekimeiya 上，然后世界切换回 C 世界。然而，那条床单留在了 B 世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
+    new "不对。那是因为 C 世界那组人在 A 世界拿到了一条床单。他们把床单带到 B 世界，裹在 过去 Sekimeiya 上，然后世界切换回 C 世界。然而，那条床单留在了 B 世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
 
     old "When Akaro and Sai escaped from the bedroom, Sai was forced to reveal the location of the Future Sekimeiya and was immediately knocked out."
-    new "Akaro 和 Sai 从卧室逃出时，Sai 被迫说出了 未来Sekimeiya 的位置，随即被打晕。"
+    new "Akaro 和 Sai 从卧室逃出时，Sai 被迫说出了 未来 Sekimeiya 的位置，随即被打晕。"
 
     old "Isla A was there and heard it as well. Worried, she tried to get a response from the unconscious Sai, which only one person heard from the bedroom. Giving up, she went down in an attempt to prevent Akaro from damaging the Sekimeiya."
     new "Isla A 也在场，同样听到了。她放心不下，试着从昏迷的 Sai 那里得到回应，而卧室里只有一个人听见了这动静。她最终放弃，下楼去阻止 Akaro 破坏 Sekimeiya。"
@@ -56253,7 +56253,7 @@ translate zh_cn strings:
     new "正是如此。Atsuki 死了。"
 
     old "There should've been a world switch, but this is tied to the butterfly effect. After all, the Future Sekimeiya was between another Shiroya's hands, and that version of Shiroya couldn't have existed if they had gone to the past."
-    new "本来应该发生世界切换，但这与蝴蝶效应相关。毕竟，未来Sekimeiya 在另一个 Shiroya 手里，而如果他们去了过去，那个 Shiroya 就不可能存在。"
+    new "本来应该发生世界切换，但这与蝴蝶效应相关。毕竟，未来 Sekimeiya 在另一个 Shiroya 手里，而如果他们去了过去，那个 Shiroya 就不可能存在。"
 
     old "Shiroya could have existed, but not Atsuki. That is because he died."
     new "Shiroya 可能还存在，Atsuki 却不可能——因为他死了。"
@@ -56499,7 +56499,7 @@ translate zh_cn strings:
     new "Sai 开始回想自己的经历。Sekimeiya 是从 B6 房间消失的，Atsuki 和 Shiroya 正是在那里找到了一个……"
 
     old "They hadn't known yet that two existed: they thought the Sekimeiya had teleported to a drawer, meaning they might've missed that the Future Sekimeiya was still in that room."
-    new "他们当时还不知道存在两个：他们以为 Sekimeiya 是传送到了某个抽屉里，因此很可能没有注意到未来Sekimeiya 仍留在那个房间。"
+    new "他们当时还不知道存在两个：他们以为 Sekimeiya 是传送到了某个抽屉里，因此很可能没有注意到未来 Sekimeiya 仍留在那个房间。"
 
     old "Atsuki looked through every room in the hallway B and didn't find it after Sai had evaded detection there. He thought he could simply go twenty minutes back and obtain it before Atsuki's inspection, like he'd planned before dashing out of the event room."
     new "Sai 在 B 走廊躲过搜查后，Atsuki 把 B 走廊的每个房间都找了一遍，却没有找到。Sai 以为自己只要回到二十分钟前，赶在 Atsuki 检查之前拿到它就行——这本来就是他冲出活动室之前盘算好的计划。"
@@ -56613,7 +56613,7 @@ translate zh_cn strings:
     new "在活动室里，Erina 启动 Sekimeiya 的那一刻，周围的世界随之改变，而穿越时间的只有 Sai 一人。"
 
     old "Atsuki had hidden the Past Sekimeiya in Ido's locker, so Sai went to the future."
-    new "Atsuki 把过去Sekimeiya 藏进了 Ido 的储物柜，所以 Sai 去了未来。"
+    new "Atsuki 把过去 Sekimeiya 藏进了 Ido 的储物柜，所以 Sai 去了未来。"
 
     old "He had just been in the attic's bedroom, so he reappeared there with Shiroya. That is how he unintentionally locked himself in that room."
     new "他之前就在阁楼的卧室里，于是便和 Shiroya 一同在那里现身。就这样，他无意间把自己锁进了那间屋子。"
@@ -56655,7 +56655,7 @@ translate zh_cn strings:
     new "Shiroya 穿越到了未来，去的是 12 月 30 日。然后，就像她告诉我的那样，几天之后——1 月 5 日，她从储藏室进了塔里。"
 
     old "She didn't tell me exactly what she did, but I know she was in the mechanical room. She told me that she found the attic key there.{w} So she was looking for something, and without realizing it, she moved the Future Sekimeiya in the mechanical room. The next time that all of us appeared, nobody instantly activated the next travel, so we stopped on the 5th. That has to be it!"
-    new "她没细说自己做了什么，但我知道她去过机械室。她说过，阁楼的钥匙就是在那儿找到的。{w} 也就是说，她当时在找东西，却无意间挪动了机械室里的未来Sekimeiya。等我们所有人下一次现身时，没有人立刻启动下一段穿越，所以我们才停在了 5 日。一定是这样！"
+    new "她没细说自己做了什么，但我知道她去过机械室。她说过，阁楼的钥匙就是在那儿找到的。{w} 也就是说，她当时在找东西，却无意间挪动了机械室里的未来 Sekimeiya。等我们所有人下一次现身时，没有人立刻启动下一段穿越，所以我们才停在了 5 日。一定是这样！"
 
     old "I looked at the voice recorder."
     new "我看向录音笔。"
@@ -56748,7 +56748,7 @@ translate zh_cn strings:
     new "我能做到的，不是吗？让我出现在 11 月 24 日并不难。必须是那一天，它与 1 月 5 日正好对应。{w} 现在塔里应该没有别人了，波及范围也只会影响我一个人。"
 
     old "The time on the screen was 62:37. I'd taken the Past Sekimeiya out of the refrigerator as I'd pressed record, so I didn't have a lot of time to waste."
-    new "屏幕上的时间是 62:37。我一边按下录音键，一边从冰箱里取出 过去Sekimeiya，剩下的时间并不多。"
+    new "屏幕上的时间是 62:37。我一边按下录音键，一边从冰箱里取出 过去 Sekimeiya，剩下的时间并不多。"
 
     old "In the past, I won't be able to stay at my house. That means I'll need money to stay somewhere else."
     new "回到过去后，我不能住在自己家里。也就是说，我需要钱去别处落脚。"
@@ -56994,7 +56994,7 @@ translate zh_cn strings:
     new "冰箱在运转，正好可以用来冷却 Sekimeiya。我把两个都放进去，然后从另一条裤子的口袋里取出钱。"
 
     old "I took the Future Sekimeiya back out and waited a few seconds. Subsequently, I left the money on the floor and felt the surface of the gemstone."
-    new "我把 未来Sekimeiya 重新取出来，等了几秒，随后把钱放在地板上，伸手触碰宝石表面。"
+    new "我把 未来 Sekimeiya 重新取出来，等了几秒，随后把钱放在地板上，伸手触碰宝石表面。"
 
     old "My sight hardly changed, but I knew I'd teleported. I was holding the stack of money, and the original bills were on the floor. I could use them while I kept the duplicated ones until January 5th."
     new "视野几乎没有变化，但我知道自己已经传送了。我手里握着一叠钱，原先的那几张仍留在地板上。我可以先花掉原钞，把复制出来的钱留到 1 月 5 日。"
@@ -57003,7 +57003,7 @@ translate zh_cn strings:
     new "那一晚的房钱我已经付了，也得照样复制一份出来。"
 
     old "The Future Sekimeiya was still powered off. I reset it to repeat the process, and once I'd duplicated the full amount of money, I left both Sekimeiya in the refrigerator again."
-    new "未来Sekimeiya 仍处于关闭状态。我重置了它，重复同样的步骤，等整笔钱都复制好，又把两个 Sekimeiya 一起放回冰箱。"
+    new "未来 Sekimeiya 仍处于关闭状态。我重置了它，重复同样的步骤，等整笔钱都复制好，又把两个 Sekimeiya 一起放回冰箱。"
 
     old "I fell to the bed. I didn't bother taking off my clothes the second time since they were a lot lighter than before."
     new "我扑倒在床上。第二次我懒得脱衣服了，毕竟身上这身比之前轻多了。"
@@ -57252,7 +57252,7 @@ translate zh_cn strings:
     new "我脑中只剩伤口传来的剧痛。怎么弄的，我一时想不明白，但我知道，那是身体被抛起时，手被正上方的扶手割伤的。"
 
     old "And that was the exact world we'd been in before: the Past Sekimeiya was back in the staff room, where I'd hidden it. It didn't teleport back there.{w} Akaro was gone, and Sai was once again the person we'd been with in the event room. Also, the blood I would leave on the staircase was surely already there."
-    new "而那正是我们先前待过的世界：过去Sekimeiya 回到了员工室，就在我藏它的地方。它不是被传送回去的。{w}Akaro 不见了，活动室里和我们在一起的又变回了 Sai。还有，我之后会留在楼梯上的血迹，那时想必已经在那里了。"
+    new "而那正是我们先前待过的世界：过去 Sekimeiya 回到了员工室，就在我藏它的地方。它不是被传送回去的。{w}Akaro 不见了，活动室里和我们在一起的又变回了 Sai。还有，我之后会留在楼梯上的血迹，那时想必已经在那里了。"
 
     old "\"The doors opened, so I dashed out of the elevator as fast as I could, forcing my eyes shut to suppress the pain.\""
     new "门一开，我便拼命冲出电梯，紧闭双眼强忍疼痛。"
@@ -57306,7 +57306,7 @@ translate zh_cn strings:
     new "我把它放在卧室地板上，随后退回厨房，关上了门。"
 
     old "I waited a few minutes, thinking about what I would do. Once I was certain, I took out the Past Sekimeiya and looked at the bedroom."
-    new "我等了几分钟，盘算着接下来该怎么做。拿定主意后，我取出过去Sekimeiya，望向卧室。"
+    new "我等了几分钟，盘算着接下来该怎么做。拿定主意后，我取出过去 Sekimeiya，望向卧室。"
 
     old "The salt shaker was no longer on the floor. It was on the rightmost nightstand, next to a bunch of salt scattered around."
     new "盐瓶已经不在地板上了。它现在在最右侧的床头柜上，旁边散落着不少盐。"
@@ -57492,7 +57492,7 @@ translate zh_cn strings:
     new "如果第一个是在 27 日找到的，那就说得通了。"
 
     old "There was another assumption I had to make: that I was no longer in possession of the Future Sekimeiya."
-    new "我还得作出另一个假设：未来Sekimeiya 已经不在我手里了。"
+    new "我还得作出另一个假设：未来 Sekimeiya 已经不在我手里了。"
 
     old "Finally, when the loop I had to make was in my head, I was ready to open the door."
     new "最后，等我把必须完成的因果循环在脑中理清，便准备开门。"
@@ -57501,7 +57501,7 @@ translate zh_cn strings:
     new "……里面只有一个 Sekimeiya。"
 
     old "It's the Past Sekimeiya. This is all I can do to fix my mistake."
-    new "是过去Sekimeiya。为了弥补我的过错，我只能做到这一步。"
+    new "是过去 Sekimeiya。为了弥补我的过错，我只能做到这一步。"
 
     old "I took it out as I glanced at the clock."
     new "我一边把它取出来，一边瞥了眼时钟。"
@@ -57510,10 +57510,10 @@ translate zh_cn strings:
     new "我还能回到过去。还能回到 27 日。"
 
     old "Once there, I had to take the Future Sekimeiya out of the refrigerator and bring it to the mountain so that it'd be found on that day."
-    new "到了那里，我得从冰箱里取出未来Sekimeiya，带到山上，让它在那天被人发现。"
+    new "到了那里，我得从冰箱里取出未来 Sekimeiya，带到山上，让它在那天被人发现。"
 
     old "Then, after the point I travel, the Past Sekimeiya will have to be left there too. It'll be found after the 27th, but that doesn't contradict anything that we were told."
-    new "然后，在我穿越到的时间点之后，我也得把过去Sekimeiya 留在那里。它会在 27 日以后被发现，这跟我们听过的说法并不矛盾。"
+    new "然后，在我穿越到的时间点之后，我也得把过去 Sekimeiya 留在那里。它会在 27 日以后被发现，这跟我们听过的说法并不矛盾。"
 
     old "The temperature in the motel wasn't the same as the tower's, so the amount of time I had to store was different."
     new "旅馆里的温度和塔里不一样，所以我需要蓄能的时间也不同。"
@@ -57615,16 +57615,16 @@ translate zh_cn strings:
     new "又是这一幕……"
 
     old "I'd held them when I touched the Sekimeiya so that they wouldn't remain on the field. Only the Past Sekimeiya had been left there so that it was found later."
-    new "触碰 Sekimeiya 的时候，我把这些东西都握在手里，免得它们留在空地上。我只把过去Sekimeiya 留在了那里，好让后来的人发现它。"
+    new "触碰 Sekimeiya 的时候，我把这些东西都握在手里，免得它们留在空地上。我只把过去 Sekimeiya 留在了那里，好让后来的人发现它。"
 
     old "I stepped to the kitchen without making noise. When I opened the refrigerator, I saw both Sekimeiya."
     new "我悄无声息地走到厨房。打开冰箱时，两个 Sekimeiya 都在里面。"
 
     old "I grabbed the one on the left—the Future Sekimeiya."
-    new "我拿起左边的那个——未来Sekimeiya。"
+    new "我拿起左边的那个——未来 Sekimeiya。"
 
     old "...I suppose I have to hurry. I didn't see the Future Sekimeiya in the field, which means that it'll be taken today."
-    new "……看来我得抓紧了。空地上没有未来Sekimeiya，也就是说，它今天就会被人取走。"
+    new "……看来我得抓紧了。空地上没有未来 Sekimeiya，也就是说，它今天就会被人取走。"
 
     old "I put it in the suitcase and walked out."
     new "我把它放进箱子，走了出去。"
@@ -58677,7 +58677,7 @@ translate zh_cn strings:
     new "等等。我是不是又上当了？{w}Katei 碰了 Sekimeiya，然后出现在 A 走廊。他刚刚才经过那里——从监控室走到活动室。{w}他出现在了过去的地点！可他也可能是去了未来啊。"
 
     old "I could see the cabinet in the event room from where I was. What was inside it at that moment was the Future Sekimeiya."
-    new "从我站的位置能看见活动室里的展示柜。那一刻放在里面的，是未来Sekimeiya。"
+    new "从我站的位置能看见活动室里的展示柜。那一刻放在里面的，是未来 Sekimeiya。"
 
     old "The only reason they think we went to the past is due to what Katei said. \"I just... traveled to the past.\""
     new "他们认定我们去了过去，唯一的依据就是 Katei 那句话。「我只是……穿越到了过去。」"
@@ -58761,7 +58761,7 @@ translate zh_cn strings:
     new "Sai 和 Katei 回来了。据我所知，水晶层上的每个人都想要 Sekimeiya。不只是展示柜里那一个，还有藏起来的那两个。"
 
     old "I saw it with my own eyes. When Katei thought no one was watching, he took the Future Sekimeiya. The cabinet was locked, so he had a spare key."
-    new "我亲眼看见了。Katei 趁没人注意，取走了未来Sekimeiya。展示柜是锁着的，说明他另有一把钥匙。"
+    new "我亲眼看见了。Katei 趁没人注意，取走了未来 Sekimeiya。展示柜是锁着的，说明他另有一把钥匙。"
 
     old "Then, he brought it to room B4. Strangely, like in the previous world, he chose not to hide it in the storeroom's secret area."
     new "随后他把它带去了水晶展室 B4。奇怪的是，和上一个世界一样，他没有把它藏进储藏室的秘密之处。"
@@ -58788,7 +58788,7 @@ translate zh_cn strings:
     new "我估计他穿越的时间超过了一个小时。既然到现在都没见到他，那他多半是去了未来。"
 
     old "It appeared Katei was out of the picture, but Sai and Akaro were still around. When I saw them, they were looking for Katei, but they located the Future Sekimeiya instead."
-    new "看来 Katei 已经出局了，但 Sai 和 Akaro 还在。我看见他们时，他们正在找 Katei，结果却找到了未来Sekimeiya。"
+    new "看来 Katei 已经出局了，但 Sai 和 Akaro 还在。我看见他们时，他们正在找 Katei，结果却找到了未来 Sekimeiya。"
 
     old "Since they were together, neither one revealed their true colors, and they brought it to its cabinet."
     new "两人同行，谁也没露出真面目，只把它送回了原来的展示柜。"
@@ -58947,7 +58947,7 @@ translate zh_cn strings:
     new "也就是说，自从 Miiya 和另一个我上楼之后，这是他们第一次见到我俩。"
 
     old "They were in the security room earlier, though. They weren't seen because they traveled to the future. The Future Sekimeiya was brought to the lobby, and they activated it. They just appeared in front of the security room, where they were in the past."
-    new "不过他们之前确实在监控室。之所以没人看见，是因为他们穿越到了未来。未来Sekimeiya 被带到了大厅，他们启动了它。于是他们直接出现在监控室门前——那正是他们过去待的地方。"
+    new "不过他们之前确实在监控室。之所以没人看见，是因为他们穿越到了未来。未来 Sekimeiya 被带到了大厅，他们启动了它。于是他们直接出现在监控室门前——那正是他们过去待的地方。"
 
     old "They were in the event room, but I couldn't pick up anything.{w} That was until Sai yelled."
     new "他们就在活动室，可我什么也听不清。{w}直到 Sai 大吼了一声。"
@@ -59070,7 +59070,7 @@ translate zh_cn strings:
     new "在 {time=13:17}，大厅还是空的。那是在他们穿越到未来之前，而他们不知怎么就知道了当时的时刻。他们刚才说，他们在机械室碰了 Sekimeiya。"
 
     old "More than twenty minutes have passed since I saw them in the security room, which was right after the Future Sekimeiya was taken out of the cabinet. Since they reappeared in hallway A, they went ten minutes to the future once the Sekimeiya had gathered power for ten minutes. Something like that."
-    new "我在监控室看到他们时，未来Sekimeiya 刚从展示柜里取出，到现在已经过了二十多分钟。既然他们重新出现在 A 走廊，那就是 Sekimeiya 蓄能十分钟后，他们向未来跳了十分钟。大概是这么回事。"
+    new "我在监控室看到他们时，未来 Sekimeiya 刚从展示柜里取出，到现在已经过了二十多分钟。既然他们重新出现在 A 走廊，那就是 Sekimeiya 蓄能十分钟后，他们向未来跳了十分钟。大概是这么回事。"
 
     old "Atsuki and Miiya appeared at around {time=13:37.} The key to this is Sai's wristwatch."
     new "Atsuki 和 Miiya 大约在 {time=13:37.} 现身。关键就在 Sai 的手表上。"
@@ -59082,13 +59082,13 @@ translate zh_cn strings:
     new "Sai 刚才说现在是 {time=13:23}，可他的表还是慢的。电脑没开，他也没法察觉。{w}正因为这样，Atsuki 和 Miiya 才以为又回到了过去——他们以为自己回到了 {time=13:23}，而 Suripo 刚刚遇害。"
 
     old "Sai went to the mechanical room, where he was told the Future Sekimeiya was. However, he came back claiming he hadn't found it."
-    new "Sai 去了机械室——据说未来Sekimeiya 就在那里。可他回来说没找到。"
+    new "Sai 去了机械室——据说未来 Sekimeiya 就在那里。可他回来说没找到。"
 
     old "...was right. They're lying."
     new "……说得没错。他们在撒谎。"
 
     old "I see. They said that the point they traveled to the past just happened. That means the Future Sekimeiya should've still been there."
-    new "原来如此。他们说自己穿越回过去的那个时间点刚刚才发生。那就是说，未来Sekimeiya 当时应该还在那里。"
+    new "原来如此。他们说自己穿越回过去的那个时间点刚刚才发生。那就是说，未来 Sekimeiya 当时应该还在那里。"
 
     old "In reality, it wouldn't surprise me if Suripo's killer took it several minutes ago. When the killer entered the lobby, the door to the mechanical room could easily have been left open by Miiya and the other Atsuki."
     new "实际上，就算凶手几分钟前把它拿走了，我也不意外。凶手进大厅的时候，机械室的门很可能是 Miiya 和另一个 Atsuki 没关上的。"
@@ -59226,10 +59226,10 @@ translate zh_cn strings:
     new "我感觉到它周围的热气。它已经启动好一阵子了。"
 
     old "This is the Future Sekimeiya.{w} When I was in the other crystal room, I heard someone here. After killing Suripo, this is where his killer left the Future Sekimeiya."
-    new "这是未来Sekimeiya。{w}我在另一间水晶展室时，听见这边有人。杀了 Suripo 之后，凶手就把未来Sekimeiya 留在了这里。"
+    new "这是未来 Sekimeiya。{w}我在另一间水晶展室时，听见这边有人。杀了 Suripo 之后，凶手就把未来 Sekimeiya 留在了这里。"
 
     old "It wasn't until I entered the very last crystal room, B6, that I found the Past Sekimeiya. I had to quickly withdraw my hand. The air surrounding it was even hotter."
-    new "直到走进最后一间水晶展室 B6，我才找到过去Sekimeiya。我只好赶紧把手缩回来——它周围的空气更热。"
+    new "直到走进最后一间水晶展室 B6，我才找到过去 Sekimeiya。我只好赶紧把手缩回来——它周围的空气更热。"
 
     old "I knew how suspicious what I was saying was. Some people knew the Sekimeiya were in the rooms I'd just investigated, but I didn't care."
     new "我知道自己这番话有多可疑。有人知道我刚刚查过的那些房间里就有 Sekimeiya，可我并不在意。"
@@ -59346,10 +59346,10 @@ translate zh_cn strings:
     new "一切来得比我记忆中的更早。他显然对我先前那番搜寻并不满意，一间一间地走了过去。{w}他并不在意第三个 Sekimeiya——把它留在那里的正是他自己。等他来到 B 走廊时，我已经待在 A 走廊的一间房里了。"
 
     old "I just had to wait.{w} Sai would find the Future Sekimeiya and bring it to the event room. Then, the others would find the Past Sekimeiya and walk to the event room."
-    new "我只需要等着。{w}Sai 会找到未来Sekimeiya，把它带到活动室。随后，其他人会找到过去Sekimeiya，走进活动室。"
+    new "我只需要等着。{w}Sai 会找到未来 Sekimeiya，把它带到活动室。随后，其他人会找到过去 Sekimeiya，走进活动室。"
 
     old "The Future Sekimeiya would be activated in the event room—it was the one that had been gray, and I was far enough from its range. That would leave me alone in the tower with my past self."
-    new "未来Sekimeiya 会在活动室启动——那正是先前呈灰色的那一个，而我所处的位置离它的覆盖范围足够远。这样一来，塔里就只剩我和过去的我。"
+    new "未来 Sekimeiya 会在活动室启动——那正是先前呈灰色的那一个，而我所处的位置离它的覆盖范围足够远。这样一来，塔里就只剩我和过去的我。"
 
     old "Picture Frame"
     new "画框"
@@ -59439,7 +59439,7 @@ translate zh_cn strings:
     new "无论如何，没人识破他的计策，也正因如此，Katei 之后才得以布下更牢固的假象。"
 
     old "When everyone entered the attic, they saw the strange footprints on the floor. They led to the sofa, where the Future Sekimeiya was."
-    new "众人进入阁楼时，看见地板上有奇怪的脚印，一路延伸到沙发——未来Sekimeiya 就放在那里。"
+    new "众人进入阁楼时，看见地板上有奇怪的脚印，一路延伸到沙发——未来 Sekimeiya 就放在那里。"
 
     old "Most people believed the Sekimeiya should've been on the crystal floor. If that was the case, someone had to have brought it up very recently, but it didn't seem possible for them to have left the attic."
     new "大多数人认为 Sekimeiya 本该在水晶层。若真是如此，就一定是有人刚刚把它搬了上来，可那人似乎不可能从阁楼脱身。"
@@ -59544,10 +59544,10 @@ translate zh_cn strings:
     new "如果你日后想回去试着识破他的布局，希望你能赢过他。"
 
     old "In reality, Atsuki and Miiya brought everyone to the crystal floor in an attempt to find Sai. Before he was seen, the Past Sekimeiya was found in room B6.{w} Sai was in the event room, and he suddenly heard people approaching. Hoping it would let him escape, he touched the Future Sekimeiya."
-    new "实际上，Atsuki 和 Miiya 为了找 Sai，把大家带到了水晶层。还没人看见他，过去Sekimeiya 就已经在水晶展室 B6 被发现了。{w} 当时 Sai 正在活动室，忽然听见有人靠近。他指望靠这个脱身，便碰了未来Sekimeiya。"
+    new "实际上，Atsuki 和 Miiya 为了找 Sai，把大家带到了水晶层。还没人看见他，过去 Sekimeiya 就已经在水晶展室 B6 被发现了。{w} 当时 Sai 正在活动室，忽然听见有人靠近。他指望靠这个脱身，便碰了未来 Sekimeiya。"
 
     old "Atsuki and Miiya brought everyone to the crystal floor in an attempt to find him. Before he was seen, the Past Sekimeiya was found in room B6.{w} Sai was in the event room, and he suddenly heard people approaching. Hoping it would let him escape, he touched the Future Sekimeiya."
-    new "Atsuki 和 Miiya 为了找他，把大家带到了水晶层。还没人看见他，过去Sekimeiya 就已经在水晶展室 B6 被发现了。{w} Sai 当时在活动室，忽然听见有人靠近。他指望靠这个脱身，便碰了未来Sekimeiya。"
+    new "Atsuki 和 Miiya 为了找他，把大家带到了水晶层。还没人看见他，过去 Sekimeiya 就已经在水晶展室 B6 被发现了。{w} Sai 当时在活动室，忽然听见有人靠近。他指望靠这个脱身，便碰了未来 Sekimeiya。"
 
     old "He thought he was safe as soon as he touched it, but the door still burst open."
     new "他本以为一碰到那东西就安全了，门却还是猛地被撞开。"
@@ -59574,7 +59574,7 @@ translate zh_cn strings:
     new "客厅里，他们的脚印已经消失了。"
 
     old "And Katei was the lucky person who found the Future Sekimeiya in the open refrigerator. ...Opening it had been the last thing Sai A would ever do."
-    new "而 Katei 就是那个幸运儿，在敞开的冰箱里发现了未来Sekimeiya。……打开冰箱，成了 Sai A 此生做的最后一件事。"
+    new "而 Katei 就是那个幸运儿，在敞开的冰箱里发现了未来 Sekimeiya。……打开冰箱，成了 Sai A 此生做的最后一件事。"
 
     old "Atsuki wanted to look at the BIOS's time, but the security room was locked. In addition, Sai realized the mark he'd left in the storeroom was gone. ...He was convinced someone had opened it, so he marked it again."
     new "Atsuki 想查看 BIOS 的时间，但监控室锁着。另外，Sai 发现自己留在储藏室里的记号不见了。……他认定有人打开过那里，于是又做了一次标记。"
@@ -59646,13 +59646,13 @@ translate zh_cn strings:
     new "不过，你可能会觉得这个答案很奇怪。"
 
     old "You know what happened in that world. The Past Sekimeiya was in room B4 with the world A group.{w} It was in the cabinet where Akaro had put it, and it wasn't activated until he and Isla world switched to world B."
-    new "你知道那个世界发生了什么。过去Sekimeiya 和 A 世界那组人一起留在了 B4 房间。{w}它就在 Akaro 放进去的那个展示柜里，直到他和 Isla 一起世界切换到了 B 世界，它才被启动。"
+    new "你知道那个世界发生了什么。过去 Sekimeiya 和 A 世界那组人一起留在了 B4 房间。{w}它就在 Akaro 放进去的那个展示柜里，直到他和 Isla 一起世界切换到了 B 世界，它才被启动。"
 
     old "After that, what happened to it? Shiroya B found it and was able to world switch to world B. Later on, Sai B found it was well and world switched back to world B.{w} Lastly, Atsuki A found it and also world switched to world B."
     new "那之后它又怎样了？Shiroya B 找到了它，借此世界切换到了 B 世界。后来，Sai B 也找到了它，随后世界切换回了 B 世界。{w}最后，Atsuki A 找到它，同样世界切换到了 B 世界。"
 
     old "That was it. The Past Sekimeiya from world A wasn't activated ever again."
-    new "到此为止。A 世界的过去Sekimeiya 再也没有被启动过。"
+    new "到此为止。A 世界的过去 Sekimeiya 再也没有被启动过。"
 
     old "So then, who killed Erina? How did her killer show up before her and push her off the stairs?"
     new "那么，究竟是谁杀了 Erina？凶手又是怎样出现在她面前，把她推下楼梯的？"
@@ -59661,13 +59661,13 @@ translate zh_cn strings:
     new "凶手不可能先于她完成世界切换。毕竟，那样他们只能是从 C 世界出现的——在 C 世界，Atsuki 正在阁楼里试验 Sekimeiya。"
 
     old "The Past Sekimeiya couldn't have been used to carry out her murder. The key to solving it was the Future Sekimeiya."
-    new "这场谋杀不可能借助过去Sekimeiya 完成。解谜的关键在于未来Sekimeiya。"
+    new "这场谋杀不可能借助过去 Sekimeiya 完成。解谜的关键在于未来 Sekimeiya。"
 
     old "It was the one that Katei had found in the kitchen refrigerator. He hid it somewhere in the attic, which he locked, intending to keep it away from the others."
     new "那就是 Katei 在厨房冰箱里找到的那一个。他把它藏在阁楼某处，并锁上了阁楼，不想让其他人拿到它。"
 
     old "Before the world C group arrived in world A, only one person had touched the Future Sekimeiya: Sai A. However, he immediately died where he arrived. In other words, nobody from world A could've killed Erina."
-    new "在 C 世界的人抵达 A 世界之前，只有一个人碰过未来Sekimeiya：Sai A。可他一到就死了。换言之，A 世界的人不可能杀死 Erina。"
+    new "在 C 世界的人抵达 A 世界之前，只有一个人碰过未来 Sekimeiya：Sai A。可他一到就死了。换言之，A 世界的人不可能杀死 Erina。"
 
     old "Before her death, the world C group had been on the crystal floor; anyone who traveled to the future could've appeared there, bypassing Atsuki's view."
     new "在她死之前，C 世界那组人一直待在水晶展室；任何穿越到未来的人都可能出现在那里，避开 Atsuki 的视线。"
@@ -59808,7 +59808,7 @@ translate zh_cn strings:
     new "不对，它就在我这儿。它刚才在……呃，衣柜里。"
 
     old "It was the Future Sekimeiya that Miiya had activated. Within the sheet, it gathered energy very quickly.{w} The killer could've been hiding somewhere, so starting with the attic, they searched every floor. Since they had the Sekimeiya, they figured nobody could use it to hide from them."
-    new "那是 Miiya 启动过的未来Sekimeiya。它在床单里蓄能极快。{w} 凶手可能藏在某处，于是他们从阁楼开始，逐层搜查。既然 Sekimeiya 在他们手上，他们便认为谁也没法借它躲过搜查。"
+    new "那是 Miiya 启动过的未来 Sekimeiya。它在床单里蓄能极快。{w} 凶手可能藏在某处，于是他们从阁楼开始，逐层搜查。既然 Sekimeiya 在他们手上，他们便认为谁也没法借它躲过搜查。"
 
     old "But the search didn't yield any results..."
     new "然而搜查毫无结果……"
@@ -59829,7 +59829,7 @@ translate zh_cn strings:
     new "那时他们正在办公楼层。更准确地说，是在二楼。"
 
     old "Isla A touched the Past Sekimeiya in the cabinet. Akaro had set it to 5 °C, so it had slowly gathered energy. Since the Future Sekimeiya was on the second floor, the overlapping ranges created a world switch."
-    new "Isla A 碰了展示柜里的过去Sekimeiya。Akaro 把它设成 5 °C，因此它一直在缓慢蓄能。由于未来Sekimeiya 就在二楼，两者的作用范围重叠，引发了世界切换。"
+    new "Isla A 碰了展示柜里的过去 Sekimeiya。Akaro 把它设成 5 °C，因此它一直在缓慢蓄能。由于未来 Sekimeiya 就在二楼，两者的作用范围重叠，引发了世界切换。"
 
     old "Everyone but Shiroya B and Atsuki A world switched to world B. ...Alongside both groups, there was someone else who world switched as well."
     new "除了 Shiroya B 和 Atsuki A，所有人都世界切换到了 B 世界。……而除了这两组人，还有一个人也发生了世界切换。"
@@ -59841,13 +59841,13 @@ translate zh_cn strings:
     new "Naomi 和 Shiroya 都在大厅，但只有 Naomi 发生了世界切换，因为她仍活着。"
 
     old "When Isla A touched the Past Sekimeiya, the Future Sekimeiya was just outside the partitions on the second floor."
-    new "Isla A 碰到过去Sekimeiya 时，未来Sekimeiya 正好在二楼的隔间外。"
+    new "Isla A 碰到过去 Sekimeiya 时，未来 Sekimeiya 正好在二楼的隔间外。"
 
     old "...Which was right above the lobby.{w} This is why Shiroya and Atsuki were the only two who didn't world switch—they were in hallway C."
     new "……而那里就在大厅的正上方。{w} 正因如此，只有 Shiroya 和 Atsuki 两人没有发生世界切换——他们当时在 C 走廊。"
 
     old "When the world switch happened, Isla C had the Future Sekimeiya wrapped up deep inside the bed sheet. She didn't immediately notice its disappearance."
-    new "世界切换发生时，未来Sekimeiya 正被 Isla C 裹在床单深处，她并没有立刻察觉它不见了。"
+    new "世界切换发生时，未来 Sekimeiya 正被 Isla C 裹在床单深处，她并没有立刻察觉它不见了。"
 
     old "However, what everyone did notice was that the elevator panel had reappeared. Not only on the second floor, but on all of them."
     new "不过，所有人都注意到，电梯的面板重新出现了。不只是二楼，每一层都是如此。"
@@ -59859,7 +59859,7 @@ translate zh_cn strings:
     new "就在其他所有人都世界切换到 B 世界的那一刻，B 世界那组人正在阁楼里，把自己反锁在一间卧室里。"
 
     old "And when the world C group saw the Sekimeiya in the cabinet, Isla unwrapped the bed sheet and saw that hers had disappeared. The Sekimeiya behind the glass was the Past Sekimeiya, which the world B group had left locked in the cabinet before going to the attic."
-    new "而当 C 世界那组人看到展示柜里的 Sekimeiya 时，Isla 解开了床单，发现自己的那个已经不见了。玻璃后面那个就是过去Sekimeiya。B 世界那组人去阁楼前，把它锁在了展示柜里。"
+    new "而当 C 世界那组人看到展示柜里的 Sekimeiya 时，Isla 解开了床单，发现自己的那个已经不见了。玻璃后面那个就是过去 Sekimeiya。B 世界那组人去阁楼前，把它锁在了展示柜里。"
 
     old "\"Isla rapidly unwrapped the sheet to prove that she hadn't lied.\""
     new "「Isla 飞快地解开床单，想证明自己没有说谎。」"
@@ -59880,7 +59880,7 @@ translate zh_cn strings:
     new "「Sai 又把 Sekimeiya 整个裹了起来。」"
 
     old "Inside the wrapped sheet, the Past Sekimeiya quickly gathered energy. When Sai touched it in hallway A, they world switched to world C, leaving the sheet behind. The Future Sekimeiya had been very close, and its range was considerable, as it would soon make Akaro travel weeks to the future."
-    new "裹在布里的 过去Sekimeiya 很快积蓄了能量。Sai 在 A 走廊碰到它时，世界切换到了 C 世界，那块布则被留在了原地。未来Sekimeiya 就在不远处，作用范围也相当广——很快，它就会把 Akaro 送到数周之后的未来。"
+    new "裹在布里的 过去 Sekimeiya 很快积蓄了能量。Sai 在 A 走廊碰到它时，世界切换到了 C 世界，那块布则被留在了原地。未来 Sekimeiya 就在不远处，作用范围也相当广——很快，它就会把 Akaro 送到数周之后的未来。"
 
     old "Without realizing it, they were back in their world. They had made a full loop."
     new "不知不觉间，他们已经回到了自己的世界，完成了一次完整的循环。"
@@ -60018,7 +60018,7 @@ translate zh_cn strings:
     new "他还没领教过 Sekimeiya 的力量。灼痛令他吃了一惊，他以为那两颗发光的宝石只是凭空消失了。"
 
     old "In world B, he saw the Future Sekimeiya on the floor of the event room, which Erina had activated. He touched it, and as the Past Sekimeiya was still active in Ido's locker, he world switched to world C."
-    new "在 B 世界，他看见活动室的地板上放着未来Sekimeiya——那是 Erina 启动过的。他伸手碰了它；由于 Ido 储物柜里的过去Sekimeiya 仍处于启动状态，他切换到了 C 世界。"
+    new "在 B 世界，他看见活动室的地板上放着未来 Sekimeiya——那是 Erina 启动过的。他伸手碰了它；由于 Ido 储物柜里的过去 Sekimeiya 仍处于启动状态，他切换到了 C 世界。"
 
     old "...He was only there momentarily.{w} After allowing Erina and his world B self to return to world B, he took the elevator up."
     new "……他只在那里停留了片刻。{w} 等 Erina 和 B 世界的自己回到 B 世界后，他便乘电梯上去了。"
@@ -60033,13 +60033,13 @@ translate zh_cn strings:
     new "灯光骤然亮起；Miiya 被拉到了 B 世界。她听见 Shiroya 的声音，悄悄离开了阁楼。"
 
     old "On the crystal floor, she found the Past Sekimeiya in Ido's locker, where Atsuki had kept it."
-    new "她在水晶展室的 Ido 储物柜里找到了过去Sekimeiya——那是 Atsuki 先前放在那里的。"
+    new "她在水晶展室的 Ido 储物柜里找到了过去 Sekimeiya——那是 Atsuki 先前放在那里的。"
 
     old "\"Despite being filled with questions, my mind was blank. My hand was drawn to the shape that had begun to take form behind the dark lines, and through the narrow space, I made contact, hoping with all my might that I would be brought to the awaited time.\""
     new "「纵然满腹疑问，我的脑中却一片空白。昏暗的缝隙后，一个轮廓已渐渐成形，我的手不由自主地伸了过去；穿过狭窄的空隙，我触到了它，拼命祈愿自己能抵达那个等待已久的时间。」"
 
     old "After what had happened with Erina, Miiya had learned that traveling to the future with the Sekimeiya was possible. She wanted to be brought to {time=21}, out of the tower.{w} Through the slits in the locker, she activated it, and as Erina had just triggered the world switch, the Future Sekimeiya was powered off. Miiya went more than half an hour to the past and reset the Sekimeiya. When Atsuki B, who had originally hidden it there, later activated it, he only went forty minutes back in time."
-    new "经历了 Erina 那件事后，Miiya 明白用 Sekimeiya 穿越到未来是可行的。她希望自己被送到 {time=21} 的塔外。{w} 她透过储物柜的缝隙启动了它；由于 Erina 刚触发过世界切换，未来Sekimeiya 已处于关闭状态。Miiya 回到了半个多小时前，并重置了 Sekimeiya。后来，原本把它藏在那里的 Atsuki B 再次启动它时，只回到了四十分钟前。"
+    new "经历了 Erina 那件事后，Miiya 明白用 Sekimeiya 穿越到未来是可行的。她希望自己被送到 {time=21} 的塔外。{w} 她透过储物柜的缝隙启动了它；由于 Erina 刚触发过世界切换，未来 Sekimeiya 已处于关闭状态。Miiya 回到了半个多小时前，并重置了 Sekimeiya。后来，原本把它藏在那里的 Atsuki B 再次启动它时，只回到了四十分钟前。"
 
     old "Miiya appeared in hallway A and immediately fell down. An interesting location.{w} After all, forty minutes after the point she traveled, she was back in world C. She and Atsuki were running to the event room, which was what had made her fall in the past. ...The replicated location was from world C, but it was applied in the past of world B."
     new "Miiya 出现在 A 走廊，随即摔倒在地。这个地点很有意思。{w} 毕竟，在她穿越到的那个时间点的四十分钟后，她就回到了 C 世界。她之所以会在过去摔倒，正是因为那时的她和 Atsuki 正跑向活动室。……那个被复制的地点来自 C 世界，却被套用在了 B 世界的过去。"
@@ -60243,16 +60243,16 @@ translate zh_cn strings:
     new "厨房空无一人，但地板上能看见我的脚印。我不久前才穿越到 11 月 24 日。"
 
     old "The Past Sekimeiya was on the marble countertop, already white again. By its side was the voice recorder with numbers on its screen.{w} 81:04."
-    new "过去Sekimeiya 就放在大理石台面上，已经重新变回白色。它旁边是录音笔，屏幕上显示着数字。{w} 81:04。"
+    new "过去 Sekimeiya 就放在大理石台面上，已经重新变回白色。它旁边是录音笔，屏幕上显示着数字。{w} 81:04。"
 
     old "The Future Sekimeiya was still in the refrigerator, so I put the past one inside too."
-    new "未来Sekimeiya 还在冰箱里，我便把 过去Sekimeiya 也放了进去。"
+    new "未来 Sekimeiya 还在冰箱里，我便把 过去 Sekimeiya 也放了进去。"
 
     old "I began a new recording."
     new "我重新开始录音。"
 
     old "I was about to take the Past Sekimeiya back out, but my arm stopped itself."
-    new "我正要把 过去Sekimeiya 取出来，手却停住了。"
+    new "我正要把 过去 Sekimeiya 取出来，手却停住了。"
 
     old "...{w}My heartbeat picked up, causing my fingers to jitter on their own. A thought had suddenly come to me."
     new "……{w}我的心跳快了起来，手指也不受控制地发颤。一个念头忽然冒了出来。"
@@ -60267,7 +60267,7 @@ translate zh_cn strings:
     new "照我的估算，此刻应该刚过{time=16.}，距离{time=19.}还有三个小时。"
 
     old "My plan had been to use the Past Sekimeiya one more time after my past self's disappearance."
-    new "我的计划，是在过去的我消失之后，再用一次 过去Sekimeiya。"
+    new "我的计划，是在过去的我消失之后，再用一次 过去 Sekimeiya。"
 
     old "I could live through November 30th a third time; I could save Miiya, as the news I'd read was the only obstacle in that pursuit.{w} In the world I was in, Shiroya didn't exist, but I had never seen her blood, no definitive proof of her death. Her absence was no real barrier."
     new "我可以第三次度过十一月三十日，也可以救下 Miiya——毕竟我读到的那则新闻，是这条路上唯一的阻碍。{w}在我此刻所在的世界里，Shiroya 并不存在，但我从未见过她的血，也没有她已死的确证。她的缺席并不能算真正的障碍。"
@@ -60321,7 +60321,7 @@ translate zh_cn strings:
     new "只有一个办法——穿越到未来。"
 
     old "When could I have used the Future Sekimeiya to not be present at {time=14}?"
-    new "我可能在什么时候用过未来Sekimeiya，才能让自己在{time=14}不在场？"
+    new "我可能在什么时候用过未来 Sekimeiya，才能让自己在{time=14}不在场？"
 
     old "After the smoke was released, it was brought to the attic in a suitcase. The next time it moved was when Katei brought it to the crystal floor with the other Atsuki and Miiya."
     new "烟雾放出之后，它被人装进手提箱送上了阁楼。它下一次被移动，是在 Katei 与另一个 Atsuki、Miiya 一同把它带到水晶层的时候。"
@@ -60336,19 +60336,19 @@ translate zh_cn strings:
     new "如果我在那个时候碰过它，那么为了让未来的自己出现在塔里，我就必须在夜里进入储藏室。或许这办得到，但不确定的因素太多，明显有失败的可能。"
 
     old "I could explain Katei's face in a different way: I could leave the Sekimeiya in a hot place as I touch it. However, both Sekimeiya were in the attic. I would have to find out which was which, keep the past one in the refrigerator due to its large range, and travel to the future."
-    new "Katei 的表情也可以有另一种解释：我可以在触碰 Sekimeiya 的同时，把它留在高温的地方。可两个 Sekimeiya 都在阁楼里。我得先弄清楚哪个是哪个，把范围大的那个——也就是过去Sekimeiya——放进冰箱，然后再穿越到未来。"
+    new "Katei 的表情也可以有另一种解释：我可以在触碰 Sekimeiya 的同时，把它留在高温的地方。可两个 Sekimeiya 都在阁楼里。我得先弄清楚哪个是哪个，把范围大的那个——也就是过去 Sekimeiya——放进冰箱，然后再穿越到未来。"
 
     old "...I'd once put some thought into the type of web I was entangled in. I'd considered that in order to work around what you'd observed, having observed too much could be a fatal flaw."
     new "……我曾想过自己究竟陷在怎样一张网里。也想到过，为了避开你观察到的情况，看得太多反而可能成为致命缺陷。"
 
     old "At the time, I'd also come up with another concept in the form of thought-up loops, which were fundamentally similar to the way the Past Sekimeiya worked."
-    new "当时，我还想到过另一个概念——凭空设想的循环，它与过去Sekimeiya 的运作方式在根本上相似。"
+    new "当时，我还想到过另一个概念——凭空设想的循环，它与过去 Sekimeiya 的运作方式在根本上相似。"
 
     old "It's uncertain whether traveling to the future before Katei brought the Sekimeiya down will work out smoothly. However, I have a way to know if it will."
     new "在 Katei 把 Sekimeiya 带下来之前穿越到未来，究竟能否顺利成功，还说不准。不过，我有办法确认它是否行得通。"
 
     old "A cue.{w} If I had a loop in my head, I could know whether it could be completed. If I thought about everything that I would do after touching the Past Sekimeiya, I could observe whether a cue I intended to leave would exist."
-    new "一个提示。{w}只要脑中存着一个循环，我就能知道它能否成立。若我把触碰过去Sekimeiya 之后要做的每一件事都想清楚，便能观察自己打算留下的那个提示是否存在。"
+    new "一个提示。{w}只要脑中存着一个循环，我就能知道它能否成立。若我把触碰过去 Sekimeiya 之后要做的每一件事都想清楚，便能观察自己打算留下的那个提示是否存在。"
 
     old "So, could I do this? If it works, I'll draw a mark with a pen beneath a drawer on this floor..."
     new "那么，我做得到吗？如果行得通，我就用笔在这一层的某个抽屉底下画一个记号……"
@@ -60381,19 +60381,19 @@ translate zh_cn strings:
     new "我渐渐不安起来。Miiya 还活着——等待我的本该是成功。{w}……可我能确定吗？{w}Miiya 活着是确凿的，但 Shiroya 呢？她那边的情形，才留出了疑问的余地。"
 
     old "When the Future Sekimeiya was brought down from the attic, Katei used it. Then, the other Atsuki and Sai traveled minutes forward as well. There's no way I could travel before then."
-    new "未来Sekimeiya 从阁楼被带下来时，Katei 用了它。随后，另一个 Atsuki 和 Sai 也向未来穿越了几分钟。在那之前，我不可能穿越。"
+    new "未来 Sekimeiya 从阁楼被带下来时，Katei 用了它。随后，另一个 Atsuki 和 Sai 也向未来穿越了几分钟。在那之前，我不可能穿越。"
 
     old "But... the situation is the same later. I saw what happened to the Sekimeiya.{w} Sai, Akaro, and Katei moved them back and forth, but I remember it clearly—no place where the Future Sekimeiya was hidden was accessed by a future self of mine. My line of sight unconsciously blocked myself."
-    new "可是……之后的情形也一样。Sekimeiya 的遭遇我都看在眼里。{w}Sai、Akaro 和 Katei 把两个 Sekimeiya 搬来搬去，可我记得很清楚——未来Sekimeiya 藏身过的任何一处，都不曾被未来的我碰过。我的视线在不知不觉间，把自己挡在了外面。"
+    new "可是……之后的情形也一样。Sekimeiya 的遭遇我都看在眼里。{w}Sai、Akaro 和 Katei 把两个 Sekimeiya 搬来搬去，可我记得很清楚——未来 Sekimeiya 藏身过的任何一处，都不曾被未来的我碰过。我的视线在不知不觉间，把自己挡在了外面。"
 
     old "There's no way a future self of mine was on the crystal floor and wasn't seen by me or anyone who was there. The Future Sekimeiya wasn't activated, and neither was the past one."
-    new "未来的我若在水晶层，不可能瞒过我或在场的任何人。未来Sekimeiya 没有被启动，过去Sekimeiya 也一样。"
+    new "未来的我若在水晶层，不可能瞒过我或在场的任何人。未来 Sekimeiya 没有被启动，过去 Sekimeiya 也一样。"
 
     old "Katei did go a long time to the future, but even if I were to enter his travel's range, I wouldn't go past {time=14.}"
     new "Katei 确实向未来穿越了很长一段，但即使我进入他穿越的范围，也到不了{time=14.}以后。"
 
     old "And when the Future Sekimeiya was hidden in the mechanical room, the other Atsuki and Miiya used it to go to the future."
-    new "而当未来Sekimeiya 被藏进机械室时，另一个 Atsuki 和 Miiya 用它去了未来。"
+    new "而当未来 Sekimeiya 被藏进机械室时，另一个 Atsuki 和 Miiya 用它去了未来。"
 
     old "Suripo's killer brought it to a room in hallway B. When I was enacting the search, I felt the air around it, which was burning. There's no way I had touched it before then."
     new "杀害 Suripo 的凶手把它带到了 B 走廊的一个房间。我搜查时，感觉到它周围的空气烫得厉害。在此之前，我不可能碰过它。"
@@ -60402,7 +60402,7 @@ translate zh_cn strings:
     new "……那么，真的办不到？我当真没有一刻能穿越到未来！？"
 
     old "I thought of using the Past Sekimeiya instead. Its only use would've been to travel seconds back to a room that had just been inspected. However, I'd also felt the air around it during the search, and it had been even hotter... That path was blocked too."
-    new "我转而想到用过去Sekimeiya。它唯一的用处，不过是穿越回几秒之前，回到一间刚刚搜查过的房间。可搜查时我也感觉到了它周围的空气，而且比先前更烫……这条路同样被堵死了。"
+    new "我转而想到用过去 Sekimeiya。它唯一的用处，不过是穿越回几秒之前，回到一间刚刚搜查过的房间。可搜查时我也感觉到了它周围的空气，而且比先前更烫……这条路同样被堵死了。"
 
     old "...{w}I felt lost. How the hell could I accomplish anything?"
     new "……{w}我茫然无措。这样下去，我究竟能做成什么？"
@@ -60537,7 +60537,7 @@ translate zh_cn strings:
     new "我试着再想别的办法。总该有什么能帮到我……！"
 
     old "What if I let the Past Sekimeiya gather energy right now and I bring it somewhere so that its range reaches behind the tower?"
-    new "如果我现在就让过去Sekimeiya 开始蓄能，再把它带到某个地方，让它的范围延伸到塔后方呢？"
+    new "如果我现在就让过去 Sekimeiya 开始蓄能，再把它带到某个地方，让它的范围延伸到塔后方呢？"
 
     old "I activate it and go a few minutes to the past, knowing that in the future, my future self will be right outside the tower, waiting to be encompassed. If I do that and think that I'll be in the tower in the future, will I appear inside it?"
     new "我启动它，穿越到几分钟前。我知道在未来，未来的我会守在塔外，等着被范围覆盖。如果我这么做，同时想着自己将来要在塔里，我会出现在塔内吗？"
@@ -60756,7 +60756,7 @@ translate zh_cn strings:
     new "除非我犯了大错，否则她三十分钟后就该到了。"
 
     old "If one of the Sekimeiya is activated before then for some reason, that'll cause the world change that could still happen. Since I know we'll return at {time=19:30}, though, I have a pretty strong guarantee that the Past Sekimeiya won't be the one activated."
-    new "如果在那之前，其中一个 Sekimeiya 因某种原因被激活，就会引发那场仍可能发生的世界变化。不过，既然我知道我们会在 {time=19:30} 回去，我就能相当肯定，被激活的不会是过去Sekimeiya。"
+    new "如果在那之前，其中一个 Sekimeiya 因某种原因被激活，就会引发那场仍可能发生的世界变化。不过，既然我知道我们会在 {time=19:30} 回去，我就能相当肯定，被激活的不会是过去 Sekimeiya。"
 
     old "I was so close. It had been more than two weeks since I'd seen her."
     new "就差一点了。我已经两个多星期没见过她。"
@@ -60807,7 +60807,7 @@ translate zh_cn strings:
     new "那到底是怎么回事？我根本搞不懂发生了什么……！"
 
     old "There was no time to wonder. After I grabbed the Future Sekimeiya, I dashed back out."
-    new "没空多想。我抓起未来Sekimeiya，转身冲了出去。"
+    new "没空多想。我抓起未来 Sekimeiya，转身冲了出去。"
 
     old "I handed him the Sekimeiya."
     new "我把 Sekimeiya 递给了他。"
@@ -60867,7 +60867,7 @@ translate zh_cn strings:
     new "你、你说的是真的……？"
 
     old "I am. I've been able to understand the Sekimeiya.{w} The Future Sekimeiya made us appear where we were in the past; I believe that could be part of your confusion. The Past Sekimeiya made us appear where we would be in the future.{w} ...And, if both ranges overlapped, the world around us would change instead."
-    new "是真的。我已经弄懂 Sekimeiya 了。{w}未来Sekimeiya 会让我们出现在我们过去所在的位置——我想，你之所以困惑，可能也有这个原因。过去Sekimeiya 则会让我们出现在我们未来会在的位置。{w}……而一旦两个范围重叠，被改变的就会是我们周围的世界。"
+    new "是真的。我已经弄懂 Sekimeiya 了。{w}未来 Sekimeiya 会让我们出现在我们过去所在的位置——我想，你之所以困惑，可能也有这个原因。过去 Sekimeiya 则会让我们出现在我们未来会在的位置。{w}……而一旦两个范围重叠，被改变的就会是我们周围的世界。"
 
     old "O{w=0.2}-Oh!{w=0.3} ...That makes sense. That's how I came back."
     new "噢{w=0.2}——！{w=0.3}……说得通。原来我是那样回来的。"
@@ -60906,7 +60906,7 @@ translate zh_cn strings:
     new "我走进厨房。录音笔上的计时显示着 44:24。"
 
     old "That is the Past Sekimeiya. If you activate it when the timer reaches 63:14, you'll appear on November 30th. If you're there, Miiya will not die.{w} I can't come with you, though. If you activate it, anyone in the center of the building will go back to our world. If I travel to the past too, I won't be able to be there.{w} But, if it's you who does this, you will be. When December 15th comes, you'll be able to enter through the storeroom, and if you stay in the third partition on the fourth floor, you'll make it back to this point."
-    new "那就是过去Sekimeiya。等计时走到 63:14 时启动它，你就会出现在 11 月 30 日。只要你在那里，Miiya 就不会死。{w}不过我没办法跟你一起去。你一旦启动它，所有位于大楼中心的人都会回到我们原本的世界。如果我也穿越回过去，就没办法待在那里了。{w}但换成你去做，你就能留在那里。等到 12 月 15 日，你可以从储藏室进来；只要待在四楼第三间隔间里，就能回到这个时间点。"
+    new "那就是过去 Sekimeiya。等计时走到 63:14 时启动它，你就会出现在 11 月 30 日。只要你在那里，Miiya 就不会死。{w}不过我没办法跟你一起去。你一旦启动它，所有位于大楼中心的人都会回到我们原本的世界。如果我也穿越回过去，就没办法待在那里了。{w}但换成你去做，你就能留在那里。等到 12 月 15 日，你可以从储藏室进来；只要待在四楼第三间隔间里，就能回到这个时间点。"
 
     old "She looked overwhelmed. There was very little time left, so I was trying to explain everything rapidly."
     new "她看上去有些不知所措。时间所剩无几，我只能尽快把一切讲清楚。"
@@ -61005,7 +61005,7 @@ translate zh_cn strings:
     new "距离她穿越回过去还有五分钟。而我，也只剩五分钟就能和她一起回到我们的世界。"
 
     old "I grabbed the Past Sekimeiya and left it on the highest cabinet shelf, where it wasn't easy to see."
-    new "我拿起过去Sekimeiya，把它放到展示柜最高一层的架子上，那个位置不容易被看见。"
+    new "我拿起过去 Sekimeiya，把它放到展示柜最高一层的架子上，那个位置不容易被看见。"
 
     old "If you activate it when it's there, in the instance that the people from this world come back up, it's possible they won't find it."
     new "如果它在上面的时候你启动它，万一这个世界的人重新上来，他们也许就找不到它了。"
@@ -61242,7 +61242,7 @@ translate zh_cn strings:
     new "我朝桌子底下看去，那里放着一个 Sekimeiya。"
 
     old "This is the Past Sekimeiya. My past self traveled with it very recently in the staff room, and Sai brought it here. It doesn't have a lot of power right now."
-    new "这是过去Sekimeiya。不久之前，过去的我刚在员工室里用它穿越，后来是 Sai 把它带到了这里。它现在的能量不多了。"
+    new "这是过去 Sekimeiya。不久之前，过去的我刚在员工室里用它穿越，后来是 Sai 把它带到了这里。它现在的能量不多了。"
 
     old "I left the rusty key on the floor of hallway A and closed the door."
     new "我把生锈的钥匙放在 A 走廊的地上，随后关上了门。"
@@ -61326,7 +61326,7 @@ translate zh_cn strings:
     new "等等，他们会不会看到我们？不会吧？"
 
     old "No. If my past self saw me, that'd be a paradox.{w} But there's no simple way out of this. The Future Sekimeiya will be powered off and Sai will stay next to it when it repowers, and the Past Sekimeiya will send us too far to hide us since it'll build up energy until your past self leaves. I doubt touching it twice would work due to the powered-off time."
-    new "不会。如果过去的我看到我，就会形成悖论。{w}但这事没那么容易解决。未来Sekimeiya 会处于断电状态，等它重新通电时，Sai 会守在旁边；过去Sekimeiya 则会一直蓄能，直到过去的你离开，再把我们送到太远的地方，根本没法藏身。考虑到它断电的那段时间，再碰一次恐怕行不通。"
+    new "不会。如果过去的我看到我，就会形成悖论。{w}但这事没那么容易解决。未来 Sekimeiya 会处于断电状态，等它重新通电时，Sai 会守在旁边；过去 Sekimeiya 则会一直蓄能，直到过去的你离开，再把我们送到太远的地方，根本没法藏身。考虑到它断电的那段时间，再碰一次恐怕行不通。"
 
     old "It was a very similar dilemma to the one I'd faced when searching the drawers for a marking. However, the answer was much clearer."
     new "这和我翻找抽屉寻找标记时面临的困境十分相似。只是这一次，答案清楚得多。"
@@ -61356,7 +61356,7 @@ translate zh_cn strings:
     new "哦……原来是这么回事。{w}那范围会在哪里？"
 
     old "Here. Just before {time=21:05}, Erina is going to activate it. The Future Sekimeiya has yet to be brought here.{w} It won't be a normal travel, though. When she touches it, she'll trigger a chain reaction that will bring us to January 5th. We'll go twenty minutes to the future repeatedly. Akaro will appear a bit later because he traveled directly from today to January 5th after escaping from the bedroom with Sai."
-    new "就在这里。就在 {time=21:05} 之前，Erina 会启动它。那时未来Sekimeiya 还没被带到这里。{w}不过，那不会是一次普通的穿越。她一碰它，就会引发连锁反应，把我们带到 1 月 5 日。我们会一次又一次地向未来跳二十分钟。Akaro 会稍晚出现，因为他是和 Sai 一起逃出卧室后，直接从今天穿越到了 1 月 5 日。"
+    new "就在这里。就在 {time=21:05} 之前，Erina 会启动它。那时未来 Sekimeiya 还没被带到这里。{w}不过，那不会是一次普通的穿越。她一碰它，就会引发连锁反应，把我们带到 1 月 5 日。我们会一次又一次地向未来跳二十分钟。Akaro 会稍晚出现，因为他是和 Sai 一起逃出卧室后，直接从今天穿越到了 1 月 5 日。"
 
     old "W-Wait, a chain reaction...? Do we just have to avoid being here when that happens?"
     new "等、等等，连锁反应……？我们只要在它发生的时候别待在这里就行了吗？"
@@ -61482,7 +61482,7 @@ translate zh_cn strings:
     new "Sekimeiya 并不是就那样放在地板上。就我所见，他把它塞进了桌面下方——那里似乎有个很小的空隙。"
 
     old "...{w}Now, my past self will find the Past Sekimeiya in the security room, and we'll all wait out the last few minutes in the lobby."
-    new "……{w}接下来，过去的我会在监控室找到过去Sekimeiya，然后我们所有人就在大厅里熬过最后这几分钟。"
+    new "……{w}接下来，过去的我会在监控室找到过去 Sekimeiya，然后我们所有人就在大厅里熬过最后这几分钟。"
 
     old "I stared at the glowing numbers on the watch until {time=21:01} came. At that point, someone began to carefully descend the stairs."
     new "我一直盯着表上发光的数字，直到 {time=21:01} 来临。就在这时，有人小心翼翼地走下楼梯。"
@@ -61527,13 +61527,13 @@ translate zh_cn strings:
     new "那个时候，过去的我已经回到过去了。其他人很快就会发现我不见了。"
 
     old "I grabbed the Future Sekimeiya and stepped up the stairs. I could no longer see the walls of the lobby, but unfortunately, I knew I'd have to see them once more in the future."
-    new "我拿起未来Sekimeiya，登上楼梯。大厅的墙壁已经看不见了，可惜我知道，将来我还得再看它们一次。"
+    new "我拿起未来 Sekimeiya，登上楼梯。大厅的墙壁已经看不见了，可惜我知道，将来我还得再看它们一次。"
 
     old "I couldn't shake off the anticipation of stepping out. Even though I'd already left once before, it didn't feel like it."
     new "我按捺不住即将走出去的那份期待。明明之前已经走出去过一次，感觉上却完全不像。"
 
     old "I walked to the crystal room the past me had traveled from, B5. After feeling the floor, I realized that the powered-off Past Sekimeiya was there.{w} For the time being, I went to the crystal room at my right and put both inside a temperature regulation cabinet, setting it to where I believed 0 °C was. It seemed the curtains were all still raised."
-    new "我走向过去的我穿越离开的那间水晶展室 B5。伸手一探地板，便发现断电的过去Sekimeiya 就在那儿。{w}我暂且走进右边那间水晶展室，把两个都放进带温控的展示柜，把温度调到我估计是 0 °C 的位置。看来所有遮布都仍然卷着。"
+    new "我走向过去的我穿越离开的那间水晶展室 B5。伸手一探地板，便发现断电的过去 Sekimeiya 就在那儿。{w}我暂且走进右边那间水晶展室，把两个都放进带温控的展示柜，把温度调到我估计是 0 °C 的位置。看来所有遮布都仍然卷着。"
 
     old "I could've gone to the attic, but the last thing I wanted was to have to explain myself to anyone. ...My sole desire was for the final few minutes to elapse."
     new "我本可以去阁楼，但我最不愿的就是向任何人解释。……我唯一的愿望，就是让最后这几分钟赶快过去。"
