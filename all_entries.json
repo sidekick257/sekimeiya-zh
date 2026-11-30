@@ -15734,7 +15734,7 @@
     {
       "id": "script_rpy_L004031_1_006d058b",
       "text": "I'll admit I'm a bit fascinated by these myself.",
-      "new": "我得承认，我自己也有点被这些宝石迷住了。",
+      "new": "我得承认，我自己也有点被那些宝石迷住了。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -15750,7 +15750,7 @@
     {
       "id": "script_rpy_L004037_1_c8cddc87",
       "text": "I came here of my own volition, after all. We shouldn't spend so much time doing this in the next rooms, though. We have other priorities.",
-      "new": "毕竟，我是自己想来才来的。不过接下来几个房间，我们不该再在这上面花太多时间，还有更要紧的事要做。",
+      "new": "我本来就是来看那些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -18302,7 +18302,7 @@
     {
       "id": "script_rpy_L004975_1_0e388e06",
       "text": "I don't know why. I've approached it from different angles, but I can't come up with something that makes sense.{w} In some way, these gems must've only been a side part of the plan. Them getting stolen before the smoke was released is close to confirmation, but how everything pieces together is not as simple to figure out.",
-      "new": "我不知道为什么。我换了好几个角度去想，还是想不出一个说得通的解释。{w}从某种意义上看，这些宝石一定只是计划中的次要部分。它们是在烟雾放出之前就被偷走的，这几乎可以确定；但整件事怎么拼在一起，就不是那么容易想明白的了。",
+      "new": "我不知道为什么。我换了好几个角度去想，还是想不出一个说得通的解释。{w}从某种意义上看，那些宝石一定只是计划中的次要部分。它们是在烟雾放出之前就被偷走的，这几乎可以确定；但整件事怎么拼在一起，就不是那么容易想明白的了。",
       "speaker": "sai",
       "source_file": "script.rpy",
       "group": "story"
@@ -18310,7 +18310,7 @@
     {
       "id": "script_rpy_L004976_1_56c480f0",
       "text": "I apologize that I can't be of more help. I assume this is Xyn's doing, but I don't know what they intend to do. I am equally clueless when it comes to how these gems could've been stolen before this morning.",
-      "new": "很抱歉，我帮不上更多忙。我猜这是 Xyn 所为，但不知道他们打算做什么。至于这些宝石怎么可能在今天早上之前就被偷走，我同样毫无头绪。",
+      "new": "很抱歉，我帮不上更多忙。我猜这是 Xyn 所为，但不知道他们打算做什么。至于那些宝石怎么可能在今天早上之前就被偷走，我同样毫无头绪。",
       "speaker": "k",
       "source_file": "script.rpy",
       "group": "story"

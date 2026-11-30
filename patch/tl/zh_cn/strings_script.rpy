@@ -3579,13 +3579,13 @@ translate zh_cn strings:
     new "咦？坦桑娅？说的就是你呀！是照着坦桑石起的！"
 
     old "I'll admit I'm a bit fascinated by these myself."
-    new "我得承认，我自己也有点被这些宝石迷住了。"
+    new "我得承认，我自己也有点被那些宝石迷住了。"
 
     old "Sai's voice sounded from behind us as he peeked over my shoulder."
     new "Sai 的声音从身后传来，他正越过我的肩膀探头看过来。"
 
     old "I came here of my own volition, after all. We shouldn't spend so much time doing this in the next rooms, though. We have other priorities."
-    new "毕竟，我是自己想来才来的。不过接下来几个房间，我们不该再在这上面花太多时间，还有更要紧的事要做。"
+    new "我本来就是来看那些宝石的。不过接下来那几个房间，不能再这么耗下去了——我们还有更要紧的事。"
 
     old "Yes. Sorry, Isla, but once we're done, we'll have more than enough time to revisit every room."
     new "嗯。抱歉，Isla，不过等我们办完事，回来看遍每个房间的时间多得是。"
@@ -4518,10 +4518,10 @@ translate zh_cn strings:
     new "……{w}总之，他们是不得已才让展示柜一直遮着，可这样一来，也说明宝石是在对公众开放之前就被偷走的……"
 
     old "I don't know why. I've approached it from different angles, but I can't come up with something that makes sense.{w} In some way, these gems must've only been a side part of the plan. Them getting stolen before the smoke was released is close to confirmation, but how everything pieces together is not as simple to figure out."
-    new "我不知道为什么。我换了好几个角度去想，还是想不出一个说得通的解释。{w}从某种意义上看，这些宝石一定只是计划中的次要部分。它们是在烟雾放出之前就被偷走的，这几乎可以确定；但整件事怎么拼在一起，就不是那么容易想明白的了。"
+    new "我不知道为什么。我换了好几个角度去想，还是想不出一个说得通的解释。{w}从某种意义上看，那些宝石一定只是计划中的次要部分。它们是在烟雾放出之前就被偷走的，这几乎可以确定；但整件事怎么拼在一起，就不是那么容易想明白的了。"
 
     old "I apologize that I can't be of more help. I assume this is Xyn's doing, but I don't know what they intend to do. I am equally clueless when it comes to how these gems could've been stolen before this morning."
-    new "很抱歉，我帮不上更多忙。我猜这是 Xyn 所为，但不知道他们打算做什么。至于这些宝石怎么可能在今天早上之前就被偷走，我同样毫无头绪。"
+    new "很抱歉，我帮不上更多忙。我猜这是 Xyn 所为，但不知道他们打算做什么。至于那些宝石怎么可能在今天早上之前就被偷走，我同样毫无头绪。"
 
     old "Sai, I know you don't believe much of what I say, but I have been honest from the beginning. I have just been trying to help and provide you with as much information as I can."
     new "Sai，我知道我说的话你多半不信，但我从一开始就没有撒谎。我只是想帮忙，尽量把我能提供的信息都告诉你。"
