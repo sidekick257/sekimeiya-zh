@@ -15206,7 +15206,7 @@
     {
       "id": "script_rpy_L003782_1_87a8164b",
       "text": "It seemed pointless to think much of it; we hadn't been there for more than a decade, but back in the day, it was the perfect hidden place for us to go spend our time.{w} Not once had we seen anyone else there, but eventually, going to the mountains just to play was seen as rude by the people who tried to make a daily living on them.",
-      "new": "我们在那儿从没见过别人，但后来，那些靠山谋生的人不喜欢看到我们上去玩。",
+      "new": "多想似乎也没什么意义；我们已经有十多年没去过那里了，可当年，那正是我们消磨时光的绝佳藏身处。{w} 我们在那儿从没见过别人，但后来，那些靠山谋生的人不喜欢看到我们上去玩。",
       "speaker": "i",
       "source_file": "script.rpy",
       "group": "story"
