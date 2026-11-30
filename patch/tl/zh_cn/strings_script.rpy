@@ -1653,10 +1653,10 @@ translate zh_cn strings:
     new "我拂去上面干结的灰尘，看了起来。"
 
     old "Minimap unlocked.   Press {} or {} to access it.   You can display it permanently in Settings > General > Other."
-    new "小地图已解锁。   按 {} 或 {} 打开。   可在「设置 > 通用 > 其他」中设为常驻显示。"
+    new "小地图已解锁。 按 {} 或 {} 打开。 可在「设置 > 通用 > 其他」中设为常驻显示。"
 
     old "Minimap unlocked.   Press {} to access it.   You can display it permanently in Settings > General > Other."
-    new "小地图已解锁。   按 {} 打开。   可在「设置 > 通用 > 其他」中设为常驻显示。"
+    new "小地图已解锁。 按 {} 打开。 可在「设置 > 通用 > 其他」中设为常驻显示。"
 
     old "As Katei had said, the map only showed the first floor's contents, and it seemed stairs and an elevator would lead us to the others. It was the only floor that was usually open to the public, so there were a large number of rooms to visit."
     new "就像 Katei 说的，地图上只画了一楼；要去别的楼层，好像得走楼梯或者坐电梯。平时对外开放的只有这一层，所以这一层的房间特别多。"
@@ -1665,7 +1665,7 @@ translate zh_cn strings:
     new "我们现在在 A 走廊，紧挨着监控室；这一层还有大半个没走过。"
 
     old "As a notable point, the event room was the only place that connected both hallways apart from the lobby and the perpendicular hallway C. As expected, there were bathrooms too, so we wouldn't have to worry on that front."
-    new "值得一提的是，除了大厅和与两条走廊垂直的 C走廊之外，活动室是唯一连接两条走廊的地方。这里果然也有洗手间，这方面不用担心。"
+    new "值得一提的是，除了大厅和与两条走廊垂直的 C 走廊之外，活动室是唯一连接两条走廊的地方。这里果然也有洗手间，这方面不用担心。"
 
     old "There's light coming from the end of the hallways. That means the horizontal one wasn't hit by the smoke, right?"
     new "走廊尽头透着光。也就是说，横向那条走廊没有被烟雾波及，对吧？"
@@ -1674,7 +1674,7 @@ translate zh_cn strings:
     new "对，只有这几段被波及了。"
 
     old "Katei, who'd claimed to have slightly inspected the floor, showed us exactly where the smoke had been released."
-    new "Katei曾说自己略微查探过这一层，随后指了指烟雾释放的确切位置。"
+    new "Katei 曾说自己略微查探过这一层，随后指了指烟雾释放的确切位置。"
 
     old "Hm...{w} So, if one of the goals of the smoke was to disable the security cameras, they didn't use hallway C for anything."
     new "嗯……{w}这么说，如果放烟雾的目的之一是要让监控失效，那他们根本没打算利用 C 走廊做什么。"
@@ -1683,13 +1683,13 @@ translate zh_cn strings:
     new "对。我待在这间屋里时看过那里的实时画面，没有一个人出现。不过，他们要横穿走廊，本来也还有两条路可走。"
 
     old "Everyone looked pensive, including Isla, but they voiced none of their thoughts."
-    new "所有人都若有所思，Isla也不例外，却没人把想法说出口。"
+    new "所有人都若有所思，Isla 也不例外，却没人把想法说出口。"
 
     old "The layout was pretty simple. Remembering it wouldn't be a problem, but we could always look at the map again."
     new "布局相当简单，记住它并不成问题，何况随时可以再回来看地图。"
 
     old "Katei waited until everyone was done examining it to open the door."
-    new "Katei等大家都看完了，才打开门。"
+    new "Katei 等大家都看完了，才打开门。"
 
     old "Window Net"
     new "Window Net"
@@ -1698,10 +1698,10 @@ translate zh_cn strings:
     new "与大厅以及我刚才看过的那间屋子一样，这里一尘不染，也找不到丝毫烟雾的痕迹，就连从门缝渗进来的也没有。不过，这间屋子色调偏暗、光线微弱，与外面的反差并不那么醒目。"
 
     old "Paying no mind to everyone's silence, Katei made his way to the chair and sat down. When he moved the mouse, the computer exited its suspended state and reactivated the three monitors above it, showing us what the last person to use it had been doing."
-    new "Katei没有理会众人的沉默，径直走到椅子前坐下。他一动鼠标，电脑便退出了休眠状态，上方的三台显示器重新亮起，显示出上一个使用者当时正在做什么。"
+    new "Katei 没有理会众人的沉默，径直走到椅子前坐下。他一动鼠标，电脑便退出了休眠状态，上方的三台显示器重新亮起，显示出上一个使用者当时正在做什么。"
 
     old "Above those three screens were many more monitors that displayed the real time footage of the cameras. While there was no way every room of every floor was shown there, at first glance, there was no trace of Naomi or another person."
-    new "那三块屏幕上方还装着更多显示器，实时播放着监控画面。那些屏幕不可能把每层楼的每个房间都显示出来，但一眼望去，既不见Naomi，也不见其他人的踪影。"
+    new "那三块屏幕上方还装着更多显示器，实时播放着监控画面。那些屏幕不可能把每层楼的每个房间都显示出来，但一眼望去，既不见 Naomi，也不见其他人的踪影。"
 
     old "All these security cameras... Does this mean we'll be able to look at the recorded footage?"
     new "这么多监控摄像头……这么说，我们能看到录下来的画面？"
@@ -1710,10 +1710,10 @@ translate zh_cn strings:
     new "……应该可以。按规矩你们恐怕没有权限，但事已至此，等我们和外界联络上之后，或许就能查看。"
 
     old "That was an interesting proposition. Looking at the recorded footage might have revealed the source of the smoke, if someone else hadn't been able to evacuate, and information on Naomi's whereabouts."
-    new "这个提议很有意思。查看录像，或许能弄清烟雾的来源，确认是否有其他人没能撤离，也能查到Naomi的下落。"
+    new "这个提议很有意思。查看录像，或许能弄清烟雾的来源，确认是否有其他人没能撤离，也能查到 Naomi 的下落。"
 
     old "We all got closer to Katei and looked at the screens. It seemed the computer was using a standard operating system."
-    new "我们围到Katei身边，看向屏幕。这台电脑用的似乎是常见的操作系统。"
+    new "我们围到 Katei 身边，看向屏幕。这台电脑用的似乎是常见的操作系统。"
 
     old "Is this the time it is right now?"
     new "这是现在的时间吗？"
@@ -1722,7 +1722,7 @@ translate zh_cn strings:
     new "哦，对。现在是 {time=9:41.}"
 
     old "As Katei said, next to the numbers that displayed the date, the current time showed {time=9:41.} That meant the exit would unlock at approximately {time=21:05}, in eleven hours and twenty minutes."
-    new "正如Katei所说，日期旁边显示的当前时间正是 {time=9:41.}。也就是说，出口大约会在 {time=21:05} 解锁，距此还有十一小时二十分钟。"
+    new "正如 Katei 所说，日期旁边显示的当前时间正是 {time=9:41.}。也就是说，出口大约会在 {time=21:05} 解锁，距此还有十一小时二十分钟。"
 
     old "We started a bit late, so I think the smoke appeared five minutes after we left the lobby. I'd say we've been awake for more than twenty minutes already, so this would mean we were unconscious for about fifteen minutes."
     new "我们出发得晚了些，所以我想烟雾是在我们离开大厅五分钟后出现的。算下来我们醒着已经有二十多分钟了，那么昏迷的时间大约是十五分钟。"
@@ -2418,10 +2418,10 @@ translate zh_cn strings:
     new "他又露出先前那副笑容，耸耸肩走出了房间。从他的表情里，我只能看出他想找点乐子，却分不清他是不是在拿我寻开心。"
 
     old "I went upstairs. Through the door, I saw Sai in hallway B. I wanted to shout at him, but I caught up to him instead."
-    new "我上了楼。隔着门，我看见 Sai 在 B走廊。我本想冲他喊，最后还是追了上去。"
+    new "我上了楼。隔着门，我看见 Sai 在 B 走廊。我本想冲他喊，最后还是追了上去。"
 
     old "There's hallway C ahead, the one that's clean. Do you feel like investigating the upper floors?"
-    new "前面就是干净的 C走廊。想不想去上面几层看看？"
+    new "前面就是干净的 C 走廊。想不想去上面几层看看？"
 
     old "...What? Let's go back."
     new "……什么？回去吧。"
@@ -3030,13 +3030,13 @@ translate zh_cn strings:
     new "我又回到先前的想法上。会不会 Katei 一直待在监控室里，只是在警报响起前才离开？若真如此，他多少还值得一点信任——尽管并不多。"
 
     old "The problem was, once again, that he didn't have any traces of smoke on him. Even if he'd changed clothes, his face and hair would've been noticeably stained.{w} Technically, there was a way to get around that. I knew hallway B had been hit by the smoke by the point I'd noticed the lack of light under the door. However, I couldn't be sure the same thing could be said of hallway A, the third and last section that had been inundated. We'd only seen it filled with smoke after waking up."
-    new "问题依旧在于，他身上没有任何烟雾的痕迹。就算换了衣服，脸和头发也会明显沾上。{w}严格说来，倒有一种能绕过去的可能。我注意到门缝下透不进光时，B走廊已经灌满了烟雾。可 A走廊是否同样如此，我无法确定——那是第三处、也是最后一处被烟雾淹没的区域，我们醒来之后才看到它烟雾弥漫。"
+    new "问题依旧在于，他身上没有任何烟雾的痕迹。就算换了衣服，脸和头发也会明显沾上。{w}严格说来，倒有一种能绕过去的可能。我注意到门缝下透不进光时，B 走廊已经灌满了烟雾。可 A 走廊是否同样如此，我无法确定——那是第三处、也是最后一处被烟雾淹没的区域，我们醒来之后才看到它烟雾弥漫。"
 
     old "But if he left because he saw the smoke through the cameras, he realistically would've mentioned that hallway A hadn't yet been darkened by that point..."
-    new "可如果他是因为从监控里看到烟雾才离开的，按说他会提到，那时候 A走廊还没有被烟雾遮蔽……"
+    new "可如果他是因为从监控里看到烟雾才离开的，按说他会提到，那时候 A 走廊还没有被烟雾遮蔽……"
 
     old "The only confirmed fact is that he wasn't in the room from the time the alarm went off to the point we entered it. It could be that he saw the smoke disabling the cameras, left the room, and then the alarm locked it. If this happened, the smoke in hallway A must've been released afterward."
-    new "唯一能确定的事实是：从警报响起到我们进入监控室，他都不在屋里。也许他看见烟雾让监控失灵，便离开房间，随后警报把门锁上了。若情况如此，A走廊的烟雾应该是在那之后才释放的。"
+    new "唯一能确定的事实是：从警报响起到我们进入监控室，他都不在屋里。也许他看见烟雾让监控失灵，便离开房间，随后警报把门锁上了。若情况如此，A 走廊的烟雾应该是在那之后才释放的。"
 
     old "Finally, if I'm only pointlessly trying to reduce the number of lies Katei has been spewing, it could be that he was in the room but never touched the computer. Then, the sleep mode settings wouldn't mean anything, but lying about using the PC seems pointless."
     new "最后，如果我只是在做无用功，想把 Katei 撒的谎减少几条，那也可能是他确实在屋里，却从未碰过电脑。这样的话，睡眠模式的设置就说明不了什么——但在用电脑这件事上撒谎，似乎毫无意义。"
@@ -3465,7 +3465,7 @@ translate zh_cn strings:
     new "我同意。先搜这一层吧。烟雾出现的时候她就在这层，而且这一层有不少摄像头被停用了。"
 
     old "We made our way to hallway A. Finally starting to inspect the huge building was an imposing task.{w} A lot of time had already passed, so I had no idea what to think of Naomi's disappearance. She was either incapable of reaching us... or didn't want to."
-    new "我们来到 A走廊。终于要开始搜查这栋庞大的建筑了，这项任务可不轻松。{w} 已经过去了这么长时间，我对 Naomi 的失踪实在不知该作何感想。她要么是无法联系我们……要么是不想。"
+    new "我们来到 A 走廊。终于要开始搜查这栋庞大的建筑了，这项任务可不轻松。{w} 已经过去了这么长时间，我对 Naomi 的失踪实在不知该作何感想。她要么是无法联系我们……要么是不想。"
 
     old "How do we do it? Do we split up?"
     new "怎么查？要分头行动吗？"
@@ -3807,7 +3807,7 @@ translate zh_cn strings:
     new "……表面上看，这套说法无懈可击，但还是有办法绕开它，而且这办法跟我之前想到的一件事有关。"
 
     old "We didn't know for a fact the smoke in hallway A had been released at the same time as in the other two places. There was no reason to believe it hadn't been, but it also would've allowed one of Katei's claims be the truth.{w} One part of me wanted to directly ask Katei, but I held off."
-    new "我们并不能确定 A走廊的烟雾和另外两处是同时放出来的。虽然没有理由认为不是，但要不是同时，Katei 的某个说法就有可能是真的。{w} 我有点想直接去问 Katei，但最后忍住了。"
+    new "我们并不能确定 A 走廊的烟雾和另外两处是同时放出来的。虽然没有理由认为不是，但要不是同时，Katei 的某个说法就有可能是真的。{w} 我有点想直接去问 Katei，但最后忍住了。"
 
     old "If someone had heard yells coming from the lobby or seen smoke coming through the door of the event room, they might've rushed out without stopping to retrieve their key...{w} I recalled that I'd heard only silence when we were about to fall unconscious."
     new "若是有人听见大厅传来的喊声，或是看见烟雾从活动室的门缝里涌出，也许就会慌忙跑出去，顾不上取回自己的钥匙……{w} 可我记得，就在我们即将失去意识的时候，听到的只有一片寂静。"
@@ -3924,7 +3924,7 @@ translate zh_cn strings:
     new "我跟你说说我想到的一个推测。没错，这全是猜想，但考虑到幕后之人连那些烟雾都用上了，手段已经相当出格，我觉得这个推测还算说得通。"
 
     old "I haven't told you this since it might not mean anything. You and I both showed up early and were at the front of the line for a while, in front of the hallway B door."
-    new "这件事我一直没说，因为可能毫无意义。你和我都到得很早，在 B走廊的门口排了好一阵子，位置相当靠前。"
+    new "这件事我一直没说，因为可能毫无意义。你和我都到得很早，在 B 走廊的门口排了好一阵子，位置相当靠前。"
 
     old "Right. We didn't have a way to check the time, but we were definitely there for a few hours."
     new "没错。我们当时没法确认时间，但确实在那里等了几个小时。"
@@ -4380,7 +4380,7 @@ translate zh_cn strings:
     new "是，当然。"
 
     old "Well, when you said that, I looked at the hallway A door. That one was properly closed."
-    new "你说那句话的时候，我看了一眼A走廊的门。那扇门关得好好的。"
+    new "你说那句话的时候，我看了一眼 A 走廊的门。那扇门关得好好的。"
 
     old "...And?"
     new "……然后呢？"
@@ -4392,10 +4392,10 @@ translate zh_cn strings:
     new "我确实都打开了。"
 
     old "And why did you leave the hallway A door closed but not the other one?"
-    new "那你为什么让A走廊的门关着，另一扇却没关？"
+    new "那你为什么让 A 走廊的门关着，另一扇却没关？"
 
     old "...Because the three of you were unconscious in hallway B, and I hurried to kneel beside you."
-    new "……因为你们三个都昏倒在B走廊，我急忙蹲到你们身边。"
+    new "……因为你们三个都昏倒在 B 走廊，我急忙蹲到你们身边。"
 
     old "Sure, I imagined you'd say that. However, if you really opened that door, what I find most likely is that you didn't come from the security room and that you never went through the other one. Maybe it was Naomi who opened it and you had to say you did it because of the movements you'd already claimed you made."
     new "当然，我早就料到你会这么说。可如果你真打开过那扇门，我觉得最可能的情况是：你根本不是从监控室过来的，也没有穿过另一扇门。也许是 Naomi 打开的，而你先前已经交代过自己的行动路线，只好把这事也揽到自己头上。"
@@ -4542,7 +4542,7 @@ translate zh_cn strings:
     new "Isla 似乎也赞成这个提议。大家一致同意，为了不再起争执，我们安静地离开了。"
 
     old "Only the storeroom remained in hallway A. We tried to enter it together, but it was too narrow for all of us."
-    new "A走廊只剩下储藏室还没查。我们本想一起进去，可门内太窄，容不下所有人。"
+    new "A 走廊只剩下储藏室还没查。我们本想一起进去，可门内太窄，容不下所有人。"
 
     old "It was a stretched-out, dim room. While the name implied that its purpose was to store things, the amount of space didn't allow for much of that, and it only contained a few empty shelves and a dusty couch that looked dangerous to sit in. Even the door was lower quality than the rest."
     new "房间狭长而昏暗。虽然名字叫储藏室，可这点空间也存不了多少东西，里面只有几个空架子，还有一张落满灰尘、坐上去怕是会出事的沙发。连门都比别处的差。"
@@ -4581,10 +4581,10 @@ translate zh_cn strings:
     new "那扇门看上去和别处没什么两样。可一打开，屋里的景象就破坏了这里一贯的美感。我猜这栋楼改用途时，门换了新的，里面却原封未动。"
 
     old "...So we're halfway done with this floor. Maybe we'll find something in hallway B."
-    new "……这么说这层我们已经查了一半。说不定 B走廊能有所发现。"
+    new "……这么说这层我们已经查了一半。说不定 B 走廊能有所发现。"
 
     old "To get there, we stepped into hallway C for the first time, which contained the stairs and elevator to move through the different floors."
-    new "为了到那里，我们头一次走进 C走廊——通往各层的楼梯和电梯都在那里。"
+    new "为了到那里，我们头一次走进 C 走廊——通往各层的楼梯和电梯都在那里。"
 
     old "What's this...?"
     new "这是……？"
@@ -4617,7 +4617,7 @@ translate zh_cn strings:
     new "你查看监控的时候，看到过这个吗？"
 
     old "Erina looked at Katei. The cameras in hallway C hadn't been touched, so Katei should've been able to look through them."
-    new "Erina 望向 Katei。C走廊的摄像头没被动过，Katei 应该能看到那里的画面。"
+    new "Erina 望向 Katei。C 走廊的摄像头没被动过，Katei 应该能看到那里的画面。"
 
     old "He didn't."
     new "他没看到。"
@@ -4773,22 +4773,22 @@ translate zh_cn strings:
     new "洗手间里空无一人，我们便准备继续调查。至于那个行李箱，我们不知道该怎么判断，但也没有把它带走。{w} 唯一可供我们推敲的线索，就是它被丢弃的地点。我本不想对每个细节想得太深，可有个念头还是冒了出来。"
 
     old "It could be that Katei was right this time. The location someone chose to leave the suitcase was one we hadn't yet been in.{w} If the culprit left it there before we woke up, I can't think of a reason why they wouldn't have left it in one of the two main hallways. After all, the plan only involved them and the event room at a glance. At no point was it necessary to enter hallway C, which has security cameras."
-    new "也许这一次 Katei 说对了。留下行李箱的人所选的地点，正是我们还没去过的地方。{w} 如果犯人在我们醒来之前就把它留在那里，我想不出他们为什么不干脆放在两条主走廊中的一条。毕竟表面上看，整个计划只涉及他们和活动室。根本没有必要进入装有监控摄像头的 C走廊。"
+    new "也许这一次 Katei 说对了。留下行李箱的人所选的地点，正是我们还没去过的地方。{w} 如果犯人在我们醒来之前就把它留在那里，我想不出他们为什么不干脆放在两条主走廊中的一条。毕竟表面上看，整个计划只涉及他们和活动室。根本没有必要进入装有监控摄像头的 C 走廊。"
 
     old "I felt someone might've been nearby and had known we hadn't yet been in hallway C. They'd chosen it so that we couldn't be sure it hadn't been there the whole time. If they'd known we couldn't access the saved footage anymore, they could've tricked us. If they'd left it in one of the two parallel hallways instead, we would've immediately known it wasn't there before."
-    new "我觉得，也许有人就在附近，而且知道我们还没去过 C走廊。对方选在那里，就是为了让我们无法确定行李箱是不是从一开始就在。如果对方知道我们已经调不出保存的录像，就能借此误导我们。可要是把行李箱留在两条平行走廊中的任意一条，我们立刻就能知道它之前并不在那里。"
+    new "我觉得，也许有人就在附近，而且知道我们还没去过 C 走廊。对方选在那里，就是为了让我们无法确定行李箱是不是从一开始就在。如果对方知道我们已经调不出保存的录像，就能借此误导我们。可要是把行李箱留在两条平行走廊中的任意一条，我们立刻就能知道它之前并不在那里。"
 
     old "In addition, that spot wasn't in range of any of the cameras, so we couldn't have seen it while we'd been in the security room.{w} ...But the trick wouldn't work on Katei, who'd already inspected the area."
     new "此外，那个位置不在任何摄像头的拍摄范围内，所以我们待在监控室时不可能看到它。{w} ……但这套把戏对已经检查过那片区域的 Katei 不起作用。"
 
     old "However, there was a plethora of reasons to believe he was lying. The culprit could've known that Katei had never been in hallway C, and unaware he had lied about it, placed the suitcase to trick him as well."
-    new "然而，有太多理由让人相信他在说谎。犯人也可能知道 Katei 从未进过 C走廊，却不知道 Katei 谎称自己进去过，于是把行李箱放在那里，想连他一起骗过。"
+    new "然而，有太多理由让人相信他在说谎。犯人也可能知道 Katei 从未进过 C 走廊，却不知道 Katei 谎称自己进去过，于是把行李箱放在那里，想连他一起骗过。"
 
     old "There weren't many better places to do that. It was true that upper floors existed, but according to Katei, they weren't open to the public. No matter the way I thought about it, it was baffling that it hadn't been left in a room without cameras like the storeroom."
     new "也没有多少更合适的地方。楼上确实还有楼层，但据 Katei 说，那些地方并不对公众开放。可无论怎么想，我还是不明白，为什么没把它留在储藏室那种没有摄像头的房间里。"
 
     old "I thought about it as we entered hallway B, and an ominous feeling hit me. If I was right, someone else trapped there was still very close to us."
-    new "我们走进 B走廊时，我仍在想那件事，一股不祥的预感忽然袭来。如果我没猜错，还有另一个人被困在这里，而且离我们很近。"
+    new "我们走进 B 走廊时，我仍在想那件事，一股不祥的预感忽然袭来。如果我没猜错，还有另一个人被困在这里，而且离我们很近。"
 
     old "We walked to the first room, which had a sign stuck on its door. When we removed the smoke dust on it, we saw an image of a mop and a bucket."
     new "我们走到第一个房间前，门上贴着一块标牌。擦掉上面的烟尘后，我们看到一幅拖把和水桶的图案。"
@@ -4800,7 +4800,7 @@ translate zh_cn strings:
     new "嗯，这里应该没什么重要的东西。房间也不大。"
 
     old "Akaro was the first to step inside and glance around. As he'd said, the room was small and only served the obvious purpose of storing cleaning materials. After stepping in and out, we all agreed and silently moved on to the crystal rooms in hallway B."
-    new "Akaro 第一个走进去，环视了一圈。正如他所说，房间很小，显然只是用来存放清洁用品。我们进去转了一圈，都觉得没什么，便默默前往 B走廊的水晶展室。"
+    new "Akaro 第一个走进去，环视了一圈。正如他所说，房间很小，显然只是用来存放清洁用品。我们进去转了一圈，都觉得没什么，便默默前往 B 走廊的水晶展室。"
 
     old "We had the first one in front—B6. Once Katei and Isla made sure nothing was off, we moved to the next door."
     new "第一间就在我们面前——B6。Katei 和 Isla 确认没有异常后，我们走向下一扇门。"
@@ -4926,7 +4926,7 @@ translate zh_cn strings:
     new "走吧。这里什么都没有……"
 
     old "We kept moving at a good pace until we had searched through the remaining five crystal rooms in hallway B. They all looked the same, and nothing felt out of place."
-    new "我们保持着较快的步速，搜完了 B走廊里剩下的五间水晶展室。它们看起来都一样，也没有任何不对劲的地方。"
+    new "我们保持着较快的步速，搜完了 B 走廊里剩下的五间水晶展室。它们看起来都一样，也没有任何不对劲的地方。"
 
     old "This is it. We knew that if someone was hiding, it wouldn't be easy to find them."
     new "到此为止了。我们本就清楚，若真有人藏着，也不会轻易被找到。"
@@ -4944,7 +4944,7 @@ translate zh_cn strings:
     new "我们的首要任务是弄清这里的结构，并找到 Naomi。之后还有很多时间，到那时谁想一直藏着就没那么容易了。"
 
     old "We approached the hallway C staircase."
-    new "我们走向 C走廊的楼梯。"
+    new "我们走向 C 走廊的楼梯。"
 
     old "Only employees ever go to the other floors. The structure of this building is like this..."
     new "只有员工才会去其他楼层。这栋楼的结构是这样的……"
@@ -6234,7 +6234,7 @@ translate zh_cn strings:
     new "……不用问，你们也没找到人吧。"
 
     old "Then that has to settle it. If nobody else is here, only she could've left the suitcase in hallway C. She almost broke down as she thought of more ways to explain herself. You'll see when we find her."
-    new "那就说得通了。如果这里没有别人，能把行李箱留在C走廊的只可能是她。她绞尽脑汁想更多说辞时，几乎要撑不住了。等找到她，你们就知道了。"
+    new "那就说得通了。如果这里没有别人，能把行李箱留在 C 走廊的只可能是她。她绞尽脑汁想更多说辞时，几乎要撑不住了。等找到她，你们就知道了。"
 
     old "By the way, when the elevator moved, couldn't it have been the higher group?"
     new "对了，电梯动的时候，会不会是上面那组人？"
@@ -6282,10 +6282,10 @@ translate zh_cn strings:
     new "他再一次暗示我们的行动另有隐情，随即缓缓呼了口气，头也不回地朝楼下走去。"
 
     old "Someone should stay here in case Naomi tries to go up. The rest of us will split downstairs to make sure she's found.{w} Another person will also be needed to stay on floor 2 to make sure she doesn't intend to pointlessly go hide there. Three will be enough to inspect the whole first floor. One person will stay in the lobby, the other in hallway C, and the last person will check every room in both hallways. She will not escape."
-    new "得有人留在这里，以防 Naomi 想上楼。其余人分头去楼下，确保找到她。{w} 还需要一个人守在二楼，免得她又想着躲到那里去。检查整个一楼，三个人就够了。一个人守大厅，一个人守 C走廊，最后一个人搜查两条走廊的每个房间。她逃不掉。"
+    new "得有人留在这里，以防 Naomi 想上楼。其余人分头去楼下，确保找到她。{w} 还需要一个人守在二楼，免得她又想着躲到那里去。检查整个一楼，三个人就够了。一个人守大厅，一个人守 C 走廊，最后一个人搜查两条走廊的每个房间。她逃不掉。"
 
     old "The person at the lobby will look through hallway B, and the one at hallway C will look through hallway A. This time, Naomi won't be able to cross between hallways. Let's go. I'll stay in the lobby and check the mechanical room."
-    new "守大厅的人负责查 B走廊，守 C走廊的人负责查 A走廊。这次 Naomi 没法在两条走廊之间穿过去了。走吧。我留在大厅，顺便检查机械室。"
+    new "守大厅的人负责查 B 走廊，守 C 走廊的人负责查 A 走廊。这次 Naomi 没法在两条走廊之间穿过去了。走吧。我留在大厅，顺便检查机械室。"
 
     old "...All right. That doesn't sound bad to me."
     new "……好。我没意见。"
@@ -6309,7 +6309,7 @@ translate zh_cn strings:
     new "Shiroya、Sai 和我都没有分到位置，一时不知该如何是好。"
 
     old "It's not ideal, but I'll quickly check through floors 3 and 2 with Akaro's help and then stay in hallway C. You two make sure the elevator doesn't let Naomi escape."
-    new "虽然不太理想，但我让 Akaro 帮忙，快速查一遍三楼和二楼，然后守在 C走廊。你们俩盯住电梯，别让 Naomi 从那儿跑了。"
+    new "虽然不太理想，但我让 Akaro 帮忙，快速查一遍三楼和二楼，然后守在 C 走廊。你们俩盯住电梯，别让 Naomi 从那儿跑了。"
 
     old "Without waiting for a reply, Sai left both of us on the fourth floor, all by ourselves."
     new "Sai 没等我们答话便走了，把我和 Shiroya 两个人留在了四楼。"
@@ -6552,7 +6552,7 @@ translate zh_cn strings:
     new "哦，也对。假如他们想去四楼，大可以让电梯引我们追过去，可这似乎没有意义。那样确实能争取时间，但他们仍会被逼进死角。逐层搜查又不是什么难事。"
 
     old "...And Sai did say that he would check the second and third floors before staying in hallway C. Unless he was the one who moved it, the culprit would've also had to make it past him."
-    new "……而且 Sai 说过，他检查完二楼和三楼后，会守在 C走廊。除非电梯是他动的，否则凶手还得从他眼皮底下过去。"
+    new "……而且 Sai 说过，他检查完二楼和三楼后，会守在 C 走廊。除非电梯是他动的，否则凶手还得从他眼皮底下过去。"
 
     old "Such a theory sounded very unlikely, but if it was right, we'd soon find out. We couldn't know if the elevator had moved before the others reached the crystal floor."
     new "这种推测听起来可能性很小，但若果真如此，很快就能见分晓。在其他人到达水晶层之前，电梯究竟有没有动过，我们无从得知。"
@@ -6666,10 +6666,10 @@ translate zh_cn strings:
     new "没有，我们没想到会这么快。"
 
     old "Whatever. We went to the first floor, and we did what you heard Katei propose. He went ahead and looked through the lobby and the mechanical room. When he was done, he stayed next to the door leading to hallway B."
-    new "算了。我们下到一层，按 Katei 的提议做了——你们也听到了。他先查了大厅和机械室，查完就守在通往 B走廊的门旁。"
+    new "算了。我们下到一层，按 Katei 的提议做了——你们也听到了。他先查了大厅和机械室，查完就守在通往 B 走廊的门旁。"
 
     old "Akaro began to look through the hallway B rooms since he'd looked at the bathrooms previously. Isla wanted to join him, so Erina had to follow behind. The three of them started to enter the rooms while I stayed here, looking at hallway A so that nobody could escape."
-    new "Akaro 之前查过洗手间，这回就由他查B走廊的房间。Isla 想跟去，Erina 只好也跟上。他们三个一间间进去，我留在原地看着A走廊，免得有人逃掉。"
+    new "Akaro 之前查过洗手间，这回就由他查 B 走廊的房间。Isla 想跟去，Erina 只好也跟上。他们三个一间间进去，我留在原地看着 A 走廊，免得有人逃掉。"
 
     old "Since the elevator had already gone up, it was pointless to call it and leave its door open. I couldn't see the three of them looking inside the rooms since I was staring at the other hallway and blocking the staircase, though."
     new "电梯既然已经上去了，把它叫下来、让门开着也没意义。不过我一直盯着另一条走廊、堵着楼梯口，看不到他们三个进屋查看的样子。"
@@ -6696,7 +6696,7 @@ translate zh_cn strings:
     new "想去看个空展示柜就去吧。只要这儿留个人，我们就能在这一层活动。"
 
     old "Everyone else had been looking at us without uttering a word. Shiroya and I slowly walked toward hallway A, and as we saw that nobody was stopping us, we sped up to the event room."
-    new "其他人都一言不发地看着我们。我和 Shiroya 慢慢走向A走廊，见没人拦，便加快脚步赶往活动室。"
+    new "其他人都一言不发地看着我们。我和 Shiroya 慢慢走向 A 走廊，见没人拦，便加快脚步赶往活动室。"
 
     old "It's really not here."
     new "真的不在了。"
@@ -6729,7 +6729,7 @@ translate zh_cn strings:
     new "你打算一直怀疑我吗？"
 
     old "It seems so. When we split up in two groups, it's possible either Naomi or an unknown person had already stolen the Sekimeiya. That's very easy to conclude. When we were in hallway B, Naomi could've entered the event room from hallway A, for example."
-    new "看来是这样。我们分成两组的时候，Naomi 或者某个我们不知道的人可能已经把 Sekimeiya 偷走了，这个结论很容易得出。比方说，我们在 B走廊的时候，Naomi 完全可以从 A走廊进入活动室。"
+    new "看来是这样。我们分成两组的时候，Naomi 或者某个我们不知道的人可能已经把 Sekimeiya 偷走了，这个结论很容易得出。比方说，我们在 B 走廊的时候，Naomi 完全可以从 A 走廊进入活动室。"
 
     old "The group that took the elevator—Atsuki, Shiroya, Erina, and Isla—couldn't have gotten to this floor."
     new "坐电梯的那一组——Atsuki、Shiroya、Erina 和 Isla——不可能到这一层。"
@@ -6891,7 +6891,7 @@ translate zh_cn strings:
     new "啊，那里怎么样？"
 
     old "The suitcase was still on the floor of hallway C."
-    new "行李箱依旧搁在 C走廊的地板上。"
+    new "行李箱依旧搁在 C 走廊的地板上。"
 
     old "Did they bank on us not checking it again?"
     new "难道他们指望我们不会再检查一次？"
@@ -6906,16 +6906,16 @@ translate zh_cn strings:
     new "那就开始吧。再查一遍洗手间也没意义，毕竟不可能有人进去过。"
 
     old "Without waiting, Akaro stood up and headed toward hallway B. Isla followed behind, which obligated Erina to go with them."
-    new "Akaro 没等别人回应便站起身，朝 B走廊走去。Isla 跟在后面，Erina 也只好一同前往。"
+    new "Akaro 没等别人回应便站起身，朝 B 走廊走去。Isla 跟在后面，Erina 也只好一同前往。"
 
     old "Let's continue with hallway A, actually. It's about time we find out if someone else is here, so let's first check for that. Akaro, before you move on to hallway B, look through the mechanical room too. Mind being the one in the lobby this time, Atsuki? Katei and I will stay here to watch hallway B."
-    new "还是接着查 A走廊吧。也该弄清楚这里有没有别人了，所以先查这个。Akaro，你去 B走廊之前，也顺便看看机械室。Atsuki，这次换你留在大厅，行吗？Katei 和我留在这里盯着 B走廊。"
+    new "还是接着查 A 走廊吧。也该弄清楚这里有没有别人了，所以先查这个。Akaro，你去 B 走廊之前，也顺便看看机械室。Atsuki，这次换你留在大厅，行吗？Katei 和我留在这里盯着 B 走廊。"
 
     old "...Sure."
     new "……行。"
 
     old "The others accepted it easily and began with hallway A, ignoring the room we'd just gotten out of."
-    new "其他人爽快地接受了，从A走廊开始查起，完全没理会我们刚出来的那间房。"
+    new "其他人爽快地接受了，从 A 走廊开始查起，完全没理会我们刚出来的那间房。"
 
     old "Presumptuous as it was, Sai could've kept ordering us around as long as it was efficient. Since Shiroya didn't have a fixed position, she moved to the lobby door with me."
     new "Sai 的安排固然有些自以为是，但只要效率够高，他大可继续对我们发号施令。Shiroya 没有固定位置，便和我一起去了大厅门口。"
@@ -6939,13 +6939,13 @@ translate zh_cn strings:
     new "等他们从每个房间出来、都说里面没人之后，Akaro 才去看机械室。Isla 留在外面，一副没兴趣的样子，Erina 也跟着他进去了。"
 
     old "They took a considerably longer time with it since the messy interior made a proper search difficult. Once they returned, their expressions indicated that again, nothing of relevance had been found inside, refuting Sai's suspicion. Afterward, they moved on to hallway B."
-    new "因为里面杂乱不堪，仔细搜查很费劲，他们花的时间明显更久。回来后，两人的表情说明里面仍没找到任何相关的东西，Sai 的怀疑也就落了空。随后，他们前往 B走廊。"
+    new "因为里面杂乱不堪，仔细搜查很费劲，他们花的时间明显更久。回来后，两人的表情说明里面仍没找到任何相关的东西，Sai 的怀疑也就落了空。随后，他们前往 B 走廊。"
 
     old "Shiroya and I headed to the hallway B door too, as it wasn't necessary to keep watching A any longer. As soon as it was confirmed empty, the only remaining concern was whether someone could move from hallway B to A through the event room, and since Sai and Katei had watched hallway B, it wasn't a real possibility."
-    new "A走廊已经没必要继续盯着，Shiroya 和我也走向 B走廊的门口。等那边确认没人，剩下的唯一顾虑就是会不会有人从 B走廊经活动室溜到 A走廊；但 Sai 和 Katei 一直守着 B走廊，这种情况实际上不可能发生。"
+    new "A 走廊已经没必要继续盯着，Shiroya 和我也走向 B 走廊的门口。等那边确认没人，剩下的唯一顾虑就是会不会有人从 B 走廊经活动室溜到 A 走廊；但 Sai 和 Katei 一直守着 B 走廊，这种情况实际上不可能发生。"
 
     old "Technically, only two people were needed to optimally search through the whole floor as long as someone stayed next to the stairs while looking into hallway A. Then, the other person could safely look through every room. We'd only been doing it differently because it was what Katei had suggested."
-    new "严格来说，只要有人守在楼梯旁、留意 A走廊，两个人就足以把整层楼高效搜完。另一个人便能安全地检查所有房间。我们之所以采用别的安排，只是因为那是 Katei 提议的。"
+    new "严格来说，只要有人守在楼梯旁、留意 A 走廊，两个人就足以把整层楼高效搜完。另一个人便能安全地检查所有房间。我们之所以采用别的安排，只是因为那是 Katei 提议的。"
 
     old "They started from the rooms on the lobby side onward. Shiroya and I could clearly see Sai and Katei standing on the other exit of the hallway, enacting tight control over the few rooms that remained for Naomi or an extra person to be inside."
     new "他们从大厅这一侧的几间房开始查起。Shiroya 和我清楚地看见 Sai 与 Katei 站在走廊另一端的出口，牢牢盯住最后几间可能藏着 Naomi 或另一个人的屋子。"
@@ -7218,7 +7218,7 @@ translate zh_cn strings:
     new "不。那种可能确实也能让 Katei 摆脱杀人嫌疑，但 Sai 一个人就有更省事的办法。{w} 他刚才说过吧？你们都在楼梯边等着的时候，他跑去确认 Sekimeiya 是不是真的消失了。"
 
     old "He even admitted to spending a while thinking about what happened. The event room connects both hallways, and from the stairs, you wouldn't have seen what was happening in hallway B. You saw Naomi and chased her over to this room. You definitely could've done this."
-    new "他还承认自己在那儿想了好一阵子究竟发生了什么。活动室连接着两条走廊，而从楼梯那边根本看不到 B走廊里的情况。你看见了 Naomi，一路追她到这儿——你完全有机会动手。"
+    new "他还承认自己在那儿想了好一阵子究竟发生了什么。活动室连接着两条走廊，而从楼梯那边根本看不到 B 走廊里的情况。你看见了 Naomi，一路追她到这儿——你完全有机会动手。"
 
     old "I couldn't let out the word \"kill\" easily since I didn't believe that Sai being responsible was the most likely thing, but I didn't want to let him forcibly label Katei as a murderer if other possibilities existed."
     new "「杀」这个字，我怎么也说不出口。我并不认为 Sai 才是最有嫌疑的那个，可只要还存在别的可能，我就不愿任由他把「凶手」的名头强按在 Katei 头上。"
@@ -7353,7 +7353,7 @@ translate zh_cn strings:
     new "就算是他，这话也蠢得格外离谱。你凭什么说 Atsuki 就在这一层？"
 
     old "Because I saw him!{w} After Naomi left, when she understood that I wasn't buying it, I heard a noise. In this hallway, B, I saw Atsuki."
-    new "因为我亲眼看见他了！{w}Naomi 走后——她明白我根本不信那套说辞——我听见了动静。就在这条 B走廊上，我看见了 Atsuki。"
+    new "因为我亲眼看见他了！{w}Naomi 走后——她明白我根本不信那套说辞——我听见了动静。就在这条 B 走廊上，我看见了 Atsuki。"
 
     old "It surprised me, so I kept silent and waited for him to move. However, trying not to be seen also made me lose track of him completely. I looked around a bit, but I couldn't find him or Naomi again."
     new "我吃了一惊，便没有出声，等着他先动。可我一心不想被看见，反倒彻底跟丢了他。我四下找了一阵，却再没找到他，也没找到 Naomi。"
@@ -7476,25 +7476,25 @@ translate zh_cn strings:
     new "灼烧感消失了，我的手臂也不再向前伸。眼前是一条我见过的长走廊。{w}我浑身僵住，冷汗直冒。浓重的困惑笼罩着我，心脏狂跳不止。"
 
     old "Something had happened to me—something that I hadn't ever experienced before. When I slowly began to discern my surroundings, I saw that I was in hallway A, next to the lobby."
-    new "我遇到了一件事——一件我从未经历过的事。等我慢慢辨清周围，才发现自己身处A走廊，就在大厅旁边。"
+    new "我遇到了一件事——一件我从未经历过的事。等我慢慢辨清周围，才发现自己身处 A 走廊，就在大厅旁边。"
 
     old "I tried to calm down and think. I timidly moved my head and saw the huge shutter blocking my way to the outside world. Around the hallway A door, dark marks left by the smoke were easily noticeable."
-    new "我试着冷静下来思考。我怯怯地转过头，看见那扇巨大的卷帘门堵住了通往外面的路。A走廊的门周围，烟雾留下的暗色痕迹清晰可见。"
+    new "我试着冷静下来思考。我怯怯地转过头，看见那扇巨大的卷帘门堵住了通往外面的路。A 走廊的门周围，烟雾留下的暗色痕迹清晰可见。"
 
     old "Next, I moved my legs forward. I was still able to control my whole body; nothing seemed to have changed in that regard. I moved up to hallway B, which surrounded me with its dark, unsettling scenery and pure silence."
-    new "接着，我迈步向前。我仍能自如地控制全身，这方面似乎没有任何异样。我走到B走廊，那里幽暗而令人不安的景象与彻骨的寂静将我团团围住。"
+    new "接着，我迈步向前。我仍能自如地控制全身，这方面似乎没有任何异样。我走到 B 走廊，那里幽暗而令人不安的景象与彻骨的寂静将我团团围住。"
 
     old "In the right wall, I could see the door of the room I'd been in a few seconds ago. It was closed, like all the others."
     new "右侧的墙上，我能看见几秒前自己还待着的那间房的门。它关着，和其余的门一样。"
 
     old "As I gently approached it, I tried to think about what could've happened. However, it was as bizarre as it sounded: I had touched the Sekimeiya and appeared in the lobby."
-    new "我轻手轻脚地靠近，一边琢磨究竟发生了什么。可这件事说起来就匪夷所思：我碰了一下Sekimeiya，人就出现在了大厅。"
+    new "我轻手轻脚地靠近，一边琢磨究竟发生了什么。可这件事说起来就匪夷所思：我碰了一下 Sekimeiya，人就出现在了大厅。"
 
     old "Not only that, but it had been instantaneous. Not a moment of time had seemed to pass before my surroundings changed."
     new "不仅如此，这一切都发生在一瞬间。周围景象变换之前，仿佛连一点时间都没有流逝。"
 
     old "I gripped the knob. As soon as I started to open the door, I saw blood. On the floor, Naomi's dead body rested, her face clearly distressed. My senses alerted me of another change: the strange smell didn't appear to exist anymore."
-    new "我握住门把手。刚推开门，我就看见了血。Naomi的尸体躺在地上，脸上分明写满痛苦。我又察觉到另一处变化：那股奇怪的气味似乎已经没了。"
+    new "我握住门把手。刚推开门，我就看见了血。Naomi 的尸体躺在地上，脸上分明写满痛苦。我又察觉到另一处变化：那股奇怪的气味似乎已经没了。"
 
     old "I kept looking inside the room. Everyone else had already left it, and the cabinet I'd opened was closed."
     new "我继续往房里看。其他人都已经离开了，我打开过的展示柜也合上了。"
@@ -7509,13 +7509,13 @@ translate zh_cn strings:
     new "一切都说不通。根本不可能说得通。其他人不见了，而我眨眼之间就从一处到了另一处。"
 
     old "...Was I knocked out?{w} I had my back against the others when I reached for the Sekimeiya, but wouldn't I remember it? Wouldn't I feel pain in my head if I was hit?"
-    new "……我是被打晕了吗？{w}我伸手去够Sekimeiya的时候，背对着其他人，可要真挨了打，我总该记得吧？要是头上挨了一下，也该觉得疼啊？"
+    new "……我是被打晕了吗？{w}我伸手去够 Sekimeiya 的时候，背对着其他人，可要真挨了打，我总该记得吧？要是头上挨了一下，也该觉得疼啊？"
 
     old "And... when I realized I was somewhere different than before, I was standing up. If I'd been knocked out, I would've woken up on the floor..."
     new "而且……等我意识到自己不在原来的地方时，我是站着的。如果真被打晕了，我醒来时该是躺在地上的……"
 
     old "No matter how I thought of it, it felt as if no time had passed between the Sekimeiya's touch and the change in what I was looking at. To put it bluntly, it felt as if I had teleported between places."
-    new "无论怎么想，从碰到Sekimeiya到眼前的景象改变，中间好像一点时间也没过去。说得直白些，就像我被传送到了别处。"
+    new "无论怎么想，从碰到 Sekimeiya 到眼前的景象改变，中间好像一点时间也没过去。说得直白些，就像我被传送到了别处。"
 
     old "However, that was impossible. There must've been a reason why it had felt like that."
     new "可那是不可能的。我会有那种感觉，一定另有原因。"
@@ -7524,7 +7524,7 @@ translate zh_cn strings:
     new "我推开活动室的门。里面只有一个难看的展示柜。我看不见柜里的东西，也不在意。我把走廊上的每一间房都看了个遍，想找到本该在这里的那些人——想确认自己没有被独自丢下，也想弄清我到底出了什么事。"
 
     old "I opened and closed every door in quick succession until I knew that I was on a desolate floor. ...Where was Shiroya?"
-    new "我一扇接一扇地开门又关门，直到确定这一层空无一人。……Shiroya在哪里？"
+    new "我一扇接一扇地开门又关门，直到确定这一层空无一人。……Shiroya 在哪里？"
 
     old "In front of me was the elevator door. I wanted to see the others, so I called it. If they were somewhere above me, they would hear the sound and come down to find me."
     new "面前是电梯门。我想见到其他人，于是叫了电梯。如果他们在我上面的某一层，应该能听见声音，下来找我。"
@@ -7584,7 +7584,7 @@ translate zh_cn strings:
     new "等我觉得自己能继续了，便离开办公区，可心里还是没底。{w}我正要下楼重复同样的搜索，左边忽然传来一个很容易辨认的声音。"
 
     old "Footsteps. And ones I knew I'd heard many times in the past. I turned around and saw Shiroya coming out of the left corridor."
-    new "脚步声。而且是我过去听过许多次的脚步声。我转过身，看见Shiroya从左侧走廊里走出来。"
+    new "脚步声。而且是我过去听过许多次的脚步声。我转过身，看见 Shiroya 从左侧走廊里走出来。"
 
     old "I didn't have time to act surprised or throw a bunch of questions at her before she spoke."
     new "我还没来得及露出惊讶的表情，也没来得及把一肚子问题抛给她，她就先开口了。"
@@ -7614,7 +7614,7 @@ translate zh_cn strings:
     new "第一个隔间空着。第二个也是。等到第三个也不见不同，一股寒意顺着脊背爬上来。"
 
     old "I froze for a few seconds, questioning what had happened to me and Shiroya."
-    new "我僵了几秒，心里反复追问我和Shiroya到底出了什么事。"
+    new "我僵了几秒，心里反复追问我和 Shiroya 到底出了什么事。"
 
     old "I recalled teleporting from one place to another. She couldn't have disappeared from the offices, could she? I exited them to look at the other corridor."
     new "我想起自己从一处传送到另一处。她总不能凭空从办公区消失吧？我退出来，朝另一条走廊望去。"
@@ -7656,7 +7656,7 @@ translate zh_cn strings:
     new "我翻查办公室的时候，任何人都有可能从我身边溜过去。我连楼上是不是真的没人都不敢肯定，更别说我还在一间办公室里待了好几分钟。"
 
     old "I didn't know where to begin, but I quickly spotted an obvious point. After peeking at both hallways, I saw an open door in hallway B."
-    new "我不知该从哪儿找起，但很快就注意到一个明显的地方。我朝两条走廊各瞥了一眼，便看到 B走廊有一扇门开着。"
+    new "我不知该从哪儿找起，但很快就注意到一个明显的地方。我朝两条走廊各瞥了一眼，便看到 B 走廊有一扇门开着。"
 
     old "It belonged to the room where we'd found Naomi's corpse—where I'd last seen the others."
     new "那是我们发现 Naomi 尸体的房间，也是我最后一次见到其他人的地方。"
@@ -7692,7 +7692,7 @@ translate zh_cn strings:
     new "Atsuki，别他妈装傻。我们不是说你消失了，是问你到底怎么做到的。"
 
     old "...I didn't do anything. I touched the Sekimeiya and instantly appeared in hallway A."
-    new "……我什么都没做。我碰了一下 Sekimeiya，转眼就出现在 A走廊了。"
+    new "……我什么都没做。我碰了一下 Sekimeiya，转眼就出现在 A 走廊了。"
 
     old "Excuse me?"
     new "你说什么？"
@@ -7914,7 +7914,7 @@ translate zh_cn strings:
     new "电梯是我叫上去的，所以一楼再没有别人。也没有人进过阁楼。"
 
     old "But a line of reasoning that time traveling demolished was another one that it created. That was the can of worms that thinking about possibilities involving time travel opened.{w} After all, I had randomly teleported to hallway A. Someone could've been on the same floor, killed Naomi before we'd thoroughly investigated it, and then traveled through time to an entirely different place."
-    new "可时间穿越推翻了一条推论，却又造出了另一条。只要去设想时间穿越的种种可能，就会惹出这堆麻烦。{w} 毕竟，我是随机传送到 A走廊的。当时也许有人就在同一层，趁我们尚未彻底调查便杀了 Naomi，再穿越到完全不同的地方。"
+    new "可时间穿越推翻了一条推论，却又造出了另一条。只要去设想时间穿越的种种可能，就会惹出这堆麻烦。{w} 毕竟，我是随机传送到 A 走廊的。当时也许有人就在同一层，趁我们尚未彻底调查便杀了 Naomi，再穿越到完全不同的地方。"
 
     old "There was still one thing to keep in mind: the first time the elevator had gone down."
     new "还有一点得记住：电梯第一次下行的时候。"
@@ -8166,19 +8166,19 @@ translate zh_cn strings:
     new "我们急忙去开右边的门，却被 Sai 拦住了。"
 
     old "What are you doing? Someone look at hallway A too!{w} The staircase is there, so we can't all leave from here."
-    new "你们在干什么？也得有人去 A走廊看看！{w}楼梯在那边，不能所有人都走这边。"
+    new "你们在干什么？也得有人去 A 走廊看看！{w}楼梯在那边，不能所有人都走这边。"
 
     old "Sai, Shiroya, and Akaro exited through the right door since they'd been next to it. I'd been to the left of the cabinet, so I went with the others through the left door."
     new "Sai、Shiroya 和 Akaro 就在右门旁，便从那里出去了。我本来在展示柜左侧，就和其余人一起从左门出去了。"
 
     old "As usual, hallway A appeared empty. We'd continuously done the same thing, but it seemed we had to search it one more time. ...Was it really possible a hidden culprit had remained unspotted for that long? The question had already come back."
-    new "A走廊一如往常，看上去空无一人。同样的事我们已经做过一遍又一遍，可看来还是得再搜一次。……那个躲在暗处的人，真有可能这么久都没被发现吗？这个疑问又浮了上来。"
+    new "A 走廊一如往常，看上去空无一人。同样的事我们已经做过一遍又一遍，可看来还是得再搜一次。……那个躲在暗处的人，真有可能这么久都没被发现吗？这个疑问又浮了上来。"
 
     old "Looking through the whole tower left me exhausted, so I moved to the lobby door to make sure nobody was there and to keep watching the hallway."
     new "把整座塔搜下来让我筋疲力尽，于是我走到大厅门口，确认那里没人，同时继续盯着走廊。"
 
     old "The atmosphere continuously shifted in the span of a few seconds. After looking at the empty hallway C, Erina and Isla entered every room together while Katei checked through some others to speed up the process. My position guaranteed that nobody could come out of a room while the others were busy inspecting them."
-    new "短短几秒间，气氛几度变化。看过空无一人的 C走廊后，Erina 和 Isla 结伴逐个进入房间，Katei 则去检查另外几间，好加快进度。我守的位置正好能保证，其他人在房里搜查时，不会有人从房间里出来。"
+    new "短短几秒间，气氛几度变化。看过空无一人的 C 走廊后，Erina 和 Isla 结伴逐个进入房间，Katei 则去检查另外几间，好加快进度。我守的位置正好能保证，其他人在房里搜查时，不会有人从房间里出来。"
 
     old "I sighed deeply. If nothing was found in either of the two hallways, would we have to move upward once again and look through every floor? The door we'd heard couldn't have closed on its own."
     new "我深深叹了口气。如果两条走廊都没找到什么，我们难道还得再往上走，把每一层都搜一遍？我们听见的那扇门，不可能自己关上。"
@@ -8196,10 +8196,10 @@ translate zh_cn strings:
     new "到了楼下，我才重新想起这一层还有那么一个令人发怵的地方。独自待在那里，和上次与 Sai 一同查看时截然不同；一想到自己是在找一个随时可能趁我不备的藏匿者，紧张感又一次攫紧了我的身体。"
 
     old "Fortunately, it wasn't a big space, so confirming it was empty was easy. I went back up to see my group where I'd left them, and I saw that the others were by the end of hallway B."
-    new "幸好空间不大，确认里面没人并不难。我返回楼上，回到同伴们等候的地方，看见另一组人已经聚在 B走廊尽头。"
+    new "幸好空间不大，确认里面没人并不难。我返回楼上，回到同伴们等候的地方，看见另一组人已经聚在 B 走廊尽头。"
 
     old "I approached my group first. Erina told me that nothing had happened in hallway A, so we regrouped in C."
-    new "我先走到自己这组人身边。Erina 告诉我 A走廊没有异样，于是我们便在 C走廊会合。"
+    new "我先走到自己这组人身边。Erina 告诉我 A 走廊没有异样，于是我们便在 C 走廊会合。"
 
     old "Nothing, huh?"
     new "什么都没有，是吧？"
@@ -8232,7 +8232,7 @@ translate zh_cn strings:
     new "没错。你留在这儿。抱歉拖慢了进度，不过光凭他一句话，我可不能就这么信了。"
 
     old "Sai stepped into hallway A. He didn't ask for the rooms Katei had entered and simply went ahead with looking through all of them."
-    new "Sai 走进了 A走廊。他没有问 Katei 查过哪几间，只是径直把每一间都看了一遍。"
+    new "Sai 走进了 A 走廊。他没有问 Katei 查过哪几间，只是径直把每一间都看了一遍。"
 
     old "I couldn't blame him for suspecting Katei, and the rest of us felt the same: there was no complaint besides Katei's outraged look."
     new "他怀疑 Katei，我怪不着他，其他人也是一样的心思：除了 Katei 一脸愤慨，谁也没有异议。"
@@ -8409,13 +8409,13 @@ translate zh_cn strings:
     new "不如我们去看看能不能找到？"
 
     old "Sai opened the hallway A door to indicate to Erina and Isla that we'd go check the other hallway."
-    new "Sai 打开 A走廊的门，向 Erina 和 Isla 示意我们要去查看另一条走廊。"
+    new "Sai 打开 A 走廊的门，向 Erina 和 Isla 示意我们要去查看另一条走廊。"
 
     old "They're still there, so let's go see if we find the key."
     new "他们还在那边，我们过去看看能不能找到钥匙。"
 
     old "Opposite to the event room in hallway B was the room where we'd found Naomi—B4. The last time, we hadn't searched her body."
-    new "在 B走廊，活动室正对面就是我们发现 Naomi 的那个房间——B4。上次我们没搜过她的尸体。"
+    new "在 B 走廊，活动室正对面就是我们发现 Naomi 的那个房间——B4。上次我们没搜过她的尸体。"
 
     old "Who wants to look for it? I'd do it, but I don't wanna be suspected even more."
     new "谁愿意去找？我可以去，但我不想再被多怀疑一层。"
@@ -8475,7 +8475,7 @@ translate zh_cn strings:
     new "……又怎么了？"
 
     old "You killed Naomi, so naturally, you got your hands on her key. Then, while you were looking at hallway A from the lobby, you went to the event room. You unlocked the cabinet and left the Sekimeiya in a room I had searched in order to frame me. There's no other way."
-    new "你杀了 Naomi，自然就拿到了她的钥匙。接着，你趁自己在大厅盯着 A走廊的时候，去了一趟活动室。你打开展示柜，把 Sekimeiya 藏进我搜过的房间，想嫁祸给我。除此之外，没有别的可能。"
+    new "你杀了 Naomi，自然就拿到了她的钥匙。接着，你趁自己在大厅盯着 A 走廊的时候，去了一趟活动室。你打开展示柜，把 Sekimeiya 藏进我搜过的房间，想嫁祸给我。除此之外，没有别的可能。"
 
     old "Don't you know how risky that'd be? He could've been seen at any time."
     new "你难道不清楚那有多冒险？他随时都可能被人看见。"
@@ -8715,46 +8715,46 @@ translate zh_cn strings:
     new "这个嘛，肯定是有人用钥匙打开了展示柜……"
 
     old "But nobody could have. And if someone did, it was one of us seven. Or, I guess, either Sai or Akaro. You were looking at hallway A, right?"
-    new "可没人能做到啊。真有人开了，也只能是我们七个人之一。或者……Sai 或 Akaro 吧。你当时在看 A走廊，对吧？"
+    new "可没人能做到啊。真有人开了，也只能是我们七个人之一。或者……Sai 或 Akaro 吧。你当时在看 A 走廊，对吧？"
 
     old "That sounded reasonable from her point of view. She wouldn't have kept track of Sai and Akaro while she'd looked through the hallway B rooms."
-    new "站在她的角度，这话很合理。她在 B走廊各房间里搜查时，不可能一直盯着 Sai 和 Akaro。"
+    new "站在她的角度，这话很合理。她在 B 走廊各房间里搜查时，不可能一直盯着 Sai 和 Akaro。"
 
     old "Yes, but that's not really the case. Sai, Akaro, Katei, Erina, Isla, and an unknown person could've still done it."
     new "对，可事实不是这样。Sai、Akaro、Katei、Erina、Isla，还有一个身份不明的人，都有可能做到。"
 
     old "When I went to look inside the mechanical room, Katei, Erina, and Isla were looking at hallway A. During that time, they had the chance to enter the event room.{w} Although it would imply that they were either working together or threatened into silence."
-    new "我去查看机械室的时候，Katei、Erina 和 Isla 正看着 A走廊。那段时间里，他们有机会进入活动室。{w}只不过这样一来，就说明他们要么是同伙，要么是被威胁封了口。"
+    new "我去查看机械室的时候，Katei、Erina 和 Isla 正看着 A 走廊。那段时间里，他们有机会进入活动室。{w}只不过这样一来，就说明他们要么是同伙，要么是被威胁封了口。"
 
     old "Similarly, if they didn't keep watching the hallway or were working with an unknown person, that person could've also had the opportunity to enter. That doesn't make much sense to me, and it means that they had Naomi's key even before we found her body."
     new "同样，如果他们没一直盯着走廊，或者和一个身份不明的人串通，那个人也有机会进去。我觉得这不太说得通——而且这样一来，他们在我们发现 Naomi 的尸体之前，就已经拿到了她的钥匙。"
 
     old "But what you said about Sai and Akaro doesn't make much sense either because the Sekimeiya was found in the storeroom—in hallway A. Sai and Akaro were looking through hallway B, so they could've opened the cabinet by picking up the key from Naomi's body and then going to the event room."
-    new "不过你说 Sai 和 Akaro 那部分也说不通，因为 Sekimeiya 是在储藏室找到的——就在 A走廊。Sai 和 Akaro 当时在搜 B走廊，他们倒是可以先从 Naomi 的尸体上取走钥匙，再去活动室打开展示柜。"
+    new "不过你说 Sai 和 Akaro 那部分也说不通，因为 Sekimeiya 是在储藏室找到的——就在 A 走廊。Sai 和 Akaro 当时在搜 B 走廊，他们倒是可以先从 Naomi 的尸体上取走钥匙，再去活动室打开展示柜。"
 
     old "But then they couldn't have left it inside one of the hallway A rooms."
-    new "可那样的话，他们没法把东西留在 A走廊的房间里。"
+    new "可那样的话，他们没法把东西留在 A 走廊的房间里。"
 
     old "Yeah. The only way to do that would've been by cooperating with Katei and Erina. When I was in the mechanical room, either of them could've entered the event room knowing that their hallway B companion had unlocked the cabinet, or maybe they let them hide it."
-    new "是啊。要做到这一点，只能和 Katei、Erina 配合。我在机械室那段时间，他们俩中任何一个人都可以进活动室，因为他们知道 B走廊那边的同伙已经打开展示柜；也说不定，是他们放对方进去藏的。"
+    new "是啊。要做到这一点，只能和 Katei、Erina 配合。我在机械室那段时间，他们俩中任何一个人都可以进活动室，因为他们知道 B 走廊那边的同伙已经打开展示柜；也说不定，是他们放对方进去藏的。"
 
     old "So, in the end, the only possibilities are that either Katei and Erina are the culprits, worked with them, or were forced to keep quiet.{w} ...Nobody could've hidden it in the storeroom without being seen by both of them... and Isla too, I suppose."
     new "也就是说，到头来只有几种可能：要么 Katei 和 Erina 就是凶手，要么他们跟凶手联手，要么他们被迫闭嘴。{w}……毕竟不管是谁，都没法在他们两人的眼皮底下把东西藏进储藏室……我想，还有 Isla。"
 
     old "That's right. And if it's true that no more keys exist and they weren't threatened, they must've been behind what happened to Naomi... They wouldn't have been able to unlock the cabinet otherwise, unless they cooperated with someone from hallway B."
-    new "没错。而且如果确实没有别的钥匙，他们也不是受人胁迫，那 Naomi 的事就一定是他们干的……否则他们打不开展示柜，除非和 B走廊的某个人联手。"
+    new "没错。而且如果确实没有别的钥匙，他们也不是受人胁迫，那 Naomi 的事就一定是他们干的……否则他们打不开展示柜，除非和 B 走廊的某个人联手。"
 
     old "\"At least three people are lying to us or nothing makes sense\". That was the conclusion we'd come to, and Shiroya looked pretty defeated about it."
     new "「至少有三个人在骗我们，否则一切都说不过去。」——这就是我们得出的结论。Shiroya 看上去相当泄气。"
 
     old "What you said earlier... that nobody from hallway B could've hidden the Sekimeiya in the storeroom... Could there be a way around that?"
-    new "你刚才说的……B走廊的人不可能把 Sekimeiya 藏进储藏室……有没有办法绕开这一点？"
+    new "你刚才说的……B 走廊的人不可能把 Sekimeiya 藏进储藏室……有没有办法绕开这一点？"
 
     old "I considered that it was Sai. He entered the storeroom and acted like he'd found the Sekimeiya inside, when in reality, he'd had it on him the whole time."
     new "我也想过是 Sai。他进了储藏室，装成在里面找到了 Sekimeiya，其实东西一直带在他身上。"
 
     old "That's the only way I can think of, but it's not really possible. Technically, Sai could have hidden the Sekimeiya in his hip pack.{w} However, we talked for a bit before he went to examine hallway A, and his back was facing us when he entered the two rooms there."
-    new "我能想到的只有这一种，可实际上行不通。严格来说，Sai 可以把 Sekimeiya 藏进腰包里。{w}但在他去查看 A走廊之前，我们还聊了一会儿；而他走进那两个房间时，是背对着我们的。"
+    new "我能想到的只有这一种，可实际上行不通。严格来说，Sai 可以把 Sekimeiya 藏进腰包里。{w}但在他去查看 A 走廊之前，我们还聊了一会儿；而他走进那两个房间时，是背对着我们的。"
 
     old "I'm sure that if the Sekimeiya had been there, one of us would've noticed. His pack would've looked bulkier than normal."
     new "我敢说，要是 Sekimeiya 真在他身上，我们总有人会察觉。他的腰包会比平时鼓出来。"
@@ -8766,7 +8766,7 @@ translate zh_cn strings:
     new "我想是的……他们一定在发现 Naomi 之前就已经有钥匙了，而能杀她的只有 Katei。{w}可是单凭 Katei 一个人不行，因为在我去机械室之前，他拿不到 Sekimeiya。那时候他已经和 Erina、Isla 在一起了。"
 
     old "When I left the mechanical room, Erina told me that nothing had happened. So she was either working with Katei, or she was threatened to keep quiet. Nothing works involving someone from hallway B acting on their own, and the only other possibility could be an extra person threatening Erina and Katei to keep quiet.{w} You were with your group in hallway C when you finished, so it's unlikely that person came down from a higher floor. They might've been in one of the hallway A rooms we checked."
-    new "我离开机械室时，Erina 告诉我什么都没发生。所以，她要么和 Katei 是同伙，要么是被威胁封了口。B走廊的人单独行动怎么都说不通，唯一的另一种可能，就是有第三个人威胁 Erina 和 Katei 闭嘴。{w}你们搜查结束时，你和同伴都在 C走廊，所以那个人不太可能是从更高楼层下来的。他或许就藏在我们查过的某个 A走廊房间里。"
+    new "我离开机械室时，Erina 告诉我什么都没发生。所以，她要么和 Katei 是同伙，要么是被威胁封了口。B 走廊的人单独行动怎么都说不通，唯一的另一种可能，就是有第三个人威胁 Erina 和 Katei 闭嘴。{w}你们搜查结束时，你和同伴都在 C 走廊，所以那个人不太可能是从更高楼层下来的。他或许就藏在我们查过的某个 A 走廊房间里。"
 
     old "Hm...{w} Someone else was definitely on that floor, right? So that shouldn't be impossible."
     new "嗯……{w}那一层确实还有别人吧？那样的话，也不算不可能。"
@@ -8790,16 +8790,16 @@ translate zh_cn strings:
     new "不过，先假设犯人出于某种理由，想把它藏进储藏室。如果真是靠触碰 Sekimeiya 时发生的时间穿越办到的，那么在未来，他们就能拿到它。{w} 也就是说，此刻可能正有人准备回到过去，把它藏进储藏室。他们或许打算以某种方式带着 Sekimeiya 离开这里。"
 
     old "It teleports you to the past, doesn't it? One goal could be to make it to the past holding the Sekimeiya itself or other gemstones. It would appear as if they'd disappeared from inside the tower, and only one of us could be responsible. But I wasn't holding the Sekimeiya when I traveled to hallway A, so how would you go to the past with it?"
-    new "那东西会把人传送到过去，对吧？犯人的目的之一，也许就是带着 Sekimeiya 本身或其他宝石回到过去。这样一来，他们看起来就像从塔里凭空消失了，而能办到这种事的人只可能在我们之中。可我传送到 A走廊时并没有拿着 Sekimeiya，那又要怎么带着它回到过去？"
+    new "那东西会把人传送到过去，对吧？犯人的目的之一，也许就是带着 Sekimeiya 本身或其他宝石回到过去。这样一来，他们看起来就像从塔里凭空消失了，而能办到这种事的人只可能在我们之中。可我传送到 A 走廊时并没有拿着 Sekimeiya，那又要怎么带着它回到过去？"
 
     old "Avoiding the two hallway groups is more than possible if someone used time travel: first, they lured us out of the event room by making the sound we heard."
     new "如果有人用了时间穿越，要避开走廊里的两拨人并非难事：首先，他们弄出我们听见的声响，把我们引出活动室。"
 
     old "Then, they appeared inside the event room from the future.{w} I don't know what could determine the position you teleport to, because I appeared in hallway A when I hadn't been there twenty minutes before, but if the culprit touches the Sekimeiya while holding the cabinet key, they could appear inside the event room with it."
-    new "接着，他们从未来出现在活动室里。{w} 我不知道传送的落点由什么决定——我明明二十分钟前不在 A走廊，却还是出现在了那里；不过，如果犯人握着展示柜钥匙触碰 Sekimeiya，就有可能带着它一起出现在活动室。"
+    new "接着，他们从未来出现在活动室里。{w} 我不知道传送的落点由什么决定——我明明二十分钟前不在 A 走廊，却还是出现在了那里；不过，如果犯人握着展示柜钥匙触碰 Sekimeiya，就有可能带着它一起出现在活动室。"
 
     old "Once we were all in hallway C, they got out of the event room and left it in the storeroom while they hid elsewhere.{w} If they had already lived through that portion of time, they could've known the entire sequence of events—that they would be safe in the event room until we found the Sekimeiya. But then they'd also know that it would be found right away, so why bother doing all this?"
-    new "等我们全都进了 C走廊，他们便离开活动室，把东西留在储藏室，自己躲到别处。{w} 如果他们早已经历过那段时间，就可能知道整串事件的走向——知道自己在活动室里一直安全，直到我们找到 Sekimeiya。可这样一来，他们也该知道东西马上就会被发现，那又何必费这么多功夫？"
+    new "等我们全都进了 C 走廊，他们便离开活动室，把东西留在储藏室，自己躲到别处。{w} 如果他们早已经历过那段时间，就可能知道整串事件的走向——知道自己在活动室里一直安全，直到我们找到 Sekimeiya。可这样一来，他们也该知道东西马上就会被发现，那又何必费这么多功夫？"
 
     old "Regardless, that leaves open the possibility of the culprit still being on the crystal floor. They could've even disappeared by touching the Sekimeiya if it was necessary, and even though it was white when we found it, maybe it didn't make us travel because someone else had just used it."
     new "无论如何，犯人仍有可能还在水晶层。必要时，他们甚至可以触碰 Sekimeiya 直接消失；虽然我们发现它时它是白色的，但也许只是因为有别人刚用过，它才没让我们穿越。"
@@ -9048,7 +9048,7 @@ translate zh_cn strings:
     new "你在说什么？"
 
     old "We understand, it couldn't have started on floor 5 if you heard it three times. So if you actually did, it must have been on floors 1 or 2 at the start."
-    new "我们明白，要是你真听见了三次，它就不可能在五楼起步。所以如果你没听错，它一开始只可能在1楼或2楼。"
+    new "我们明白，要是你真听见了三次，它就不可能在五楼起步。所以如果你没听错，它一开始只可能在 1 楼或 2 楼。"
 
     old "As an example, what if it was on the second floor and then went to the fourth? After that, from the fourth to the second, then from the second to the fifth."
     new "举个例子，假如它本来在二楼，然后去了四楼呢？接着从四楼下到二楼，再从二楼上到五楼。"
@@ -9156,7 +9156,7 @@ translate zh_cn strings:
     new "那一次，我们全都去了活动室。我们刚把每一层都搜过一遍，虽然还有些事说不通，但守着出口也没什么意义了。"
 
     old "We entered through hallway A. As soon as we set foot inside, the status of the Sekimeiya became apparent."
-    new "我们从 A走廊进去。刚一踏进门，Sekimeiya 的状况就一目了然。"
+    new "我们从 A 走廊进去。刚一踏进门，Sekimeiya 的状况就一目了然。"
 
     old "See? It's still here! Nobody came down at all."
     new "看吧？它还在！根本没人下来过。"
@@ -9240,13 +9240,13 @@ translate zh_cn strings:
     new "我们没时间休息。我们知道，那陌生的声响意味着，如果不能马上查出结果，就又要搜上很久。"
 
     old "Since it hadn't come from close by, we didn't rush out like the previous time. Instead, Sai approached hallway A and opened the door."
-    new "这次声音不是从近处传来，我们便没有像上次那样冲出去。Sai 走到 A走廊门口，推开了门。"
+    new "这次声音不是从近处传来，我们便没有像上次那样冲出去。Sai 走到 A 走廊门口，推开了门。"
 
     old "We can see the exit from hallway A. Splitting up was useless last time and only caused more questions, so let's stick together while making sure the exit is being guarded."
-    new "从 A走廊能看到出口。上次分头行动毫无用处，反而多出一堆疑问，这次就一起走，同时确保出口有人守着。"
+    new "从 A 走廊能看到出口。上次分头行动毫无用处，反而多出一堆疑问，这次就一起走，同时确保出口有人守着。"
 
     old "For the first sound, we'd all rushed to the right door because it seemed like it came from hallway B. However, the location of what we'd just heard was harder to discern."
-    new "第一次听到声响时，我们都朝右边的门冲去，因为那声音像是从 B走廊传来的。可刚才这一声，却很难判断方位。"
+    new "第一次听到声响时，我们都朝右边的门冲去，因为那声音像是从 B 走廊传来的。可刚才这一声，却很难判断方位。"
 
     old "We'll stay next to the stairs."
     new "我们守在楼梯旁边。"
@@ -9258,7 +9258,7 @@ translate zh_cn strings:
     new "声音既然来自远处，源头很可能已经不在这一层。可即便如此，我们也快不起来——太多房间里都有能藏人的展示柜。"
 
     old "Every door in hallway A was opened and closed until we acknowledged each room was empty. Since Erina and Isla were by the stairs, we moved on to hallway B after Akaro claimed the mechanical room was vacant too."
-    new "我们把 A走廊的每一扇门都打开又关上，直到确认每个房间都是空的。Erina 和 Isla 还守在楼梯旁，Akaro 也说机械室里没人，我们便转向了 B走廊。"
+    new "我们把 A 走廊的每一扇门都打开又关上，直到确认每个房间都是空的。Erina 和 Isla 还守在楼梯旁，Akaro 也说机械室里没人，我们便转向了 B 走廊。"
 
     old "We didn't relent despite quickly running out of rooms. The last time we'd gotten complacent, a body had suddenly appeared.{w} The event room, acting as the midpoint of the hallway, still stored the Sekimeiya. ...If a culprit remained with us, they were trapped within the few last rooms."
     new "能查的房间很快见了底，我们却没有松劲。上次正是因为松懈，尸体才忽然出现。{w}位于走廊中段的活动室里仍存放着 Sekimeiya。……如果凶手还混在我们中间，那他就被困在最后这几间房里了。"
@@ -9360,7 +9360,7 @@ translate zh_cn strings:
     new "好，我们在这儿等着。"
 
     old "Katei went off to hallway A while the rest of us remained in front of the door."
-    new "Katei 往 A走廊去了，其余人留在门前。"
+    new "Katei 往 A 走廊去了，其余人留在门前。"
 
     old "I'll bring this to the security room. I don't want it to stay here."
     new "这个我拿去监控室。我不想把它留在这儿。"
@@ -9483,7 +9483,7 @@ translate zh_cn strings:
     new "这里没有别的了……我们得去看看另一具尸体。"
 
     old "We all ran to room B4 except for Erina and Isla, who stayed guarding the bathrooms and in sight of the stairs. In hallway B, in front of the event room, Naomi had died. We'd left her body under a curtain to preserve her dignity..."
-    new "我们都跑去了 B4房间，只有 Erina 和 Isla 留在洗手间旁看守，站在那里也能看见楼梯。Naomi 死在 B走廊的活动室门前。为了保全她的体面，我们把尸体留在了遮布下……"
+    new "我们都跑去了 B4 房间，只有 Erina 和 Isla 留在洗手间旁看守，站在那里也能看见楼梯。Naomi 死在 B 走廊的活动室门前。为了保全她的体面，我们把尸体留在了遮布下……"
 
     old "Sai forcibly opened the door. In very quick succession, another impossibility immediately appeared before us."
     new "Sai 用力推开门。紧接着，又一件不可能的事立刻出现在我们眼前。"
@@ -9774,7 +9774,7 @@ translate zh_cn strings:
     new "他到底有没有进来过？"
 
     old "We looked around hallway B, but it appeared empty. In front of us was the event room, which we could also see was empty through the door."
-    new "我们在 B走廊里四处张望，却不见半个人影。正前方就是活动室，从门口也能看出里面空无一人。"
+    new "我们在 B 走廊里四处张望，却不见半个人影。正前方就是活动室，从门口也能看出里面空无一人。"
 
     old "Where the hell did he go?"
     new "他到底跑哪儿去了？"
@@ -9813,7 +9813,7 @@ translate zh_cn strings:
     new "不，你才是。我只是出于好奇才来的。"
 
     old "Regardless, hallway B was empty when we entered Naomi's room. If someone took him by surprise, they would've had to come from behind. Unless you wanna say that maybe they materialized right behind Akaro, it's a dubious thing to think, because we looked through this entire floor not long ago."
-    new "总之，我们进 Naomi 房间的时候，B走廊是空的。若有人趁其不备，也只能从背后下手。除非你想说那人凭空出现在了 Akaro 身后——这念头站不住脚，毕竟不久前我们才把这一层查了个遍。"
+    new "总之，我们进 Naomi 房间的时候，B 走廊是空的。若有人趁其不备，也只能从背后下手。除非你想说那人凭空出现在了 Akaro 身后——这念头站不住脚，毕竟不久前我们才把这一层查了个遍。"
 
     old "But the Sekimeiya's still here. What other reason could he have to vanish like that?"
     new "可 Sekimeiya 还在这里。除此之外，他还能有什么理由那样凭空消失？"
@@ -9963,7 +9963,7 @@ translate zh_cn strings:
     new "这东西怎么会在这儿……？"
 
     old "He was talking about the suitcase. It looked like the one he'd taken from hallway C minutes prior, and it couldn't have somehow moved to the attic ahead of us since we hadn't heard the elevator. It had to be an entirely different suitcase."
-    new "他说的是那只手提箱。它看起来和他几分钟前从 C走廊拿走的那只一模一样。我们没听见电梯的动静，它不可能先一步跑到阁楼来，所以那必定是另一只手提箱。"
+    new "他说的是那只手提箱。它看起来和他几分钟前从 C 走廊拿走的那只一模一样。我们没听见电梯的动静，它不可能先一步跑到阁楼来，所以那必定是另一只手提箱。"
 
     old "It's empty too, and it looks like the one downstairs. It's exactly the same suitcase."
     new "里面也是空的，而且和楼下那只长得一样。根本就是同一只手提箱。"
@@ -10272,7 +10272,7 @@ translate zh_cn strings:
     new "哦，对。后来我不再琢磨停电是怎么回事，就把它重新弄好了。"
 
     old "I see, so Naomi couldn't have used the elevator before we saw the Sekimeiya in the cabinet, and right after that, we saw the suitcase in hallway C, which probably means that Naomi would've already traveled."
-    new "原来如此。也就是说，在我们看到 Sekimeiya 还留在展示柜里之前，Naomi 用不了电梯；而紧接着，我们就在 C走廊看到了手提箱。这么说来，那时的 Naomi 应该已经穿越了。"
+    new "原来如此。也就是说，在我们看到 Sekimeiya 还留在展示柜里之前，Naomi 用不了电梯；而紧接着，我们就在 C 走廊看到了手提箱。这么说来，那时的 Naomi 应该已经穿越了。"
 
     old "What? She could've just left through the staircase."
     new "什么？她走楼梯出去不就行了。"
@@ -10452,7 +10452,7 @@ translate zh_cn strings:
     new "咦……？哦，对，是该这么做。"
 
     old "...We all looked at each other, wondering what to think. No cameras existed in the bathroom, but since they were functional in hallway C, it was probably fine to at least do that much. However, Akaro's question had come out of left field."
-    new "……我们面面相觑，不知该作何感想。浴室里没有摄像头，但 C走廊的摄像头还运作着，至少做那点事应该没问题。只是，Akaro 忽然问出这句话，实在太突兀了。"
+    new "……我们面面相觑，不知该作何感想。浴室里没有摄像头，但 C 走廊的摄像头还运作着，至少做那点事应该没问题。只是，Akaro 忽然问出这句话，实在太突兀了。"
 
     old "Sai and Shiroya went off on their own. They came back at the same time, and Shiroya was holding a velvet curtain."
     new "Sai 和 Shiroya 分头行动，又同时回来了。Shiroya 手里抱着一条天鹅绒遮布。"
@@ -10482,7 +10482,7 @@ translate zh_cn strings:
     new "那你出现在哪里？我们找过你。"
 
     old "...Somewhere in hallway C, I think."
-    new "……我想，是在 C走廊的某处。"
+    new "……我想，是在 C 走廊的某处。"
 
     old "That's not possible. We searched all around this floor, and you weren't here."
     new "这不可能。这一层我们全找遍了，根本没见到你。"
@@ -10521,7 +10521,7 @@ translate zh_cn strings:
     new "我们都迟疑了，满心困惑。本以为找到 Akaro 就能得到答案，结果他却只让我们生出更多疑问。他也许只是在演戏，可这解释不了他的消失。若他所言属实，Sekimeiya 只是让他穿越了空间……"
 
     old "It couldn't be. He couldn't have appeared in hallway C, or we would've found him. ...He was either lying or had a mistaken perspective."
-    new "不可能。他若真的出现在 C走廊，我们不可能找不到他。……他要不是在说谎，就是他的认知出了偏差。"
+    new "不可能。他若真的出现在 C 走廊，我们不可能找不到他。……他要不是在说谎，就是他的认知出了偏差。"
 
     old "Was there any other choice? I could only theorize that maybe our perspective was wrong instead, but I couldn't come up with an explanation beyond that."
     new "还能有别的选择吗？我只能推测，也许出错的反而是我们的认知，可除此之外，我再也想不出任何解释。"
@@ -10845,19 +10845,19 @@ translate zh_cn strings:
     new "别担心。这录音肯定被人动过手脚。里面说不通的地方多得是。"
 
     old "Of course, as Shiroya said, we'll be rescued if things go wrong when the exit is supposed to open. There's no food here, so it's impossible we could be here for an entire month. Akaro and Sai sounded perfectly healthy, didn't they?"
-    new "当然，就像Shiroya说的，出口该打开时若出了岔子，会有人来救我们。这里没有食物，我们不可能在这儿待上整整一个月。Akaro和Sai听起来都很健康，不是吗？"
+    new "当然，就像 Shiroya 说的，出口该打开时若出了岔子，会有人来救我们。这里没有食物，我们不可能在这儿待上整整一个月。Akaro 和 Sai 听起来都很健康，不是吗？"
 
     old "That's right. I bet they didn't think this through. There's still nine hours until we can leave, but no more than that. Don't believe any of this, Isla. We're fine. We'll all be fine."
     new "没错。我看他们根本没想周全。我们还要九个小时才能离开，但也仅此而已。别信这些，Isla。我们没事。大家都会没事的。"
 
     old "Like Isla, I was looking forward to making it out a lot more than I appeared. I wanted my life to get back on track and go to the mountains with Shiroya as we'd agreed."
-    new "和Isla一样，我比表面上更盼望能出去。我想让生活回到正轨，想按约定和Shiroya一起去山里。"
+    new "和 Isla 一样，我比表面上更盼望能出去。我想让生活回到正轨，想按约定和 Shiroya 一起去山里。"
 
     old "The thought of remaining imprisoned crushed down on my shoulders. We had come to the tower for the purpose of getting a fresh start, and the recording threatened to turn all of that on its head once again."
     new "一想到还要被困在这里，我的双肩就像被压垮了一般。我们来这座塔，本是为了重新开始，而那段录音却可能把这一切再次掀翻。"
 
     old "I believe we heard something else that stood out. Apart from what Isla said, the way Sai phrased it...{w} \"We might've been here for more than a month.\"{w} ...This \"might've\" is very odd."
-    new "我觉得还有一处很突兀。除了Isla说的那些，Sai的措辞……{w}「我们可能已经在这里待了一个多月。」{w}……这个「可能」很反常。"
+    new "我觉得还有一处很突兀。除了 Isla 说的那些，Sai 的措辞……{w}「我们可能已经在这里待了一个多月。」{w}……这个「可能」很反常。"
 
     old "Oh, that's right... Why would he not be sure?"
     new "哦，对……他为什么会不确定？"
@@ -10866,7 +10866,7 @@ translate zh_cn strings:
     new "在这里关一个月，确实容易记不清时日，可只要看看日期，就能知道过了多久。"
 
     old "And on the crystal floor, we have a computer that displays it. Even Sai himself has a watch in case the computer stopped working."
-    new "而且水晶层有台电脑会显示日期。就算电脑坏了，Sai自己也带着手表。"
+    new "而且水晶层有台电脑会显示日期。就算电脑坏了，Sai 自己也带着手表。"
 
     old "It has to be a trick, and one that's easy to see right through. Someone must've put this recorder in your purse."
     new "这肯定是个把戏，而且一眼就能看穿。一定是有人把录音笔塞进了你的手提包。"
@@ -10890,7 +10890,7 @@ translate zh_cn strings:
     new "不……不是的！这事跟她没关系，我保证！她只是说错了，没有撒谎。她还在外面等我，我不想把她一个人留在外面太久。再过十天就是圣诞节，我们约好一起过的……"
 
     old "Before I could press her further, the door opened and Sai appeared with Katei behind him. They forcibly stepped in and closed the door again."
-    new "我还没来得及追问，门就开了，Sai走进来，Katei跟在后面。两人硬挤进门，又把门关上了。"
+    new "我还没来得及追问，门就开了，Sai 走进来，Katei 跟在后面。两人硬挤进门，又把门关上了。"
 
     old "Hey guys. I found a little thing."
     new "各位。我发现了点小东西。"
@@ -10902,16 +10902,16 @@ translate zh_cn strings:
     new "对，我们就是为这个来的。没有他们可就不一样了。"
 
     old "I thought about it. Was Sai hiding something from us? If he was, it must've been something pretty significant."
-    new "我琢磨了一下。Sai是不是有什么瞒着我们？要真是这样，那一定不是小事。"
+    new "我琢磨了一下。Sai 是不是有什么瞒着我们？要真是这样，那一定不是小事。"
 
     old "Instead of asking questions, we waited for what he had to say. While he wasn't paying attention, Erina put the recorder back inside Isla's purse to avoid being questioned. Isla and Erina could easily be called suspicious if anyone knew they had it."
-    new "我们没有追问，只等着他开口。趁他没注意，Erina把录音笔放回了Isla的手提包，免得被人问起。要是有人知道录音笔在她们手上，Isla和Erina很容易被当成嫌疑人。"
+    new "我们没有追问，只等着他开口。趁他没注意，Erina 把录音笔放回了 Isla 的手提包，免得被人问起。要是有人知道录音笔在她们手上，Isla 和 Erina 很容易被当成嫌疑人。"
 
     old "Who wants to read this?"
     new "谁想看这个？"
 
     old "Sai was holding a folded piece of paper. Since there were no volunteers, he handed it to me."
-    new "Sai手里拿着一张折起来的纸。没人应声，他便递给了我。"
+    new "Sai 手里拿着一张折起来的纸。没人应声，他便递给了我。"
 
     old "You've been chosen. I found this in a drawer in the kitchen."
     new "就你了。这是我在厨房抽屉里找到的。"
@@ -10920,7 +10920,7 @@ translate zh_cn strings:
     new "我轻轻叹了口气，读了起来。"
 
     old "\"Sir, I have done as you instructed, and I didn't spot any difference in the attic since Xyn's last attack. I believe it wasn't targeted.\""
-    new "「先生，我已经照你的吩咐做了。自Xyn上次袭击以来，阁楼里没有发现任何异常。我想这里并不是目标。」"
+    new "「先生，我已经照你的吩咐做了。自 Xyn 上次袭击以来，阁楼里没有发现任何异常。我想这里并不是目标。」"
 
     old "\"I've finished this month's preservations, but some paint has begun to wear off, so next month I'll attempt to fix that on my own. Until then, thank you for your trust and let me know if you have any new requests.\""
     new "「本月的养护工作已经完成，不过有些漆面开始脱落，下个月我会试着自己修补。在那之前，谢谢你的信任，若有新的吩咐请告诉我。」"
@@ -10929,10 +10929,10 @@ translate zh_cn strings:
     new "「Naomi」。"
 
     old "...It's a letter from Naomi?"
-    new "……这是Naomi写的信？"
+    new "……这是 Naomi 写的信？"
 
     old "Precisely—your ears do work. It sounds as if Naomi was tasked with keeping this attic tidy. It's addressed to the head of the Ashiya family, who must've lived here back in the day."
-    new "正是——看来你的耳朵没毛病。看样子Naomi负责打理这间阁楼。信是写给芦屋家当主的，当年住在这里的想必就是那位。"
+    new "正是——看来你的耳朵没毛病。看样子 Naomi 负责打理这间阁楼。信是写给芦屋家当主的，当年住在这里的想必就是那位。"
 
     old "Understand? It means that Katei has lied yet again! It's great, he never stops. We're going to set a world record at this rate."
     new "明白了吗？也就是说，Katei 又撒了一次谎！真棒，他这谎话简直没完没了。照这势头，我们都要破世界纪录了。"
@@ -10944,13 +10944,13 @@ translate zh_cn strings:
     new "我不知情。我不常翻看这些监控，而信上说她每月来这里工作一次。我没见过她，这也说得通。"
 
     old "Holy shit, Katei. You know that you're fucked once we get out, right? You said that you work here with Naomi and that she tried to personally convince you of her innocence earlier because of that.{w} ...But you didn't know what her job entailed?"
-    new "我靠，Katei。你知道出去以后你就完了，对吧？你说过你和Naomi在这里共事，还说她之前就是因为这个才亲自来找你、想让你相信她清白。{w}……可你竟然不知道她负责什么？"
+    new "我靠，Katei。你知道出去以后你就完了，对吧？你说过你和 Naomi 在这里共事，还说她之前就是因为这个才亲自来找你、想让你相信她清白。{w}……可你竟然不知道她负责什么？"
 
     old "I didn't. It's not my business to know what everyone does. I certainly didn't see her often, so I never knew exactly what her work was."
     new "不知道。别人做什么，不该由我过问。我确实不常看到她，自然一直不清楚她的具体工作。"
 
     old "Yeah, of course. She's probably been handling this floor by herself for years, and you, who takes care of the security of the entire building, never knew that. This letter mentions Xyn, so it must be recent enough, most likely from last month."
-    new "是啊，当然了。她大概一个人打理这一层好几年了，而负责整栋楼安保的你，却全然不知。这封信提到了Xyn，说明它是最近写的，多半就是上个月的。"
+    new "是啊，当然了。她大概一个人打理这一层好几年了，而负责整栋楼安保的你，却全然不知。这封信提到了 Xyn，说明它是最近写的，多半就是上个月的。"
 
     old "It must've happened when I wasn't present in the tower, since I only have the night shift every two weeks. For example, if she only came the first day of every month, I would never have seen her."
     new "那一定是在我不在塔里的时候发生的，因为我每两周才上一次夜班。比方说，她若只在每月第一天来，我就永远碰不上她。"
@@ -10962,10 +10962,10 @@ translate zh_cn strings:
     new "Katei 始终没有回答，但接下来的沉默中，他满脸怒容。"
 
     old "Well, it seems Naomi had direct communication with Ashiya and she was a trusted individual tasked with maintaining this special floor. I bet that's why she was chosen for her new job and told the secret of the Sekimeiya's true purpose."
-    new "看来Naomi与芦屋有直接联系，是个受信任的人，负责维护这一特殊楼层。我敢说，正因如此她才被选中接下新工作，还被告知了Sekimeiya真正用途的秘密。"
+    new "看来 Naomi 与芦屋有直接联系，是个受信任的人，负责维护这一特殊楼层。我敢说，正因如此她才被选中接下新工作，还被告知了 Sekimeiya 真正用途的秘密。"
 
     old "...None of us appeared to care much about the letter given what we'd just heard. Sai was excited to find something that strengthened his suspicions about Katei, but we'd all accepted at some point that he was lying about a number of things. It was routine."
-    new "……听了刚才那些话，我们似乎都没太把这封信放在心上。Sai找到了能加深他对Katei怀疑的东西，兴奋不已，但我们早就在某个时候接受了：他在不少事情上都在撒谎。这已是常态。"
+    new "……听了刚才那些话，我们似乎都没太把这封信放在心上。Sai 找到了能加深他对 Katei 怀疑的东西，兴奋不已，但我们早就在某个时候接受了：他在不少事情上都在撒谎。这已是常态。"
 
     old "We heard the sound of a zipper being unfastened coming from the bed."
     new "床边传来拉链被拉开的声响。"
@@ -10992,7 +10992,7 @@ translate zh_cn strings:
     new "啊，没什么。只是我不知道这东西怎么会在包里……"
 
     old "She wouldn't admit it, but after Isla found something so bizarre inside her own purse, Shiroya must've felt the need to check hers too—and it yielded a result."
-    new "她不肯承认，可Isla从自己包里翻出那么离奇的东西之后，Shiroya想必也想查查自己的包——而这一查，还真查出了名堂。"
+    new "她不肯承认，可 Isla 从自己包里翻出那么离奇的东西之后，Shiroya 想必也想查查自己的包——而这一查，还真查出了名堂。"
 
     old "I see, so you had the key. Very interesting."
     new "原来如此，钥匙在你手上。真有意思。"
@@ -11010,31 +11010,31 @@ translate zh_cn strings:
     new "换作是你，应该会把它留在主袋里，拉链一拉就藏住了。这个说法我倒愿意相信。"
 
     old "...Before we realized that this key was missing from the first Naomi, only the real culprit or the group that inspected hallway B could've picked it up. So Shiroya, Sai, and Akaro."
-    new "……在我们察觉第一个Naomi身上缺了这把钥匙之前，能拿到它的只有真凶，或者搜查过B走廊的那几个人。也就是Shiroya、Sai和Akaro。"
+    new "……在我们察觉第一个 Naomi 身上缺了这把钥匙之前，能拿到它的只有真凶，或者搜查过 B 走廊的那几个人。也就是 Shiroya、Sai 和 Akaro。"
 
     old "Sai, who searched the room with Naomi?"
-    new "Sai，当时和Naomi一起搜查房间的是谁？"
+    new "Sai，当时和 Naomi 一起搜查房间的是谁？"
 
     old "So he could've picked it up and later dropped it inside Shiroya's purse. However, he couldn't have unlocked the Sekimeiya cabinet, right?"
-    new "那他就有可能捡到钥匙，之后又塞进Shiroya包里。可是，他不可能打开Sekimeiya的展示柜，对吧？"
+    new "那他就有可能捡到钥匙，之后又塞进 Shiroya 包里。可是，他不可能打开 Sekimeiya 的展示柜，对吧？"
 
     old "...Yes. Nobody entered the event room."
     new "……对。没人进过活动室。"
 
     old "Okay, then the only suspects are Sai, Akaro, and whoever the killer was. Shiroya didn't enter Naomi's room, so she couldn't have even picked that key up."
-    new "好，那可疑的就只剩Sai、Akaro，还有凶手。Shiroya没进过Naomi的房间，连捡到那把钥匙的机会都没有。"
+    new "好，那可疑的就只剩 Sai、Akaro，还有凶手。Shiroya 没进过 Naomi 的房间，连捡到那把钥匙的机会都没有。"
 
     old "Surely she could've if she killed Naomi, right? I know she's supposed to have an alibi, but remember that you traveled to the past and anyone might've been able to appear on the crystal floor."
-    new "要是她杀了Naomi，那不就捡得到了？我知道她有不在场证明，可别忘了你穿越到了过去，谁都有可能出现在水晶层上。"
+    new "要是她杀了 Naomi，那不就捡得到了？我知道她有不在场证明，可别忘了你穿越到了过去，谁都有可能出现在水晶层上。"
 
     old "The real suspect here is obviously Sai.{w} Akaro couldn't have done anything with the key, but Sai could've unlocked the cabinet because he was outside the hallway B rooms during the search."
-    new "这里真正可疑的显然是Sai。{w}Akaro就算拿到钥匙也做不了什么，可Sai能打开展示柜——搜查的时候，他人就在B走廊的房门外。"
+    new "这里真正可疑的显然是 Sai。{w}Akaro 就算拿到钥匙也做不了什么，可 Sai 能打开展示柜——搜查的时候，他人就在 B 走廊的房门外。"
 
     old "But I didn't do it, and I definitely couldn't have hidden the Sekimeiya in the storeroom, so ultimately, the only suspect here is Katei, who killed Naomi. Shiroya's been wearing her purse off to her side, so it wouldn't be too hard to hide a small key in there without her knowing."
-    new "可我没做过，也绝不可能把Sekimeiya藏进储藏室，所以到头来，唯一可疑的就是杀了Naomi的Katei。Shiroya的包一直挂在身侧，想不让她察觉地塞一把小钥匙进去，并不难。"
+    new "可我没做过，也绝不可能把 Sekimeiya 藏进储藏室，所以到头来，唯一可疑的就是杀了 Naomi 的 Katei。Shiroya 的包一直挂在身侧，想不让她察觉地塞一把小钥匙进去，并不难。"
 
     old "God! I didn't kill Naomi, and if I had to hide a key, I'd hide it in a room. If I put it in someone's purse, I'd at least make sure they could actually be suspected. Shiroya couldn't have picked it up, so there's no reason to do that."
-    new "天哪！我没杀Naomi。要藏钥匙，我会藏在房间里。真要塞进谁的包里，至少也得挑个确实会被怀疑的人。Shiroya根本不可能捡到钥匙，我这么做毫无道理。"
+    new "天哪！我没杀 Naomi。要藏钥匙，我会藏在房间里。真要塞进谁的包里，至少也得挑个确实会被怀疑的人。Shiroya 根本不可能捡到钥匙，我这么做毫无道理。"
 
     old "Can you think of who could've had the best chance to do it?"
     new "你觉得谁最有机会下手？"
@@ -11043,7 +11043,7 @@ translate zh_cn strings:
     new "……想不出。我想，谁都有可能在某时某刻下手。"
 
     old "We'll have to call Akaro out when he comes. You still haven't searched around here?"
-    new "等Akaro回来，得当面问问他。这附近你们还没搜过吧？"
+    new "等 Akaro 回来，得当面问问他。这附近你们还没搜过吧？"
 
     old "...We haven't. What's there to find?"
     new "……没搜。这里能有什么？"
@@ -11079,34 +11079,34 @@ translate zh_cn strings:
     new "现在没有了。几年前就坏了，只有这间卧室还留着一条。"
 
     old "...I'm not sure what Akaro's doing down there, but I'll look around a bit more until he comes since it's clear you're all slacking off."
-    new "……不知道Akaro在下面磨蹭什么。既然你们一个个都在偷懒，那我就再多看看，等他上来。"
+    new "……不知道 Akaro 在下面磨蹭什么。既然你们一个个都在偷懒，那我就再多看看，等他上来。"
 
     old "I wasn't sure what exactly he expected to find, but he went up the ladder. It wasn't so much that we were slacking off; rather, the recording had sapped every trace of our remaining initiative.{w} I sat down again and blankly stared at my lap."
     new "我不确定他究竟指望找到什么，但他还是爬上梯子去了。我们倒也不是偷懒；那段录音把我们所剩的一点干劲都抽干了。{w}我重新坐下，茫然地望着自己的膝盖。"
 
     old "...I can't come to a likely conclusion. How could the recording be fake? If Isla isn't hiding anything important from us, it's clear that we have to basically consider it as truthful after everything that's already happened."
-    new "……我得不出什么像样的结论。那段录音怎么可能是假的？如果Isla没瞒着我们什么要紧的事，那么经历了这一切之后，我们基本只能把它当真。"
+    new "……我得不出什么像样的结论。那段录音怎么可能是假的？如果 Isla 没瞒着我们什么要紧的事，那么经历了这一切之后，我们基本只能把它当真。"
 
     old "However, if this recording is going to occur in the future, why did we find it now? And most importantly, why did we find it inside Isla's purse when she doesn't think anyone had the chance to put it there?"
-    new "可是，如果这段录音是将来才会发生的事，为什么我们现在就找到了它？最关键的是，为什么它会在Isla的包里——而她认为根本没人有机会把它放进去？"
+    new "可是，如果这段录音是将来才会发生的事，为什么我们现在就找到了它？最关键的是，为什么它会在 Isla 的包里——而她认为根本没人有机会把它放进去？"
 
     old "It can still be some sort of bizarre trap. One that involves Isla as a participant with the intention of making us believe we won't be free in nine hours."
-    new "这仍可能是某种古怪的陷阱——让Isla也参与其中，好让我们相信九小时后仍然脱不了身。"
+    new "这仍可能是某种古怪的陷阱——让 Isla 也参与其中，好让我们相信九小时后仍然脱不了身。"
 
     old "Moreover, we've already heard the recording. If we're still here in a month, why would anyone record anything? What would the point of recording a few minutes of a random conversation be? Why would the person behind it even have a voice recorder inside the tower, and how would it travel back to us?"
     new "况且，录音我们已经听过了。如果我们一个月后还困在这里，那还有谁会去录什么音？录下几分钟的闲谈，又有什么意义？设下这一切的人为什么会在塔里带着录音笔，那录音笔又怎么会回到我们手上？"
 
     old "When I time traveled, it seemed like causal loops are the way things work. It follows that if we let Sai and Akaro listen to the recording, the chances that it'll happen in the future will vanish. There's no way they would repeat everything exactly as they heard it. Although if the twelfth hour comes and we're still trapped, we'll have to let them know what our future looks like."
-    new "我时间穿越的时候，事情似乎就是按因果循环的方式运转的。如此说来，只要让Sai和Akaro听了这段录音，它将来发生的可能性就会消失——他们绝不可能一字不差地照着自己听到的内容重演一遍。不过，要是第十二个小时到了，我们仍被困在这里，那就只能让他们知道我们未来会是什么样子。"
+    new "我时间穿越的时候，事情似乎就是按因果循环的方式运转的。如此说来，只要让 Sai 和 Akaro 听了这段录音，它将来发生的可能性就会消失——他们绝不可能一字不差地照着自己听到的内容重演一遍。不过，要是第十二个小时到了，我们仍被困在这里，那就只能让他们知道我们未来会是什么样子。"
 
     old "My initial reaction was that not letting anyone else listen to the recording was the smarter choice. It would prevent fear, commotion, being suspected, and potentially falling into a trap.{w} That just so happened to go along nicely with the way the universe seemed to function, as letting Sai or Akaro listen to the recording could've immediately made its own existence an impossibility."
-    new "我最初的反应是，不让其他人听这段录音才是明智之举。这样能避免恐慌、骚动、被人怀疑，也能避免落入陷阱。{w}而这恰好与这个宇宙运作的方式不谋而合——一旦让Sai或Akaro听了录音，录音本身就可能立刻不复存在。"
+    new "我最初的反应是，不让其他人听这段录音才是明智之举。这样能避免恐慌、骚动、被人怀疑，也能避免落入陷阱。{w}而这恰好与这个宇宙运作的方式不谋而合——一旦让 Sai 或 Akaro 听了录音，录音本身就可能立刻不复存在。"
 
     old "I didn't want to believe it.{w} It was a chilling thought in many ways. I had a dog and a cat to take care of. Being locked away for a month would end the worst way possible if the people outside neglected both them and us at the same time."
     new "我不愿相信。{w}这个念头在许多方面都叫人发寒。我家里还有一只狗和一只猫要照顾。要是被困上一个月，外面的人又同时不管它们和我们，那就真的糟透了。"
 
     old "Meanwhile, the cabinet key appearing in Shiroya's purse had a much straighter line of reasoning. I silently gestured at her so that she'd come to the hallway with me. Outside, I closed the door behind us while she looked slightly confused."
-    new "相比之下，展示柜钥匙出现在Shiroya包里这件事，脉络就清楚得多。我默默朝她打了个手势，让她跟我到走廊。到了外面，我随手带上房门，她一脸不解。"
+    new "相比之下，展示柜钥匙出现在 Shiroya 包里这件事，脉络就清楚得多。我默默朝她打了个手势，让她跟我到走廊。到了外面，我随手带上房门，她一脸不解。"
 
     old "Did you think of something?"
     new "你想到什么了？"
@@ -11145,7 +11145,7 @@ translate zh_cn strings:
     new "我动身往客厅走，Shiroya 一言不发地跟了上来。"
 
     old "Akaro entered the room where Naomi died, but he couldn't have unlocked the cabinet. Sai, though, had the chance to do both things. If the search ended while one of them still had the key, they would've chosen to leave it in your purse because you were in their group.{w} You also investigated hallway B, so if Sai hadn't denied it, you could've had a chance to get the key too."
-    new "Akaro 进过 Naomi 遇害的房间，但他不可能打开展示柜。Sai 却两件事都有机会做。如果搜查结束时钥匙还在他们某个人手上，他们会把钥匙留在你包里，因为你跟他们同组。{w}你也在 B走廊搜过，所以要不是 Sai 否认，你本来也有机会拿到那把钥匙。"
+    new "Akaro 进过 Naomi 遇害的房间，但他不可能打开展示柜。Sai 却两件事都有机会做。如果搜查结束时钥匙还在他们某个人手上，他们会把钥匙留在你包里，因为你跟他们同组。{w}你也在 B 走廊搜过，所以要不是 Sai 否认，你本来也有机会拿到那把钥匙。"
 
     old "And then Akaro started acting weirdly, purposely remaining on the crystal floor all by himself."
     new "然后 Akaro 就开始举止反常，故意一个人留在水晶层。"
@@ -11157,10 +11157,10 @@ translate zh_cn strings:
     new "怎么说？"
 
     old "I'm not sure yet, because I doubt there could've been any normal method to make the Sekimeiya appear there. Maybe it has to do with its powers, but I think we should look through hallway B in case we can find hints of what actually happened."
-    new "我还没想清楚。我不觉得有什么寻常办法能让 Sekimeiya 出现在那种地方。也许跟它的力量有关，不过我想先去 B走廊查一遍，说不定能找到线索，弄清究竟发生了什么。"
+    new "我还没想清楚。我不觉得有什么寻常办法能让 Sekimeiya 出现在那种地方。也许跟它的力量有关，不过我想先去 B 走廊查一遍，说不定能找到线索，弄清究竟发生了什么。"
 
     old "Without an objection, we continued heading down. I wasn't exactly sure what line we were pursuing, but I knew something strange had to have happened with the hallway B group."
-    new "她没有反对，我们便继续往下走。我其实不太确定我们究竟在追哪条线，但我知道 B走廊那一组人身上一定发生过什么古怪的事。"
+    new "她没有反对，我们便继续往下走。我其实不太确定我们究竟在追哪条线，但我知道 B 走廊那一组人身上一定发生过什么古怪的事。"
 
     old "When the Sekimeiya was hidden in room B4, where we first found Naomi...{w} It was hidden inside a temperature regulation cabinet, and that would have happened at a time where we didn't know that the cabinets had inner compartments yet."
     new "Sekimeiya 最初被藏起来，是在水晶展室 B4——也就是我们第一次发现 Naomi 的地方……{w}它被藏进了一个控温展示柜，而当时我们还不知道这些柜子设有内层隔间。"
@@ -11256,10 +11256,10 @@ translate zh_cn strings:
     new "若真是这样，那我们搜查的时候，那个人应该还在什么地方才对。"
 
     old "Well, when we heard the sound, we all went out of the event room toward hallway A. From there, we could see the staircase and elevator, so we know nobody ran up a floor after that."
-    new "唔，听到声音的时候，我们全都从活动室出来，往 A走廊走。从那里能看见楼梯和电梯，所以能确定，之后没人跑到上一层去。"
+    new "唔，听到声音的时候，我们全都从活动室出来，往 A 走廊走。从那里能看见楼梯和电梯，所以能确定，之后没人跑到上一层去。"
 
     old "If the person responsible expected that and quickly entered the event room from hallway B just behind us, they might've been able to use the Sekimeiya to escape. We still don't know how it works, and we locked the cabinet, but it's possible..."
-    new "如果那个人料到这一点，趁我们刚离开，立刻从身后的 B走廊进入活动室，说不定就能用 Sekimeiya 逃走。我们至今不清楚它的运作原理，展示柜也锁上了，可还是有这种可能……"
+    new "如果那个人料到这一点，趁我们刚离开，立刻从身后的 B 走廊进入活动室，说不定就能用 Sekimeiya 逃走。我们至今不清楚它的运作原理，展示柜也锁上了，可还是有这种可能……"
 
     old "It supposedly made Akaro travel later, so that could be right. It might just be inconsistent about when it actually does something."
     new "据说它后来让 Akaro 穿越了时间，所以这也有可能。也许它究竟何时才会发动，本来就没什么定数。"
@@ -11274,7 +11274,7 @@ translate zh_cn strings:
     new "话题又一次转到 Sekimeiya 的运作原理上，我们一路走到了楼层中央。"
 
     old "We entered through hallway B and found ourselves in the barren space, only shared by the covered cabinet. The darkness in there was a stark reminder that we'd been victims of an attack, and one that was most likely far from over. I walked up to the cabinet as I spoke."
-    new "我们从 B走廊进去，里面空荡荡的，只有那个罩着遮布的展示柜。室内的昏暗无时无刻不在提醒我们：我们遭遇了袭击，而且这场袭击多半远未结束。我一边说，一边走到展示柜前。"
+    new "我们从 B 走廊进去，里面空荡荡的，只有那个罩着遮布的展示柜。室内的昏暗无时无刻不在提醒我们：我们遭遇了袭击，而且这场袭击多半远未结束。我一边说，一边走到展示柜前。"
 
     old "Do you still have the key?"
     new "钥匙还在你身上吗？"
@@ -11355,7 +11355,7 @@ translate zh_cn strings:
     new "还是说，你更想回阁楼？抱歉，我没问一声就把你一路拖到这儿。一个人待着可能有危险，你想回去的话，我们就回去。"
 
     old "...No, I'd like to look for it.{w} We were going to look through hallway B, so let's start with that. If we figure out how the Sekimeiya appeared in the storeroom, we might be able to find out who did it."
-    new "……不用，我想找找看。{w} 我们本来就打算把 B走廊查一遍，就从那里开始吧。要是能弄清楚 Sekimeiya 是怎么出现在储藏室的，也许就能查出是谁干的。"
+    new "……不用，我想找找看。{w} 我们本来就打算把 B 走廊查一遍，就从那里开始吧。要是能弄清楚 Sekimeiya 是怎么出现在储藏室的，也许就能查出是谁干的。"
 
     old "I nodded. It wasn't impossible someone was hiding, but they could've easily left already, and it wasn't our goal to begin a full search of the building. We intended to find the Sekimeiya, which was more likely to be on the crystal floor."
     new "我点了点头。不能说没人藏在这里，但对方也完全可能早就离开了，况且我们的目的并不是把整栋楼搜个底朝天。我们要找的是 Sekimeiya，而它更可能在水晶层。"
@@ -11511,13 +11511,13 @@ translate zh_cn strings:
     new "也许我任何改变过去的尝试都会完全徒劳。我只能等着看，自己究竟能做到什么。"
 
     old "From hallway A, I saw people walking down the stairs. I dashed toward the lobby, knowing that they wouldn't see me."
-    new "我在 A走廊看见有人正走下楼梯。我知道他们不会看见我，便朝大厅跑去。"
+    new "我在 A 走廊看见有人正走下楼梯。我知道他们不会看见我，便朝大厅跑去。"
 
     old "They've already come, so the elevator movements have already occurred. It's possible Naomi's already dead. Did I appear too late to see what happened...?"
     new "他们已经来了，说明电梯已经动过了。Naomi 可能已经死了。我是不是出现得太晚，没能看到事情经过……？"
 
     old "I moved to hallway B. I knew we'd shortly enter the event room through the opposite door, so I'd be safe there."
-    new "我转移到 B走廊。我知道我们很快就会从另一扇门进入活动室，所以待在那里应该安全。"
+    new "我转移到 B 走廊。我知道我们很快就会从另一扇门进入活动室，所以待在那里应该安全。"
 
     old "Are they really not going to see me...? I went forty minutes into the past, and even though nobody claimed to have seen me, it appears I was always on this floor..."
     new "他们真的不会看见我吗……？我回到了四十分钟前，虽然没人说见过我，但我似乎一直待在这一层……"
@@ -11565,7 +11565,7 @@ translate zh_cn strings:
     new "如果第二个 Naomi 还没死，那她和凶手就都必须来过这里。按电梯的动静，其中一人的行踪已经对上了，那另一个呢？……又或者，那几趟电梯本来就是他们两个搭的？"
 
     old "Before I could continue imagining all sorts of scenarios, it began. Naomi was coming from hallway C."
-    new "我还没来得及继续设想各种情形，事情就开始了。Naomi 正从 C走廊那边走来。"
+    new "我还没来得及继续设想各种情形，事情就开始了。Naomi 正从 C 走廊那边走来。"
 
     old "There she is...! Should I show myself?"
     new "她来了……！我要不要现身？"
@@ -11718,10 +11718,10 @@ translate zh_cn strings:
     new "清洁间和员工室都空着，最初的几间水晶展室也一样。走进活动室时，我看到 Sekimeiya 还在原处，这说明它很快就会被转移。"
 
     old "I continued with the remaining rooms in hallway B, which all appeared empty. Even though Akaro's body was the biggest out of everyone's, he could still fit inside a cabinet. It was outlandish to think he would hide in one, but I couldn't ignore them just because of that."
-    new "我接着查完 B走廊剩下的房间，全都空荡荡的。Akaro 虽然是我们当中块头最大的，可还是挤得进展示柜。他会躲在那种地方，想想都荒唐，但我也不能因为这个就不去看一眼。"
+    new "我接着查完 B 走廊剩下的房间，全都空荡荡的。Akaro 虽然是我们当中块头最大的，可还是挤得进展示柜。他会躲在那种地方，想想都荒唐，但我也不能因为这个就不去看一眼。"
 
     old "After the mechanical room, I began the hallway A search.{w} A few minutes later, I'd confirmed that it was fully vacant."
-    new "查完机械室，我开始搜 A走廊。{w} 几分钟后，我确认那里一个人也没有。"
+    new "查完机械室，我开始搜 A 走廊。{w} 几分钟后，我确认那里一个人也没有。"
 
     old "I knew how suspicious that was. Surely, if Akaro was there and wasn't up to anything, he would've been drawn in by the noise. I should've seen him."
     new "我知道这有多可疑。如果 Akaro 就在那里、又没有做什么见不得人的事，他一定会被声响引来。我本该看到他的。"
@@ -11745,7 +11745,7 @@ translate zh_cn strings:
     new "我怎么也理不清正在发生什么，只好站在原地，等待注定要发生的事。Akaro 向 Sai 问时间时，是 {time=11:36.}"
 
     old "After the time I'd taken to investigate every room, I didn't have to wait very long before I saw the others appearing from the other side of hallway C. They had just searched every upper floor after visiting the attic for the first time."
-    new "查遍所有房间花了不少时间，所以我没等多久，就看见其他人从 C走廊的另一头出现。他们刚第一次上过阁楼，又把楼上每一层都搜了一遍。"
+    new "查遍所有房间花了不少时间，所以我没等多久，就看见其他人从 C 走廊的另一头出现。他们刚第一次上过阁楼，又把楼上每一层都搜了一遍。"
 
     old "They noticed the difference with the bathroom's door and went to check it. Inside, they saw Akaro."
     new "他们察觉到卫生间门的异样，便过去查看。Akaro 就在里面。"
@@ -11823,7 +11823,7 @@ translate zh_cn strings:
     new "他看上去很疲惫，还带着几分昏沉。深吸一口气后，他朝楼梯走去，从我的视野里消失。{w} 我们告诉过他电梯不能用，所以他只能走上去。这也意味着，我和 Shiroya 马上就要下楼了。"
 
     old "Similarly, the Sekimeiya was about to be stolen. Keeping an eye on hallway B, I moved toward the bathroom, as I still felt something was off with it. I quickly saw the curtain on the floor, covering Naomi."
-    new "同样地，Sekimeiya 也快被偷走了。我一边留意着 B走廊，一边朝卫生间走去，总觉得那里有些不对劲。很快我就看到了铺在地上、盖住 Naomi 的遮布。"
+    new "同样地，Sekimeiya 也快被偷走了。我一边留意着 B 走廊，一边朝卫生间走去，总觉得那里有些不对劲。很快我就看到了铺在地上、盖住 Naomi 的遮布。"
 
     old "The killer had disappeared from the inside, and Akaro might have appeared in the same place. I'd thought that someone could only travel by making physical contact with the Sekimeiya, so I wanted to see if that was somehow possible from the bathroom."
     new "凶手从里面消失了，而 Akaro 或许就出现在同一个地方。我一直以为，人必须与 Sekimeiya 有实际接触才能穿越，所以想看看在那间卫生间里是否可能存在别的途径。"
@@ -11853,13 +11853,13 @@ translate zh_cn strings:
     new "他离开时两手空空，裤子上也只有几个很小的口袋。"
 
     old "Out of the blue, I heard a sound while I was still watching hallway B. The sound itself didn't surprise me since I knew someone else had to be skulking around to hide the Sekimeiya."
-    new "我还盯着 B走廊，忽然听见一声响动。声音本身并不让我意外——要把 Sekimeiya 藏起来，本来就得有另一个人在暗处活动。"
+    new "我还盯着 B 走廊，忽然听见一声响动。声音本身并不让我意外——要把 Sekimeiya 藏起来，本来就得有另一个人在暗处活动。"
 
     old "Trying not to announce my presence, I observed the hallway, knowing that it couldn't yet have been me and Shiroya. Nobody appeared to be there, which was odd.{w} Shortly after, I heard another sound come from the opposite hallway."
     new "我尽量不暴露自己，只静静观察着走廊。那个时间点，弄出动静的不可能是我和 Shiroya。可那里似乎空无一人，这就怪了。{w} 没过多久，对面的走廊又传来一声响动。"
 
     old "I approached hallway A, a little nervous. As soon as I peeked in, I saw who else was there."
-    new "我怀着几分紧张走近 A走廊，探头一望，便看清了那边的人是谁。"
+    new "我怀着几分紧张走近 A 走廊，探头一望，便看清了那边的人是谁。"
 
     old "Thunderhead"
     new "雷云"
@@ -11964,7 +11964,7 @@ translate zh_cn strings:
     new "我？别傻了。我连 Sekimeiya 在哪儿都不知道。我一直在找它，结果好像根本没意识到自己一直带着它。"
 
     old "...I had no idea how I was supposed to take that. I was about to travel with the Sekimeiya from room B3, so why did Sai have it? Of course, believing that he didn't know it was in his hip pack was ridiculous."
-    new "……我实在不知道该怎样理解这番话。我明明马上就要从 B3房间带着 Sekimeiya 穿越，它怎么会在 Sai 手里？当然，要说他不知道自己的腰包里装着它，那也太荒唐了。"
+    new "……我实在不知道该怎样理解这番话。我明明马上就要从 B3 房间带着 Sekimeiya 穿越，它怎么会在 Sai 手里？当然，要说他不知道自己的腰包里装着它，那也太荒唐了。"
 
     old "You definitely traveled, right? Did you already have it in your hip pack when you appeared? Is that what you mean?"
     new "你肯定穿越过吧？你出现的时候，它就已经在腰包里了？你是这个意思吗？"
@@ -12057,7 +12057,7 @@ translate zh_cn strings:
     new "好啊。不过说真的，没有薄荷茶就是差点意思。"
 
     old "I walked to the hallway B room where we'd found the Sekimeiya."
-    new "我走向 B走廊里我们找到 Sekimeiya 的那个房间。"
+    new "我走向 B 走廊里我们找到 Sekimeiya 的那个房间。"
 
     old "It was empty."
     new "里面空无一人。"
@@ -12225,7 +12225,7 @@ translate zh_cn strings:
     new "是，然后呢？你觉得是我？"
 
     old "Well, I found you in hallway A, and you said you were searching for the Sekimeiya. Did you really not enter this room?"
-    new "我在 A走廊找到你的，你说自己在找 Sekimeiya。你真的没进过这个房间？"
+    new "我在 A 走廊找到你的，你说自己在找 Sekimeiya。你真的没进过这个房间？"
 
     old "I didn't. And even if I had, would you have anything to say?"
     new "没有。就算我进来过，你又能说什么？"
@@ -12432,7 +12432,7 @@ translate zh_cn strings:
     new "也行。"
 
     old "I made sure to keep my grip on Sai's sleeve so that he couldn't escape. I hadn't disregarded Shiroya, so before moving up, I looked through hallway B and still found no trace of her."
-    new "我牢牢攥着 Sai 的袖子，免得他跑掉。我也没把 Shiroya 忘在一边，上楼之前先看了一遍 B走廊，仍旧不见她的踪影。"
+    new "我牢牢攥着 Sai 的袖子，免得他跑掉。我也没把 Shiroya 忘在一边，上楼之前先看了一遍 B 走廊，仍旧不见她的踪影。"
 
     old "...I started to get a bit worried. She wouldn't have gone off anywhere."
     new "……我开始有些担心了。她总不至于自己跑到别处去。"
@@ -12543,7 +12543,7 @@ translate zh_cn strings:
     new "我？"
 
     old "Let's say you appeared in hallway A. I'll even believe what you said: you realized the Sekimeiya was gone and failed to notice it was in your hip pack."
-    new "就假设你出现在 A走廊。你说的那些我也愿意相信：你发现 Sekimeiya 不见了，却没注意到它就在你的腰包里。"
+    new "就假设你出现在 A 走廊。你说的那些我也愿意相信：你发现 Sekimeiya 不见了，却没注意到它就在你的腰包里。"
 
     old "You have a watch, so you would've looked at it to find out how far back you went.{w} Did you do that?"
     new "你带着手表，肯定会看一眼，好知道自己回到了多久以前。{w}你看了吗？"
@@ -12588,7 +12588,7 @@ translate zh_cn strings:
     new "啊，去监控室吧。"
 
     old "Through hallway A, we began walking toward it. His pace was slow, and I'd been in front of him the whole time."
-    new "我们穿过A走廊，朝那里走去。他脚步很慢，我一路都走在他前头。"
+    new "我们穿过 A 走廊，朝那里走去。他脚步很慢，我一路都走在他前头。"
 
     old "Once I was about to reach the doorknob, I heard a sound behind me."
     new "我正要伸手去够门把，身后传来一声响动。"
@@ -12600,13 +12600,13 @@ translate zh_cn strings:
     new "我这才意识到自己松懈了，立刻拔腿狂奔。"
 
     old "I entered the event room, but it was empty. By the time I opened the door to hallway B, I'd lost him."
-    new "我进了活动室，里面空无一人。等我推开通往B走廊的门，已经不见他的踪影。"
+    new "我进了活动室，里面空无一人。等我推开通往 B 走廊的门，已经不见他的踪影。"
 
     old "Every door around me was closed except the lobby's. I didn't know where he'd gone, but as soon as I picked the wrong path, Sai would escape."
     new "四周的门都关着，只有通往大厅的那扇开着。我不知道他去了哪里，可只要我选错方向，Sai 就会溜掉。"
 
     old "Running toward hallway C meant facing the task of searching through every floor, and going to the lobby meant that he could already have been in hallway A. Instead, I opened a bunch of doors in hallway B hoping he'd taken shelter in one of them, as I couldn't hear the distant sound of running footsteps."
-    new "往C走廊追，等于要把每一层都搜一遍；去大厅，又怕他早已绕进A走廊。我索性在B走廊一连推开几扇门，指望他躲进了其中一间——毕竟远处并没有传来奔跑的脚步声。"
+    new "往 C 走廊追，等于要把每一层都搜一遍；去大厅，又怕他早已绕进 A 走廊。我索性在 B 走廊一连推开几扇门，指望他躲进了其中一间——毕竟远处并没有传来奔跑的脚步声。"
 
     old "They were all empty, and I didn't bother searching too deeply into them.{w} I understood what Sai's business on that floor was. He needed us to go there to have a chance at escaping—he had no way of dodging me on the upper floors."
     new "里面全是空的，我也没心思一间间细查。{w}我明白 Sai 为什么要在这层动手脚了：他需要我们来到这一层，才有机会脱身——在楼上，他根本甩不开我。"
@@ -12615,7 +12615,7 @@ translate zh_cn strings:
     new "我叹了口气。或许我早该料到，不过也没太责怪自己。Sai 从我手里溜了，他成功甩掉了我。为防万一，我还是去了他说想去的监控室。"
 
     old "It was empty, and the computer remained suspended. In a corner, I saw the suitcase that Katei had brought there from hallway C."
-    new "里面空无一人，电脑仍停在休眠状态。角落里放着 Katei 从C走廊搬来的那只手提箱。"
+    new "里面空无一人，电脑仍停在休眠状态。角落里放着 Katei 从 C 走廊搬来的那只手提箱。"
 
     old "What was Sai's deal, exactly? Maybe I'd have a better idea once I returned to the attic, but I still needed to find Shiroya."
     new "Sai 到底在打什么主意？也许回到阁楼后能想明白些，但当务之急还是找到 Shiroya。"
@@ -12642,13 +12642,13 @@ translate zh_cn strings:
     new "如果我看到手表时，它已经将这一过程重复了无数次，那这个日期就勉强说得通了。同理，每隔几年电池就会耗尽，换上新的，时间便能继续向前。"
 
     old "So, assuming something of the sort is what happened, is it a coincidence that I just so happened to experience the loop in which the battery had to be replaced?{w} There would be times in which the watch would appear functional and ones in which the date wouldn't have reached the year 9,999 yet. All of those would have to reach the same loop point, which contradicts the way I thought this worked, because traveling to the past would end up modifying it in different manners."
-    new "那么，假设事情正是如此，我恰好碰上需要更换电池的那一轮循环，难道只是巧合？{w}有时手表看上去还正常，有时日期尚未走到9999年。这些情况最终都得汇入同一个循环点，这与我设想的运作方式相矛盾——毕竟穿越回过去，会以各不相同的方式改变它。"
+    new "那么，假设事情正是如此，我恰好碰上需要更换电池的那一轮循环，难道只是巧合？{w}有时手表看上去还正常，有时日期尚未走到 9999 年。这些情况最终都得汇入同一个循环点，这与我设想的运作方式相矛盾——毕竟穿越回过去，会以各不相同的方式改变它。"
 
     old "But I suppose it's pointless to think about this because a bunch of other contradictions prevent anything like that from ever happening."
     new "不过再想下去也是徒劳，因为还有一堆矛盾之处，让这种事根本不可能发生。"
 
     old "To begin with, if the wristwatch had traveled back insane amounts of times, it would have physically degraded. If it had survived at least the 8,000 years needed to reach 9,999, the metal would've appeared rusty, and it's hard to believe it wouldn't have just disintegrated instantly."
-    new "首先，这只腕表若穿越了难以计数的次数，早就该出现物理上的损耗。它至少要撑过八千年才能走到9999年，金属理该锈迹斑斑，很难相信它不会瞬间崩解。"
+    new "首先，这只腕表若穿越了难以计数的次数，早就该出现物理上的损耗。它至少要撑过八千年才能走到 9999 年，金属理该锈迹斑斑，很难相信它不会瞬间崩解。"
 
     old "Also, Sai had to be the one to bring it back through time, so he'd be older, and he couldn't have existed for the same number of years without dying. This would be circumvented if going to the past replicated your past body, but then the watch's date and time would reset after every travel too."
     new "再者，把手表带回过去的人必须是 Sai，那他就得一同变老，不可能活过那么多年还不死。若穿越回过去会复制你过去的身体，这一点倒能绕开，可那样一来，手表上的日期和时间每穿越一次也该重置。"
@@ -12663,10 +12663,10 @@ translate zh_cn strings:
     new "几分钟前和我说话的那个 Sai，他的来历应该能提供些线索，但能有多少，我也说不准——毕竟连他自己似乎都不知道手表出了什么事。"
 
     old "Did the date go up to the year 9,999 for no reason? Was it a malfunction, maybe? Tied with the battery's loss of power, it seems like a bit of a stretch to treat it as one."
-    new "日期会无缘无故跳到9999年吗？也许只是故障？可若再把电池耗尽一并算上，单以故障解释，未免牵强。"
+    new "日期会无缘无故跳到 9999 年吗？也许只是故障？可若再把电池耗尽一并算上，单以故障解释，未免牵强。"
 
     old "The facts are as follows: Sai probably only traveled once because countless versions of himself didn't exist at the same time. The watch can't be in a regular time loop because the Sekimeiya doesn't work like that and because the watch would physically degrade before reaching the year 9,999.{w} And yet the date reached its highest possible value. I really feel that something of significance might be the cause behind it..."
-    new "事实如下：Sai 大概只穿越过一次，因为并不存在无数个同时并存的他自己。手表也不可能处在寻常的时间循环里，一来 Sekimeiya 不是那样运作的，二来手表在抵达9999年之前就会先一步损耗殆尽。{w}可日期偏偏走到了它的最大值。我总觉得，背后或许有什么要紧的东西在作祟……"
+    new "事实如下：Sai 大概只穿越过一次，因为并不存在无数个同时并存的他自己。手表也不可能处在寻常的时间循环里，一来 Sekimeiya 不是那样运作的，二来手表在抵达 9999 年之前就会先一步损耗殆尽。{w}可日期偏偏走到了它的最大值。我总觉得，背后或许有什么要紧的东西在作祟……"
 
     old "One last important thing I can take from this is that if the watch's status was caused by Sai traveling to the past, adding that he was surprised to see it disabled and that it was working at {time=11:36}, it's possible that he hadn't yet traveled by that time."
     new "最后还有一点值得留意：倘若手表的状态是 Sai 穿越回过去造成的，再考虑到他看见手表停摆时的惊讶，以及 {time=11:36} 时它还正常运转，那么他到那个时刻为止，或许还没有穿越过。"
@@ -12711,7 +12711,7 @@ translate zh_cn strings:
     new "我一走出房间，空旷楼层那冰冷的寂静又一次迎面而来。身后的门关上时没有发出应有的回声，因为天花板上的隔烟层让声音无法正常反射。"
 
     old "Despite that, I still noticed the sound of someone approaching from hallway C."
-    new "尽管如此，我还是听见有人从C走廊走来。"
+    new "尽管如此，我还是听见有人从 C 走廊走来。"
 
     old "It was Shiroya. As soon as she saw me, she sped up with a concerned look. As if I were her reflection, I reacted the same way."
     new "是 Shiroya。她一看见我，便带着忧色加快了脚步。我像照镜子一样，也做出了同样的反应。"
@@ -12873,10 +12873,10 @@ translate zh_cn strings:
     new "而我们才刚刚听说了一个所谓的「范围」。它能让人不必触碰 Sekimeiya 就能传送，但必须待在它附近。当时 Sekimeiya 就收在展示柜里，所以这说不通。"
 
     old "I was in front of the bathroom when it was locked, so if that was when the culprit disappeared, it would've teleported me as well alongside the others in the event room, assuming that was the source.{w} After we heard the sound, we first searched through hallway A. During that time, is it possible that someone used the Sekimeiya and the range encompassed the culprit in the bathroom? Given that we still found it inside the cabinet after finding the second Naomi, that doesn't seem feasible."
-    new "上锁的时候，我就站在洗手间门前。假如犯人正是在那一刻消失的，那么传送的源头应该就在这里。若果真如此，我就该和活动室里的其他人一样被一并传走才对。{w}听到那声响后，我们最先搜查的是 A走廊。在这段时间里，会不会有人动用了 Sekimeiya，而范围恰好把洗手间里的犯人也圈了进去？可我们找到第二个 Naomi 之后，Sekimeiya 依旧在展示柜里，这么想来又说不通。"
+    new "上锁的时候，我就站在洗手间门前。假如犯人正是在那一刻消失的，那么传送的源头应该就在这里。若果真如此，我就该和活动室里的其他人一样被一并传走才对。{w}听到那声响后，我们最先搜查的是 A 走廊。在这段时间里，会不会有人动用了 Sekimeiya，而范围恰好把洗手间里的犯人也圈了进去？可我们找到第二个 Naomi 之后，Sekimeiya 依旧在展示柜里，这么想来又说不通。"
 
     old "But... there might be one way. According to Shiroya, she returned to room B3 and found the Sekimeiya in the cabinet where I'd activated it, and at that point, Sai had a disabled Sekimeiya in his hip pack. Was there a second Sekimeiya at the same time as another?{w} While the culprit was locked in the bathroom, could it be that someone made them escape with another Sekimeiya? ...Someone who remained in hallway B, maybe? Could it have happened from the second floor?{w} And then, did both that person and the culprit escape to the past? If so, where the hell have they been all this time? This concept of \"range\" must start to explain what happened..."
-    new "可是……或许还有一种可能。据 Shiroya 说，她回到 B3房间，发现 Sekimeiya 就在我启动它的那个展示柜里；而在那一刻，Sai 腰包里装着一个已经停用的 Sekimeiya。也就是说，同一时间存在两个 Sekimeiya？{w}犯人在洗手间被锁住的时候，会不会有人用另一个 Sekimeiya 把他带走了？……会不会是某个留在 B走廊的人？还是从二楼动的手？{w}然后，那个人和犯人一起逃到了过去？若真是如此，他们这段时间究竟躲在什么地方？看来，得靠「范围」这个概念来解释这一切了……"
+    new "可是……或许还有一种可能。据 Shiroya 说，她回到 B3 房间，发现 Sekimeiya 就在我启动它的那个展示柜里；而在那一刻，Sai 腰包里装着一个已经停用的 Sekimeiya。也就是说，同一时间存在两个 Sekimeiya？{w}犯人在洗手间被锁住的时候，会不会有人用另一个 Sekimeiya 把他带走了？……会不会是某个留在 B 走廊的人？还是从二楼动的手？{w}然后，那个人和犯人一起逃到了过去？若真是如此，他们这段时间究竟躲在什么地方？看来，得靠「范围」这个概念来解释这一切了……"
 
     old "...Before we go up, let's check the Sekimeiya. Katei might get unreasonably angry if we don't leave it in the cabinet, and something's still really strange."
     new "……上去之前，先确认一下 Sekimeiya 吧。要是没把它留在展示柜里，Katei 说不定会莫名其妙地发火；而且还有件事怎么想都不对劲。"
@@ -13008,7 +13008,7 @@ translate zh_cn strings:
     new "什么意思？我干嘛要调它？"
 
     old "Forget it. When we went down, we found the Sekimeiya in room B3 after seeing that the cabinet in the event room was empty."
-    new "算了。我们下楼之后，发现活动室的展示柜空了，后来在 B3房间找到了 Sekimeiya。"
+    new "算了。我们下楼之后，发现活动室的展示柜空了，后来在 B3 房间找到了 Sekimeiya。"
 
     old "What...? That's impossible."
     new "什么……？这不可能。"
@@ -13041,7 +13041,7 @@ translate zh_cn strings:
     new "如果真是这样，你早晚会穿越回过去，亲身体会我说的那些事。"
 
     old "I'm sorry, but that won't happen. You've said that you spotted me in hallway A, so if I ever go back to the past, I'll avoid being seen.{w} It's that simple. You've told me what happened, so you've made sure I won't ever let it occur. If I travel to the past, I'll quickly check my hip pack, so there's no way I won't know I had the Sekimeiya there. This proves you're just making it all up."
-    new "很遗憾，那不可能发生。你说过在 A走廊看见我，那只要我真回到过去，就一定会避开你的视线。{w} 就这么简单。你已经把会发生的事告诉我，也就等于确保了我不会让那一幕发生。要是我穿越回过去，第一时间就会检查腰包，不可能不知道自己带着 Sekimeiya。这足以证明，你说的全是编的。"
+    new "很遗憾，那不可能发生。你说过在 A 走廊看见我，那只要我真回到过去，就一定会避开你的视线。{w} 就这么简单。你已经把会发生的事告诉我，也就等于确保了我不会让那一幕发生。要是我穿越回过去，第一时间就会检查腰包，不可能不知道自己带着 Sekimeiya。这足以证明，你说的全是编的。"
 
     old "...I didn't know how to refute that. If he was truly unaware of the events downstairs, he couldn't live out what I'd experienced unless he lost his memory of me describing it. After all, when I saw him, he'd looked legitimately surprised to see me because I shouldn't have been there. If the Sai in front of me traveled, he would know about it, causing that reaction to be either impossible or fake."
     new "……我不知该如何反驳。如果他真的对楼下发生的事一无所知，就不可能亲身经历我经历过的那一幕——除非他忘了我刚才的描述。毕竟我看见他时，他脸上的惊讶不似作伪；那时的我根本不该出现在那里。如果眼前这个 Sai 真的穿越过，那他自己应该清楚，他当时的反应要么根本不可能出现，要么就是装出来的。"
@@ -13146,7 +13146,7 @@ translate zh_cn strings:
     new "我们逐层往下，把所有办公室都查了一遍；等查完二楼，上面就不可能再藏着人了。最后，只剩下水晶层。"
 
     old "All of us went to the event room, leaving Erina and Isla by hallway A to watch the stairs like before. Shiroya and I had left the cabinet uncovered, so everyone else immediately had a view of the empty interior."
-    new "我们全都去了活动室，只留下 Erina 和 Isla 在 A走廊看着楼梯，和之前一样。Shiroya 和我先前没把展示柜的遮布盖上，所以其他人一进来就看见柜子里空空如也。"
+    new "我们全都去了活动室，只留下 Erina 和 Isla 在 A 走廊看着楼梯，和之前一样。Shiroya 和我先前没把展示柜的遮布盖上，所以其他人一进来就看见柜子里空空如也。"
 
     old "...Atsuki, be aware that if this is your doing, Ashiya will figure it out."
     new "……Atsuki，你最好明白，如果这是你干的，芦屋迟早会查出来。"
@@ -13161,13 +13161,13 @@ translate zh_cn strings:
     new "等等……他不在这里？"
 
     old "We turned around to discover that Sai wasn't with us. Shiroya, next to the other door we'd left open, peeked at hallway B."
-    new "我们回头一看，才发现 Sai 没跟上来。Shiroya 站在我们没关的另一扇门旁，正朝 B走廊张望。"
+    new "我们回头一看，才发现 Sai 没跟上来。Shiroya 站在我们没关的另一扇门旁，正朝 B 走廊张望。"
 
     old "Where are you going...?"
     new "你去哪儿……？"
 
     old "Sai didn't reply. When I looked at the hallway, I saw him in front of a door. Even though he'd heard us, he ignored our call and disappeared off to hallway C."
-    new "Sai 没有回应。我朝走廊望去，只见他站在一扇门前。他明明听见了我们的声音，却无视我们的呼喊，转身朝 C走廊走去，消失了。"
+    new "Sai 没有回应。我朝走廊望去，只见他站在一扇门前。他明明听见了我们的声音，却无视我们的呼喊，转身朝 C 走廊走去，消失了。"
 
     old "What the fuck is he doing now...?"
     new "这家伙现在到底在搞什么……？"
@@ -13182,7 +13182,7 @@ translate zh_cn strings:
     new "Shiroya 先一步走到门前，把门推开。里面是清洁间。"
 
     old "I wasn't sure what Sai planned to do, but we'd seen him standing in front of the door. Shiroya and I entered while Katei continued toward hallway C in pursuit of him."
-    new "我不知道 Sai 打算做什么，但我们确实看见他站在门前。Shiroya 和我进了那间屋子，Katei 则继续朝 C走廊追去。"
+    new "我不知道 Sai 打算做什么，但我们确实看见他站在门前。Shiroya 和我进了那间屋子，Katei 则继续朝 C 走廊追去。"
 
     old "He stopped himself, but I saw his arm about to open this door. He was definitely going to go in here."
     new "他中途收了手，可我看得清清楚楚，他的手臂本来正要推开这扇门。他绝对是打算进去。"
@@ -13191,7 +13191,7 @@ translate zh_cn strings:
     new "原因只有一个。他先前把 Sekimeiya 藏在了这里，现在想就地启动它。只要这么做，他就能在我们毫无察觉的情况下消失。"
 
     old "Shiroya was looking around while I questioned Sai's ambiguous action. If he'd concealed the Sekimeiya in that room, I wasn't sure why he left upon realizing that we'd seen him. He had the opportunity to give up, but instead, he left for hallway C."
-    new "我琢磨着 Sai 这番难以理解的举动，Shiroya 则在四下打量。如果他把 Sekimeiya 藏在了那间屋里，为什么一发现被我们看见就离开了？他本可以就此作罢，却偏偏朝 C走廊去了。"
+    new "我琢磨着 Sai 这番难以理解的举动，Shiroya 则在四下打量。如果他把 Sekimeiya 藏在了那间屋里，为什么一发现被我们看见就离开了？他本可以就此作罢，却偏偏朝 C 走廊去了。"
 
     old "Airtight Room"
     new "气密室"
@@ -13434,7 +13434,7 @@ translate zh_cn strings:
     new "「出现地点由穿越时间跨度的中点决定」。这个说法听着挺有道理，可只在这一次穿越时成立。"
 
     old "The first time, I appeared in hallway A. I went twenty minutes to the past, so at the midpoint before traveling, ten minutes later, I would've been next to the stairs. That was when I was being told that the Sekimeiya disappeared from the cabinet for the first time."
-    new "第一次，我出现在 A走廊。我回到了二十分钟前，所以按穿越时间的中点来算，也就是我出现后十分钟，那时我应该正在楼梯旁。也是在那时，我第一次听说 Sekimeiya 从展示柜里消失了。"
+    new "第一次，我出现在 A 走廊。我回到了二十分钟前，所以按穿越时间的中点来算，也就是我出现后十分钟，那时我应该正在楼梯旁。也是在那时，我第一次听说 Sekimeiya 从展示柜里消失了。"
 
     old "However, now that I think about it, around five minutes later, at fifteen out of those twenty, I was in the hallway, keeping watch from the lobby while the others looked through every room. That's pretty much where I appeared, so it could actually have been that same position."
     new "不过现在回想，从那个中点再往后大约五分钟，也就是那二十分钟里的第十五分钟，我就在走廊，从大厅那边盯着，其他人则逐个房间搜查。那和我出现的位置差不多，所以或许真是同一个地方。"
@@ -13899,7 +13899,7 @@ translate zh_cn strings:
     new "嗯，其他人应该还在附近。我想他们肯定查看过我们消失的地方，所以我实在不明白 Sekimeiya 为什么还留在那儿。我们去找他们吧。"
 
     old "We'd been moving through hallway B for a few minutes, so it seemed appropriate to begin there. It was unlikely anyone had been near us, but we weren't going to lose much time by making sure to glance over every room."
-    new "我们已经在 B走廊走了好几分钟，从那里开始找也顺理成章。应该不会有人靠近过我们，不过把每个房间都扫一眼，也耽误不了多少时间。"
+    new "我们已经在 B 走廊走了好几分钟，从那里开始找也顺理成章。应该不会有人靠近过我们，不过把每个房间都扫一眼，也耽误不了多少时间。"
 
     old "The start was the two bathrooms, and aside from Naomi's body, there was nothing there. Rapidly, we began to open every door to see if anything we could easily spot was around. The Sekimeiya cabinet, as expected, was empty."
     new "最先查的是两间洗手间，除了 Naomi 的遗体，里面空无一物。随后我们加快速度，挨个打开每一扇门，看看有没有一眼就能发现的东西。Sekimeiya 的展示柜果然空了。"
@@ -13962,7 +13962,7 @@ translate zh_cn strings:
     new "隐秘悬崖"
 
     old "At the same time that Shiroya and Atsuki disappeared from the cleaning room, Erina and Isla, who were in the opposite hallway, saw Sai appearing from hallway C."
-    new "Shiroya 和 Atsuki 从清洁间消失的同时，身在对面走廊的 Erina 和 Isla 看见 Sai 从 C走廊走了出来。"
+    new "Shiroya 和 Atsuki 从清洁间消失的同时，身在对面走廊的 Erina 和 Isla 看见 Sai 从 C 走廊走了出来。"
 
     old "As soon as they made eye contact, Sai's body visibly relaxed. As if he'd changed personalities in an instant, he began slowly walking toward the two next to the event room, who hadn't said anything yet."
     new "四目相接的瞬间，Sai 整个人明显放松下来。仿佛一瞬间换了个人，他慢悠悠地朝活动室旁那两个还没开口的人走去。"
@@ -13977,13 +13977,13 @@ translate zh_cn strings:
     new "什么……？你突然就不见了，他们才去找你的。你为什么要那样做？"
 
     old "Naturally, Erina didn't know how to react, given that the others had made it seem essential to guard hallway A in case Sai went there before they could get him."
-    new "其他人先前把守住 A走廊说得很要紧，怕 Sai 在他们抓住他之前先赶过去，所以 Erina 自然不知该如何应对。"
+    new "其他人先前把守住 A 走廊说得很要紧，怕 Sai 在他们抓住他之前先赶过去，所以 Erina 自然不知该如何应对。"
 
     old "What do you mean? We were gonna start searching for the Sekimeiya, so I just went ahead first."
     new "什么意思？我们本来就要开始找 Sekimeiya，我就先走一步了。"
 
     old "What? Why didn't you tell us, then? Didn't you go to hallway B?"
-    new "什么？那你怎么不跟我们说一声？你不是去 B走廊了吗？"
+    new "什么？那你怎么不跟我们说一声？你不是去 B 走廊了吗？"
 
     old "Yes, but I headed over here since it's a better place to start with. I was gonna tell you two to come, but you were looking at me weird, so I wasn't sure if anything happened."
     new "是啊，不过我觉得从这边开始找更合适，就先过来了。我本来想叫你们俩一起，可你们看我的眼神怪怪的，我怕是不是出了什么事。"
@@ -13998,7 +13998,7 @@ translate zh_cn strings:
     new "Sai 皱着眉往活动室里探了一眼，发现里面一个人也没有。"
 
     old "Didn't I just say they went behind you? They're in hallway B."
-    new "我刚才不是说了吗，他们跟在你后面去了。人在 B走廊。"
+    new "我刚才不是说了吗，他们跟在你后面去了。人在 B 走廊。"
 
     old "The door to the opposite hallway was open, and Akaro could be seen with his own frown, evidently ignoring the sound of their conversation."
     new "通往对面走廊的门开着，可以看见 Akaro 也皱着眉，显然没在听他们的谈话。"
@@ -14028,10 +14028,10 @@ translate zh_cn strings:
     new "Katei 在哪儿？"
 
     old "He followed you to hallway C."
-    new "他跟着你去 C走廊了。"
+    new "他跟着你去 C 走廊了。"
 
     old "Me? Then why didn't he come to the event room when we were in hallway A?"
-    new "跟着我？那我们在 A走廊的时候，他怎么没来活动室？"
+    new "跟着我？那我们在 A 走廊的时候，他怎么没来活动室？"
 
     old "Doubtful looks were the only answer. Sai, Erina, and Isla had spent a few seconds talking next to its door. Of course, Katei should have been visible."
     new "回应他的只有几道怀疑的目光。Sai、Erina 和 Isla 在那扇门旁谈了几秒钟。按理说，他们本该看得见 Katei。"
@@ -14043,7 +14043,7 @@ translate zh_cn strings:
     new "他们都认定，寻找 Shiroya 和 Atsuki 已经毫无意义——两人多半是穿越了时间，此刻身在别处。Sai 最先提议去看看 Katei 去了哪里，那本该花不了多少时间。"
 
     old "With Akaro in the front and Sai in the back, the four left the room and saw the empty hallway C. The stairs presented the possibility of Katei moving upstairs, but hallway A was the most likely option."
-    new "Akaro 在前，Sai 在后，四人离开房间，望见空无一人的 C走廊。从楼梯来看，Katei 有可能上了楼，但最有可能的仍是 A走廊。"
+    new "Akaro 在前，Sai 在后，四人离开房间，望见空无一人的 C 走廊。从楼梯来看，Katei 有可能上了楼，但最有可能的仍是 A 走廊。"
 
     old "Shiroya and Atsuki should still be here even if they traveled back in time. It could be that Katei took advantage of this situation to do something."
     new "就算 Shiroya 和 Atsuki 回到了过去，他们也该还在这里。说不定 Katei 就是趁这个空当做了什么。"
@@ -14058,7 +14058,7 @@ translate zh_cn strings:
     new "我不过是想推进一下，你们就急着跑来找我，结果就成了这样。至少 Sekimeiya 已经找到了，可现在得去找三个人，真是好极了……"
 
     old "Sai began directing the others. With Atsuki and Katei gone, his demands met no resistance. His arrangement consisted of Erina and Isla staying next to the stairs and Akaro checking hallway B, while he himself looked through the hallway A rooms. That way, the search wouldn't take more than two minutes."
-    new "Sai 开始指挥众人。Atsuki 和 Katei 都不在，他的安排没遇到任何阻力。他让 Erina 和 Isla 守在楼梯旁，Akaro 去查 B走廊，自己则搜 A走廊的各个房间。这样，搜寻用不了两分钟。"
+    new "Sai 开始指挥众人。Atsuki 和 Katei 都不在，他的安排没遇到任何阻力。他让 Erina 和 Isla 守在楼梯旁，Akaro 去查 B 走廊，自己则搜 A 走廊的各个房间。这样，搜寻用不了两分钟。"
 
     old "As they put that into practice, Sai continued yelling out Katei's name. He wasn't being drawn to the noise, so it followed that he wasn't nearby.{w} Drawing a zigzag pattern, Akaro and Sai met in the lobby after looking through every room in their respective hallways. In the meantime, Isla observed next to her mother. Despite her initial optimism, she was aware of what the situation had become.{w} Sai put an end to the search by concluding that the mechanical room was empty."
     new "方案付诸实施，Sai 一边搜一边继续高喊 Katei 的名字。他没有循声而来，可见并不在附近。{w} Akaro 和 Sai 走着之字形路线，搜完各自走廊的每个房间后在大厅会合。这期间，Isla 在母亲身旁看着。她起初虽抱着乐观，此刻也明白局面变成了什么样。{w} Sai 断定机械室是空的，结束了这次搜索。"
@@ -14079,7 +14079,7 @@ translate zh_cn strings:
     new "Isla 起初还盼着去参加这场本该寻常的活动，可它已经演变得叫人摸不着头脑。Erina 想象不出会有人想伤害她，然而光是身在此处的风险，就一点点磨掉了她对这一想法的笃定。"
 
     old "By taking a seat, she only wanted to show that she needed a short break before the search that inevitably followed. Her own daughter, though, didn't grasp that intention, as she suddenly walked off toward hallway A while the others watched her curiously."
-    new "她坐下，只是想表明：在接下来不可避免的搜寻之前，她需要稍作歇息。可她女儿并没领会这层意思，忽然就朝 A走廊走去，其余的人则好奇地望着她。"
+    new "她坐下，只是想表明：在接下来不可避免的搜寻之前，她需要稍作歇息。可她女儿并没领会这层意思，忽然就朝 A 走廊走去，其余的人则好奇地望着她。"
 
     old "Sweetie...? Where are you going?"
     new "宝贝……？你要去哪儿？"
@@ -14094,7 +14094,7 @@ translate zh_cn strings:
     new "她朝房间走去，一边怯怯地唤着 Isla 的名字。等她来到门口，身后的两个男人也被 Isla 的举动勾起了好奇，跟了上来。"
 
     old "Isla had left the door open, so Erina was the first one to see the interior. Just as she remembered, it was dirtied by a purplish black color, and almost no brightness penetrated the coating on the ceiling.{w} The light leaking in from hallway C was the main source of illumination. It took her a second to spot Isla with how dark it was; she was putting all of the force she could into opening up a cabinet. Unbeknownst to Erina, what would then occur would not leave her memories until they all faded away."
-    new "Isla 没关门，Erina 便成了第一个看清室内的人。正如她记忆中那样，里面被一层紫黑色污迹浸染，天花板上的涂层几乎透不进半点光。{w}主要的光源，是从 C走廊漏进来的微光。光线太暗，她花了一秒才找到 Isla——那孩子正用尽全身力气去掀开一个展示柜。Erina 并不知道，接下来发生的事，将一直盘踞在她的记忆里，直到一切褪色。"
+    new "Isla 没关门，Erina 便成了第一个看清室内的人。正如她记忆中那样，里面被一层紫黑色污迹浸染，天花板上的涂层几乎透不进半点光。{w}主要的光源，是从 C 走廊漏进来的微光。光线太暗，她花了一秒才找到 Isla——那孩子正用尽全身力气去掀开一个展示柜。Erina 并不知道，接下来发生的事，将一直盘踞在她的记忆里，直到一切褪色。"
 
     old "Applying force with her two small arms, Isla lifted up the heavy cover of the cabinet, found deep in the room. To prevent it from closing, she leaned it on the wall. After that, she attempted to peek inside, but her short body didn't make it easy. With both hands, she grabbed the top of the cabinet and propelled herself upward to see inside it."
     new "Isla 用两条纤细的胳膊使劲，掀起房间深处那个展示柜沉重的柜盖，又把它靠在墙上，免得盖回去。随后她探头往里看，可个子太矮，怎么也够不着。她双手扒住柜顶，把身子往上撑，好瞧见里面。"
@@ -14193,7 +14193,7 @@ translate zh_cn strings:
     new "他们知道 Sekimeiya 在哪里，可 Katei 不在，处理它也算不上当务之急。要说这东西与 Isla 的失踪有关，几乎不可能，可除此之外再无别的解释。转眼之间，四个人下落不明，偌大的建筑里只剩他们自己，以及两具一模一样的尸体。"
 
     old "The silence had continued uninterrupted since they'd set foot on the crystal floor, but the three of them had been thinking about drastically different things.{w} It was an outside sound that finally breached the empty air, coming from hallway A."
-    new "自从踏上水晶层，四周的寂静便一直延续，未曾中断，可三个人心里想的却是天差地别的事。{w} 最终打破这片空寂的，是 A走廊方向传来的一声响动。"
+    new "自从踏上水晶层，四周的寂静便一直延续，未曾中断，可三个人心里想的却是天差地别的事。{w} 最终打破这片空寂的，是 A 走廊方向传来的一声响动。"
 
     old "They immediately lifted their heads. The door had been left open, so they all rushed to see if they could spot the origin of the sound."
     new "他们立刻抬起头。门本就敞着，三人一齐冲过去，想看看声音是从哪儿来的。"
@@ -14295,7 +14295,7 @@ translate zh_cn strings:
     new "就在无人留意时，展示柜的柜盖落了下来，将 Isla 封在其中，也让她得以安息。"
 
     old "Nobody chose to leave the lobby. They knew that gravity, a simple law of the universe, had closed Isla's coffin by itself.{w} However, they didn't know the true consequences that sound had brought, and spent the time unaware until the hallway B door opened."
-    new "谁也没有离开大厅。他们知道，是重力这条再简单不过的宇宙法则，自行合上了 Isla 的棺盖。{w} 可他们并不知道那声响真正带来了什么后果，就这样毫无察觉地待着，直到 B走廊的门打开。"
+    new "谁也没有离开大厅。他们知道，是重力这条再简单不过的宇宙法则，自行合上了 Isla 的棺盖。{w} 可他们并不知道那声响真正带来了什么后果，就这样毫无察觉地待着，直到 B 走廊的门打开。"
 
     old "Sai finished summarizing what had happened, avoiding explicit words that would've hurt Erina even more. It was way too much to take in, and it revealed that we'd slept for longer than we'd thought."
     new "Sai 把经过讲完了，措辞避开了那些会更深地刺痛 Erina 的字眼。信息量太大，一时难以接受，也说明我们睡的时间比以为的要长。"
@@ -14325,7 +14325,7 @@ translate zh_cn strings:
     new "我不知道该怎么做，只知道这时候去安慰 Erina 是愚蠢的。Sai 一提到 Isla 的死，我们便说了几句惋惜的话，可也就仅此而已。"
 
     old "Before I could move, Erina stood up and looked at us. Although she didn't have the strength to speak, she breathed while wiping her face and walked toward hallway A."
-    new "我还没来得及动，Erina 已经站起身，看向我们。她连开口的力气都没有，只是喘着气抹了把脸，朝 A走廊走去。"
+    new "我还没来得及动，Erina 已经站起身，看向我们。她连开口的力气都没有，只是喘着气抹了把脸，朝 A 走廊走去。"
 
     old "She needed to know what had occurred. Many things stood out, starting with Isla's behavior. She had gone to that cabinet by herself without explaining why, so there had to be something important there."
     new "她必须弄明白发生了什么。可疑之处太多了，首先是 Isla 的举动。她独自走向那个展示柜，却没说原因，那里一定有什么要紧的东西。"
@@ -14418,7 +14418,7 @@ translate zh_cn strings:
     new "你说得对，但假设没发生那种事，那就只可能是你们俩。Katei 也可能拿走它，但他不可能把它留在展示柜里。"
 
     old "This is the first time you've seen the cleaning cart gone, right? You came to the lobby from hallway B, so did you not explore these rooms? Why did you go straight to the lobby?"
-    new "你们是头一次发现清洁推车不见的吧？你们是从 B走廊来到大厅的，那这些房间你们没搜过？为什么径直去了大厅？"
+    new "你们是头一次发现清洁推车不见的吧？你们是从 B 走廊来到大厅的，那这些房间你们没搜过？为什么径直去了大厅？"
 
     old "Understand that what you've told us is that you two spent all this time asleep in the attic. Despite this, you weren't found."
     new "你要清楚，按你的说法，你们俩这段时间一直在阁楼里睡觉。可即便如此，你们却没被找到。"
@@ -14430,10 +14430,10 @@ translate zh_cn strings:
     new "还有，我们觉得你们不太可能待在水晶展室，所以第一反应是先去活动室，再去大厅。"
 
     old "Forgive me, but I find this hard to believe. You came from hallway B, which is unneeded for what you're saying. In fact, since you knew the Sekimeiya had been in the cleaning room, what I find most believable is that you came here straight away."
-    new "恕我直言，这很难让人相信。按你们的说法，根本不需要走 B走廊。倒不如说，既然你们知道 Sekimeiya 曾在清洁间，我觉得最可信的解释就是你们直接来了这里。"
+    new "恕我直言，这很难让人相信。按你们的说法，根本不需要走 B 走廊。倒不如说，既然你们知道 Sekimeiya 曾在清洁间，我觉得最可信的解释就是你们直接来了这里。"
 
     old "We didn't. We just had to go to the bathroom after sleeping, so we took hallway B afterward."
-    new "我们没有。我们睡醒后只是去了趟洗手间，之后才走 B走廊的。"
+    new "我们没有。我们睡醒后只是去了趟洗手间，之后才走 B 走廊的。"
 
     old "Both of you?"
     new "你们两个都去了？"
@@ -14448,7 +14448,7 @@ translate zh_cn strings:
     new "……{w}别犯傻了。另一个洗手间我也用过了。"
 
     old "I'd admittedly missed that, but Sai stopped talking, as it had started to feel very disrespectful. I wasn't sure if he was accusing us of hiding the Sekimeiya or of being involved in Isla's death. I didn't have to say it, but I'd been ready to claim that if we'd hidden it in Isla's cabinet, we would have appeared from hallway A."
-    new "我确实没留意这一点，但 Sai 已经闭了嘴，因为话说到这份上，多少显得对死者不敬。我拿不准他是在指控我们藏了 Sekimeiya，还是在暗示我们与 Isla 的死有关。这话不必我说出口，但我早已备好一套说辞：若真把 Sekimeiya 藏进了 Isla 的展示柜，我们本该从 A走廊出现。"
+    new "我确实没留意这一点，但 Sai 已经闭了嘴，因为话说到这份上，多少显得对死者不敬。我拿不准他是在指控我们藏了 Sekimeiya，还是在暗示我们与 Isla 的死有关。这话不必我说出口，但我早已备好一套说辞：若真把 Sekimeiya 藏进了 Isla 的展示柜，我们本该从 A 走廊出现。"
 
     old "Well, no matter how, the Sekimeiya moved from here to the cabinet. I don't know why the culprit would do this."
     new "总之，不管是怎么做到的，Sekimeiya 就是从这儿移动到了展示柜。我不明白犯人为什么要这么做。"
@@ -14745,7 +14745,7 @@ translate zh_cn strings:
     new "我去趟洗手间。"
 
     old "With a faint but hoarse voice, showing that he hadn't cleared his throat in a while, he let us know his destination. Nobody responded to him, so he left through hallway A."
-    new "他的声音微弱而沙哑，显然已经很久没清过嗓子。他说了自己要去哪儿，但没人回应，于是他穿过 A走廊离开了。"
+    new "他的声音微弱而沙哑，显然已经很久没清过嗓子。他说了自己要去哪儿，但没人回应，于是他穿过 A 走廊离开了。"
 
     old "We turned our eyes back down as if nothing had happened. What he'd just done was easy to label as suspicious behavior, but nobody said anything."
     new "我们像什么都没发生过一样，又把视线垂了下去。他刚才的举动，很容易被认定成可疑行为，可谁都没有开口。"
@@ -14760,7 +14760,7 @@ translate zh_cn strings:
     new "我也去一趟。有一阵没去了……"
 
     old "Without paying attention to our reactions, Sai stood up and left through hallway B, which he'd been closer to. All of a sudden, the two most questionable people had gone off on their own, and they'd closed both doors behind them."
-    new "Sai 毫不在意我们的反应，起身从离他更近的 B走廊离开。转眼之间，两个最可疑的人各自单独行动，还各自关上了身后的门。"
+    new "Sai 毫不在意我们的反应，起身从离他更近的 B 走廊离开。转眼之间，两个最可疑的人各自单独行动，还各自关上了身后的门。"
 
     old "...It didn't change what I thought: they couldn't go back to the past.{w} Shiroya and I looked at each other, but we decided to ignore them and wait."
     new "……这不会改变我的判断：他们回不到过去。{w} Shiroya 和我对视一眼，但我们决定不予理会，继续等下去。"
@@ -14772,7 +14772,7 @@ translate zh_cn strings:
     new "我们仍坐在地上，等着 Katei 和 Sai 回来，各自把心思藏在心里。有人一离开，气氛顿时变得紧张起来。{w} Akaro 一直盯着 Katei 消失的那扇门，显然在怀疑他。而 Erina 对 Sai 的举动毫无反应。"
 
     old "Two minutes passed without either of them returning. It was nothing alarming, but every second dragged on. I expected Katei to come back first, so as I watched the hallway A door, I considered how odd it was that he'd left through it."
-    new "两分钟过去了，两人都没回来。还不至于让人担心，可每一秒都格外漫长。我以为 Katei 会先回来，于是一直盯着 A走廊的门，心里想着他偏偏从那边离开，实在有些奇怪。"
+    new "两分钟过去了，两人都没回来。还不至于让人担心，可每一秒都格外漫长。我以为 Katei 会先回来，于是一直盯着 A 走廊的门，心里想着他偏偏从那边离开，实在有些奇怪。"
 
     old "After more than five minutes, I began to worry. I'd chosen not to pointlessly voice my suspicions because of Isla's death, but Sai and Katei might've purposely abused that."
     new "过了五分多钟，我开始担心起来。因为 Isla 的死，我原本不想平白无故地提出怀疑，可 Sai 和 Katei 说不定正是有意利用了这一点。"
@@ -14781,7 +14781,7 @@ translate zh_cn strings:
     new "我去看看能不能找到他们。"
 
     old "I stood up and directed myself toward hallway B. I didn't want to be the third person to leave suspiciously, so I only intended to check if I could see anyone next to the bathrooms."
-    new "我站起身，走向 B走廊。我可不想成为第三个形迹可疑地离开的人，所以只打算看看洗手间旁边有没有人影。"
+    new "我站起身，走向 B 走廊。我可不想成为第三个形迹可疑地离开的人，所以只打算看看洗手间旁边有没有人影。"
 
     old "Before I could reach the doorknob, the opposite door opened. From behind it came Katei, who quickly saw me and gave me a conspicuous frown."
     new "我还没碰到门把，对面的门便开了。Katei 从门后走出来，一眼看见我，眉头立刻拧了起来，毫不掩饰。"
@@ -14796,10 +14796,10 @@ translate zh_cn strings:
     new "没有，他说他也去洗手间。"
 
     old "Did you not see him? Also, forgive me for all these questions, but why did you leave and come back from hallway A if you went to the bathroom?"
-    new "你没碰见他？还有，恕我多问一句，你既然去了洗手间，为什么是从A走廊出去又回来的？"
+    new "你没碰见他？还有，恕我多问一句，你既然去了洗手间，为什么是从 A 走廊出去又回来的？"
 
     old "Atsuki, do you not remember what's in the bathroom on this floor? I could have chosen to go to the women's, but I went to the one on floor 2 instead. That's likely why I didn't see Sai."
-    new "Atsuki，你忘了这层洗手间是什么状况？我本可以去用女洗手间，但还是去了二楼那间。大概就是因为这个才没遇上Sai。"
+    new "Atsuki，你忘了这层洗手间是什么状况？我本可以去用女洗手间，但还是去了二楼那间。大概就是因为这个才没遇上 Sai。"
 
     old "Hm... All right."
     new "嗯……好吧。"
@@ -14808,13 +14808,13 @@ translate zh_cn strings:
     new "也许是我下结论太早了，尽管 Sai 迟迟不归仍让我放心不下。他去了别的洗手间，自然不必等空位。"
 
     old "I resumed what I was doing and opened the hallway B door. I saw it devoid of anyone and with every door closed, including the bathrooms in the distance."
-    new "我继续刚才的动作，推开B走廊的门。走廊里空无一人，所有的门都关着，远处洗手间的门也一样。"
+    new "我继续刚才的动作，推开 B 走廊的门。走廊里空无一人，所有的门都关着，远处洗手间的门也一样。"
 
     old "I don't see anyone. It's been almost ten minutes, so I'll try to find him."
     new "一个人都没有。已经快十分钟了，我去找找他。"
 
     old "Before I could leave, Shiroya stood up and came with me."
-    new "我正要动身，Shiroya却站了起来，跟了过来。"
+    new "我正要动身，Shiroya 却站了起来，跟了过来。"
 
     old "I'll help you. I... can't just keep sitting there."
     new "我也来帮忙。我……总不能一直坐在那儿。"
@@ -14823,13 +14823,13 @@ translate zh_cn strings:
     new "好。别耽搁太久。"
 
     old "As Sai had done, we closed the door behind us. I knew Shiroya had spent plenty of time silently mourning our loss, so I understood her—repeating it was unbearable, and I needed to occupy myself with something after sitting for so long. I was sure she felt the same about Sai's behavior being off; he'd openly accused her earlier, so her impression of him had to be poor."
-    new "我们像Sai那样随手带上了门。我知道Shiroya已经沉默着哀悼了许久，所以理解她的心情——要再讲一遍实在让人受不了；而我自己坐了那么久，也需要找点事做。我确信她同样觉得Sai的行为很不对劲；他之前当众指责过她，她对他的印象肯定好不到哪里去。"
+    new "我们像 Sai 那样随手带上了门。我知道 Shiroya 已经沉默着哀悼了许久，所以理解她的心情——要再讲一遍实在让人受不了；而我自己坐了那么久，也需要找点事做。我确信她同样觉得 Sai 的行为很不对劲；他之前当众指责过她，她对他的印象肯定好不到哪里去。"
 
     old "Let's check the event room first."
     new "先去活动室看看。"
 
     old "We headed there and verified that the Sekimeiya was still present. I looked behind the cabinet and saw the cord plugged into the outlet too."
-    new "我们过去确认了Sekimeiya还在。我又看了看展示柜后面，电线也仍插在插座上。"
+    new "我们过去确认了 Sekimeiya 还在。我又看了看展示柜后面，电线也仍插在插座上。"
 
     old "Next, we moved to the bathrooms."
     new "接着，我们去了洗手间。"
@@ -14838,16 +14838,16 @@ translate zh_cn strings:
     new "门虽然关着，但两间都没锁，Sai 也不在里面。"
 
     old "It looks like he really took this chance to do something. If he went to a bathroom above, Katei would've seen him."
-    new "看来他确实是趁这个机会去做什么了。要是他去了楼上的洗手间，Katei应该会看见他。"
+    new "看来他确实是趁这个机会去做什么了。要是他去了楼上的洗手间，Katei 应该会看见他。"
 
     old "I feel like he might've gone to search for the Sekimeiya that we have. It was the one he hid in the cleaning room."
-    new "我觉得他可能是去找我们手上的那个Sekimeiya了。就是他藏在清洁间的那个。"
+    new "我觉得他可能是去找我们手上的那个 Sekimeiya 了。就是他藏在清洁间的那个。"
 
     old "Yeah, it's possible. He's probably somewhere on this floor."
     new "嗯，有可能。他多半还在这层某处。"
 
     old "Beginning with the hallway B rooms, we opened every door and briefly searched for him. We'd learned already which cabinets had interiors large enough to contain a person, and after what had happened to Isla, checking them was less due to routine and moreso necessity."
-    new "我们从 B走廊的房间开始，逐一开门，粗略地搜了一遍。我们早就知道哪些展示柜大到能装下一个人；Isla 出事之后，检查这些柜子已经不只是例行公事，而是非做不可。"
+    new "我们从 B 走廊的房间开始，逐一开门，粗略地搜了一遍。我们早就知道哪些展示柜大到能装下一个人；Isla 出事之后，检查这些柜子已经不只是例行公事，而是非做不可。"
 
     old "We decided that there was no purpose in checking the Sekimeiya in Naomi's locker since we could've been seen, we didn't want to move it or activate it, and it was possible it wasn't working anyway. Shiroya sounded hesitant about that decision, but I also hadn't abandoned the thought of trying to use it later and find out what had happened to Isla, at the very least."
     new "我们商量后认为，没必要去查看 Naomi 的储物柜里那个 Sekimeiya：我们可能被人看见，也不想搬动或启动它，况且它说不定根本用不了。Shiroya 对这决定似乎有些迟疑，但我也没有放弃之后再找机会用它的念头——至少也要弄清 Isla 究竟遭遇了什么。"
@@ -14862,7 +14862,7 @@ translate zh_cn strings:
     new "Katei 说过，那个房间里的展示柜带有温度调节功能。可我们之前几次打开时，都没设过什么特殊温度。Shiroya 注意到我的反应，过来看是不是出了什么事。她感受到那股已经在房间里弥漫的冷气，便去看柜子右侧的旋钮。"
 
     old "It's set to 0 °C."
-    new "设成了0 °C。"
+    new "设成了 0 °C。"
 
     old "Hm... It had to have been changed recently. There's nothing inside, so that's pretty strange."
     new "嗯……这肯定是最近才调过的。里面又没放东西，实在有些奇怪。"
@@ -14874,7 +14874,7 @@ translate zh_cn strings:
     new "我们从 Naomi 那里拿到储物柜钥匙的时候，展示柜说不定就已经是这样了，所以不能只怀疑 Sai 和 Katei。"
 
     old "Yeah, and we can't blindly believe Sai's story either. Regardless, whoever did this didn't let the others know, so we should probably revert the temperature."
-    new "嗯，而且Sai的说法我们也不能全信。总之，做这事的人没让其他人知道，我们最好还是把温度调回去。"
+    new "嗯，而且 Sai 的说法我们也不能全信。总之，做这事的人没让其他人知道，我们最好还是把温度调回去。"
 
     old "...Someone might be counting on this cabinet for later if they changed the temperature in preparation. If I switch the wheel to \"room temperature\", we should be able to close the lid."
     new "……如果有人提前调了温度，那说不定是打算之后用这个展示柜。我把旋钮拨到「常温」，应该就能合上柜盖了。"
@@ -14883,16 +14883,16 @@ translate zh_cn strings:
     new "我点点头，她便照做了，随后我们离开房间。调到常温到底会让柜内温度和外面一样，还是只是停止调节，我也说不准；可要是就这么敞着柜盖，就等于告诉调温度的人，他的设置已经被人改回去了。"
 
     old "We proceeded to the other rooms and resumed the search. We didn't want to waste much time, or we'd become the suspicious ones. As soon as hallway B was done, we began with the parallel hallway."
-    new "我们继续检查其余房间，重新开始搜寻。我们不想耽搁太久，否则反倒会显得可疑。B走廊一查完，我们就转向与之平行的另一条走廊。"
+    new "我们继续检查其余房间，重新开始搜寻。我们不想耽搁太久，否则反倒会显得可疑。B 走廊一查完，我们就转向与之平行的另一条走廊。"
 
     old "The first room we entered was the storeroom, continuing with our backward order. It was one of the smallest rooms on the entire floor, and its purpose was still a bit unclear, as it wasn't storing anything that was particularly useful.{w} Given how small it was, we should've left it immediately, but Shiroya noticed something that prolonged our stay."
-    new "我们继续按倒序，先进了储藏室。这里是整层最小的房间之一，用途至今不太明确，也没存放什么特别有用的东西。{w} 地方这么小，本来看一眼就该走，可Shiroya发现了什么，让我们多留了一阵。"
+    new "我们继续按倒序，先进了储藏室。这里是整层最小的房间之一，用途至今不太明确，也没存放什么特别有用的东西。{w} 地方这么小，本来看一眼就该走，可 Shiroya 发现了什么，让我们多留了一阵。"
 
     old "Wait, come here. Look at this part of the wall."
     new "等等，过来一下。你看墙上这里。"
 
     old "Shiroya, who'd gone to the end of the dimly lit room, was pointing her finger at the place she wanted me to see. I stepped in, making my way through the cluttered, narrow space. Then, I looked beyond her finger, faintly illuminated by the single light."
-    new "Shiroya走到了昏暗房间的尽头，正伸手指着她要我看的地方。我走进去，穿过堆满杂物的狭窄空间，然后顺着她的手指望去——那地方只有一盏灯照着，光线微弱。"
+    new "Shiroya 走到了昏暗房间的尽头，正伸手指着她要我看的地方。我走进去，穿过堆满杂物的狭窄空间，然后顺着她的手指望去——那地方只有一盏灯照着，光线微弱。"
 
     old "It took me a while to understand what she meant. She was pointing at the left corner, and after glancing up and down in search of anything out of place, I finally noticed the oddity she'd found."
     new "我花了一会儿才明白她的意思。她指的是左侧墙角；我上下打量，寻找任何不对劲的地方，最后才注意到她发现的那处异样。"
@@ -14904,10 +14904,10 @@ translate zh_cn strings:
     new "墙面因年久陈旧，脏污而不平整。依稀还能看出网格的轮廓，把墙面分成一个个小方格；勾勒格子的白线已随年月褪色。"
 
     old "On one of the squares touching the left wall, Shiroya had seen a slight lack of dust, which was otherwise present over every surface of the room.{w} Even though the poor illumination made it hard to see, what seemed to be fingerprints existed on it. Not only that, but its close surroundings were a bit cleaner than the rest of the walls."
-    new "在贴着左墙的一个方格上，Shiroya发现那里的积灰比别处少——这房间的每处表面原本都落着灰。{w} 虽然光线昏暗难以看清，但上面似乎留着指纹。不止如此，那一带也比墙面其余部分干净一些。"
+    new "在贴着左墙的一个方格上，Shiroya 发现那里的积灰比别处少——这房间的每处表面原本都落着灰。{w} 虽然光线昏暗难以看清，但上面似乎留着指纹。不止如此，那一带也比墙面其余部分干净一些。"
 
     old "From the door, I saw this area reflecting the hallway C light a lot more. I don't know when, but it looks like someone touched this corner."
-    new "从门口看，这一块把C走廊的灯光反射得明显更亮。我不知道是什么时候，但看来有人碰过这个角落。"
+    new "从门口看，这一块把 C 走廊的灯光反射得明显更亮。我不知道是什么时候，但看来有人碰过这个角落。"
 
     old "I suppose so...{w} But I doubt it means anything, and we can't even be sure it happened today."
     new "大概吧……{w} 不过我看这未必说明什么，而且也没法确定就是今天弄的。"
@@ -15177,7 +15177,7 @@ translate zh_cn strings:
     new "实在令人憋闷。好不容易找到一处本不该受警报影响的出口，凶手却已经把后路堵得干净。……是防着我们会发现那面可移动的墙，还是另有更深的缘由？"
 
     old "And how did the culprit know about it, but not Katei? Why was it there in the first place? Not only did the door lock us inside, but it also produced even more questions. Feeling defeated, we left what had become a narrow, dim corridor to return to the wider but still dark hallway A."
-    new "而且，为什么凶手知道这扇门，Katei 却不知道？这扇门最初又是为何而建？它不但把我们锁在里面，还带来了更多疑问。我们无可奈何，只能离开这条已经变得又窄又暗的走廊，回到宽敞些却同样昏暗的 A走廊。"
+    new "而且，为什么凶手知道这扇门，Katei 却不知道？这扇门最初又是为何而建？它不但把我们锁在里面，还带来了更多疑问。我们无可奈何，只能离开这条已经变得又窄又暗的走廊，回到宽敞些却同样昏暗的 A 走廊。"
 
     old "I thought something was noteworthy. Even though a perfect hiding spot existed, the Sekimeiya had never been hidden in it.{w} ...Why? Earlier, it had been hidden in the storeroom. Therefore, the person who hid it there was probably not aware of the movable wall."
     new "我觉得有件事值得留意。明明有这样一处绝佳的藏匿之所，Sekimeiya 却从未被藏在那里。{w}……为什么？先前它是被藏在储藏室里的。也就是说，把它藏起来的那个人，多半并不知道这面可以移动的墙。"
@@ -15561,7 +15561,7 @@ translate zh_cn strings:
     new "哦，对。我也忘了自己身上有这个。"
 
     old "We all recognized it. It was the old-looking key we'd found on the floor of hallway A."
-    new "我们全都认了出来。那是我们在 A走廊地板上捡到的那把看起来很旧的钥匙。"
+    new "我们全都认了出来。那是我们在 A 走廊地板上捡到的那把看起来很旧的钥匙。"
 
     old "Didn't you say you'd keep it somewhere safe?"
     new "你不是说要把它放到安全的地方吗？"
@@ -15597,13 +15597,13 @@ translate zh_cn strings:
     new "我们原本以为，是犯人匆忙间把它掉在了那里。如果真是这样，也许正因如此，他们才不得不把门把手拆掉。"
 
     old "But the key spent a long time on the floor, so why didn't they retrieve it before we found it? They already left the suitcase in hallway C at some point."
-    new "可那把钥匙在地板上放了很久。他们为什么没在我们发现之前把它捡回去？毕竟他们不知什么时候就已经把行李箱留在了 C走廊。"
+    new "可那把钥匙在地板上放了很久。他们为什么没在我们发现之前把它捡回去？毕竟他们不知什么时候就已经把行李箱留在了 C 走廊。"
 
     old "We went quiet at the mention of the suitcase. We'd more or less assumed that Naomi had left it there, but we weren't sure anymore."
     new "一提到行李箱，大家都沉默了。我们之前大致认定是 Naomi 把它留在那里的，可如今已经不敢肯定了。"
 
     old "You're right... Maybe they wanted to avoid every possibility of being spotted and didn't want to step into hallway A.{w} The fingerprints that you saw... Are they clear enough to be useful? If the police can figure out who they belong to, that could be a path to the culprit."
-    new "你说得对……也许他们想杜绝一切被人看到的可能，所以不愿意踏进 A走廊。{w}你看到的那些指纹……清晰到能派上用场吗？如果警方能查出指纹属于谁，那或许就是追到犯人的一条线索。"
+    new "你说得对……也许他们想杜绝一切被人看到的可能，所以不愿意踏进 A 走廊。{w}你看到的那些指纹……清晰到能派上用场吗？如果警方能查出指纹属于谁，那或许就是追到犯人的一条线索。"
 
     old "I'm not sure. The clear ones were all replaced by mine, but there might've been some more around because you need to push the wall in order to open it."
     new "不好说。清晰的那几枚全被我的指纹盖掉了，不过周围可能还有别的，毕竟得推开那面墙才能把门打开。"
@@ -15621,7 +15621,7 @@ translate zh_cn strings:
     new "你的意思是，那扇门最近只被打开过一次？"
 
     old "From hallway A, maybe. If it was only opened once, it can't be that someone went to hide there all the times we searched unless they spent hours inside. Maybe that proves it wasn't one of us."
-    new "也许是从 A走廊那边开的吧。如果只开过一次，那就不可能每次我们搜查时都有人躲进去——除非他们在里面待了好几个小时。这也许能证明，犯人不在我们之中。"
+    new "也许是从 A 走廊那边开的吧。如果只开过一次，那就不可能每次我们搜查时都有人躲进去——除非他们在里面待了好几个小时。这也许能证明，犯人不在我们之中。"
 
     old "Huh...{w} I suppose they could've used the Sekimeiya to teleport inside without opening the wall, but that doesn't sound likely.{w} Anyway, who's next?"
     new "唔……{w}他们也可能用 Sekimeiya 直接传送进去，根本不用开墙，不过这听起来不太可能。{w}总之，下一个是谁？"
@@ -15804,7 +15804,7 @@ translate zh_cn strings:
     new "……我们只是朋友。可惜我们没法证明这一点，但我保证，我们是在……Isla 被发现之后才离开的。"
 
     old "...Earlier, I thought that Sai had a point. Why did you go straight to the lobby from hallway B without looking at the cleaning room?"
-    new "……刚才我觉得 Sai 说得有道理。你们为什么从 B走廊直接去了大厅，却没看一眼清洁间？"
+    new "……刚才我觉得 Sai 说得有道理。你们为什么从 B 走廊直接去了大厅，却没看一眼清洁间？"
 
     old "...That was my mistake. I should've acted as if we had already seen the cart and the missing Sekimeiya, but without a second thought, I had tried to appear surprised to make it seem like we'd never entered the room and couldn't have hidden it."
     new "……那是我失策了。我本该表现得像是早就见过那辆推车和不见了的 Sekimeiya，可我却想都没想就装出惊讶的样子，好让人以为我们从未进过那个房间，也不可能把它藏起来。"
@@ -16110,7 +16110,7 @@ translate zh_cn strings:
     new "然后……Isla 死了。那也是你干的吧？你还想让我们相信，事发时你正在睡觉！我怎么就信了这种鬼话……？{w} Shiroya 在储藏室里找到了暗门？我怎么这么蠢……？你本来就要用那扇门……！"
 
     old "Before showing up in the lobby, you came from hallway B! You were too stupid to appear from hallway A after removing the Sekimeiya from the cleaning room!"
-    new "你来大厅之前，是从 B走廊过来的！你从清洁间拿走 Sekimeiya 之后，居然蠢到没从 A走廊那边出来！"
+    new "你来大厅之前，是从 B 走廊过来的！你从清洁间拿走 Sekimeiya 之后，居然蠢到没从 A 走廊那边出来！"
 
     old "No wonder you sided with Erina and wanted everyone to stay locked in here. After all, you'd hidden the Sekimeiya and could safely sleep like you were doing just now. Did you actually think any of this would work?"
     new "难怪你要站在 Erina 那边，还巴不得所有人都锁在这里。毕竟 Sekimeiya 已经藏好了，你大可以像刚才那样安心睡觉。你真以为这一套能行得通？"
@@ -17028,10 +17028,10 @@ translate zh_cn strings:
     new "眼下，我先不去管它。{w} 难道仅仅因为「那段经历不是我亲身度过的」，我就要把录音笔送回过去、重现一切，而不是写一张把所有细节都交代清楚的便条？太荒唐了。"
 
     old "Even though level 1 appears to have endless applications, there should be a daunting barrier to cross: the memories of the person who thinks of the loop. Someone who did this would always have to work around the past that they remember.{w} Let's say the culprit wanted to kill someone in the event room and then had to choose between hallways A and B to escape."
-    new "第一层看似用途无穷，但应该有一道难以逾越的障碍：设想出循环之人的记忆。做过这种事的人，永远得设法绕开自己记忆中的过去。{w} 假设凶手想在活动室杀掉某人，之后必须从A走廊和B走廊中选一条逃走。"
+    new "第一层看似用途无穷，但应该有一道难以逾越的障碍：设想出循环之人的记忆。做过这种事的人，永远得设法绕开自己记忆中的过去。{w} 假设凶手想在活动室杀掉某人，之后必须从 A 走廊和 B 走廊中选一条逃走。"
 
     old "These loops always entail going back to the past. If the culprit had seen hallway A empty after the point Naomi would be killed, later, when they thought that they had to create the loop, they'd know they couldn't use hallway A.{w} If they'd seen both hallways A and B empty instead, they would've put themselves into a corner and would be unable to create a loop in which they escaped successfully."
-    new "这类循环总意味着要回到过去。如果凶手在 Naomi 将被杀的那个时间点之后看见A走廊空无一人，那么后来当他们意识到必须创造循环时，就会知道自己不能用A走廊。{w} 可要是他们看见A走廊和B走廊都空着，反而会把自己逼进死角，无法创造出成功逃脱的循环。"
+    new "这类循环总意味着要回到过去。如果凶手在 Naomi 将被杀的那个时间点之后看见 A 走廊空无一人，那么后来当他们意识到必须创造循环时，就会知道自己不能用 A 走廊。{w} 可要是他们看见 A 走廊和 B 走廊都空着，反而会把自己逼进死角，无法创造出成功逃脱的循环。"
 
     old "It sounds a bit crazy; \"it doesn't matter if they saw these hallways empty—if they hadn't looked at them, they still would've been empty\".{w} That's not the case, though. That logic clashes with the most important part of this concept: that the origin of the loop is the mind of the person who will execute it."
     new "这听起来有点疯狂：「他们看见这些走廊空着也无所谓——就算不看，走廊也还是空的。」{w} 可事实并非如此。这种逻辑和这个概念最关键的一点相冲突：循环的源头，在于将来执行它的人的脑中。"
@@ -17058,7 +17058,7 @@ translate zh_cn strings:
     new "严格来说，我第一次穿越到过去时，或许就在无意间创造了一个自举。"
 
     old "From room B4, I traveled twenty minutes to the past. I didn't know what had happened, so I ended up taking the elevator to the sixth floor.{w} That action made our original selves follow the elevator up, and eventually, it all led into me traveling through time."
-    new "我从B4房间穿越到了二十分钟前。当时我不知道发生了什么，结果乘电梯上了六楼。{w} 这个举动让原本的我们跟着电梯上了楼，而最终，这一切又让我穿越了时间。"
+    new "我从 B4 房间穿越到了二十分钟前。当时我不知道发生了什么，结果乘电梯上了六楼。{w} 这个举动让原本的我们跟着电梯上了楼，而最终，这一切又让我穿越了时间。"
 
     old "If I hadn't gone up with the elevator, things would have played out considerably differently. We would've remained on floor 4, and everyone else's thoughts would've varied."
     new "如果我没有乘电梯上去，事情会截然不同。我们会留在四楼，其他人的想法也会发生变化。"
@@ -17382,7 +17382,7 @@ translate zh_cn strings:
     new "不多时，我们已站在那道楼梯前——它通向一切开始的那片黑暗。"
 
     old "There was no revealing sight that immediately met our eyes. The floor spread out in front of us exactly as we remembered it.{w} In hallway A, the light had begun to find a path through the dark coating and bounced off the walls more than it had the last time I'd been there. The strange smell hadn't faded since we'd been in the attic, and it had started to seem like the natural scent of the tower. It wasn't unpleasant, only intriguing, as I couldn't associate it to anything I'd ever smelled, and we couldn't identify its source."
-    new "眼前并没有什么能说明问题的景象。这一层在我们面前铺展开来，与记忆里别无二致。{w} A走廊里，光线已开始在黑色涂层中找到通路，映在墙上的反光也比上次来时更多。那股怪味从我们在阁楼时起就没散过，如今倒像是这座塔本来就有的气味。算不上难闻，只让人好奇——我实在想不起在哪里闻过类似的味道，我们也查不出它的来源。"
+    new "眼前并没有什么能说明问题的景象。这一层在我们面前铺展开来，与记忆里别无二致。{w} A 走廊里，光线已开始在黑色涂层中找到通路，映在墙上的反光也比上次来时更多。那股怪味从我们在阁楼时起就没散过，如今倒像是这座塔本来就有的气味。算不上难闻，只让人好奇——我实在想不起在哪里闻过类似的味道，我们也查不出它的来源。"
 
     old "Let's see."
     new "去看看。"
@@ -17412,7 +17412,7 @@ translate zh_cn strings:
     new "嗯，不过我可不抱指望。"
 
     old "We stepped into hallway A. The cabinet key had been taken by Akaro and Sai, so no part of me expected to find a shiny egg behind the curtain."
-    new "我们走进 A走廊。展示柜的钥匙已被 Akaro 和 Sai 拿走，所以我根本没指望遮布后面还会有一颗发亮的蛋。"
+    new "我们走进 A 走廊。展示柜的钥匙已被 Akaro 和 Sai 拿走，所以我根本没指望遮布后面还会有一颗发亮的蛋。"
 
     old "We entered the event room, and I approached the cabinet to see if my expectations would be betrayed twice in a row."
     new "进了活动室，我走到展示柜前，想看看自己这次是不是又猜错了。"
@@ -17466,7 +17466,7 @@ translate zh_cn strings:
     new "这么一想，倒是个难得的机会。Sekimeiya 是否有力量杀死我们、抹去我们的记忆……让我们离开这座塔？甚至让我们再次见到 Miiya？"
 
     old "I hadn't made up my mind. If we had the chance, activating it would always be tempting, as it could let us understand its mechanics and what had been going on. Undecided, we exited through hallway B."
-    new "我还没拿定主意。只要有机会，启动它总是诱人的，说不定能弄清它的原理和这一切的来龙去脉。就这样犹豫着，我们从 B走廊出去了。"
+    new "我还没拿定主意。只要有机会，启动它总是诱人的，说不定能弄清它的原理和这一切的来龙去脉。就这样犹豫着，我们从 B 走廊出去了。"
 
     old "Directly at our left was the staff room, housing our own Sekimeiya. We couldn't feel the presence of anyone else, so we entered it."
     new "员工室就在我们左手边，我们那颗 Sekimeiya 就放在那里。感觉不到还有别人，我们便走了进去。"
@@ -17526,7 +17526,7 @@ translate zh_cn strings:
     new "它也可能穿越到了过去，落进 Sai 的腰包。不过 Sai 的存在本身就是另一个谜。{w}……之后，他把它藏进了清洁间。"
 
     old "Next, we hid it in this locker, but at some point, the same thing happened. It teleported to the hallway A cabinet, with Isla...{w} This time, it didn't even have to go to the past. It could've simply teleported."
-    new "接着，我们把它藏进了这个储物柜，可不知什么时候，同样的事又发生了。它传送到了 A走廊的展示柜，出现在 Isla 旁边……{w}这一次，它甚至不用回到过去，可能只是单纯传送了一下。"
+    new "接着，我们把它藏进了这个储物柜，可不知什么时候，同样的事又发生了。它传送到了 A 走廊的展示柜，出现在 Isla 旁边……{w}这一次，它甚至不用回到过去，可能只是单纯传送了一下。"
 
     old "Then, since we brought it to the event room, Akaro and Sai could take it with the key. This could also explain how it appeared in the storeroom at the start..."
     new "后来我们把它带到了活动室，Akaro 和 Sai 就能用钥匙把它拿走。这也能解释它一开始为什么会出现在储藏室……"
@@ -17535,7 +17535,7 @@ translate zh_cn strings:
     new "我思索了几秒。"
 
     old "So, is it disappearing randomly?{w} There are a couple things I'm not sure about. Even though it could have teleported to the storeroom, the cabinet in the event room was unlocked, so I think one of us moved it...{w} I suppose it's possible someone hid it in hallway B and it teleported to the storeroom, but that's hard to believe."
-    new "那么，它是在随机消失吗？{w}有几处我还不太确定。它确实可能传送到了储藏室，但活动室的展示柜当时没上锁，所以我觉得是我们中的某个人把它挪走了……{w}也有可能有人把它藏在 B走廊，然后它传送到了储藏室，只是这实在难以相信。"
+    new "那么，它是在随机消失吗？{w}有几处我还不太确定。它确实可能传送到了储藏室，但活动室的展示柜当时没上锁，所以我觉得是我们中的某个人把它挪走了……{w}也有可能有人把它藏在 B 走廊，然后它传送到了储藏室，只是这实在难以相信。"
 
     old "And there's one unexplained thing I can think of: the first time Isla disappeared from the cabinet, before appearing again.{w} Nothing was found inside it, so the Sekimeiya couldn't have teleported from this locker yet."
     new "还有一件事我想不通：Isla 第一次从展示柜里消失，之后又重新出现在那里。{w}可当时柜里什么都没找到，所以 Sekimeiya 那时不可能已经从储物柜传送过去。"
@@ -17811,10 +17811,10 @@ translate zh_cn strings:
     new "我们并不着急，但知道再过不久，就会从楼梯口出来，出现在水晶层。我盘算着该怎么做，才能不被过去的我们看见。"
 
     old "We entered the event room from hallway A, and after seeing the empty cabinet, we looked inside Naomi's locker. We should go to the lobby, where we won't be seen."
-    new "我们从 A走廊进入活动室，看到展示柜空着，又查看了 Naomi 的储物柜。接下来该去大厅，那里不会被人看见。"
+    new "我们从 A 走廊进入活动室，看到展示柜空着，又查看了 Naomi 的储物柜。接下来该去大厅，那里不会被人看见。"
 
     old "It sounded like the best idea, so we moved there and closed the hallway A door behind us. Even though there wasn't much to be tense about, we felt safe staying there, and we began to automatically move toward the metal shutter."
-    new "听上去这是最稳妥的办法。我们便去了那里，关上了身后的 A走廊门。其实没什么好紧张的，但待在那儿让人安心，我们不知不觉就朝金属卷帘门走去。"
+    new "听上去这是最稳妥的办法。我们便去了那里，关上了身后的 A 走廊门。其实没什么好紧张的，但待在那儿让人安心，我们不知不觉就朝金属卷帘门走去。"
 
     old "Remember what I thought the time you appeared in the living room? It seemed like we appeared where we'd been in the midpoint of the time traveled."
     new "你还记得你出现在客厅那次，我当时是怎么推测的吗？我们出现的位置，好像就是这次穿越过半时我们所在的地方。"
@@ -17835,13 +17835,13 @@ translate zh_cn strings:
     new "有可能，但这样跟之前几次穿越都对不上。如果没有固定的规则，再去琢磨 Sekimeiya 怎么运作也没有意义。不过最关键的是，决定我们出现位置的，又一次是过去待过的地点——哪怕方式不同。"
 
     old "We heard an indistinct sound coming from hallway A, made by a door."
-    new "A走廊那边传来一阵模糊的响动，像是门发出的声音。"
+    new "A 走廊那边传来一阵模糊的响动，像是门发出的声音。"
 
     old "That's us. We just entered the event room."
     new "是我们。我们刚进活动室。"
 
     old "We waited, and seconds later, the same sound came from hallway B. Unmistakably, a closing door had created it."
-    new "我们等了等，几秒后，B走廊也传来同样的声音。毫无疑问，那是关门声。"
+    new "我们等了等，几秒后，B 走廊也传来同样的声音。毫无疑问，那是关门声。"
 
     old "Now we're in the staff room. We'll travel very soon."
     new "现在我们在员工室。马上就要穿越了。"
@@ -17853,7 +17853,7 @@ translate zh_cn strings:
     new "喂、喂，你看地上那儿。那不是血吗？"
 
     old "She was pointing at a spot next to the hallway A door. From afar, I could see a tiny red spot, close to the cleaning bucket. Both of us walked to it, and as the sight became clearer, Shiroya's interpretation proved to be right. A single drop of blood existed on the spacious floor of the lobby."
-    new "她指着 A走廊门旁的一处。远远望去，清洁桶附近有个小小的红点。我们俩走上前，越看越清楚——Shiroya 说得没错。空旷的大厅地板上，确实有一滴血。"
+    new "她指着 A 走廊门旁的一处。远远望去，清洁桶附近有个小小的红点。我们俩走上前，越看越清楚——Shiroya 说得没错。空旷的大厅地板上，确实有一滴血。"
 
     old "It's definitely blood..."
     new "确实是血……"
@@ -17979,7 +17979,7 @@ translate zh_cn strings:
     new "嗯，不过我想先做一件事。"
 
     old "I showed her the locker key. Then, we left through hallway B."
-    new "我把储物柜的钥匙给她看，随后我们从 B走廊离开。"
+    new "我把储物柜的钥匙给她看，随后我们从 B 走廊离开。"
 
     old "It became evident we'd left the doors of two rooms open: the event room and room B6. I ignored them and walked to the bathrooms."
     new "看来我们让两个房间的门都开着：活动室和 B6 房间。我没有理会，径直走向洗手间。"
@@ -18105,7 +18105,7 @@ translate zh_cn strings:
     new "我用左手抓住衬衫下摆，兜成一个小吊床，把 Sekimeiya 放进去。因为布料没有碰到我的皮肤，我能安全地搬运它。我快步朝门口走去，然后我们离开了房间。"
 
     old "We were in hallway B. My perspective on the recording had been fluctuating drastically, and once again, it had become one of the worst possibilities. If it did occur, despite meaning that Isla would be alive in the future, that was only the illusion of an upside: she'd end up going to the past to die inside the room A5 cabinet."
-    new "我们在 B走廊。我对那段录音的解读一直摇摆不定，这一次，它又变成了最糟糕的几种可能之一。若它真的发生，就算意味着 Isla 在未来仍然活着，那点好处也不过是假象：她终究会回到过去，死在水晶展室 A5 的展示柜里。"
+    new "我们在 B 走廊。我对那段录音的解读一直摇摆不定，这一次，它又变成了最糟糕的几种可能之一。若它真的发生，就算意味着 Isla 在未来仍然活着，那点好处也不过是假象：她终究会回到过去，死在水晶展室 A5 的展示柜里。"
 
     old "I took short steps so that the Sekimeiya would stay still. Eventually, I reached the open door that led to the event room, where we would again attempt a wait, detaching ourselves from our surroundings."
     new "我小步小步地挪动，好让 Sekimeiya 保持平稳。终于，我来到通往活动室的那扇敞开的门前。我们打算在那里再等一次，把自己与周围的一切隔绝开来。"
@@ -18150,7 +18150,7 @@ translate zh_cn strings:
     new "他必须弄清现在是什么时候。虽然光线的缺失不足以说明一切，但他知道自己绝不是只回到了片刻之前。"
 
     old "He approached the hallway B door and surreptitiously turned the doorknob, spending a while locating it. Without offering any resistance, it opened the path to the wide corridor, which resembled nothing more than a haunting void. It was just as dark as the lobby, with no light to verify his surroundings."
-    new "他走到 B走廊门前，摸索了一阵才摸到门把手，悄悄转动。门毫无阻力地开了，通往那条宽阔的走廊——那里像一片阴森的虚空，和大厅一样漆黑，没有一丝光能让他看清四周。"
+    new "他走到 B 走廊门前，摸索了一阵才摸到门把手，悄悄转动。门毫无阻力地开了，通往那条宽阔的走廊——那里像一片阴森的虚空，和大厅一样漆黑，没有一丝光能让他看清四周。"
 
     old "However, he knew the layout and began to move forward. Even though he was lost in time, his movements hinted at a goal.{w} After a few steps, his motion was halted by a sound that echoed off the walls."
     new "不过他熟悉布局，便继续往前走。虽然他在时间中迷失了方向，举动却像是有明确的目标。{w} 没走几步，一阵在墙壁间回荡的声音让他停住了脚。"
@@ -18381,16 +18381,16 @@ translate zh_cn strings:
     new "结合我们之前的种种推测，「有人故意设局把我们引出去」这种可能性也不算荒唐。说实话，那两滴血怎么看都不太自然。"
 
     old "I think we should do what we've been doing up until now. One of us stays in hallway C while the other looks through the rooms. It's unlikely anyone had an accident and bled on and off for so long... We should be careful."
-    new "「我觉得照旧来就行。一个人留在 C走廊，另一个去各个房间查看。不太可能有人受了伤，还断断续续流了这么久的血……还是小心为上。」"
+    new "「我觉得照旧来就行。一个人留在 C 走廊，另一个去各个房间查看。不太可能有人受了伤，还断断续续流了这么久的血……还是小心为上。」"
 
     old "I wasn't opposed, so we entered hallway A. Our tension had gradually escalated since we'd seen blood on the floor of the lobby. Using that arrangement felt safe enough, as we wouldn't be forced to separate ourselves while searching. Moving to the mechanical room would be the only unavoidable instance of that."
-    new "我没有反对，于是我们走进了 A走廊。自从在大厅地板上看到血迹，我们就越来越紧张。照这个安排，感觉还算稳妥——搜查时不必被迫分开。唯一不得不分开的时候，就是去机械室。"
+    new "我没有反对，于是我们走进了 A 走廊。自从在大厅地板上看到血迹，我们就越来越紧张。照这个安排，感觉还算稳妥——搜查时不必被迫分开。唯一不得不分开的时候，就是去机械室。"
 
     old "I'll see if I find anyone, then."
     new "「那我去看看能不能找到人。」"
 
     old "She nodded sharply, standing next to hallway C. Volunteering to look through some rooms was no heroic task, but I felt a bit better doing it myself."
-    new "她干脆地点了点头，站到 C走廊旁。主动去查看房间算不上什么英勇之举，但由我自己来做，心里会踏实一些。"
+    new "她干脆地点了点头，站到 C 走廊旁。主动去查看房间算不上什么英勇之举，但由我自己来做，心里会踏实一些。"
 
     old "Naturally, my attention was first directed at the storeroom. I opened the door with Shiroya looking on from behind. The long corridor still extended up to the door without a handle, and I stepped in to see if I could spot any change."
     new "我自然先想到储藏室。Shiroya 在身后看着，我推开了门。狭长的走廊还是老样子，一直延伸到那扇没有把手的门前。我走进去，看看有没有什么变化。"
@@ -18408,7 +18408,7 @@ translate zh_cn strings:
     new "我把这些展示柜内部都看过一遍，确认没有异样后，走向下一个房间。判断里面空无一人并不难，后面四个一模一样的房间也是如此。"
 
     old "Only the security room remained. After it, I'd go to the mechanical room, make sure nobody had entered the event room, and Shiroya would move toward hallway B. That would prevent anyone from using the event room as a bridge to remain hidden."
-    new "只剩下监控室了。查完那里，我会去机械室，确认没人进过活动室，Shiroya 则前往 B走廊。这样一来，就不会有人利用活动室当通道躲起来了。"
+    new "只剩下监控室了。查完那里，我会去机械室，确认没人进过活动室，Shiroya 则前往 B 走廊。这样一来，就不会有人利用活动室当通道躲起来了。"
 
     old "But when I opened the door, I was met with a sudden and unexpected sight.{w} My mind reeled as I stared at it, too stunned to react differently. I abruptly turned to face Shiroya, who responded to me with a plain expression.{w} I yelled at her to come over, and she sprinted toward me. Not only had I seen something that put an end to the search, but I also knew that Shiroya and I absolutely couldn't be separated."
     new "可我一推开门，骤然撞见一幅完全出乎意料的景象。{w}我怔怔地望着，脑中一片混乱，惊得做不出别的反应。我猛地转头看向 Shiroya，她神情平淡地回望我。{w}我朝她大喊，让她过来，她便向我奔来。我不只看到了足以终结这场搜寻的东西，也清楚我和 Shiroya 绝对不能分开。"
@@ -18564,7 +18564,7 @@ translate zh_cn strings:
     new "从楼梯的位置看，有几处角落根本瞧不见——桌子底下，或者靠里的几把椅子背后。再往里走几步，便发现那里并没有藏着人。"
 
     old "I doubt Erina would be in a hallway B room, but let's look before going up."
-    new "我不觉得 Erina 会在 B走廊的房间里，不过上楼之前还是先看看吧。"
+    new "我不觉得 Erina 会在 B 走廊的房间里，不过上楼之前还是先看看吧。"
 
     old "The first room we looked into was empty. Failing to stumble upon anyone made things grow gradually more unsettling... We knew someone had to have traveled with the Sekimeiya shortly before we did..."
     new "我们查看的第一间房空空如也。始终没撞见半个人影，气氛反倒一点点变得令人不安……我们很清楚，就在我们之前不久，一定有人用 Sekimeiya 穿越了时间……"
@@ -18618,7 +18618,7 @@ translate zh_cn strings:
     new "但如今不同了。只剩下我和 Shiroya 两人，这本身就足以说明局势有多致命。世界仿佛褪尽了颜色，我们只是机械地向前走，像被剪去翅膀、困在笼中的鸟。"
 
     old "I made sure the Sekimeiya was inside the cabinet and sat next to the hallway A door. Then, Shiroya leaned against the wall in front of me. More than likely, we were no match for the culprit behind those deaths, so there was no point in trying to do anything else. We had nowhere to possibly hide. Wishing for only stillness, we quietly let time carry us."
-    new "我确认 Sekimeiya 收在展示柜里，随后在通往 A走廊的那扇门旁坐下。Shiroya 则靠在我正前方的墙边。凭我们的力量，多半敌不过制造这些命案的凶手，再做别的也是徒劳。这里根本没有可以藏身的地方。我们只求一切静止，就这样安静地任时间流逝。"
+    new "我确认 Sekimeiya 收在展示柜里，随后在通往 A 走廊的那扇门旁坐下。Shiroya 则靠在我正前方的墙边。凭我们的力量，多半敌不过制造这些命案的凶手，再做别的也是徒劳。这里根本没有可以藏身的地方。我们只求一切静止，就这样安静地任时间流逝。"
 
     old "With nothing left to do, I meaninglessly ran through the possibility of trusting one of the others."
     new "既然无事可做，我便漫无边际地推想，能否信任其余人中的某一个。"
@@ -18699,7 +18699,7 @@ translate zh_cn strings:
     new "我的潜意识始终警醒，清楚自己身处无时不在的危险之中。因此，耳边刚传来最细微的声响，我的神志便立刻恢复清明。"
 
     old "As if I'd traveled through time, I opened my eyes, unaware of how long I'd been there for. Thanks to the open doors, I discerned the origin of the noise. I stared ahead, where hallway B was."
-    new "我睁开眼，仿佛穿越了时间，不知道自己在那里待了多久。门开着，我辨出了声音的来源，便朝前方望去——那是 B走廊。"
+    new "我睁开眼，仿佛穿越了时间，不知道自己在那里待了多久。门开着，我辨出了声音的来源，便朝前方望去——那是 B 走廊。"
 
     old "Wha—!"
     new "什么——！"
@@ -18741,10 +18741,10 @@ translate zh_cn strings:
     new "不……说出来可能很荒唐，但我刚才看见你了。"
 
     old "I dashed to hallway B. It was empty.{w} My mind still reeling, I reentered the event room."
-    new "我冲向 B走廊。那里空无一人。{w}我脑子仍乱成一团，又回到了活动室。"
+    new "我冲向 B 走廊。那里空无一人。{w}我脑子仍乱成一团，又回到了活动室。"
 
     old "I'm being serious. Footsteps woke me up, and I saw you in hallway B. You saw me too, but you walked toward hallway C, and there's no one here."
-    new "我是认真的。脚步声把我吵醒，我看见你在 B走廊。你也看见我了，却朝 C走廊走去——可这里根本没人。"
+    new "我是认真的。脚步声把我吵醒，我看见你在 B 走廊。你也看见我了，却朝 C 走廊走去——可这里根本没人。"
 
     old "What? How long have I been asleep?"
     new "什么？我睡了多久？"
@@ -18777,10 +18777,10 @@ translate zh_cn strings:
     new "在这里等一下。"
 
     old "I rushed out of the room and ran to hallway C. It was empty as well.{w} Had it been a hallucination? There was no way—I was sure of what I'd seen."
-    new "我冲出房间，跑向 C走廊。那里同样空无一人。{w} 难道是我的错觉？不可能——我很确定自己看见了。"
+    new "我冲出房间，跑向 C 走廊。那里同样空无一人。{w} 难道是我的错觉？不可能——我很确定自己看见了。"
 
     old "I circled the floor and entered the event room from hallway A. It appeared the Shiroya I'd seen had deliberately hidden herself, so I wasn't sure if searching in depth was a good idea."
-    new "我绕着这一层走了一圈，从 A走廊回到活动室。看来我见到的那个 Shiroya 是故意躲起来的，因此我也不确定该不该仔细搜查。"
+    new "我绕着这一层走了一圈，从 A 走廊回到活动室。看来我见到的那个 Shiroya 是故意躲起来的，因此我也不确定该不该仔细搜查。"
 
     old "Let's go to the attic. I need to see if I'm right about this."
     new "去阁楼吧。我得确认自己的猜测对不对。"
@@ -18795,7 +18795,7 @@ translate zh_cn strings:
     new "哦，也对。"
 
     old "Hallway A was still completely vacant. Shiroya had clearly seen me and chosen to walk away. It made no sense. If that was a future version of her, she already knew that I would see her."
-    new "A走廊依旧空无一人。Shiroya 明明看见了我，却选择走开。这说不通。如果那是未来的她，她早就知道我会看见她。"
+    new "A 走廊依旧空无一人。Shiroya 明明看见了我，却选择走开。这说不通。如果那是未来的她，她早就知道我会看见她。"
 
     old "It was Sai's dilemma all over again. I had just explained what I saw to Shiroya, so if she ever did travel to the past and repeat what I'd told her, she would be completing a loop with no origin. It couldn't be that she purposely let me see her just because I said so.{w} If Shiroya ever traveled again, she'd immediately recognize that the situation I described could come at any time. There was no chance for it to happen without foreknowledge, like when she'd called the elevator in the attic..."
     new "这又成了 Sai 当初的困境。我刚把自己看到的事告诉 Shiroya；如果她日后真的穿越回过去，做出我描述的那些举动，那她就等于补全了一个没有源头的循环。她不可能只因为我说过这些话，就故意让我看见她。{w} 如果 Shiroya 再穿越一次，她立刻就会明白，我描述的情形随时都可能发生。没有预知，这一幕根本不可能出现——就像她在阁楼里叫来电梯那次……"
@@ -19416,7 +19416,7 @@ translate zh_cn strings:
     new "可我们也没别的办法了吧……？"
 
     old "Assuming the elevator hasn't been used again... it should still be on floor 3. If the culprit, or one of them, is waiting next to the floor 6 elevator and we call it from here, they'd hear it going up. Then, they'd know we'd be about to board it and use it, so they could call it to intercept us."
-    new "假设电梯没再被人用过……应该还停在3楼。要是犯人——或者他们中的某个人——正守在6楼的电梯旁，而我们从这里叫电梯，他们就会听见电梯往上走。这样一来，他们就知道我们准备坐电梯，便能抢先叫走电梯，拦住我们。"
+    new "假设电梯没再被人用过……应该还停在 3 楼。要是犯人——或者他们中的某个人——正守在 6 楼的电梯旁，而我们从这里叫电梯，他们就会听见电梯往上走。这样一来，他们就知道我们准备坐电梯，便能抢先叫走电梯，拦住我们。"
 
     old "I was experiencing the most unsettling silence possible. Waiting in the storeroom wasn't an option, so I could only find three:{w} trying to use the elevator to go down, trying to lock ourselves in a bedroom, and trying to leave the attic through the main door."
     new "我从未体会过如此令人不安的寂静。守在储藏室不是办法，我能想到的只有三条路：{w}乘电梯下楼，躲进卧室反锁房门，或者从正门离开阁楼。"
@@ -19446,7 +19446,7 @@ translate zh_cn strings:
     new "……走吧。我们试着从正门出去。"
 
     old "Shiroya responded with a confused look, but she didn't object. We had to hope that, out of the few options we had, one would let us live. I wasn't confident I'd picked the correct one, but that applied to all of them."
-    new "Shiroya一脸困惑地看了我一眼，却没有反对。我们只能指望，在仅有的几条路里，总有一条能让我们活下来。我没有把握自己选对了，但换作其他几条，我也同样没把握。"
+    new "Shiroya 一脸困惑地看了我一眼，却没有反对。我们只能指望，在仅有的几条路里，总有一条能让我们活下来。我没有把握自己选对了，但换作其他几条，我也同样没把握。"
 
     old "We stepped into the hallway, praying that the faint noise our feet produced wasn't being conveyed to the attacker."
     new "我们走进走廊，祈祷脚下那点细微的声响不会传到袭击者耳中。"
@@ -19485,13 +19485,13 @@ translate zh_cn strings:
     new "他们确实可能直接传送进来，再用我们的钥匙开门，但那样就不会把钥匙留下。我伸手够到门，尽量离得远些，慢慢把门推开，这样万一门后有人，我也能立刻转身。"
 
     old "...But nobody was. The barren scenery of floor 6 felt almost harmless, although nothing would've made us fully lower our guard."
-    new "……但门后没有人。6楼那片空旷的景象几乎显得无害，不过无论看到什么，我们都不可能真正放下戒备。"
+    new "……但门后没有人。6 楼那片空旷的景象几乎显得无害，不过无论看到什么，我们都不可能真正放下戒备。"
 
     old "Wait, one second."
     new "等等，稍等一下。"
 
     old "Shiroya turned around and grabbed the attic key from the floor. Then, from the outside, she locked it."
-    new "Shiroya转身从地上捡起阁楼钥匙，然后从外面把门锁上了。"
+    new "Shiroya 转身从地上捡起阁楼钥匙，然后从外面把门锁上了。"
 
     old "If they're still inside and disabled the elevator, I just locked them in. If they already left, they might think we locked ourselves inside again."
     new "要是他们还在里面，而且把电梯弄停了，我这一锁就把他们关在阁楼里了。要是他们已经离开，说不定会以为我们又把自己反锁在里面了。"
@@ -19503,19 +19503,19 @@ translate zh_cn strings:
     new "每一层都布满危险的转角，袭击者可能就藏在某处；而我觉得，对方很可能守在电梯门旁，等着我们随时去乘电梯。"
 
     old "We circled through the entire sixth floor and went down the first staircase. We still had our shoes in our hands, so we were making the least amount of noise possible. Unfortunately, the strong echo amplified our steps enough to nullify the effect."
-    new "我们绕过整层6楼，从第一段楼梯下去。鞋还提在手里，我们已经尽量不发出声音。可不幸的是，强烈的回声把脚步声放大，这点小心完全白费了。"
+    new "我们绕过整层 6 楼，从第一段楼梯下去。鞋还提在手里，我们已经尽量不发出声音。可不幸的是，强烈的回声把脚步声放大，这点小心完全白费了。"
 
     old "Running through floor 5, I thought of what we'd do if the Sekimeiya hadn't been taken from the cabinet. Unable to undo our own lock, we'd be done for. Going to the security room to try and get Katei's bathroom key would be the last thing we could depend on. However, it was very likely the killer had taken it."
-    new "跑过5楼时，我想到，要是Sekimeiya并没有被人从展示柜里拿走，我们该怎么办。自己上的锁解不开，那就只有死路一条。去监控室试着拿Katei的浴室钥匙，就是我们最后的指望了。然而，凶手极有可能已经把它拿走了。"
+    new "跑过 5 楼时，我想到，要是 Sekimeiya 并没有被人从展示柜里拿走，我们该怎么办。自己上的锁解不开，那就只有死路一条。去监控室试着拿 Katei 的浴室钥匙，就是我们最后的指望了。然而，凶手极有可能已经把它拿走了。"
 
     old "We made it to floor 4. We continually made a series of turns moving down through the building; meanwhile, I kept trying to force out the thought that any of those plain walls could be the last thing we ever saw."
-    new "我们到了4楼。穿行下楼时，我们不断拐过一个又一个弯；与此同时，我一直努力把那个念头压下去——这些平平无奇的墙壁，随时可能成为我们此生最后见到的景象。"
+    new "我们到了 4 楼。穿行下楼时，我们不断拐过一个又一个弯；与此同时，我一直努力把那个念头压下去——这些平平无奇的墙壁，随时可能成为我们此生最后见到的景象。"
 
     old "{w=0.6}The same knife, the same breeze at my side... After leaving the partitions, as if the culprit had teleported behind me, I saw another missed swing that was incredibly close to taking my life. It had happened again—a sudden ambush."
     new "{w=0.6}又是那把刀，又是身侧那阵风……绕过隔板后，犯人仿佛传送到了我身后，我又一次看见挥空的刀锋，离夺走我的性命只差毫厘。又来了——又一次突袭。"
 
     old "Shiroya let out a cry at my side. We didn't stop running, but something had taken my desire to react. That time, I saw it."
-    new "Shiroya在我身旁惊叫出声。我们没有停下脚步，可我却莫名没了反应的心思。这一次，我看清了。"
+    new "Shiroya 在我身旁惊叫出声。我们没有停下脚步，可我却莫名没了反应的心思。这一次，我看清了。"
 
     old "The hand gripping the knife—and a wristwatch."
     new "握着刀的那只手——还有一块手表。"
@@ -19527,31 +19527,31 @@ translate zh_cn strings:
     new "{w=0.7}「Atsuki！{w=0.5}你这王八蛋！」{w=1.1}{nw}"
 
     old "Sai's voice echoed in my mind. Without stopping, we turned our heads around to see an enraged expression full of malice. Then, he took off behind us, knife in hand."
-    new "Sai的声音在我脑中回荡。我们没有停步，只回头望去，看见一张写满恶意的狰狞面孔。紧接着，他提着刀追了上来。"
+    new "Sai 的声音在我脑中回荡。我们没有停步，只回头望去，看见一张写满恶意的狰狞面孔。紧接着，他提着刀追了上来。"
 
     old "The chase resumed. Shiroya and I sprinted as fast as we could toward the staircase to floor 3 while I reeled at the fact that it had actually been Sai.{w} Why... and why then? His face had made it clear that trying to ask would be our end."
-    new "追逐再次开始。我和Shiroya拼命朝通往3楼的楼梯跑去，而我的脑中仍嗡嗡作响：追来的人竟然真的是Sai。{w}为什么……又为什么偏偏是那时候？他的表情已经说明，开口去问就是死路一条。"
+    new "追逐再次开始。我和 Shiroya 拼命朝通往 3 楼的楼梯跑去，而我的脑中仍嗡嗡作响：追来的人竟然真的是 Sai。{w}为什么……又为什么偏偏是那时候？他的表情已经说明，开口去问就是死路一条。"
 
     old "However, as soon as I forced my body to move, it rejected me. I understood there was no way I could run for much longer, and the same surely applied to Shiroya. As we headed toward the staircase, I thought of something."
-    new "然而，我刚强迫身体迈开步子，身体便立刻发出抗议。我明白自己撑不了多久，Shiroya想必也一样。就在奔向楼梯的途中，我想到了一件事。"
+    new "然而，我刚强迫身体迈开步子，身体便立刻发出抗议。我明白自己撑不了多久，Shiroya 想必也一样。就在奔向楼梯的途中，我想到了一件事。"
 
     old "Sai's pretty far behind... It's very likely the elevator is still on floor 3, just under the stairs, since Shiroya called it before we were attacked. If it is, we might be able to get in before he can catch us this time."
-    new "Sai已经被甩开很远……电梯很可能还停在3楼，就在楼梯下方——毕竟遇袭前Shiroya叫过电梯。如果真是这样，这次我们或许能在他追上之前进去。"
+    new "Sai 已经被甩开很远……电梯很可能还停在 3 楼，就在楼梯下方——毕竟遇袭前 Shiroya 叫过电梯。如果真是这样，这次我们或许能在他追上之前进去。"
 
     old "It sounded feasible. As soon as we got to the lower floor, we could attempt to open the elevator. If Sai had disabled it, it was likely still there. We'd concluded that he probably entered the attic through the main door, meaning that it wasn't in the attic."
-    new "这听起来可行。到了下面那层，我们就可以试着打开电梯。如果Sai把电梯停用了，它多半还停在那儿。我们已经推断出他大概是从正门进的阁楼，也就是说，电梯并不在阁楼里。"
+    new "这听起来可行。到了下面那层，我们就可以试着打开电梯。如果 Sai 把电梯停用了，它多半还停在那儿。我们已经推断出他大概是从正门进的阁楼，也就是说，电梯并不在阁楼里。"
 
     old "It was risky, but our bodies were on the verge of giving up, our lives balanced on a knife's edge."
     new "这虽然冒险，可我们的身体已经快撑不住了，命悬一线。"
 
     old "Even if Akaro's working with Sai, as long as the elevator is here, that shouldn't be a problem... If Sai's really working with him, what's likely is that Akaro was the one to go to the attic while Sai waited here to ambush us."
-    new "就算Akaro和Sai是一伙的，只要电梯在这里，应该就不成问题……如果Sai真和他联手，最可能的情况是Akaro去了阁楼，而Sai留在这里伏击我们。"
+    new "就算 Akaro 和 Sai 是一伙的，只要电梯在这里，应该就不成问题……如果 Sai 真和他联手，最可能的情况是 Akaro 去了阁楼，而 Sai 留在这里伏击我们。"
 
     old "The way it happened, I imagined Sai was hiding inside the first partition, waiting for us to pass by.{w} We began to speed down the stairs while I tried to decide on what to do. Sai hadn't started to chase us until he'd yelled my name, which had created enough distance between us to seriously consider the elevator."
-    new "从当时的情形看，我想Sai是躲在第一道隔板后，等我们经过。{w}我们加快脚步下楼，我一边盘算接下来该怎么办。Sai直到喊出我的名字才开始追，这也让我们之间拉开了足够的距离，能认真考虑走电梯这条路。"
+    new "从当时的情形看，我想 Sai 是躲在第一道隔板后，等我们经过。{w}我们加快脚步下楼，我一边盘算接下来该怎么办。Sai 直到喊出我的名字才开始追，这也让我们之间拉开了足够的距离，能认真考虑走电梯这条路。"
 
     old "Despite that, it still felt off. Our attacker was Sai—not many things slipped by him. The elevator wasn't particularly fast, but most importantly... would he really let us use it? Even though we could outrun him at full speed, trying and failing to open the elevator was time we didn't know we had, considering we weren't going to be able to keep running for long."
-    new "尽管如此，我还是觉得不对劲。袭击者是Sai——很少有事情能逃过他的眼睛。电梯并不算快，但最关键的是……他真的会让我们用电梯吗？即便全速奔跑能甩开他，可万一试着开电梯却失败，耗掉的时间我们根本浪费不起；毕竟我们撑不了多久。"
+    new "尽管如此，我还是觉得不对劲。袭击者是 Sai——很少有事情能逃过他的眼睛。电梯并不算快，但最关键的是……他真的会让我们用电梯吗？即便全速奔跑能甩开他，可万一试着开电梯却失败，耗掉的时间我们根本浪费不起；毕竟我们撑不了多久。"
 
     old "Try to enter the elevator."
     new "试着进电梯。"
@@ -19563,13 +19563,13 @@ translate zh_cn strings:
     new "这个宇宙将被冻结，只有这样才能观测它。它一旦运转起来，就会崩溃。"
 
     old "Ultimately, just before stepping onto the third floor, Atsuki changed his mind. He was exhausted, and at that point, the elevator seemed safe."
-    new "到头来，就在即将踏上三楼时，Atsuki改了主意。他实在太累，而在那一刻，电梯似乎更安全。"
+    new "到头来，就在即将踏上三楼时，Atsuki 改了主意。他实在太累，而在那一刻，电梯似乎更安全。"
 
     old "One second! I'll try to open the elevator!"
     new "等一下！我来试着打开电梯！"
 
     old "Shiroya had also been thinking about it, but she hadn't thought that Atsuki would attempt to use it."
-    new "Shiroya也考虑过这件事，但没想到Atsuki会试着使用电梯。"
+    new "Shiroya 也考虑过这件事，但没想到 Atsuki 会试着使用电梯。"
 
     old "It was next to the staircase, so it didn't take him very long to confirm it: the elevator was still on the third floor, and it hadn't been disabled. He opened it, and its empty interior came into their view."
     new "电梯就在楼梯旁，因此他没花多久便确认了情况：它仍停在三楼，也没有被停用。他打开电梯门，空荡荡的轿厢出现在两人眼前。"
@@ -19578,7 +19578,7 @@ translate zh_cn strings:
     new "好，快进去！"
 
     old "Before Sai could catch them, both of them boarded the elevator. They had enough time to press a button, but that was yet another decision to make. They looked at the panel and decided to touch one of the eight available buttons."
-    new "趁Sai还没追上，两人便钻进了电梯。他们还来得及按下一个按钮，可这又是一个必须做出的选择。他们看向按钮面板，决定按下八个可用按钮中的一个。"
+    new "趁 Sai 还没追上，两人便钻进了电梯。他们还来得及按下一个按钮，可这又是一个必须做出的选择。他们看向按钮面板，决定按下八个可用按钮中的一个。"
 
     old "Go back to the attic and lock yourselves in a bedroom."
     new "回到阁楼，把自己锁进卧室。"
@@ -19587,28 +19587,28 @@ translate zh_cn strings:
     new "改变主意"
 
     old "Atsuki's plan was simple. He wanted to take advantage of the distance they'd gained from Sai."
-    new "Atsuki的计划很简单。他想利用他们与Sai之间拉开的距离。"
+    new "Atsuki 的计划很简单。他想利用他们与 Sai 之间拉开的距离。"
 
     old "Perhaps they could trick him. He thought they were going to continue running down, so if they went back up, Sai might've thought they'd already turned toward the offices. In addition, they knew the elevator couldn't be heard if it arrived at or left the floor one was on."
-    new "也许能骗过他。Sai以为他们会继续往下跑，所以要是他们折返上楼，他说不定会以为他们已经转向办公室那边了。况且他们清楚，电梯抵达或离开自己所在的楼层时，根本听不到声响。"
+    new "也许能骗过他。Sai 以为他们会继续往下跑，所以要是他们折返上楼，他说不定会以为他们已经转向办公室那边了。况且他们清楚，电梯抵达或离开自己所在的楼层时，根本听不到声响。"
 
     old "With eyes almost closed, Atsuki waited a few seconds so that Sai would have time to arrive and miss the sound. Meanwhile, he reached into Shiroya's purse to grab the attic key and used it to unlock the floor 7 button, which he confidently pressed."
-    new "Atsuki几乎闭着眼等了几秒，好让Sai赶到时电梯的声音已经消失。与此同时，他把手伸进Shiroya的手提包，取出阁楼钥匙，用它解开了7楼按钮的锁，然后笃定地按了下去。"
+    new "Atsuki 几乎闭着眼等了几秒，好让 Sai 赶到时电梯的声音已经消失。与此同时，他把手伸进 Shiroya 的手提包，取出阁楼钥匙，用它解开了 7 楼按钮的锁，然后笃定地按了下去。"
 
     old "But what was really crossing Atsuki's mind? Had that been the plan he'd designed and decided on? Sai must've known the elevator was available, and using it would've ceased their echoing footfalls. At his side, Shiroya couldn't help but be confused by the action he'd chosen to take."
-    new "可Atsuki心里究竟在想什么？这真是他设计并定下的计划吗？Sai一定知道电梯还能用，而一旦乘上电梯，他们回荡的脚步声便会消失。在他身旁，Shiroya不禁对他选择的做法感到困惑。"
+    new "可 Atsuki 心里究竟在想什么？这真是他设计并定下的计划吗？Sai 一定知道电梯还能用，而一旦乘上电梯，他们回荡的脚步声便会消失。在他身旁，Shiroya 不禁对他选择的做法感到困惑。"
 
     old "I hate that it's come to this, but we can't escape from Sai for more than three hours. We have to put all our faith in locking ourselves up in a bedroom."
-    new "我很不愿事情变成这样，可我们躲Sai撑不过三个小时。现在只能指望把自己锁进卧室这一招了。"
+    new "我很不愿事情变成这样，可我们躲 Sai 撑不过三个小时。现在只能指望把自己锁进卧室这一招了。"
 
     old "Shiroya was speechless at his sudden change, but she couldn't object to him. She decided not to reply and trusted the decision her oldest friend had made to save both of their lives."
-    new "Shiroya被他突然的转变惊得说不出话，却也无法反对。她决定不再多言，选择相信这位相识最久的朋友，相信他这样做是为了保住两人的性命。"
+    new "Shiroya 被他突然的转变惊得说不出话，却也无法反对。她决定不再多言，选择相信这位相识最久的朋友，相信他这样做是为了保住两人的性命。"
 
     old "Up there, we'll set the chain and physically prevent the door from opening. Even if Sai has the key, he won't be able to break the door down. In case he enters... we can try to use something to defend ourselves."
-    new "上去以后，我们把门链挂好，从里面把门死死挡住。就算Sai有钥匙，他也撞不开门。万一他真进来了……我们也能试着拿东西自卫。"
+    new "上去以后，我们把门链挂好，从里面把门死死挡住。就算 Sai 有钥匙，他也撞不开门。万一他真进来了……我们也能试着拿东西自卫。"
 
     old "They had seen Sai's murderous expression and felt how strongly he'd desired their eradication. Even though the physical demand was high, keeping a chained door from opening was much more reasonable than perpetually running away."
-    new "他们见过Sai那副杀意毕露的表情，也感受过他有多想除掉他们。尽管很耗体力，但用门链挡住门不让它打开，总比永无止境地逃跑更现实。"
+    new "他们见过 Sai 那副杀意毕露的表情，也感受过他有多想除掉他们。尽管很耗体力，但用门链挡住门不让它打开，总比永无止境地逃跑更现实。"
 
     old "The elevator stopped and began to slowly open its doors. The trip had created a great deal of tension that was released when they burst out of it. They were back in the hallway they'd just escaped from, but they'd shifted their goal."
     new "电梯停了下来，门缓缓打开。这一趟下来，他们紧张到了极点，直到冲出电梯才松了口气。他们又回到了刚刚逃离的那条走廊，但目标已经改变。"
@@ -19617,58 +19617,58 @@ translate zh_cn strings:
     new "他们拔腿就跑，不再像先前那样小心绕过拐角。他们只想冲进那间卧室——在他们看来，那已是唯一的救赎。"
 
     old "Both open doors were in sight. Only the right one possessed a chain, so they didn't hesitate over which one to enter. Running, the lack of friction between Atsuki's socks and the wooden flooring almost made him trip, but he managed to steady himself. Shiroya made her way in first and immediately shut the door as soon as Atsuki joined her."
-    new "两扇敞开的门都映入眼帘。只有右边那扇挂着门链，所以他们毫不犹豫地选择了它。奔跑时，Atsuki的袜子踩在木地板上几乎没什么摩擦，险些让他摔倒，但他还是稳住了身子。Shiroya先一步进去，等Atsuki一跟进来，便立刻关上了门。"
+    new "两扇敞开的门都映入眼帘。只有右边那扇挂着门链，所以他们毫不犹豫地选择了它。奔跑时，Atsuki 的袜子踩在木地板上几乎没什么摩擦，险些让他摔倒，但他还是稳住了身子。Shiroya 先一步进去，等 Atsuki 一跟进来，便立刻关上了门。"
 
     old "On the left side of the door, the chain began to swing in response to the abrupt slam. As Atsuki hurried to check the drawers, Shiroya's trembling arm set the chain, recalling how unreliable it had been in the past."
-    new "门被猛地摔上，左侧的门链随之晃动起来。Atsuki急忙去翻抽屉，Shiroya则用发抖的手扣上门链，一边想起这东西过去有多不牢靠。"
+    new "门被猛地摔上，左侧的门链随之晃动起来。Atsuki 急忙去翻抽屉，Shiroya 则用发抖的手扣上门链，一边想起这东西过去有多不牢靠。"
 
     old "Do you see the key?"
     new "你看到钥匙了吗？"
 
     old "Atsuki remembered. He had left it in the top drawer of the stand."
-    new "Atsuki想起来了。他把钥匙放在了抽屉柜最上面的抽屉里。"
+    new "Atsuki 想起来了。他把钥匙放在了抽屉柜最上面的抽屉里。"
 
     old "\"Yes!\" He let out a cry of joy when he saw that {tip=key}it hadn't been taken{/tip}. Their chances of surviving had just drastically increased."
     new "“找到了！”看到{tip=key}钥匙没有被拿走{/tip}，他欣喜地喊出声来。他们活下来的几率顿时大增。"
 
     old "But nothing had been settled. While holding the key, the nightmarish sound of a bursting door struck Atsuki's ears. When he turned around, he saw Shiroya's body being knocked away."
-    new "可一切还没有尘埃落定。他握着钥匙，门被撞开的声响如噩梦般传来。回头时，他看见Shiroya的身体被撞飞出去。"
+    new "可一切还没有尘埃落定。他握着钥匙，门被撞开的声响如噩梦般传来。回头时，他看见 Shiroya 的身体被撞飞出去。"
 
     old "Past the door, the terrifying silhouette of Sai paralyzed Atsuki's mind. The knife was still gripped in his right hand, and as soon as he saw Atsuki's defeated expression, Sai grinned."
-    new "门后，Sai那骇人的身影让Atsuki的脑子一片空白。他右手仍紧握着刀，一看到Atsuki那副认命的表情，便咧嘴笑了。"
+    new "门后，Sai 那骇人的身影让 Atsuki 的脑子一片空白。他右手仍紧握着刀，一看到 Atsuki 那副认命的表情，便咧嘴笑了。"
 
     old "On the floor, Shiroya yelled desperately, but Sai ignored her. He began to approach Atsuki, who stared at him in regret. He hadn't even had time to grab the screwdriver."
-    new "Shiroya倒在地板上拼命喊叫，Sai却置若罔闻。他朝Atsuki逼近，而Atsuki只是悔恨地望着他。Atsuki甚至没来得及去拿螺丝刀。"
+    new "Shiroya 倒在地板上拼命喊叫，Sai 却置若罔闻。他朝 Atsuki 逼近，而 Atsuki 只是悔恨地望着他。Atsuki 甚至没来得及去拿螺丝刀。"
 
     old "\"Stop!\"{w} Shiroya cried again, but anything she could say was meaningless to Sai, who was certain of her fate."
-    new "“住手！”{w}Shiroya再次喊道，可她说什么对Sai都已毫无意义——他早已认定她难逃一死。"
+    new "“住手！”{w}Shiroya 再次喊道，可她说什么对 Sai 都已毫无意义——他早已认定她难逃一死。"
 
     old "Atsuki's hands let go of his shoes, and he made his first step backward, inevitably backing himself into the wall. When he made eye contact with his killer, he noticed Sai had a bit of blood in his mouth. Such trivial information had become utterly pointless, but he thought that blood might've dripped off him some time in the past."
-    new "Atsuki松开了手里的鞋，向后退了第一步，结果还是把自己逼到了墙边。与杀自己的人对上视线时，他注意到Sai嘴边沾着一点血。这种无关紧要的信息此刻已经毫无用处，可他还是忍不住想，那血或许是之前从Sai身上滴下来的。"
+    new "Atsuki 松开了手里的鞋，向后退了第一步，结果还是把自己逼到了墙边。与杀自己的人对上视线时，他注意到 Sai 嘴边沾着一点血。这种无关紧要的信息此刻已经毫无用处，可他还是忍不住想，那血或许是之前从 Sai 身上滴下来的。"
 
     old "He made no attempt at putting that information to use. His mind had broken down, and he couldn't move. He'd realized his reckless action had resulted in not only his own death, but Shiroya's."
-    new "他根本没打算利用这条信息。他的思绪已经崩溃，身体也动弹不得。他意识到，自己的鲁莽不仅害死了自己，也害死了Shiroya。"
+    new "他根本没打算利用这条信息。他的思绪已经崩溃，身体也动弹不得。他意识到，自己的鲁莽不仅害死了自己，也害死了 Shiroya。"
 
     old "She placed her hand on the floor and attempted to stand up. Wasting no time, she launched herself toward Sai, whose murderous aura had spoken every needed word."
-    new "她把手撑在地上，试图站起来。她毫不迟疑，朝Sai扑了过去；Sai浑身散发的杀意已经说明了一切。"
+    new "她把手撑在地上，试图站起来。她毫不迟疑，朝 Sai 扑了过去；Sai 浑身散发的杀意已经说明了一切。"
 
     old "Once again, she was ignored, and instead, Sai dashed forward. ...Atsuki had no time to even react."
-    new "她又一次被无视，Sai却向前冲去。……Atsuki连反应的时间都没有。"
+    new "她又一次被无视，Sai 却向前冲去。……Atsuki 连反应的时间都没有。"
 
     old "When he looked down, he saw the knife had pierced through his stomach. \"So this is how being stabbed feels\". Such a ridiculous thought was all that crossed his mind. The sensation surprised him; it hadn't been as painful as he'd expected."
     new "他低头看去，刀已经刺穿了他的腹部。“原来被刺中是这种感觉。”他脑中闪过的竟只有这个荒唐的念头。那感觉让他意外——并没有他预想中那么疼。"
 
     old "But his body crumpled down, unable to keep supporting itself. From a lower perspective, he saw that Sai's face had become even more warped. Behind him, Shiroya's fell into disrepair. She reached for Atsuki, but Sai did not allow it."
-    new "可他的身体再也支撑不住，瘫倒下去。从更低的位置望去，他看到Sai的脸扭曲得更厉害了。他身后，Shiroya的脸也彻底垮了。她伸手想够Atsuki，Sai却不允许。"
+    new "可他的身体再也支撑不住，瘫倒下去。从更低的位置望去，他看到 Sai 的脸扭曲得更厉害了。他身后，Shiroya 的脸也彻底垮了。她伸手想够 Atsuki，Sai 却不允许。"
 
     old "Mercilessly, he moved his arm in an arc, drawing a long horizontal cut through Shiroya's chest. Inwardly, Atsuki cried in anguish.{w} But Sai frowned. After instinctively reacting to Shiroya's attempt at aiding Atsuki, he looked at his second victim in disbelief."
-    new "他毫不留情地挥臂划出一道弧线，在Shiroya胸前横着划开一道长长的口子。Atsuki在心里痛苦地嘶喊。{w}可Sai却皱起了眉。他本能地对Shiroya救助Atsuki的举动做出反应，随后难以置信地看向自己的第二个受害者。"
+    new "他毫不留情地挥臂划出一道弧线，在 Shiroya 胸前横着划开一道长长的口子。Atsuki 在心里痛苦地嘶喊。{w}可 Sai 却皱起了眉。他本能地对 Shiroya 救助 Atsuki 的举动做出反应，随后难以置信地看向自己的第二个受害者。"
 
     old "\"{tip=pendulum}What...?{/tip}\" He sounded surprised, but soon snapped out of it. Before Atsuki could make a last effort at understanding why they'd had to be finished off like that, Sai jumped back at him and stabbed him a second time."
-    new "“{tip=pendulum}什么……？{/tip}”他的声音里透着惊讶，但很快便回过神来。Atsuki还来不及用最后一口气想清楚，他们为什么非得这样被了结，Sai就扑了回来，第二次刺中了他。"
+    new "“{tip=pendulum}什么……？{/tip}”他的声音里透着惊讶，但很快便回过神来。Atsuki 还来不及用最后一口气想清楚，他们为什么非得这样被了结，Sai 就扑了回来，第二次刺中了他。"
 
     old "And then a third, and a fourth... All of them felt much more painful, but he couldn't move. \"You brought this on yourself, you fucking idiot!\"{w} Those words were received as static noise. An irreversible cloudiness began to fill Atsuki's consciousness, and eventually, his brain stopped interpreting the splashes of blood that every stab produced, shortly cutting off forever."
-    new "接着是第三刀、第四刀……每一刀都比之前疼得多，可他已经动弹不得。“这是你自找的，你这该死的蠢货！”{w}那些话落进他耳中，只剩一片杂音。不可逆转的混沌开始充满Atsuki的意识；最终，他的大脑不再去辨认每一刀溅起的血，很快便彻底停止了运作。"
+    new "接着是第三刀、第四刀……每一刀都比之前疼得多，可他已经动弹不得。“这是你自找的，你这该死的蠢货！”{w}那些话落进他耳中，只剩一片杂音。不可逆转的混沌开始充满 Atsuki 的意识；最终，他的大脑不再去辨认每一刀溅起的血，很快便彻底停止了运作。"
 
     old "Ending: Pendulum"
     new "结局：钟摆"
@@ -19680,19 +19680,19 @@ translate zh_cn strings:
     new "自我因果"
 
     old "When Atsuki ran down through all the buttons, he realized there was one he hadn't considered. Above the others, a red button with the word \"Stop\" immediately grabbed his attention."
-    new "Atsuki扫过所有按钮后，意识到自己漏掉了一个。其余按钮上方，一个写着“停止”的红色按钮立刻吸引了他的注意。"
+    new "Atsuki 扫过所有按钮后，意识到自己漏掉了一个。其余按钮上方，一个写着“停止”的红色按钮立刻吸引了他的注意。"
 
     old "The stop button! We'll be safe if we lock ourselves in here!"
     new "停止按钮！只要把自己锁在这里面，我们就安全了！"
 
     old "Shiroya's eyes widened in amazement. Both of them had failed to recall its existence.{w} They thought back on Katei's words. He'd told them that if the button was pressed while the elevator was moving, only an entity from outside the tower could enable it again."
-    new "Shiroya惊讶地睁大了眼睛。两人都忘了还有这个按钮。{w}他们回想起Katei的话。他说过，如果电梯运行时按下那个按钮，就只有塔外的人才可能让它重新启动。"
+    new "Shiroya 惊讶地睁大了眼睛。两人都忘了还有这个按钮。{w}他们回想起 Katei 的话。他说过，如果电梯运行时按下那个按钮，就只有塔外的人才可能让它重新启动。"
 
     old "Before Sai had time to arrive and open the door, Atsuki rushed to press the floor 4 button. That was solely done to begin motion, since stopping it while stationary might've left the outer button functional."
-    new "趁Sai还没来得及赶来开门，Atsuki急忙按下四楼按钮。这么做只是为了先让电梯动起来，因为若在静止时按下停止按钮，外面的按钮说不定仍能使用。"
+    new "趁 Sai 还没来得及赶来开门，Atsuki 急忙按下四楼按钮。这么做只是为了先让电梯动起来，因为若在静止时按下停止按钮，外面的按钮说不定仍能使用。"
 
     old "As soon as they departed the third floor, Atsuki pressed the stop button. Without any delay, the whole structure abruptly ceased moving and kept itself suspended between the third and fourth floors."
-    new "他们刚离开三楼，Atsuki便按下停止按钮。电梯立刻停住，悬在三楼和四楼之间。"
+    new "他们刚离开三楼，Atsuki 便按下停止按钮。电梯立刻停住，悬在三楼和四楼之间。"
 
     old "There we go... It worked!"
     new "好……成功了！"
@@ -19842,10 +19842,10 @@ translate zh_cn strings:
     new "最后一段楼梯就在前方。我们的速度已经慢了下来，但 Sai 始终没能缩短我们之间的距离。还能听见他的脚步声，他仍从上一段楼梯上往下追。"
 
     old "When we crossed the door in the middle of the staircase, we saw the floor of hallway A. Without hesitating, we kept running toward the door in the middle."
-    new "我们穿过楼梯中段的那扇门，A走廊出现在眼前。我们没有迟疑，继续朝正中的门跑去。"
+    new "我们穿过楼梯中段的那扇门，A 走廊出现在眼前。我们没有迟疑，继续朝正中的门跑去。"
 
     old "There was another drop of blood... on the floor of hallway C."
-    new "C走廊的地板上又有一滴血……"
+    new "C 走廊的地板上又有一滴血……"
 
     old "It looked recent too..."
     new "看上去也是刚留下不久的……"
@@ -19884,7 +19884,7 @@ translate zh_cn strings:
     new "走吧。去哪儿都行，至少得待在走廊里，才能看见他过来。"
 
     old "The hallway B door hadn't been closed. We rushed to it, but that thoughtless action immediately proved to be a critical mistake."
-    new "B走廊的门没有关上。我们冲了过去，可这不假思索的举动，立刻成了致命错误。"
+    new "B 走廊的门没有关上。我们冲了过去，可这不假思索的举动，立刻成了致命错误。"
 
     old "...There we go.{w=0.5} You two were starting to really tire me out."
     new "……找到了。{w=0.5} 你们俩还真让我费了不少劲。"
@@ -20082,7 +20082,7 @@ translate zh_cn strings:
     new "是，很久以前了。"
 
     old "...{w}Was it in the farthest back room in hallway B? B6?"
-    new "……{w}是在 B走廊最里面那间？B6？"
+    new "……{w}是在 B 走廊最里面那间？B6？"
 
     old "I thought about it again. The origin of that Sekimeiya still didn't make sense."
     new "我又想了想。那个 Sekimeiya 的来历依旧说不通。"
@@ -20133,7 +20133,7 @@ translate zh_cn strings:
     new "没有。我没杀任何人。"
 
     old "Don't lie. You have a knife which was definitely used to kill Erina.{w} You're trying to trick us, aren't you? You used the Sekimeiya to escape the tower, and then you entered again through the storeroom with that knife that you brought from the outside.{w} You traveled from the hallway B room, which is how you knew we found the Sekimeiya there.{w} The state we saw Akaro in... did you do that?"
-    new "少骗人。你手里那把刀，分明就是杀死 Erina 的凶器。{w}你想骗我们，对吧？你用 Sekimeiya 逃出了塔，然后带着从外面弄来的那把刀，从储藏室重新进来。{w}你是从B走廊那间房穿越回来的——所以你才知道我们在那里找到了 Sekimeiya。{w}我们看到 Akaro 时他那副样子……也是你干的？"
+    new "少骗人。你手里那把刀，分明就是杀死 Erina 的凶器。{w}你想骗我们，对吧？你用 Sekimeiya 逃出了塔，然后带着从外面弄来的那把刀，从储藏室重新进来。{w}你是从 B 走廊那间房穿越回来的——所以你才知道我们在那里找到了 Sekimeiya。{w}我们看到 Akaro 时他那副样子……也是你干的？"
 
     old "Regarding where I found this knife... I just did. I'm not gonna tell you where, but I found it inside this building, poorly hidden."
     new "至于这把刀是从哪儿找到的……反正是找到了。具体在哪儿我不会说，但就在这栋楼里，藏得也不怎么高明。"
@@ -20208,7 +20208,7 @@ translate zh_cn strings:
     new "你们俩什么都不懂，却自以为都懂，真是可笑。{w}没错，我不想动刀，是因为现在靠武力制服你们反而是我输。我得再进一步，让你们看看自己的抵抗有多可悲。"
 
     old "Without abandoning his unsettling smirk, he dashed out of the room, toward hallway B."
-    new "他带着那抹令人发毛的笑，冲出了房间，朝B走廊奔去。"
+    new "他带着那抹令人发毛的笑，冲出了房间，朝 B 走廊奔去。"
 
     old "I didn't understand anything, but Sai had a plan. Given what had happened the previous time, I hesitated to chase after him, but I immediately realized that was a mistake.{w} To prevent him from completely leaving our line of sight, I sprinted toward the door and looked down the hallway."
     new "我完全摸不着头脑，但 Sai 一定有计划。想起上次发生的事，我迟疑着不敢追上去，可随即意识到这是错的。{w}为了不让他彻底脱离视线，我冲向门口，望向走廊。"
@@ -20217,7 +20217,7 @@ translate zh_cn strings:
     new "我还没跑到门口，就听见一声摔门的巨响。等我赶到，眼前只有一排紧闭的门，看不出是哪一扇发出的声音。"
 
     old "...He has to be inside one of them. No way he had time to get to hallway C or the lobby."
-    new "……他一定在其中一间里。他不可能有时间跑到C走廊或大厅。"
+    new "……他一定在其中一间里。他不可能有时间跑到 C 走廊或大厅。"
 
     old "Going off what he said, I figured he would have created that noise to lure us out and make us mistakenly think that he was still in the hallway, but that couldn't be it—with such a brief window of time, he was definitely in one of those rooms."
     new "按他说的那些话推测，那声巨响多半是他故意弄出来引我们出去，好让我们误以为他还在走廊上。但不可能只是这样——时间那么短，他肯定就在其中一间房里。"
@@ -20238,10 +20238,10 @@ translate zh_cn strings:
     new "他的目标显然就是打开 Sekimeiya 展示柜，所以办法很简单。"
 
     old "It seems he understands how the Sekimeiya works better than us... and it's still possible another one exists.{w} If he entered the room where he knew the other Sekimeiya was, he could've gone back to the past. Maybe he thought both of us would chase behind him and he could immediately enter the event room from hallway A.{w} That's why it should be fine if you stay here, looking at the hallway. I'll open the doors while you make sure Sai doesn't leave and nobody enters from the other side."
-    new "他似乎比我们更清楚 Sekimeiya 的运作方式……而且，很可能还有另一个。{w}如果他进了自己知道放着另一个 Sekimeiya 的房间，就能回到过去。他也许以为我们俩都会追在他身后，这样他就能立刻从A走廊进入活动室。{w}所以，你留在这里盯着走廊就好。我来开门，你负责看住 Sai，别让他跑掉，也别让任何人从另一头进来。"
+    new "他似乎比我们更清楚 Sekimeiya 的运作方式……而且，很可能还有另一个。{w}如果他进了自己知道放着另一个 Sekimeiya 的房间，就能回到过去。他也许以为我们俩都会追在他身后，这样他就能立刻从 A 走廊进入活动室。{w}所以，你留在这里盯着走廊就好。我来开门，你负责看住 Sai，别让他跑掉，也别让任何人从另一头进来。"
 
     old "Shiroya walked back and closed the hallway A door, hindering any entrance. She nodded, knowing we couldn't just ignore him."
-    new "Shiroya 走回去关上了A走廊的门，堵住了那一侧的入口。她点了点头，也明白我们不能就这么放着他不管。"
+    new "Shiroya 走回去关上了 A 走廊的门，堵住了那一侧的入口。她点了点头，也明白我们不能就这么放着他不管。"
 
     old "Just watch out, okay? He dropped the knife to bait us into following him. He sounded pretty confident, and knowing Sai, he's got some plan..."
     new "你小心点，好吗？他扔下刀，就是想引我们追过去。他语气那么笃定，以 Sai 的性子，肯定有算计……"
@@ -20304,13 +20304,13 @@ translate zh_cn strings:
     new "我走进下一间水晶展室，照旧匆匆搜了一遍，确认里面既没有 Sai，也没有 Sekimeiya。"
 
     old "From the event room, Shiroya let me know that nothing had happened on her end. She was looking at hallway B to prevent Sai's escape while paying very close attention to the door behind her."
-    new "Shiroya 从活动室那边告诉我，她那边没有动静。她一边盯着 B走廊，防止 Sai 逃走，一边留意着身后的门。"
+    new "Shiroya 从活动室那边告诉我，她那边没有动静。她一边盯着 B 走廊，防止 Sai 逃走，一边留意着身后的门。"
 
     old "Perhaps Sai could enter from it at any time, make it to the cabinet faster than Shiroya, and then overpower her. However, he willingly gave up his knife, and that was his best opportunity to do so."
     new "Sai 说不定随时会从那扇门进来，抢在 Shiroya 之前冲到展示柜前，再把她制住。可他却主动交出了刀，而那本来是他动手的最好机会。"
 
     old "Next, I entered room B4. It exuded a sinister aura, exhibiting Naomi's and Erina's deaths. Trying to ignore my sudden heartache, I inspected every cabinet where Sai or the Sekimeiya could be.{w} As usual, they were all empty."
-    new "接着我走进 B4房间。这里透着一股不祥的气息，Naomi 和 Erina 就死在此处。我强压下心头骤然的刺痛，把 Sai 或 Sekimeiya 可能藏身的展示柜一一查过。{w} 和之前一样，全是空的。"
+    new "接着我走进 B4 房间。这里透着一股不祥的气息，Naomi 和 Erina 就死在此处。我强压下心头骤然的刺痛，把 Sai 或 Sekimeiya 可能藏身的展示柜一一查过。{w} 和之前一样，全是空的。"
 
     old "Just three more... We have to find something in one of these."
     new "只剩三间了……总得在其中一间里找到点什么。"
@@ -20328,7 +20328,7 @@ translate zh_cn strings:
     new "只剩最后一间了……难道说，我们恰好把对的那间留到了最后？"
 
     old "Shiroya looked unsure. She was constantly glancing behind her while giving Sai no time to escape hallway B."
-    new "Shiroya 神情有些迟疑。她一次次回头张望，却始终没给 Sai 逃出 B走廊的空隙。"
+    new "Shiroya 神情有些迟疑。她一次次回头张望，却始终没给 Sai 逃出 B 走廊的空隙。"
 
     old "I opened the door and stepped into the last crystal room. Nothing appeared different from the others. To prevent a sudden attack, I'd been getting used to immediately looking behind the doors. That first step was completed without an issue."
     new "我推开门，走进最后一间水晶展室。这里看上去和其余几间并无不同。为防突袭，我已经习惯了进门先看门后。这一步没有出任何岔子。"
@@ -20340,7 +20340,7 @@ translate zh_cn strings:
     new "掀开最后一个柜盖时，事情终于有了定论：Sai 哪儿都不在。"
 
     old "Feeling defeated, I returned to hallway B and rejoined Shiroya."
-    new "我满心挫败，回到 B走廊，与 Shiroya 会合。"
+    new "我满心挫败，回到 B 走廊，与 Shiroya 会合。"
 
     old "I don't get it... There's not much he could've done."
     new "我想不明白……他能做的事应该不多。"
@@ -20358,7 +20358,7 @@ translate zh_cn strings:
     new "可他为什么要那样做？他明明知道另一个 Sekimeiya 在哪儿，真会特意去拿展示柜里的那个吗？"
 
     old "And was his plan simply to use it, lure us out while he trusted his hiding spot, and enter the event room from hallway A? There's no way, right?"
-    new "他的计划难道就是先用它把我们引出来，再仗着自己藏得够隐蔽，从 A走廊进入活动室？这怎么想都不可能吧？"
+    new "他的计划难道就是先用它把我们引出来，再仗着自己藏得够隐蔽，从 A 走廊进入活动室？这怎么想都不可能吧？"
 
     old "Probably not... He knew one of us would stay here."
     new "大概不会……他知道我们总有一个会留下。"
@@ -20367,7 +20367,7 @@ translate zh_cn strings:
     new "是啊。他丢下刀，好让我们去追他，可他绝不可能以为我们两个都会去追。"
 
     old "Do you think he had time to go to hallway C or the lobby?"
-    new "你觉得他有时间跑去 C走廊或大厅吗？"
+    new "你觉得他有时间跑去 C 走廊或大厅吗？"
 
     old "He wasn't very fast when he was chasing us, and I doubt he faked his speed just for this... I suppose we can't completely rule it out, but I didn't hear his footsteps in the distance."
     new "他追我们的时候跑得并不快，我不觉得他跑那么慢是故意装出来的……我想也不能完全排除，但我在远处没听见脚步声。"
@@ -20376,7 +20376,7 @@ translate zh_cn strings:
     new "不管 Sai 在盘算什么……我们都得阻止他。他也许已经放弃杀我们，但也可能只是察觉到了什么要紧的事，才暂时没有动手。"
 
     old "We need to search hallway A, but the lobby and hallway C are a problem.{w} Wait here, watching over this hallway and the other door like you were doing. I'll be back in a second."
-    new "A走廊得搜一遍，可大厅和 C走廊是个麻烦。{w} 你守在这儿，照刚才那样看着这条走廊和另一扇门。我很快就回来。"
+    new "A 走廊得搜一遍，可大厅和 C 走廊是个麻烦。{w} 你守在这儿，照刚才那样看着这条走廊和另一扇门。我很快就回来。"
 
     old "I took off toward the lobby. Nobody was there, and I made sure to check that Sai wasn't behind the columns and couch. It was unlikely for him to hide in the mechanical room, but I had to look."
     new "我朝大厅跑去。那里空无一人。我还特意查看了柱子后面和沙发后面，确认 Sai 不在。他不太可能藏在机械室，但我还是得去查一眼。"
@@ -20391,25 +20391,25 @@ translate zh_cn strings:
     new "我心里清楚接下来该做什么，便沿楼梯返回。"
 
     old "Instead of joining Shiroya through hallway B, I entered hallway A and opened the door to the event room."
-    new "我没有从 B走廊过去与 Shiroya 会合，而是走进 A走廊，推开了活动室的门。"
+    new "我没有从 B 走廊过去与 Shiroya 会合，而是走进 A 走廊，推开了活动室的门。"
 
     old "It startled her, but she quickly realized it was me."
     new "她吃了一惊，但很快认出是我。"
 
     old "Wait, don't come over. The lobby is empty, and from here, I can see hallway A, the event room, and the way to the other floors..."
-    new "等等，别过来。大厅是空的，而且从这里能看到 A走廊、活动室，还有通往其他楼层的路……"
+    new "等等，别过来。大厅是空的，而且从这里能看到 A 走廊、活动室，还有通往其他楼层的路……"
 
     old "Do what I did from the other side. Check the bathrooms and come here through hallway A. If you do that, we'll have successfully isolated this hallway, and we'll be able to make sure nobody enters from floor 2."
-    new "照我刚才的路线，从另一侧走一遍。检查洗手间，然后从A走廊过来。这样这条走廊就被我们彻底隔开了，也能确保没人从二楼进来。"
+    new "照我刚才的路线，从另一侧走一遍。检查洗手间，然后从 A 走廊过来。这样这条走廊就被我们彻底隔开了，也能确保没人从二楼进来。"
 
     old "Got it."
     new "明白了。"
 
     old "She disappeared from view, walking toward hallway C. For some seconds, I did what she'd been doing earlier: keep track of the event room and the hallway simultaneously."
-    new "她朝C走廊走去，身影从视野里消失。有那么几秒，我学着她先前的样子，同时留意活动室和走廊的动静。"
+    new "她朝 C 走廊走去，身影从视野里消失。有那么几秒，我学着她先前的样子，同时留意活动室和走廊的动静。"
 
     old "As soon as she appeared from hallway C, I could stop focusing on the event room because nobody could've been behind us. I knew not to lower my guard, though, given Sai's evident confidence."
-    new "她一从C走廊现身，我就不必再盯着活动室了——我们身后已经不可能有人。可看Sai那副笃定的样子，我知道不能就此松懈。"
+    new "她一从 C 走廊现身，我就不必再盯着活动室了——我们身后已经不可能有人。可看 Sai 那副笃定的样子，我知道不能就此松懈。"
 
     old "I saw her trying to open the elevator door, but it wasn't there. Then, she sprinted toward me."
     new "我看见她试着打开电梯门，可电梯不在那里。紧接着，她朝我飞奔过来。"
@@ -20442,40 +20442,40 @@ translate zh_cn strings:
     new "我把话说明白。你们要是敢靠近，我立刻碰它，然后消失。哪怕只是回到稍早一点的时间，对我也足够了。"
 
     old "...All you need for what? You'd leave the Sekimeiya with us."
-    new "……足够做什么？你一走，Sekimeiya可就留在我们手上了。"
+    new "……足够做什么？你一走，Sekimeiya 可就留在我们手上了。"
 
     old "I don't care about that. I've definitely thought about what I'm doing, don't worry."
     new "那无所谓。我在做什么，自己早就想清楚了，不用担心。"
 
     old "Even though it wasn't visible, as soon as he'd gotten the Sekimeiya out of the cabinet, it started to build up time and energy. I was able to see the cabinet key in his other hand, explaining how he'd been able to get it open so easily."
-    new "虽然肉眼看不出来，但从他把Sekimeiya从展示柜里取出的那一刻起，它就开始积蓄时间与能量。我也看见他另一只手里握着展示柜的钥匙——难怪他能那么轻易地打开。"
+    new "虽然肉眼看不出来，但从他把 Sekimeiya 从展示柜里取出的那一刻起，它就开始积蓄时间与能量。我也看见他另一只手里握着展示柜的钥匙——难怪他能那么轻易地打开。"
 
     old "What's with those faces? Are you that surprised to see me again?"
     new "都什么表情？再见到我，有这么吃惊吗？"
 
     old "Don't be silly. You weren't in hallway B. You probably just traveled from the future and arrived someplace I'd already investigated."
-    new "少装傻。你根本不在B走廊。你多半是从未来穿越回来，落在我已经查过的地方了。"
+    new "少装傻。你根本不在 B 走廊。你多半是从未来穿越回来，落在我已经查过的地方了。"
 
     old "But I didn't do that at all. I haven't touched the Sekimeiya once since I last talked with you."
-    new "可我根本没这么干。自从上次和你们说完话，我一次都没碰过Sekimeiya。"
+    new "可我根本没这么干。自从上次和你们说完话，我一次都没碰过 Sekimeiya。"
 
     old "Don't lie. You had the other Sekimeiya hidden somewhere, and you activated it to go back to the past. You'll touch it again in the future, and you'll appear in one of the hallway B rooms I just checked. Maybe you just traveled some seconds into the past from one room to the other, making it all more simple. Am I wrong?"
-    new "别撒谎。你把另一个Sekimeiya藏在某处，启动它回到了过去。未来的你还会再碰它一次，然后出现在我刚查过的B走廊某个房间里。说不定你只是从一个房间穿越回几秒之前，落到另一个房间，这样一来就简单多了。我说错了吗？"
+    new "别撒谎。你把另一个 Sekimeiya 藏在某处，启动它回到了过去。未来的你还会再碰它一次，然后出现在我刚查过的 B 走廊某个房间里。说不定你只是从一个房间穿越回几秒之前，落到另一个房间，这样一来就简单多了。我说错了吗？"
 
     old "Didn't I just tell you that? Yes."
     new "我不是刚说过吗？没错。"
 
     old "I also just said what my plan relies on: I must go back to the past, but I don't need to go too far. If I had another Sekimeiya hidden, what would the point of using this one be? I would just go back to the past with the other one I have, right?"
-    new "我也刚说过我的计划靠的是什么：我必须回到过去，但不用回得太远。如果我另藏了一件Sekimeiya，那还用这一件做什么？直接拿手上那件回去不就行了？"
+    new "我也刚说过我的计划靠的是什么：我必须回到过去，但不用回得太远。如果我另藏了一件 Sekimeiya，那还用这一件做什么？直接拿手上那件回去不就行了？"
 
     old "This is an actual question. If I know where another Sekimeiya is like you say, why would I not simply use that one?"
-    new "我是认真在问。如果真像你说的，我知道另一件Sekimeiya在哪儿，那我为什么不干脆用那一件？"
+    new "我是认真在问。如果真像你说的，我知道另一件 Sekimeiya 在哪儿，那我为什么不干脆用那一件？"
 
     old "I don't know! But enlighten us, how come you weren't anywhere if you didn't use the Sekimeiya?"
-    new "我不知道！那你倒是说说，既然没用Sekimeiya，怎么会到处都找不到你？"
+    new "我不知道！那你倒是说说，既然没用 Sekimeiya，怎么会到处都找不到你？"
 
     old "Oh, are you just trying to be funny? You said you haven't touched the Sekimeiya, but you simply got caught up in the range of a travel you knew you'd create after traveling, right? So you didn't actually \"touch\" it."
-    new "哦，你这是在玩文字游戏吧？你说自己没碰过Sekimeiya，可你只是被自己穿越后形成的范围卷了进去——你明知道穿越后会形成那个范围，对吧？所以你其实并没有真的「碰」它。"
+    new "哦，你这是在玩文字游戏吧？你说自己没碰过 Sekimeiya，可你只是被自己穿越后形成的范围卷了进去——你明知道穿越后会形成那个范围，对吧？所以你其实并没有真的「碰」它。"
 
     old "You just jumped ten steps too far, Atsuki. It's baffling how easy it is to trick you.{w} I really just relied on a trick I felt could work, which you might discover eventually."
     new "Atsuki，你这步子迈得太大了。骗你竟然这么容易，真让人吃惊。{w}我不过是靠了一个自认为行得通的把戏，你最终也许能想明白。"
@@ -20484,10 +20484,10 @@ translate zh_cn strings:
     new "……什么把戏！？"
 
     old "I don't feel like telling you. Take my word for it, though—I did not travel with the Sekimeiya."
-    new "我不太想说。不过你信我一句——我没有用Sekimeiya穿越。"
+    new "我不太想说。不过你信我一句——我没有用 Sekimeiya 穿越。"
 
     old "There's no way. You weren't in hallway B. Your only way out was going to the past."
-    new "不可能。你不在B走廊。你唯一的出路就是回到过去。"
+    new "不可能。你不在 B 走廊。你唯一的出路就是回到过去。"
 
     old "*sigh*{w} Aren't you missing a really easy way I could've escaped?"
     new "唉……{w}你们是不是没想到，我本来有个特别简单的办法能脱身？"
@@ -20496,7 +20496,7 @@ translate zh_cn strings:
     new "算了，告诉你们。我已经不需要她配合了。"
 
     old "Sorry, Shiroya, I'm nullifying our deal. Atsuki deserves to know what happened.{w} It was simple. Atsuki, the first room you went to was the cleaning room, right? You were close—I was in the staff room.{w} The moment you entered it, I left. In the hallway, Shiroya winked at me and let me escape. I feel awful keeping you in the dark, honestly."
-    new "抱歉，Shiroya，我们的交易作废。Atsuki有资格知道真相。{w}事情很简单。Atsuki，你最先去的是清洁间，对吧？只差一点——我当时在员工室。{w}你进门的那一刻，我就离开了。在走廊里，Shiroya朝我眨了眨眼，放我走了。说真的，一直把你蒙在鼓里，我心里过意不去。"
+    new "抱歉，Shiroya，我们的交易作废。Atsuki 有资格知道真相。{w}事情很简单。Atsuki，你最先去的是清洁间，对吧？只差一点——我当时在员工室。{w}你进门的那一刻，我就离开了。在走廊里，Shiroya 朝我眨了眨眼，放我走了。说真的，一直把你蒙在鼓里，我心里过意不去。"
 
     old "What are you talking about!? Why would I let you go!?"
     new "你在说什么！？我凭什么放你走！？"
@@ -20505,7 +20505,7 @@ translate zh_cn strings:
     new "装傻是吧？无所谓。你尽管继续骗他，我不在乎。"
 
     old "You're not gonna trick me, Sai. You used the Sekimeiya in some way."
-    new "你骗不了我的，Sai。你肯定以某种方式用了Sekimeiya。"
+    new "你骗不了我的，Sai。你肯定以某种方式用了 Sekimeiya。"
 
     old "As if I'd ever side with you. You're a horrible person."
     new "我怎么可能和你一伙。你这个人坏透了。"
@@ -20514,7 +20514,7 @@ translate zh_cn strings:
     new "这话真伤人。我还真以为我们之间有点交情。"
 
     old "I'm kidding, of course. I just used my invisibility cloak. Now I'll peace out and appear somewhere in the past. After I do what I need to do, I'll show up again, so you won't have to wait too long for me. From your perspective, I'll probably enter from the door as soon as I disappear. I bet a future version of me is waiting in hallway B for his cue to enter."
-    new "当然是开玩笑。我只是用了隐身斗篷。现在我这就走人，在过去的某个地方现身。等我做完该做的事，还会再出现，所以你们不用等我太久。在你们看来，我大概会刚一消失就从门口走进来。我敢说，未来的我正待在B走廊，等着进去的时机呢。"
+    new "当然是开玩笑。我只是用了隐身斗篷。现在我这就走人，在过去的某个地方现身。等我做完该做的事，还会再出现，所以你们不用等我太久。在你们看来，我大概会刚一消失就从门口走进来。我敢说，未来的我正待在 B 走廊，等着进去的时机呢。"
 
     old "Stop! What do you even need to do? You said you didn't necessarily need to travel too far back. Why not?"
     new "等等！你到底要做什么？你说过不一定非得回到很远之前。为什么？"
@@ -20523,19 +20523,19 @@ translate zh_cn strings:
     new "你继续想，说不定这回总算能猜对一次。我不介意再多等一会儿。"
 
     old "He put the cabinet key in his pocket, signaling that he could use his free hand at any time to activate the Sekimeiya."
-    new "他把展示柜的钥匙收进口袋，这无异于告诉我：他随时都能用空出来的那只手启动Sekimeiya。"
+    new "他把展示柜的钥匙收进口袋，这无异于告诉我：他随时都能用空出来的那只手启动 Sekimeiya。"
 
     old "Fuck! We can't let him travel. I'm not sure what he's doing, but he just has to go a few minutes back in time... He might need it to escape from us in hallway B. That must be what we're missing. He's just trying to mess with my head by accusing Shiroya."
-    new "该死！不能让他穿越。我搞不清他要做什么，可只要回到几分钟前就够了……他也许需要靠这个在B走廊甩掉我们。我们漏掉的肯定就是这一点。他诬陷Shiroya，只是在扰乱我的思路。"
+    new "该死！不能让他穿越。我搞不清他要做什么，可只要回到几分钟前就够了……他也许需要靠这个在 B 走廊甩掉我们。我们漏掉的肯定就是这一点。他诬陷 Shiroya，只是在扰乱我的思路。"
 
     old "But if that's the case, is there a point in trying to stop him? He already escaped, so he's guaranteed to succeed."
     new "可如果是这样，拦他还有意义吗？他既然已经逃掉了，就说明他注定会成功。"
 
     old "Wait, no. What am I thinking? When he took off toward hallway B, his goal was already to touch this Sekimeiya—he has another reason to use it, no matter what it is. It's still possible the travel he's about to perform will let him not be found, though."
-    new "等等，不对。我在想什么？他往B走廊跑的时候，目标就已经是碰这个Sekimeiya了——他还有别的理由要用它，不管那是什么。不过，他接下来这次穿越，仍有可能让他不被人找到。"
+    new "等等，不对。我在想什么？他往 B 走廊跑的时候，目标就已经是碰这个 Sekimeiya 了——他还有别的理由要用它，不管那是什么。不过，他接下来这次穿越，仍有可能让他不被人找到。"
 
     old "I met Shiroya's eyes. She was at my right, and silently, she communicated to me that we had to stop him. He'd tried to kill me and had been holding a knife; whatever his intentions were, we had to assume they weren't great."
-    new "我对上Shiroya的目光。她就在我右侧，无声地告诉我：必须拦住他。他拿着刀，还曾想杀我；不管他打的是什么主意，我们都只能往坏处想。"
+    new "我对上 Shiroya 的目光。她就在我右侧，无声地告诉我：必须拦住他。他拿着刀，还曾想杀我；不管他打的是什么主意，我们都只能往坏处想。"
 
     old "No more questions?"
     new "没有别的问题了？"
@@ -20700,7 +20700,7 @@ translate zh_cn strings:
     new "我又沉默了。他这副态度究竟是什么意思，我毫无头绪；不过只要他还愿意回答，我也不会停止追问。"
 
     old "Why did I not find you in hallway B?"
-    new "为什么我在B走廊没找到你？"
+    new "为什么我在 B 走廊没找到你？"
 
     old "Because you are incompetent."
     new "因为你没本事。"
@@ -20709,7 +20709,7 @@ translate zh_cn strings:
     new "那你到底在哪？"
 
     old "In hallway B."
-    new "B走廊。"
+    new "B 走廊。"
 
     old "...{w}Who killed Katei?"
     new "……{w}是谁杀了 Katei？"
@@ -20802,7 +20802,7 @@ translate zh_cn strings:
     new "你为什么要说这种话……！？"
 
     old "Because I have eyes. That might sound unfair, though—you do too, but you don't understand. That's what I don't quite get.{w} Regardless, that's it. I'll touch the Sekimeiya and immediately appear from hallway B. I'll see you."
-    new "因为我有眼睛。这话听着或许不公平——你也有眼睛，只是看不懂。这一点我倒是真不明白。{w}总之，就到这里。我去碰 Sekimeiya，然后立刻从B走廊出现。回见。"
+    new "因为我有眼睛。这话听着或许不公平——你也有眼睛，只是看不懂。这一点我倒是真不明白。{w}总之，就到这里。我去碰 Sekimeiya，然后立刻从 B 走廊出现。回见。"
 
     old "Before he could finish that sentence, Shiroya and I dashed at him, reacting the way we'd prepared ourselves to."
     new "他话还没说完，我和 Shiroya 就按事先商量好的那样朝他冲了过去。"
@@ -20871,10 +20871,10 @@ translate zh_cn strings:
     new "他们俩刚刚穿越回过去，怎么到现在还没出现？他们肯定在某个地方……"
 
     old "That was what Sai had said: a version of himself might've been waiting in hallway B.{w} I approached the door and looked through it. I saw a handful of open doors that I'd left that way, but no sign of life."
-    new "Sai 是这么说的：另一个他也许正等在 B走廊。{w}我走到门边，透过门看进去。有几扇门还像我离开时那样敞着，却不见半点人影。"
+    new "Sai 是这么说的：另一个他也许正等在 B 走廊。{w}我走到门边，透过门看进去。有几扇门还像我离开时那样敞着，却不见半点人影。"
 
     old "I turned around and looked at hallway A instead. While most of the doors were closed in its case, I still couldn't see anyone."
-    new "我转身改看 A走廊。那边大多数门都关着，可同样看不到任何人。"
+    new "我转身改看 A 走廊。那边大多数门都关着，可同样看不到任何人。"
 
     old "Could something have happened that's preventing them from reappearing? They have to be in the tower, right?"
     new "会不会出了什么变故，让他们无法现身？他们总该还在塔里吧？"
@@ -20907,7 +20907,7 @@ translate zh_cn strings:
     new "之后，我不知道该做什么。空气沉重得压在胸口，仿佛这栋巨大的建筑里只剩下我一个人。"
 
     old "Is it possible they appeared outside the tower...? Even though the distance traveled had to be short, the replicated location is an entirely different deal. Maybe that's what Sai meant when he said that he didn't care about how far he'd make it to the past, if he knew he'd appear outside regardless and was lying about immediately reappearing from hallway B."
-    new "他们会不会出现在塔外……？就算穿越的时间跨度很短，复制出的落点也完全是另一回事。也许 Sai 那句话就是这个意思——他说过不在乎自己会回到多远的过去；如果他明知自己无论如何都会落在塔外，那所谓立刻从 B走廊现身，就只是在撒谎。"
+    new "他们会不会出现在塔外……？就算穿越的时间跨度很短，复制出的落点也完全是另一回事。也许 Sai 那句话就是这个意思——他说过不在乎自己会回到多远的过去；如果他明知自己无论如何都会落在塔外，那所谓立刻从 B 走廊现身，就只是在撒谎。"
 
     old "But it can't be that Sai's goal was to leave. He wouldn't willingly walk away from all of this. Unless he learned something very important that would've changed his mind, if he wanted to escape, it must be that he planned to eventually reenter through the storeroom..."
     new "但 Sai 的目的不可能是离开。他不会甘愿抛下这一切。除非他得知了什么足以改变主意的重要事情；倘若他真想脱身，那必定是打算之后从储藏室再进来……"
@@ -20937,19 +20937,19 @@ translate zh_cn strings:
     new "不知从何时起，我的不安已经压得人喘不过气。我分不清自己该害怕的是 Sai，是另一个真正的凶手，还是这突如其来的孤独本身。"
 
     old "I walked out to hallway B and began to take automatic steps toward the lobby. I'd been trying not to leave the Sekimeiya behind, but since I hadn't been able to let the proposition of being alone sink in, I succumbed to the need to wander around."
-    new "我走到 B走廊，脚步不由自主地朝大厅而去。我本想尽量不要把 Sekimeiya 留在身后，可「只剩我一人」这个念头始终压在心里，终究还是忍不住四处走动。"
+    new "我走到 B 走廊，脚步不由自主地朝大厅而去。我本想尽量不要把 Sekimeiya 留在身后，可「只剩我一人」这个念头始终压在心里，终究还是忍不住四处走动。"
 
     old "I looked at the vast, empty lobby, and what felt like a metal ball started to make its way down my stomach. Every step I took was all I could hear."
     new "我望着空旷的大厅，仿佛有一颗铁球顺着胃往下坠。除了自己的脚步声，我什么也听不见。"
 
     old "When I entered hallway A, I became convinced of it: Sai and Shiroya had escaped. That had to have been the meaning behind Sai's words, but it was impossible to know if I'd see them again before {time=21.}"
-    new "走进 A走廊时，我总算确信了：Sai 和 Shiroya 已经脱身。Sai 那番话的意思必定如此，只是我无从知道，在 {time=21.} 之前还能不能再见到他们。"
+    new "走进 A 走廊时，我总算确信了：Sai 和 Shiroya 已经脱身。Sai 那番话的意思必定如此，只是我无从知道，在 {time=21.} 之前还能不能再见到他们。"
 
     old "Even the other Shiroya, whose existence seemed incredibly volatile, had hidden from me as her only action. Without a search partner, anyone could stay out of my view if they so desired."
     new "就连那个存在极不稳定的 Shiroya，唯一的举动也只是躲着我。没有同伴一起搜寻，任何人只要愿意，都能一直不出现在我的视野里。"
 
     old "I continued walking toward hallway C, not even trying to find anyone. When I completed the full lap, I stepped into the event room and let out a sigh full of myriad emotions."
-    new "我继续朝 C走廊走去，甚至没再想着找人。绕完一整圈后，我走进活动室，长叹一声，百感交集。"
+    new "我继续朝 C 走廊走去，甚至没再想着找人。绕完一整圈后，我走进活动室，长叹一声，百感交集。"
 
     old "I guess that... if I am alone, it wouldn't be that bad. I would only have to wait three hours to see Shiroya again."
     new "我想……如果只有我一个人，倒也没那么糟。只要等上三个小时，就能再见到 Shiroya。"
@@ -21153,7 +21153,7 @@ translate zh_cn strings:
     new "我正要往展示柜里看，一声响动让我停住了手。这里还有别人。"
 
     old "It had come from hallway A, so I cautiously went to check. What I saw was something I had been wholly unprepared to see."
-    new "声音是从 A走廊传来的，我小心翼翼地过去查看。眼前的景象完全出乎我的意料。"
+    new "声音是从 A 走廊传来的，我小心翼翼地过去查看。眼前的景象完全出乎我的意料。"
 
     old "It's... me. It's totally me."
     new "那是……我。真真切切是我。"
@@ -21162,7 +21162,7 @@ translate zh_cn strings:
     new "我看到了自己的背影，正朝远处走去。{w} 我立刻明白自己回到了哪段时间。绝对不止十五分钟，而是回到了我在水晶层走廊来回打转的时候。"
 
     old "When my past self disappeared toward hallway C, I calmly stepped out of the room. I knew I'd come from the other door and wouldn't see myself."
-    new "过去的我朝 C走廊走远后，我才从容地走出房间。我知道自己是从另一扇门进来的，不会撞见自己。"
+    new "过去的我朝 C 走廊走远后，我才从容地走出房间。我知道自己是从另一扇门进来的，不会撞见自己。"
 
     old "I see. So I went about twenty minutes into the past, and I can't precisely know what point the location was based on. Most likely a recent one, though."
     new "原来如此。我回到了大约二十分钟前，却无法确切知道复现位置依据的是哪个时间点。不过多半是最近的时间点。"
@@ -21180,7 +21180,7 @@ translate zh_cn strings:
     new "过去的我就在不远处，还刻意竖起耳朵留意任何动静，让我有些发怵。在他把自己关进员工室之前，我没法安心四处找人。话说回来，我要找的 Shiroya 也不太可能就在附近。"
 
     old "So I decided to start going upstairs, feeling forced out by an old version of me I had been minutes prior. Fully comprehending how absurd it all was, I silently stepped to hallway C."
-    new "于是我决定上楼，像是被几分钟前的那个自己赶了出去。我完全明白这一幕有多荒谬，默默走向 C走廊。"
+    new "于是我决定上楼，像是被几分钟前的那个自己赶了出去。我完全明白这一幕有多荒谬，默默走向 C 走廊。"
 
     old "Something that I hadn't seen before caught my attention. It was the drop of blood Shiroya spotted next to the stairs. I looked at it closely and determined that it was just about done drying up."
     new "有样先前没注意到的东西吸引了我的注意。那是 Shiroya 在楼梯旁发现的那滴血。我凑近细看，判断它快干透了。"
@@ -21288,7 +21288,7 @@ translate zh_cn strings:
     new "我知道下面还有房间没查完，可一想到任何响动都可能惊动员工室里的 Atsuki，我就觉得这差事太过冒险。"
 
     old "Therefore, I decided to first look through hallway A, which Shiroya and I didn't have time to start before Sai reappeared. After that, I'd wait for my past self to disappear."
-    new "于是我决定先去查 A走廊——Sai 上次重新出现之前，我和 Shiroya 还没来得及查那里。之后，我再等过去的我消失。"
+    new "于是我决定先去查 A 走廊——Sai 上次重新出现之前，我和 Shiroya 还没来得及查那里。之后，我再等过去的我消失。"
 
     old "I carefully walked down the stairs and directed myself toward the storeroom."
     new "我小心翼翼地走下楼梯，朝储藏室走去。"
@@ -21336,7 +21336,7 @@ translate zh_cn strings:
     new "再一细看，我发现他放在另一个口袋里的那把生锈的钥匙也不见了。"
 
     old "They also took that old-looking key... Was the person who originally dropped it in hallway A responsible for this?{w} Maybe that's not it. I've been thinking that someone could enter the tower through the storeroom, but if that key belonged to that door, maybe they'd need it from the outside. I'm not sure they would try picking it up to appear in the past with it because their replicated locations holding the key would all be inside the tower..."
-    new "那把旧模样的钥匙也被拿走了……难道当初把它掉在 A走廊的人就是这一切的元凶？{w} 也许不是。我一直在想，有人可以从储藏室进入这座塔；可如果那把钥匙是开那扇门的，他们也许得从外面用它开门。我不确定他们会不会特意捡起那把钥匙、带着它回到过去——因为这样一来，他们所有拿着钥匙的复制位置就都落在塔里了……"
+    new "那把旧模样的钥匙也被拿走了……难道当初把它掉在 A 走廊的人就是这一切的元凶？{w} 也许不是。我一直在想，有人可以从储藏室进入这座塔；可如果那把钥匙是开那扇门的，他们也许得从外面用它开门。我不确定他们会不会特意捡起那把钥匙、带着它回到过去——因为这样一来，他们所有拿着钥匙的复制位置就都落在塔里了……"
 
     old "Unless I go back to thinking about thought-up loops, I guess. There could be something that would work.{w} The person who killed Katei took that rusty key and walked out of the tower through the storeroom door, which was open. That created a location outside the tower where they were holding the key that could be replicated. Then, they reentered and used the Sekimeiya to go back in time. In the past, they appeared outside the tower holding the key, so they were able to unlock the door and reenter with something they'd obtained outside—like a knife. They left the door open so that their past self could exit with the key and create the replicated location."
     new "除非我又回头去琢磨那种假想出来的循环。说不定真有办法行得通。{w} 杀死 Katei 的人拿起那把生锈的钥匙，从敞开的储藏室门走出塔外。这样一来，就出现了一个位于塔外、他们手里握着钥匙的位置，而这个位置可以被复制。接着，他们重新进塔，用 Sekimeiya 回到过去。在过去，他们握着钥匙出现在塔外，因此能打开那扇门，带着从外面弄到的东西——比如一把刀——再回来。他们故意没关门，好让过去的自己带着钥匙出去，复制出那个地点。"
@@ -21378,7 +21378,7 @@ translate zh_cn strings:
     new "我想了想那个被选中的摄像头有没有什么意义，可毫无头绪。于是我按原计划行事，尽量放空思绪，一直等到那一刻。"
 
     old "At {time=18:30}, I left the room. It was time to reunite with the Sekimeiya, so I went to hallway B through the event room."
-    new "{time=18:30}，我离开房间。该去取回 Sekimeiya 了，于是我穿过活动室前往 B走廊。"
+    new "{time=18:30}，我离开房间。该去取回 Sekimeiya 了，于是我穿过活动室前往 B 走廊。"
 
     old "The staff room was closed, like I'd left it. Warily, I stepped up to it and turned the knob."
     new "员工室的门关着，和我离开时一样。我警惕地走上前，转动门把手。"
@@ -21402,13 +21402,13 @@ translate zh_cn strings:
     new "时时刻刻提防着自己会死，实在令人心灰意冷。我一边拿主意，一边在中间那排储物柜旁坐下。也许留在原地更好。阁楼我进不去，但留在塔里的人显然都不想露面。"
 
     old "I felt I had to look through the hallway B rooms before deciding to stop. I prayed that Shiroya was safe, but I could only assume that she wasn't nearby anymore."
-    new "我觉得在决定收手之前，总得把B走廊的房间都查一遍。我祈祷 Shiroya 平安，却只能认定她已经不在附近了。"
+    new "我觉得在决定收手之前，总得把 B 走廊的房间都查一遍。我祈祷 Shiroya 平安，却只能认定她已经不在附近了。"
 
     old "I might've already been in the tower for longer than the initially proposed twelve hours. Adding all the time I'd relived by traveling through time, I figured I was minutes away from meeting the mark."
     new "我在塔里待的时间，或许早已超过最初说好的十二小时。再把时间穿越中重复度过的那几段算进去，我估计自己离那个界限只剩几分钟了。"
 
     old "Once again thoroughly regretting my choice to ever set foot inside that building, I stood up to make sure a nightmare didn't await in hallway B."
-    new "我再一次为踏进这栋楼的选择深感后悔，却还是站起身，去确认B走廊里没有噩梦等着我。"
+    new "我再一次为踏进这栋楼的选择深感后悔，却还是站起身，去确认 B 走廊里没有噩梦等着我。"
 
     old "I had repeatedly considered that my hours in the tower were a dream. Had I already accepted the reality in which a time travel device existed? No matter what everything was leading to, would the world undergo a drastic change upon being exposed to the Sekimeiya? I'd wanted that day to be the first day of my new life with Shiroya... but was it set to be a turning point for every human being?"
     new "我不止一次想过，自己在塔里度过的这些时辰不过是一场梦。我是否已经接受了时间穿越装置确实存在的现实？无论这一切通向何处，世界在接触到 Sekimeiya 之后，是否会迎来剧变？我本希望那一天是我与 Shiroya 新生活的第一天……可它注定要成为全人类的转折点吗？"
@@ -21726,7 +21726,7 @@ translate zh_cn strings:
     new "心跳提醒着我此刻有多焦躁。我的存在显得微不足道，但我仍对自己说，绝不让那样的现实成真。"
 
     old "I burst through the door and was greeted once again by the desolate hallway B."
-    new "我冲出门去，迎接我的又是那条荒凉的B走廊。"
+    new "我冲出门去，迎接我的又是那条荒凉的 B 走廊。"
 
     old "I'd been tightly gripping the note, the thing I despised, with my right hand. I detested it and wanted to distance myself from it as much as I could, so I left it between the handrail and the wall to avoid touching it for even another second."
     new "我一直用右手紧攥着那张纸条——那东西我厌恶至极。我恨它，只想离它越远越好，于是把它塞进扶手与墙壁之间，不愿再多碰它一秒。"
@@ -21807,7 +21807,7 @@ translate zh_cn strings:
     new "看到你们俩平安无事，我就放心了。我原本还有点担心……{w} 这、这身衣服是怎么回事？你们先前穿的不是这个吧……？"
 
     old "I couldn't act shocked or even surprised. Erina, who had died, was behind us, quietly approaching. It looked like she'd come from hallway C."
-    new "我没法表现出震惊，连一点惊讶都装不出来。已经死去的 Erina 就在我们身后，悄无声息地走近。看样子她是从C走廊过来的。"
+    new "我没法表现出震惊，连一点惊讶都装不出来。已经死去的 Erina 就在我们身后，悄无声息地走近。看样子她是从 C 走廊过来的。"
 
     old "Who the hell are you? Or even you... How can you two exist!?"
     new "你到底是什么人？还有你……你们俩怎么可能存在！？"
@@ -22017,7 +22017,7 @@ translate zh_cn strings:
     new "Erina 打开玻璃罩，没有直接碰 Sekimeiya，而是把它弄进了自己的手袋。随后她立刻放下遮布，摆明不会再把它放回去。"
 
     old "There was a long silence until the hallway A door opened. Wondering what else could happen, we turned to face it and saw someone stepping into the room."
-    new "沉默持续了很久，直到 A走廊的门开了。我们心里揣度着还能出什么事，转头望去，只见有人走进了房间。"
+    new "沉默持续了很久，直到 A 走廊的门开了。我们心里揣度着还能出什么事，转头望去，只见有人走进了房间。"
 
     old "Uh..."
     new "呃……"
@@ -22395,7 +22395,7 @@ translate zh_cn strings:
     new "在这里等我，我马上回来。"
 
     old "Before she could react, I moved to hallway B. I needed to check the staff room."
-    new "没等她有所反应，我已动身前往 B走廊。员工室那边，我得去确认一下。"
+    new "没等她有所反应，我已动身前往 B 走廊。员工室那边，我得去确认一下。"
 
     old "The locker where I'd hidden the Sekimeiya was directly to my right. I unlocked it with the key and opened the door."
     new "藏 Sekimeiya 的储物柜就在我右手边。我用钥匙开了锁，拉开柜门。"
@@ -22407,7 +22407,7 @@ translate zh_cn strings:
     new "原来如此……看来 Shiroya 说得没错。上一次，它确实是从 Naomi 的储物柜里传送走的。"
 
     old "In hallway B, I saw Shiroya waiting for me next to the event room."
-    new "来到 B走廊，我看见 Shiroya 在活动室旁等着我。"
+    new "来到 B 走廊，我看见 Shiroya 在活动室旁等着我。"
 
     old "...Did it disappear?"
     new "……它不见了吗？"
@@ -22416,7 +22416,7 @@ translate zh_cn strings:
     new "不然还能是怎么回事？我也无法排除另一个人持有钥匙的可能——可就算我还能设想出一套不涉及「自行传送」的解释，那也毫无意义。"
 
     old "Had someone put another Sekimeiya in the cabinet after entering from hallway A and taken mine out of the staff room while we were in the event room? There was no way. Nobody else had been involved."
-    new "难道是有人从 A走廊进来，把另一个 Sekimeiya 放进展示柜，又趁我们在活动室时，把我放在员工室的那个取走？不可能。这件事没有别人插手。"
+    new "难道是有人从 A 走廊进来，把另一个 Sekimeiya 放进展示柜，又趁我们在活动室时，把我放在员工室的那个取走？不可能。这件事没有别人插手。"
 
     old "Wh-What did you want to do?"
     new "你、你想做什么？"
@@ -22611,7 +22611,7 @@ translate zh_cn strings:
     new "抱歉，我得去阁楼一趟。"
 
     old "She ran toward hallway C. There I stood, petrified, until she turned around to say one last thing."
-    new "她朝 C走廊奔去。我僵立在原地，直到她回过头来，说出最后一句话。"
+    new "她朝 C 走廊奔去。我僵立在原地，直到她回过头来，说出最后一句话。"
 
     old "Please, don't follow me."
     new "请你别跟来。"
@@ -22677,7 +22677,7 @@ translate zh_cn strings:
     new "不对。她看起来是和你一起的，所以我实在不觉得你会蠢到让她从储藏室进来。奇怪就奇怪在这里，不过也许你真这么做了。{w}让我看看。"
 
     old "Indifferent to my confusion and rage, Sai walked to hallway C."
-    new "Sai 毫不在意我的困惑和怒火，朝 C走廊走去。"
+    new "Sai 毫不在意我的困惑和怒火，朝 C 走廊走去。"
 
     old "Instead of answering, he entered the storeroom.{w} Seconds later, he returned."
     new "他没有回答，径直走进储藏室。{w}几秒后，又折了回来。"
@@ -22878,7 +22878,7 @@ translate zh_cn strings:
     new "我进不了阁楼；要说谁有钥匙，那也只能是她。"
 
     old "The way she looked at me... It was like she was telling me that if I followed her, I would hinder whatever she wanted to do.{w} But she was already in hallway C. If she really wanted me not to come along, all she had to do was use the elevator up to the attic and I'd have no way to chase her."
-    new "她看我的眼神……像是在告诉我，如果我跟上去，就会妨碍她想做的事。{w}可她已经到了 C走廊。如果她真不想我跟着，只要乘电梯上阁楼，我根本没法追上去。"
+    new "她看我的眼神……像是在告诉我，如果我跟上去，就会妨碍她想做的事。{w}可她已经到了 C 走廊。如果她真不想我跟着，只要乘电梯上阁楼，我根本没法追上去。"
 
     old "So what does that mean? She thought I could've followed her to the attic if I'd just run behind her... That's the impression I get."
     new "那这又意味着什么？她觉得只要我追在她身后跑，就能一路跟到阁楼……我觉得她就是这个意思。"
@@ -23025,7 +23025,7 @@ translate zh_cn strings:
     new "可要独自一人拼命寻找，光是想想就让人吃不消。血一时止不住，我只会越来越疲惫。疼痛也不会忽然消退，何况我还得一直忍到 {time=21}——我根本撑不住。"
 
     old "I closed the glass and nervously stepped into hallway B, where I still found no trace of anyone. Slowly, I'd begun to perceive two things."
-    new "我合上玻璃，忐忑地走进 B走廊，那里依旧不见半个人影。渐渐地，我意识到两件事。"
+    new "我合上玻璃，忐忑地走进 B 走廊，那里依旧不见半个人影。渐渐地，我意识到两件事。"
 
     old "The strange smell felt {tip=smell2}very strong and prominent{/tip}. I wasn't sure that meant anything—I still didn't know where it was coming from or what it signified. However, it felt more noticeable than it had on previous occasions."
     new "那股怪味{tip=smell2}格外浓烈，很难忽视{/tip}。我不确定这到底有没有意义——我仍然不知道它从哪儿来，又代表什么。只是比起先前几次，它明显得多。"
@@ -23079,7 +23079,7 @@ translate zh_cn strings:
     new "它出现在这里有多么蹊跷，我已无心深究。是传送回来了吗？我又怎么会知道？我只想借它的力量，让自己的头脑重新清醒过来。我左手握着钥匙，伸出右手，伤口被牵动的剧痛与一阵灼烧感交织在一起，视线都随之扭曲。"
 
     old "I was at the start of hallway B, looking toward C."
-    new "我站在 B走廊的入口，望向 C走廊。"
+    new "我站在 B 走廊的入口，望向 C 走廊。"
 
     old "I stared at my hand."
     new "我盯着自己的手。"
@@ -23109,7 +23109,7 @@ translate zh_cn strings:
     new "「……来解释这——……你们大家是——」"
 
     old "I retreated and went to hallway A through the lobby."
-    new "我悄悄退开，穿过大厅去了 A走廊。"
+    new "我悄悄退开，穿过大厅去了 A 走廊。"
 
     old "The computer screens were still lit, so I walked up to them to check the exact time, trying to avoid the blood on the floor."
     new "电脑屏幕还亮着，我便走上前查看准确时间，同时小心避开地板上的血迹。"
@@ -23136,7 +23136,7 @@ translate zh_cn strings:
     new "怎样才能在改变过去的同时，确保自己仍会以同样的方式穿越？"
 
     old "In a few minutes, Sai will appear in hallway B from the lobby while Akaro will suddenly show up from hallway A through the event room. Preventing their arrivals could still be too big of a change that might deny my travel from occurring."
-    new "几分钟后，Sai 会从大厅出现在 B走廊，而 Akaro 则会穿过活动室，从 A走廊突然现身。阻止他们出现，恐怕仍是过大的变动，可能让我的穿越无法发生。"
+    new "几分钟后，Sai 会从大厅出现在 B 走廊，而 Akaro 则会穿过活动室，从 A 走廊突然现身。阻止他们出现，恐怕仍是过大的变动，可能让我的穿越无法发生。"
 
     old "But the more I thought about it, the more I realized that I had nothing else to alter that I could be sure I had definitely changed."
     new "可越想越觉得，除此之外，我再找不到别的事情可改，也没有任何一件能让我确定自己真的改过。"
@@ -23370,7 +23370,7 @@ translate zh_cn strings:
     new "等一下……你记得什么？"
 
     old "Earlier, did we hear a loud door being slammed in hallway A?"
-    new "刚才，我们是不是听到 A走廊传来一声很响的摔门声？"
+    new "刚才，我们是不是听到 A 走廊传来一声很响的摔门声？"
 
     old "...{w}When, exactly?"
     new "……{w}具体是什么时候？"
@@ -23433,13 +23433,13 @@ translate zh_cn strings:
     new "我哪知道。怎么了？"
 
     old "Was that a result of my action? Akaro had come from hallway A, where I'd made the sound. Had that made him not appear?"
-    new "是我那番举动造成的吗？Akaro 本来会从 A走廊过来，而声音也是我在那里弄出的。难道就因为这个，他才没有出现？"
+    new "是我那番举动造成的吗？Akaro 本来会从 A 走廊过来，而声音也是我在那里弄出的。难道就因为这个，他才没有出现？"
 
     old "...Are you alone?"
     new "……你一个人？"
 
     old "Erina's above us.{w} By the way, about 35 minutes ago, did you hear the sound of a door closing coming from hallway A?"
-    new "Erina 在上面。{w}对了，大概三十五分钟前，你有没有听到从 A走廊传来的关门声？"
+    new "Erina 在上面。{w}对了，大概三十五分钟前，你有没有听到从 A 走廊传来的关门声？"
 
     old "What?{w} What kind of question is that?"
     new "啊？{w}这算什么问题？"
@@ -23451,7 +23451,7 @@ translate zh_cn strings:
     new "……{w}{tip=lie}听到了{/tip}，怎么了？"
 
     old "Something caught my attention. On the floor of hallway C, there were new drops of blood, close to drying."
-    new "有东西引起了我的注意。C走廊的地板上，落着几滴新血，眼看就要干了。"
+    new "有东西引起了我的注意。C 走廊的地板上，落着几滴新血，眼看就要干了。"
 
     old "Do you recognize these drops? Have they always been here?"
     new "这些血迹你认得吗？是一直都在这儿吗？"
@@ -23727,7 +23727,7 @@ translate zh_cn strings:
     new "只要回到过去，我们肯定能大幅改变事情的走向。也许有些人仍会记得这个现实，但改动本身应该会保留下来。{w}两个现实也可能就这样汇合了。不过真正的现实来自我的改动，它覆盖了上一个现实，尽管有些人可能还记得那一个。"
 
     old "Or was that really the case? I hesitated when I remembered the floor of hallway C. The two trails of blood, one from before the change and the other from after it, signified that we were living in a mix of both realities."
-    new "可真的是这样吗？想到 C走廊的地面，我迟疑了。那两道血迹，一道来自改动之前，一道来自改动之后，说明我们正活在两个现实混杂的状态里。"
+    new "可真的是这样吗？想到 C 走廊的地面，我迟疑了。那两道血迹，一道来自改动之前，一道来自改动之后，说明我们正活在两个现实混杂的状态里。"
 
     old "The things I was saying sounded complicated, but in practice, all they meant was that the past could be changed if we consciously wanted it to. Lingering memories might've been an issue for unaffected people, making them think they were in the wrong reality, but that was a minor issue given what we could accomplish.{w} Of course, I wasn't fully aware of how it worked. I didn't know why some memories could remain or what determined the people who kept them, but factually altering history was all that mattered."
     new "我说的那些听起来复杂，实际上不过是——只要我们有意识地去做，过去就可以被改变。残留的记忆或许会给未受影响的人带来困扰，让他们以为自己身处错误的现实；但比起我们能达成的事，这只是小问题。{w}当然，我并不完全清楚其中的原理。我不知道为什么有些记忆会留存，也不清楚是什么决定了哪些人保留记忆；但只要事实上能改写历史，其他都无关紧要。"
@@ -23775,7 +23775,7 @@ translate zh_cn strings:
     new "哦……那有没有可能被别人拿走了？"
 
     old "It would've been easy, but I'm not completely sure. The door doesn't look like it moved, so it also could've teleported.{w} While you were in the attic, we saw that happen. I definitely witnessed the Sekimeiya teleport to its cabinet.{w} But Sai could've easily grabbed it. Akaro as well. I saw him, and he should still be here somewhere. It was before I changed the past, but all I did was draw attention to hallway A. There's no way that was enough to overwrite Akaro's existence."
-    new "那本来很容易得手，但我也说不准。柜门看上去不像动过，所以它也可能是自己传送走的。{w}你在阁楼那会儿，我们见过这种事。我确实亲眼看见 Sekimeiya 传送进了它的展示柜。{w}但 Sai 完全可以顺手把它拿走，Akaro 也一样。我见过他，他应该还在这栋楼的某处。那是在我改变过去之前，可我只是把注意力引到了 A走廊。那点影响绝不可能抹掉 Akaro 的存在。"
+    new "那本来很容易得手，但我也说不准。柜门看上去不像动过，所以它也可能是自己传送走的。{w}你在阁楼那会儿，我们见过这种事。我确实亲眼看见 Sekimeiya 传送进了它的展示柜。{w}但 Sai 完全可以顺手把它拿走，Akaro 也一样。我见过他，他应该还在这栋楼的某处。那是在我改变过去之前，可我只是把注意力引到了 A 走廊。那点影响绝不可能抹掉 Akaro 的存在。"
 
     old "I went to the event room. Earlier, I had suspected the Sekimeiya teleported inside the cabinet, but it wasn't there."
     new "我去了活动室。先前我怀疑 Sekimeiya 传送进了展示柜里，但它不在那儿。"
@@ -23799,7 +23799,7 @@ translate zh_cn strings:
     new "……你当然找过了。"
 
     old "Sai entered from hallway A, alone."
-    new "Sai 独自一人从 A走廊走了进来。"
+    new "Sai 独自一人从 A 走廊走了进来。"
 
     old "There's not much time left... Let's wait for the shutter to open."
     new "没多少时间了……等卷帘门打开吧。"
@@ -23811,7 +23811,7 @@ translate zh_cn strings:
     new "谁知道呢。反正我没找到。不过这跟你有什么关系？{w}说不定是 Akaro 干的，他可能已经把它带到外面去了。如果真是那样，我们也没办法。{w}不过，它要是还在楼里，警察一进来就能找到，不是吗？它能瞒过我们，却瞒不过他们。"
 
     old "The hallway B door opened."
-    new "B走廊的门打开了。"
+    new "B 走廊的门打开了。"
 
     old "Erina, do you know where the Sekimeiya might be?"
     new "Erina，你知道 Sekimeiya 可能在哪儿吗？"
@@ -23937,7 +23937,7 @@ translate zh_cn strings:
     new "忍不了。不过放心，我哪儿也不会去。"
 
     old "She went off to hallway B. Once she disappeared, we continued with our blank looks."
-    new "她往 B走廊去了。等她的身影消失，我们几个继续面无表情地待着。"
+    new "她往 B 走廊去了。等她的身影消失，我们几个继续面无表情地待着。"
 
     old "...{w}She'd better come back quickly."
     new "……{w}她最好快点回来。"
@@ -23982,10 +23982,10 @@ translate zh_cn strings:
     new "那、那个……再想下去也没用了吧。想在这么短的时间里弄懂 Sekimeiya 的原理，恐怕根本办不到。"
 
     old "He shrugged and seemingly gave up, but something about the whole situation still felt wrong. It seemed I'd overwritten the reality in which Sai and Akaro had talked to us in hallway B, and the Sai we were talking to had differing memories as a result."
-    new "他耸了耸肩，看样子是放弃了，可我总觉得整件事有哪里不对劲。看来是我覆盖掉了 Sai 和 Akaro 在 B走廊跟我们交谈的那个现实，眼前这个 Sai 的记忆也因此变得不同。"
+    new "他耸了耸肩，看样子是放弃了，可我总觉得整件事有哪里不对劲。看来是我覆盖掉了 Sai 和 Akaro 在 B 走廊跟我们交谈的那个现实，眼前这个 Sai 的记忆也因此变得不同。"
 
     old "However, what kind of sense did they make? He was the only one to travel, meaning that he should have gone twenty minutes into the past. If so, where had that version of him been? If he'd been nearby, he would've known that we hadn't traveled, and he'd told me that he heard the sound I made in hallway A."
-    new "可这又怎么解释得通？既然穿越的只有他，那他应该回到了二十分钟之前。若真如此，那时的他又在哪儿？如果他就在附近，就该知道我们没有穿越——而且他还跟我说过，他听见了我在 A走廊弄出的声响。"
+    new "可这又怎么解释得通？既然穿越的只有他，那他应该回到了二十分钟之前。若真如此，那时的他又在哪儿？如果他就在附近，就该知道我们没有穿越——而且他还跟我说过，他听见了我在 A 走廊弄出的声响。"
 
     old "It was too labyrinthine. I couldn't understand that whole series of events in the slightest. Warping realities, altered memories, and time travel... Such a conglomeration was bound to be nonsensical."
     new "这太错综复杂了。那一连串事件，我一点也理不清。扭曲的现实、被改写的记忆，再加上时间穿越……这么多东西搅在一起，注定讲不通。"
@@ -24003,7 +24003,7 @@ translate zh_cn strings:
     new "真的假的？你们俩这是在学 Katei 吗？"
 
     old "I went to hallway B. From there, I could clearly see that nobody was in the women's bathroom."
-    new "我去了 B走廊，从那里一眼就能看清女洗手间里没人。"
+    new "我去了 B 走廊，从那里一眼就能看清女洗手间里没人。"
 
     old "How shocking, she's not there. Are you going to propose we search the whole building to find her?"
     new "真让人意外，她居然不在。你是不是打算提议，把整栋楼翻个遍去找她？"
@@ -24051,7 +24051,7 @@ translate zh_cn strings:
     new "我去了一趟活动室，确认展示柜里仍旧空空如也。那里没有任何变化。"
 
     old "Could it really have been Akaro? Sai just sounded pretty confident when he said that nobody else is around, but he doesn't know of the reality in which Akaro appeared from hallway A."
-    new "真的是 Akaro 吗？Sai 刚才说附近没有别人时语气相当笃定，可他并不知道另一个现实——Akaro 曾从 A走廊出现。"
+    new "真的是 Akaro 吗？Sai 刚才说附近没有别人时语气相当笃定，可他并不知道另一个现实——Akaro 曾从 A 走廊出现。"
 
     old "From his point of view, Akaro has been missing for hours, ever since they escaped from the bedroom together.{w} Is that it, though? ...Or am I being tricked?"
     new "在他看来，两人一起逃出卧室之后，Akaro 已经失踪了好几个小时。{w}可真是这样吗？……还是说，我被人耍了？"
@@ -24060,7 +24060,7 @@ translate zh_cn strings:
     new "在 Akaro 出现的那段现实里，Sai 见到他时似乎并不惊讶。{w}……不过，肯定还有许多别的不同之处。"
 
     old "I kept calling her name in hallway A, but there was no response."
-    new "我在 A走廊里一遍遍喊她的名字，却始终没有回应。"
+    new "我在 A 走廊里一遍遍喊她的名字，却始终没有回应。"
 
     old "And once again, nothing new caught my eye in the storeroom."
     new "储藏室里也一如既往，没有发现任何新东西。"
@@ -24159,7 +24159,7 @@ translate zh_cn strings:
     new "别动。我自己来看。"
 
     old "I approached the doors and peeked inside. What Erina had noticed was the toilet: the water tank's lid had been removed, which we hadn't seen from hallway B."
-    new "我走近门边，探头往里看。Erina 注意到的是马桶：水箱的盖子被取了下来，这一点从 B走廊那边根本看不到。"
+    new "我走近门边，探头往里看。Erina 注意到的是马桶：水箱的盖子被取了下来，这一点从 B 走廊那边根本看不到。"
 
     old "On a thin pipe, close to falling into the water, was the gray Sekimeiya."
     new "灰色 Sekimeiya 就搁在一根细水管上，几乎要掉进水里。"
@@ -24345,7 +24345,7 @@ translate zh_cn strings:
     new "这么说，你想做的事已经办成了吧？听你这么说，我真替你高兴。"
 
     old "The three of us stepped into hallway A. When Erina saw Shiroya, she approached us."
-    new "我们三人走进了 A走廊。Erina 一看到 Shiroya，便朝我们走来。"
+    new "我们三人走进了 A 走廊。Erina 一看到 Shiroya，便朝我们走来。"
 
     old "Shiroya... I'm glad you're all right. What happened to you?"
     new "Shiroya……你没事就好。到底出了什么事？"
@@ -24402,7 +24402,7 @@ translate zh_cn strings:
     new "我没装。我的头真的很难受。"
 
     old "...I was ecstatic that we'd be able to stop dealing with Sai relatively soon. I sighed and walked back, bringing Shiroya to hallway C."
-    new "……一想到很快就不用再跟 Sai 打交道，我心里就说不出的痛快。我叹了口气，转身带着 Shiroya 往 C走廊走去。"
+    new "……一想到很快就不用再跟 Sai 打交道，我心里就说不出的痛快。我叹了口气，转身带着 Shiroya 往 C 走廊走去。"
 
     old "Do you remember what we talked about before waiting in the lobby?"
     new "还记得我们在大厅等着的时候说过什么吗？"
@@ -24534,7 +24534,7 @@ translate zh_cn strings:
     new "是啊……"
 
     old "However, Erina soon arrived from hallway B."
-    new "不过，Erina 很快从 B走廊过来了。"
+    new "不过，Erina 很快从 B 走廊过来了。"
 
     old "...Here you are. I lost track of Sai at some point. Have you seen him?"
     new "……你们在这儿啊。我不知什么时候把 Sai 跟丢了。你们见到他了吗？"
@@ -24597,7 +24597,7 @@ translate zh_cn strings:
     new "都到这一步了，我们为什么还只是怀疑他，不行动？犯人一直就在我们当中。如今只剩四个人，却找不到 Akaro。除了他还能是谁？{w}我们当中只有他不见了。我觉得他是故意消失的，我必须找到他。"
 
     old "She walked back to hallway B without giving us time to answer."
-    new "她没等我们答话，便转身走回了 B走廊。"
+    new "她没等我们答话，便转身走回了 B 走廊。"
 
     old "Shiroya and I looked at each other, hesitant to react. We'd agreed to wait until {time=21:05}, so Erina's abrupt departure wasn't enough to disrupt that."
     new "我和 Shiroya 对视一眼，一时都没有动作。我们说好要等到 {time=21:05}，所以 Erina 忽然离开，也不足以让我们改变计划。"
@@ -24666,7 +24666,7 @@ translate zh_cn strings:
     new "你到底做了什么？「现在几点了」？你这话，简直就等于当着我的面说「我刚用了 Sekimeiya，回到了多久以前」。"
 
     old "She'd come from hallway B, so that was where I went. Shiroya and Erina followed me without saying anything."
-    new "她是从 B走廊过来的，我便往那边走去。Shiroya 和 Erina 一言不发地跟在我身后。"
+    new "她是从 B 走廊过来的，我便往那边走去。Shiroya 和 Erina 一言不发地跟在我身后。"
 
     old "...And the Sekimeiya's not here. You didn't even put it back?"
     new "……而且 Sekimeiya 也不在这里。你甚至都没把它放回去？"
@@ -24693,7 +24693,7 @@ translate zh_cn strings:
     new "我心里发慌，烦躁不安，甚至对 Shiroya 起了戒心——她也许有什么事瞒着我。"
 
     old "I noticed the brief instant in which Erina's expression showed surprise. She was still in hallway B, staring at her left."
-    new "我注意到 Erina 脸上闪过一丝惊讶。她还站在 B走廊里，盯着自己的左边。"
+    new "我注意到 Erina 脸上闪过一丝惊讶。她还站在 B 走廊里，盯着自己的左边。"
 
     old "Did you see something?"
     new "你看到什么了？"
@@ -24723,7 +24723,7 @@ translate zh_cn strings:
     new "啊！"
 
     old "Sai's face peeked in from hallway B, the lobby side."
-    new "Sai 的脸从 B走廊靠大厅那一侧探了出来。"
+    new "Sai 的脸从 B 走廊靠大厅那一侧探了出来。"
 
     old "Did I hear that the Sekimeiya's gone? We should've counted every time it happened since the start. What's this, the twelfth?"
     new "我是不是听说 Sekimeiya 不见了？我们早该从一开始就把每一次都数清楚。这回是第几次了，第十二次？"
@@ -24777,7 +24777,7 @@ translate zh_cn strings:
     new "我相信警察一定能查清到底发生了什么。好了，我们去大厅等着吧。"
 
     old "I went to hallway A. Someone had hidden the Sekimeiya one last time, right before the exit would open. I had no idea what purpose that served, but there had to be one."
-    new "我去了 A走廊。有人在出口打开前，最后一次把 Sekimeiya 藏了起来。我不知道这么做有什么意义，但一定有原因。"
+    new "我去了 A 走廊。有人在出口打开前，最后一次把 Sekimeiya 藏了起来。我不知道这么做有什么意义，但一定有原因。"
 
     old "I walked up to the storeroom. Every time the Sekimeiya was hidden, we were able to find it. The last few minutes we had were enough to do it one more time."
     new "我走到储藏室前。每次 Sekimeiya 被藏起来，我们都找得到。剩下的几分钟，足够我们再找一次。"
@@ -24948,7 +24948,7 @@ translate zh_cn strings:
     new "我话还没说完，她已经跑了出去。"
 
     old "She ran to hallway B and disappeared through it."
-    new "她奔向B走廊，转眼消失在门后。"
+    new "她奔向 B 走廊，转眼消失在门后。"
 
     old "My heart jumped, but I couldn't move."
     new "我心里猛地一跳，身体却动弹不得。"
@@ -25035,7 +25035,7 @@ translate zh_cn strings:
     new "然、然后我的手指就开始疼！真的在流血！到、到底怎么了！？"
 
     old "No idea... but before the lights went off, Shiroya suddenly ran to hallway B."
-    new "不知道……不过灯灭之前，Shiroya 突然跑去了 B走廊。"
+    new "不知道……不过灯灭之前，Shiroya 突然跑去了 B 走廊。"
 
     old "Huh? Then... did she do this!?"
     new "咦？那……是她干的！？"
@@ -25095,7 +25095,7 @@ translate zh_cn strings:
     new "都怪 Shiroya！她早就知道会出事！"
 
     old "I found the open door to hallway B and went through it. It was completely dark, but a breeze lured me to the event room."
-    new "我找到了通往 B走廊的那扇敞开的门，走了进去。里面一片漆黑，一缕微风把我引向活动室。"
+    new "我找到了通往 B 走廊的那扇敞开的门，走了进去。里面一片漆黑，一缕微风把我引向活动室。"
 
     old "The room was cold. Had Shiroya run to get the Sekimeiya? I carefully walked to the cabinet, moved aside the curtain, and tried to open the glass."
     new "房间里很冷。难道是 Shiroya 跑来拿 Sekimeiya 了？我小心地走到展示柜前，拨开遮布，试着打开玻璃罩。"
@@ -26382,7 +26382,7 @@ translate zh_cn strings:
     new "你查看的时候，有没有发现什么要紧的东西？"
 
     old "Yes. The farthest crystal room in hallway A is the only other one in which the smoke was released. That's how we refer to the exhibition rooms, by the way."
-    new "有。除了这里，只有 A走廊最里面那间水晶展室也释放过烟雾。顺便说一句，我们平时就是这样称呼这些展室的。"
+    new "有。除了这里，只有 A 走廊最里面那间水晶展室也释放过烟雾。顺便说一句，我们平时就是这样称呼这些展室的。"
 
     old "Huh? Smoke was released in another room? Why?"
     new "咦？另一个房间也放了烟雾？为什么？"
@@ -26637,13 +26637,13 @@ translate zh_cn strings:
     new "可盯了几秒，我们就发现了 Erina 看到的那个明显破绽。"
 
     old "Yeah, that one. It's showing hallway B."
-    new "对，就是那块。它显示的是 B走廊。"
+    new "对，就是那块。它显示的是 B 走廊。"
 
     old "Wait, you're right. How is that possible...?"
     new "等等，你说得对。这怎么可能……？"
 
     old "Hallway B was clearly visible through one of the monitors. Although a bit of smoke obstructed the view, it wasn't enough to block it completely. The angle was from a corner above the door to the lobby."
-    new "其中一块显示器上，B走廊清晰可见。虽然有些烟雾遮挡视线，但还不至于完全挡住画面。画面是从通往大厅那扇门上方角落的摄像头拍的。"
+    new "其中一块显示器上，B 走廊清晰可见。虽然有些烟雾遮挡视线，但还不至于完全挡住画面。画面是从通往大厅那扇门上方角落的摄像头拍的。"
 
     old "That's basically where we fell unconscious. It's impossible the smoke didn't hit it as much as the other cameras. The difference is huge."
     new "那基本就是我们昏倒的地方。其他摄像头都被烟雾熏成那样，它不可能没受影响。差别太大了。"
@@ -26652,10 +26652,10 @@ translate zh_cn strings:
     new "那这里面肯定有蹊跷……天花板和墙壁都覆着烟雾，这画面只可能是实时的。"
 
     old "It followed that the difference had to be the camera itself. We turned around and stepped back into hallway A. The silence told us that nobody was close to us, but it was unlikely that would continue for very long. Erina closed the security room behind her, causing a loud noise."
-    new "看来问题只能出在摄像头本身。我们转身退回 A走廊。四周一片寂静，说明附近没人，但这种安静多半持续不了多久。Erina 关上身后的监控室门，发出一声巨响。"
+    new "看来问题只能出在摄像头本身。我们转身退回 A 走廊。四周一片寂静，说明附近没人，但这种安静多半持续不了多久。Erina 关上身后的监控室门，发出一声巨响。"
 
     old "The covered cabinet still sat awkwardly in the event room, which we passed through to enter hallway B."
-    new "那台罩着布的展示柜仍旧突兀地摆在活动室里；我们穿过活动室，进入 B走廊。"
+    new "那台罩着布的展示柜仍旧突兀地摆在活动室里；我们穿过活动室，进入 B 走廊。"
 
     old "It's that one."
     new "就是那个。"
@@ -26712,7 +26712,7 @@ translate zh_cn strings:
     new "知道 Xyn 的人，肯定都觉得这事和他们脱不了干系吧。我也不排除整件事都是他们布下的复杂计划，所以让这台摄像头继续运作，或许正合他们的意。"
 
     old "We walked to hallway C with a few things to question the others about. It didn't seem like they were trying to find us, as we would have immediately heard them calling."
-    new "我们带着几个想问他们的问题，往 C走廊走去。他们似乎并没有在找我们，否则早该听见喊声了。"
+    new "我们带着几个想问他们的问题，往 C 走廊走去。他们似乎并没有在找我们，否则早该听见喊声了。"
 
     old "When we arrived at the fourth floor, we still hadn't found anyone."
     new "到了四楼，我们仍然没见到任何人。"
@@ -27441,7 +27441,7 @@ translate zh_cn strings:
     new "Atsuki 身后是 Katei，我的目光转而落到他身上。他的脸色也谈不上好看，隐隐透着苦恼与痛楚——可当他的视线与我相接，那些痕迹便消失得无影无踪。袭击期间到底发生了什么，我毫不知情，但他身上可疑的地方实在不少。"
 
     old "As soon as we began to step down the last staircase, we saw a few people in hallway A, who immediately gestured at us to hurry toward them."
-    new "我们刚走下最后一段楼梯，就看见 A走廊里有几个人，他们一见我们便招手，催我们快点过去。"
+    new "我们刚走下最后一段楼梯，就看见 A 走廊里有几个人，他们一见我们便招手，催我们快点过去。"
 
     old "Take a look at the security room."
     new "去看看监控室吧。"
@@ -27648,7 +27648,7 @@ translate zh_cn strings:
     new "嗯，原来如此。幸好我们没去试。"
 
     old "Sai moved to hallway A, and the others followed him. I was about to leave as well, but Katei's look stopped me."
-    new "Sai 走向 A走廊，其他人也跟着他去了。我也正要离开，却被 Katei 的眼神拦住了。"
+    new "Sai 走向 A 走廊，其他人也跟着他去了。我也正要离开，却被 Katei 的眼神拦住了。"
 
     old "Once he and I were alone, he spoke in a quiet whisper."
     new "等只剩我们两个人，他压低声音开了口。"
@@ -27687,7 +27687,7 @@ translate zh_cn strings:
     new "……这我不能说，但你信我就是了。我确信是他。"
 
     old "I tried not to snort and walked out to hallway A. I didn't know what was up with Katei, but everything about him was questionable."
-    new "我忍住没嗤笑出声，走到 A走廊。Katei 到底怎么回事，我弄不清楚，但他浑身上下都透着可疑。"
+    new "我忍住没嗤笑出声，走到 A 走廊。Katei 到底怎么回事，我弄不清楚，但他浑身上下都透着可疑。"
 
     old "Why had he told me that? If it was all a lie, what did he plan to accomplish by telling me about it without even specifying any details? Even if he really did believe it, why would he have approached the person most likely to be working with his suspect?"
     new "他为什么要告诉我这些？如果全是谎话，他连一点细节都没讲，又想达到什么目的？就算他真的相信，又为什么偏要去找那个最可能跟他怀疑的对象联手的人？"
@@ -27819,7 +27819,7 @@ translate zh_cn strings:
     new "与此同时，Sekimeiya 变成了灰色，仿佛对 Katei 的触碰起了反应。"
 
     old "While we exchanged speechless looks, we saw Akaro staring through the hallway A door."
-    new "我们面面相觑，说不出话来，只见 Akaro 怔怔地望着通往 A走廊的那扇门。"
+    new "我们面面相觑，说不出话来，只见 Akaro 怔怔地望着通往 A 走廊的那扇门。"
 
     old "...What the fuck did you just do?"
     new "……你他妈到底干了什么？"
@@ -27906,7 +27906,7 @@ translate zh_cn strings:
     new "在卷帘门打开之前，它必须留在这里。它肯定很危险，而这里的低温应该能让它保持稳定。没人告诉过我它为什么不可或缺，但 Naomi 也许知道得更多。所以问题又绕回来了：我们必须找到她。"
 
     old "He walked toward us, and then to hallway A."
-    new "他朝我们走来，随后走向 A走廊。"
+    new "他朝我们走来，随后走向 A 走廊。"
 
     old "...If I manage to power the computer and cameras back on, that'll be the best way to find her."
     new "……如果我能让电脑和摄像头重新通电，那才是找到她的最好办法。"
@@ -27939,7 +27939,7 @@ translate zh_cn strings:
     new "大多数人面露迟疑，甚至有些尴尬，谁也没有动手。我原以为会第一个尝试的 Sai，此刻也显得犹豫。"
 
     old "We were staring at the Sekimeiya, when in an instant, the opposite door had become our focus. From behind the shut door to hallway B came a sound we had to confirm we'd heard."
-    new "我们正盯着 Sekimeiya，下一瞬，对面那扇门却成了所有人目光的焦点。通往 B走廊的那扇关着的门后传来一声响动，我们必须确认自己没有听错。"
+    new "我们正盯着 Sekimeiya，下一瞬，对面那扇门却成了所有人目光的焦点。通往 B 走廊的那扇关着的门后传来一声响动，我们必须确认自己没有听错。"
 
     old "Naomi... it has to be her."
     new "Naomi……一定是她。"
@@ -27963,13 +27963,13 @@ translate zh_cn strings:
     new "我们还没查遍整个水晶层，也还没找到她。Atsuki 把垫子放在自己身旁的地板上，垫子上的 Sekimeiya 微微滚了一下。我们其余人则一扇接一扇地开门，匆匆查看每个房间。"
 
     old "All the crystal rooms were empty, and midway, we noticed that some of the cabinets could be opened to reveal spacious interiors. The staff room contained numerous lockers we couldn't open, and the small cleaning room had several cleaning products, a large cart, and some buckets. In the end, we hadn't found anyone in hallway B or in the bathrooms."
-    new "所有水晶展室都空无一人；查到一半时，我们发觉有些展示柜可以打开，里面颇为宽敞。员工室里摆着不少打不开的储物柜，狭小的清洁间则放着几样清洁用品、一辆大推车和几只水桶。到头来，B走廊和洗手间里都没找到任何人。"
+    new "所有水晶展室都空无一人；查到一半时，我们发觉有些展示柜可以打开，里面颇为宽敞。员工室里摆着不少打不开的储物柜，狭小的清洁间则放着几样清洁用品、一辆大推车和几只水桶。到头来，B 走廊和洗手间里都没找到任何人。"
 
     old "But we knew we had heard a person, so we didn't stop there. While Atsuki continued looking through hallway B, we went down to the mechanical room, which was empty and somewhat foreboding."
-    new "可我们确信自己听到的是人的动静，便没有就此罢手。Atsuki 继续搜索 B走廊，我们则下到机械室——那里空空荡荡，透着几分不祥。"
+    new "可我们确信自己听到的是人的动静，便没有就此罢手。Atsuki 继续搜索 B 走廊，我们则下到机械室——那里空空荡荡，透着几分不祥。"
 
     old "Katei was kneeling under the desk in the security room. We quietly ignored him and searched through hallway A's rooms. Again, every crystal room was identical except for the one that had been hit by the smoke. ...Like the storeroom, though, it was empty."
-    new "Katei 正跪在监控室的桌子底下。我们没作声，只当没看见，转去查 A走廊的房间。水晶展室依旧间间一模一样，只有被烟雾波及的那一间不同。……可和储藏室一样，里面也是空的。"
+    new "Katei 正跪在监控室的桌子底下。我们没作声，只当没看见，转去查 A 走廊的房间。水晶展室依旧间间一模一样，只有被烟雾波及的那一间不同。……可和储藏室一样，里面也是空的。"
 
     old "We knew Naomi had been very close to us, but we'd failed to find her, and we had to prioritize the Sekimeiya before extending the search to the higher floors. Exasperated, we returned to see Atsuki waiting on the spot where we'd last seen him."
     new "我们明知 Naomi 刚才近在咫尺，却没能找到她；在把搜索扩大到上层之前，我们得先顾好 Sekimeiya。我们又急又恼地折返回去，见 Atsuki 仍守在我们最后看见他的地方。"
@@ -27996,13 +27996,13 @@ translate zh_cn strings:
     new "啊……！"
 
     old "Everybody else was occupied with the realization that the Sekimeiya's powers were real, but I ran forward, perceiving another sound from hallway B."
-    new "其他人还沉浸在对「Sekimeiya 的力量竟是真的」的震惊里，我却听出 B走廊又传来一声响动，当即跑了过去。"
+    new "其他人还沉浸在对「Sekimeiya 的力量竟是真的」的震惊里，我却听出 B 走廊又传来一声响动，当即跑了过去。"
 
     old "The door wasn't fully closed, so I opened it all the way. I'd heard a sound just as Atsuki had disappeared, and I knew someone was there."
     new "那扇门没有关严，我索性一把推开。就在 Atsuki 消失的那一刻，我听见了响动，知道那里有人。"
 
     old "The instant I peeked around it, I saw him. Hesitantly glancing from hallway C was Atsuki, whose eyes pierced mine until he removed himself from behind the corner. Slowly, he began to walk up to me as I wondered what to say."
-    new "我刚探头去看，就看见了他。Atsuki 正迟疑地从 C走廊那边望过来，目光直直落在我身上，随后才从墙角后走出。他慢慢朝我走来，我却不知该说什么好。"
+    new "我刚探头去看，就看见了他。Atsuki 正迟疑地从 C 走廊那边望过来，目光直直落在我身上，随后才从墙角后走出。他慢慢朝我走来，我却不知该说什么好。"
 
     old "So, i-it worked...? You went to the past?"
     new "那、那么……成功了？你回到过去了？"
@@ -28068,10 +28068,10 @@ translate zh_cn strings:
     new "说实话，那样倒是最理想。我原本以为他的反应会截然不同，可也没法完全排除那种可能。他完全可能是在把钥匙交给我，好借此骗过其他人。"
 
     old "No one spoke up, probably only thanks to the fact that Sai wasn't around. Akaro had indicated he wasn't in hallway A either, so we had no idea if he was even nearby."
-    new "没人开口，大概只是因为 Sai 不在场。Akaro 也说过 A走廊里没有他，所以我们根本不知道他是否还在附近。"
+    new "没人开口，大概只是因为 Sai 不在场。Akaro 也说过 A 走廊里没有他，所以我们根本不知道他是否还在附近。"
 
     old "...Did you make the sound in hallway B earlier?"
-    new "……刚才 B走廊的声响是你弄出来的吗？"
+    new "……刚才 B 走廊的声响是你弄出来的吗？"
 
     old "Oh, yeah, I did. That was when I realized I had really traveled through time. I moved to the second floor fast enough to stay out of sight."
     new "哦，对，是我。那时我才意识到自己真的穿越了时间。我及时跑上二楼，才没被你们看见。"
@@ -28080,7 +28080,7 @@ translate zh_cn strings:
     new "这也太荒唐了。……那我们刚才找的人，难道是你？Naomi 到底跑哪儿去了？"
 
     old "We stepped into the gloomy hallway A."
-    new "我们迈步走进昏暗的 A走廊。"
+    new "我们迈步走进昏暗的 A 走廊。"
 
     old "Actually, where is Sai? That's another good question."
     new "说起来，Sai 人呢？这倒也是个问题。"
@@ -28140,7 +28140,7 @@ translate zh_cn strings:
     new "……有什么……{w}咦，电梯？"
 
     old "As soon as I glanced at hallway C, I could see that the elevator's door was very slightly open."
-    new "我朝 C走廊瞥了一眼，立刻看出电梯门微微开着。"
+    new "我朝 C 走廊瞥了一眼，立刻看出电梯门微微开着。"
 
     old "It's not closed, yeah."
     new "嗯，确实没关上。"
@@ -28161,7 +28161,7 @@ translate zh_cn strings:
     new "嗯，原来如此。我倒没留意。"
 
     old "Me neither.{w} ...Wait, I just remembered the hallway B camera. The one that had its lens completely clean."
-    new "我也没注意。{w}……等等，我想起 B走廊那台监控了，就是镜头干干净净的那台。"
+    new "我也没注意。{w}……等等，我想起 B 走廊那台监控了，就是镜头干干净净的那台。"
 
     old "Going by their looks, Akaro and Katei didn't know what I was talking about."
     new "看他们的神情，Akaro 和 Katei 并不知道我在说什么。"
@@ -28320,7 +28320,7 @@ translate zh_cn strings:
     new "面具何在"
 
     old "As Sai left the room, we all exchanged looks, wondering what his intentions really were. We began to disperse into hallway A behind him."
-    new "Sai 走出房间时，我们彼此交换了个眼色，都在猜他究竟打什么主意。随后，我们跟在他身后，陆续走进 A走廊。"
+    new "Sai 走出房间时，我们彼此交换了个眼色，都在猜他究竟打什么主意。随后，我们跟在他身后，陆续走进 A 走廊。"
 
     old "Atsuki hadn't yet moved from the door, and his expression had gotten considerably murkier. I had no idea what it meant anymore, so I walked up to him."
     new "Atsuki 还站在门口没动，脸色比刚才阴沉了不少。我已经完全不明白那表情是什么意思了，便朝他走了过去。"
@@ -28383,10 +28383,10 @@ translate zh_cn strings:
     new "真是个好主意。"
 
     old "In the blink of an eye, Atsuki and I were the only remaining people in hallway A."
-    new "转眼之间，A走廊里就只剩下我和 Atsuki。"
+    new "转眼之间，A 走廊里就只剩下我和 Atsuki。"
 
     old "Isla had dragged Erina into a crystal room, Akaro had disappeared off to hallway C, and Sai and Katei had gone up the stairs individually. Despite sharing a common objective, there was no coordination, and everyone had silently chosen their own path to take."
-    new "Isla 把 Erina 拉进了水晶展室，Akaro 则消失在 C走廊，Sai 和 Katei 也各自上了楼。明明目的一致，却没有半点商量，大家都默不作声地各走各的路。"
+    new "Isla 把 Erina 拉进了水晶展室，Akaro 则消失在 C 走廊，Sai 和 Katei 也各自上了楼。明明目的一致，却没有半点商量，大家都默不作声地各走各的路。"
 
     old "We were left a little puzzled, as everyone had walked away from the Sekimeiya which only I could take out of the cabinet. Was it because Atsuki told us he didn't want to use it? I couldn't exactly ask anyone."
     new "大家竟然都离开了 Sekimeiya，让我们有些摸不着头脑——明明只有我能把它从展示柜里拿出来。是因为 Atsuki 说过不想用它吗？可我也没法去问谁。"
@@ -28434,7 +28434,7 @@ translate zh_cn strings:
     new "我试着开门时没遇到什么阻力，看来 Sai 是在水晶层下了电梯。"
 
     old "Atsuki nodded before stepping in. I took the keyring from my purse and inserted the attic key into the first keyhole. The light around the floor 7 button activated, and after pressing it, we began to ascend."
-    new "Atsuki 点点头，先一步走进电梯。我从手提包里取出钥匙圈，把阁楼钥匙插进第一个锁孔。7楼按钮周围的灯亮了起来，我按下按钮，电梯开始上升。"
+    new "Atsuki 点点头，先一步走进电梯。我从手提包里取出钥匙圈，把阁楼钥匙插进第一个锁孔。7 楼按钮周围的灯亮了起来，我按下按钮，电梯开始上升。"
 
     old "I didn't know what to think of Atsuki, but we were at least getting far away from the Sekimeiya, which felt as strange as everyone else having left. With dull eyes, he stared at the door until the trip ended. I just wished we'd gone to sleep the previous night."
     new "我不知道该怎么看待 Atsuki，但我们至少正在远离 Sekimeiya——而这竟和所有人都离开了一样古怪。他目光呆滞，一直盯着电梯门，直到电梯停下。我只希望我们前一晚就睡了。"
@@ -28614,7 +28614,7 @@ translate zh_cn strings:
     new "Atsuki 越来越像 Katei，我不知该不该信他。{w}他身后是红色的停止按钮，据 Katei 说，一旦按下，我们就会被关在里面，直到警报效果自动解除。"
 
     old "But I didn't dare touch it, allowing the doors to open. After Atsuki pushed open the outer one, hallway C came into sight, just as barren as we remembered it."
-    new "我没敢去碰那个按钮，任由电梯门打开。Atsuki 推开外侧那扇门后，C走廊出现在眼前，仍和我们记忆中一样空荡。"
+    new "我没敢去碰那个按钮，任由电梯门打开。Atsuki 推开外侧那扇门后，C 走廊出现在眼前，仍和我们记忆中一样空荡。"
 
     old "Let's go to the security room. Maybe we can look at the time."
     new "去监控室吧。说不定能确认一下时间。"
@@ -28710,7 +28710,7 @@ translate zh_cn strings:
     new "「……你听见了吗？」"
 
     old "He warily walked to the hallway A door and looked through it."
-    new "他戒备地走到通往 A走廊的门前，向外张望。"
+    new "他戒备地走到通往 A 走廊的门前，向外张望。"
 
     old "I think I heard something in the lobby."
     new "「我好像听见大厅那边有动静。」"
@@ -28752,7 +28752,7 @@ translate zh_cn strings:
     new "「又多了一件要问的事。」"
 
     old "While walking toward hallway B, Atsuki noticed I still hadn't moved."
-    new "Atsuki 往 B走廊走的时候，注意到我还站在原地。"
+    new "Atsuki 往 B 走廊走的时候，注意到我还站在原地。"
 
     old "Come back. You hear this faint buzz, right?"
     new "「回来。你听见这阵微弱的嗡嗡声了吧？」"
@@ -28998,7 +28998,7 @@ translate zh_cn strings:
     new "我差点当场摔倒。还没等我蹲下去抓 Sekimeiya，通往大厅的门已经出现在我面前。"
 
     old "I was in hallway A. While the illumination was poor, it wasn't comparable to the mechanical room, mostly thanks to the light coming from the event room."
-    new "我在 A走廊。这里光线昏暗，但还不像机械室那么暗，多半是靠活动室透出来的光。"
+    new "我在 A 走廊。这里光线昏暗，但还不像机械室那么暗，多半是靠活动室透出来的光。"
 
     old "I had teleported; nothing else could've happened. I took one step forward and confirmed that my legs still worked."
     new "我肯定是被传送了，没别的可能。我向前迈出一步，确认双腿还能活动。"
@@ -29112,7 +29112,7 @@ translate zh_cn strings:
     new "他把手表给我们看。Atsuki 立刻转向我。"
 
     old "I knew why. At that moment, we had just walked down the stairs to the mechanical room. We'd been down there for a while, and then we had appeared in hallway A during the time we'd been in the security room."
-    new "我知道他在想什么。就在那时，我们刚走下楼梯进了机械室。我们在下面待了一阵子，之后却出现在了 A走廊，而那段时间我们本该待在监控室里。"
+    new "我知道他在想什么。就在那时，我们刚走下楼梯进了机械室。我们在下面待了一阵子，之后却出现在了 A 走廊，而那段时间我们本该待在监控室里。"
 
     old "Atsuki wanted to change the past, and he had the chance to do so. I doubted that he wanted to be seen by his past self, but making a loud noise would serve as a confirmation that the possibility existed. If nothing else, I'd be able to witness it too thanks to traveling with him."
     new "Atsuki 想改变过去，而眼下他正好有这个机会。我想他并不愿意被过去的自己看见，不过只要弄出足够大的声响，就足以确认这种可能确实存在。反正我是和他一起穿越的，至少也能亲眼见证。"
@@ -29121,7 +29121,7 @@ translate zh_cn strings:
     new "可就在那个时候，我们听见了动静。"
 
     old "As we glanced at the hallway A door, the sound got louder. It didn't take much time for the door to open, revealing Akaro on the other side."
-    new "我们朝 A走廊的门望去，声音越来越响。没过多久，门就开了，Akaro 出现在门后。"
+    new "我们朝 A 走廊的门望去，声音越来越响。没过多久，门就开了，Akaro 出现在门后。"
 
     old "Everyone present was surprised at the same time.{w} While Akaro hadn't expected to see me and Atsuki, we hadn't expected to see who he was with either."
     new "在场的人同时愣住了。{w}Akaro 没想到会见到我和 Atsuki，而我们也同样没想到他身边站着的是谁。"
@@ -29157,7 +29157,7 @@ translate zh_cn strings:
     new "已经快三个小时了，这我知道。我根本没离开过这儿。我十分钟前才碰上 Akaro。"
 
     old "I saw him in hallway C and asked him the same thing. He said he'd been here looking for us. We went to the sixth floor to find you since I'd seen you there earlier and I didn't know where Erina and Isla were."
-    new "我在 C走廊看见他，也问了同样的话。他说他一直在这儿找我们。我之前在六楼见过你们，又不知道 Erina 和 Isla 在哪儿，就和他上六楼找你们去了。"
+    new "我在 C 走廊看见他，也问了同样的话。他说他一直在这儿找我们。我之前在六楼见过你们，又不知道 Erina 和 Isla 在哪儿，就和他上六楼找你们去了。"
 
     old "I looked at Atsuki, who'd been quiet for a while. He was thinking about something, but was it along the lines of everyone showing up meaning that the past couldn't change? It still should've been as simple as going to the lobby."
     new "我看向已经沉默了好一会儿的 Atsuki。他在思索着什么——是在想，所有人都聚到这里，是不是就意味着过去无法改变？可这本来应该只是去一趟大厅那么简单。"
@@ -29340,7 +29340,7 @@ translate zh_cn strings:
     new "那么就不太可能是 Katei 做的了。六分钟前，那件事还没发生。"
 
     old "...{w}Is that so? You two were talking in hallway A. Did you look at the lobby? I recall the door was shut."
-    new "……{w}是吗？你们俩当时在 A走廊说话。你们看过大厅吗？我记得那扇门是关着的。"
+    new "……{w}是吗？你们俩当时在 A 走廊说话。你们看过大厅吗？我记得那扇门是关着的。"
 
     old "We did."
     new "看过。"
@@ -29388,7 +29388,7 @@ translate zh_cn strings:
     new "……而且如果真是我们藏的，我们也没必要用这把钥匙做这种事——几分钟前亲眼看见大厅空无一人的，正是我们。"
 
     old "That's right, which forces me to point out the topic you were discussing in hallway A.{w} \"I touched the Sekimeiya a second ago.\" Didn't those words come out of your mouth?"
-    new "没错，所以我不得不提一提你们在 A走廊聊的那件事。{w}「我刚才碰了一下 Sekimeiya。」——这话不是从你嘴里说出来的吗？"
+    new "没错，所以我不得不提一提你们在 A 走廊聊的那件事。{w}「我刚才碰了一下 Sekimeiya。」——这话不是从你嘴里说出来的吗？"
 
     old "They did. So you lied; you didn't see the lobby before I heard you since you appeared there from the future."
     new "确实说了。所以你在撒谎——你是从未来出现在那里的，在我听见你之前，你根本不可能看到大厅。"
@@ -29553,7 +29553,7 @@ translate zh_cn strings:
     new "他打算一个人查？是不信我们吗？"
 
     old "From hallway C, six pairs of eyes stared at him moving from room to room. He took a while in each one."
-    new "C走廊里，六双眼睛注视着他一间间地查过去。他在每个房间里都要待上一阵。"
+    new "C 走廊里，六双眼睛注视着他一间间地查过去。他在每个房间里都要待上一阵。"
 
     old "Did you hear that?"
     new "你们听见了吗？"
@@ -29583,7 +29583,7 @@ translate zh_cn strings:
     new "待在那儿别动！我再去看看机械室。"
 
     old "He disappeared from our sight.{w} Soon, we began to hear the same sound of doors opening coming from hallway B."
-    new "他从我们视野里消失了。{w}很快，B走廊那边又传来了同样的开门声。"
+    new "他从我们视野里消失了。{w}很快，B 走廊那边又传来了同样的开门声。"
 
     old "Akaro and Sai went to look while the rest of us waited behind."
     new "Akaro 和 Sai 过去查看，我们其余的人留在原地等着。"
@@ -29787,7 +29787,7 @@ translate zh_cn strings:
     new "每往下一层，空气就更热一分，脑袋也越发昏沉。"
 
     old "Hearing different voices was like emerging from underwater. As my view of hallway C increased, so did the sound."
-    new "听见别的声音，就像从水下浮了上来。C走廊在视野中一点点展开，声音也随之清晰。"
+    new "听见别的声音，就像从水下浮了上来。C 走廊在视野中一点点展开，声音也随之清晰。"
 
     old "Where the hell are they?"
     new "他们到底在哪儿？"
@@ -30348,13 +30348,13 @@ translate zh_cn strings:
     new "意思是，这之后你们要是还不信我说的，那就不关我的事了。"
 
     old "Everyone was confused by Sai's attitude. What was he trying to accomplish, exactly?"
-    new "Sai的态度让所有人都摸不着头脑。他究竟想做什么？"
+    new "Sai 的态度让所有人都摸不着头脑。他究竟想做什么？"
 
     old "However, I'll make sure you believe me. The Sekimeiya's powers are much greater than you think."
-    new "不过，我会让你们相信我的。Sekimeiya的力量远比你们想象的更强大。"
+    new "不过，我会让你们相信我的。Sekimeiya 的力量远比你们想象的更强大。"
 
     old "Sai opened the door to the right bedroom."
-    new "Sai推开了右侧卧室的门。"
+    new "Sai 推开了右侧卧室的门。"
 
     old "Just so nobody thinks I'm trying to pull something, you can check whether there's anything strange in this bedroom."
     new "为了不让你们以为我在耍什么花招，你们可以检查一下这间卧室里有没有什么异常。"
@@ -30366,7 +30366,7 @@ translate zh_cn strings:
     new "我不知道。不过这样一来，你们之后就没法再挑毛病了。"
 
     old "Even though nobody understood what exactly Sai was getting at, Shiroya, Atsuki, and Akaro followed his suggestion. Both levels of the bedroom were inspected, and nothing stood out."
-    new "尽管没人明白Sai到底想说什么，Shiroya、Atsuki和Akaro还是照他的话做了。卧室上下两层都检查过了，没发现任何异常。"
+    new "尽管没人明白 Sai 到底想说什么，Shiroya、Atsuki 和 Akaro 还是照他的话做了。卧室上下两层都检查过了，没发现任何异常。"
 
     old "All right, good. It seems you're all eager to see what this thing can do. Unfortunately, you won't see it directly. The cameras aren't recording, so nobody will."
     new "好，很好。看来你们都很想看看这东西能做什么。可惜，你们不会亲眼看到。摄像头没在录像，所以没人看得到。"
@@ -30375,22 +30375,22 @@ translate zh_cn strings:
     new "Sai 仍拿着那颗发光的宝石，往卧室里走了几步，把它放在地板上。随后，他走到门边，从里面把门关上。"
 
     old "\"I will now lock the bedroom.\" From the other side of the door, Sai proceeded to set the chain. In the hallway, everyone exchanged dumbfounded looks."
-    new "「我现在要把卧室锁上。」门的另一侧，Sai动手挂上了门链。走廊里，众人面面相觑，满脸错愕。"
+    new "「我现在要把卧室锁上。」门的另一侧，Sai 动手挂上了门链。走廊里，众人面面相觑，满脸错愕。"
 
     old "Lastly, Sai locked the door with its key, which he got from one of the drawers."
-    new "最后，Sai用从抽屉里翻出的钥匙锁上了门。"
+    new "最后，Sai 用从抽屉里翻出的钥匙锁上了门。"
 
     old "I am about to touch the Sekimeiya to travel to the past."
-    new "我这就去碰Sekimeiya，穿越回过去。"
+    new "我这就去碰 Sekimeiya，穿越回过去。"
 
     old "Faint footsteps came from inside the bedroom, which very shortly ceased. The next thing they heard was a door opening behind them."
     new "卧室里传来轻微的脚步声，但很快就停了。紧接着，身后传来了开门声。"
 
     old "There we go. Now the Sekimeiya's isolated inside. It will do everything by itself."
-    new "好了。现在Sekimeiya被单独关在里面了。剩下的一切，它会自己完成。"
+    new "好了。现在 Sekimeiya 被单独关在里面了。剩下的一切，它会自己完成。"
 
     old "Sai had come from the opposite bedroom, where Atsuki and Shiroya had been sleeping."
-    new "Sai是从对面卧室过来的，Atsuki和Shiroya之前就在那里睡觉。"
+    new "Sai 是从对面卧室过来的，Atsuki 和 Shiroya 之前就在那里睡觉。"
 
     old "I traveled a few seconds to the past, from room to room."
     new "我穿越回了几秒前，从一间房到了另一间房。"
@@ -30408,13 +30408,13 @@ translate zh_cn strings:
     new "看看我身上有没有东西。理由和刚才一样。"
 
     old "Atsuki gave a sigh of frustration but conceded."
-    new "Atsuki无奈地叹了口气，还是照做了。"
+    new "Atsuki 无奈地叹了口气，还是照做了。"
 
     old "Aside from the personal belongings in one of his back pockets, Sai didn't have anything else."
-    new "除了一个后袋里的随身物品，Sai身上没有别的东西。"
+    new "除了一个后袋里的随身物品，Sai 身上没有别的东西。"
 
     old "However, Atsuki noticed something."
-    new "不过，Atsuki注意到了什么。"
+    new "不过，Atsuki 注意到了什么。"
 
     old "Is your watch not working?"
     new "你的表不走了吗？"
@@ -31143,7 +31143,7 @@ translate zh_cn strings:
     new "随即，另一件事也变得清楚了：Sai 来过这里。"
 
     old "A few doors in hallway A hadn't been closed. The same applied to hallway B, although not as many."
-    new "A走廊有几扇门没关上。B走廊也是如此，只是数量少一些。"
+    new "A 走廊有几扇门没关上。B 走廊也是如此，只是数量少一些。"
 
     old "Is he in any of them? Can you hear him?"
     new "他是在其中一间吗？听得到他的动静吗？"
@@ -31158,7 +31158,7 @@ translate zh_cn strings:
     new "每个人都是一副疲惫、紧绷、心力交瘁的样子。Sai 究竟在做什么，我已经一点也不在意了。我只是干等着，直到他们三人从各自进去的房间回来。"
 
     old "However, when Katei came out of room B6, I questioned my vision again."
-    new "可是，当 Katei 从 B6房间走出来时，我又一次怀疑起自己的眼睛。"
+    new "可是，当 Katei 从 B6 房间走出来时，我又一次怀疑起自己的眼睛。"
 
     old "I wasn't hallucinating. Even though his outfit was white as well, I could see that he was holding the Sekimeiya, making little to no contrast."
     new "我没有看错。他的衣服也是白的，Sekimeiya 几乎和衣服融在一起，可我还是看得出他手里拿着它。"
@@ -31299,7 +31299,7 @@ translate zh_cn strings:
     new "电梯按钮所在的金属面板被人撬掉了。"
 
     old "While Katei looked enraged, the rest were speechless. We'd been in hallway C instants earlier."
-    new "Katei 满面怒容，其余人则哑口无言。片刻之前，我们还在 C走廊。"
+    new "Katei 满面怒容，其余人则哑口无言。片刻之前，我们还在 C 走廊。"
 
     old "Naomi...? It can't be, right? She's not here anymore."
     new "Naomi……？不会吧？她已经不在这里了。"
@@ -31557,7 +31557,7 @@ translate zh_cn strings:
     new "转过去吧。你们不转身，我不会动手。"
 
     old "We faced hallway B."
-    new "我们面朝 B走廊。"
+    new "我们面朝 B 走廊。"
 
     old "...Are you stupid? You can just turn around again at any second! Just go away."
     new "……你傻吗？你随时都能再转回来！快走开。"
@@ -32157,7 +32157,7 @@ translate zh_cn strings:
     new "他拿起垫子，搁在展示柜顶上。"
 
     old "From hallway A, Akaro and Erina looked at him without being able to say anything. For a while, Atsuki stared at the gemstone."
-    new "Akaro 和 Erina 站在 A走廊，望着他，一句话也说不出来。Atsuki 对着那颗宝石凝视了好一阵。"
+    new "Akaro 和 Erina 站在 A 走廊，望着他，一句话也说不出来。Atsuki 对着那颗宝石凝视了好一阵。"
 
     old "But he didn't wait long. Just a couple minutes later, he reached forward and placed his left hand on it."
     new "但他没有等太久。几分钟后，他便伸出手，把左手覆了上去。"
@@ -32319,7 +32319,7 @@ translate zh_cn strings:
     new "我、我好像有一阵觉得楼上有人。你发现她的时候是一个人吗？"
 
     old "I kept walking down while I silently wondered why he'd been alone. On the floor of hallway C, I pressed two fingers to Erina's body and waited for any perceptible movement."
-    new "我一边往下走，一边暗自纳闷他怎么会是一个人。到了 C走廊所在的那层，我把两根手指搭在 Erina 身上，想探出还有没有动静。"
+    new "我一边往下走，一边暗自纳闷他怎么会是一个人。到了 C 走廊所在的那层，我把两根手指搭在 Erina 身上，想探出还有没有动静。"
 
     old "I've already checked..."
     new "我已经确认过了……"
@@ -32553,7 +32553,7 @@ translate zh_cn strings:
     new "她真的会在这里吗？如果她一直没露面，那不就意味着……？"
 
     old "Sai looked into the first rooms in hallway A. We stared at him, nearly immobile, only twitching every time a new door was opened. He went from door to door, narrowing his vision as he peered into each new room."
-    new "Sai 查看了 A走廊最前面的几间房。我们几乎动弹不得，只盯着他看；每开一扇新门，我们都不由得一颤。他一间一间看过去，眯起眼往每间房里瞧。"
+    new "Sai 查看了 A 走廊最前面的几间房。我们几乎动弹不得，只盯着他看；每开一扇新门，我们都不由得一颤。他一间一间看过去，眯起眼往每间房里瞧。"
 
     old "After opening the farthest away crystal room—A1—Isla's head peeked out. We ran there, relieved to see her safe."
     new "等他打开最远端的水晶展室 A1，Isla 探出了头。我们跑过去，见她安然无恙，才松了口气。"
@@ -32598,7 +32598,7 @@ translate zh_cn strings:
     new "我们马上就回来。"
 
     old "We looked at hallway C, once again witnessing what Isla had no idea about. As we retreated, we heard Sai talking in a whisper."
-    new "我们望向 C走廊，又一次看到了 Isla 毫不知情的那一幕。退开时，我们听见 Sai 压低了声音开口。"
+    new "我们望向 C 走廊，又一次看到了 Isla 毫不知情的那一幕。退开时，我们听见 Sai 压低了声音开口。"
 
     old "You heard what Isla said, right? Before dying, Erina told her to stay in that room. She knew she was gonna confront the person she believed to be the killer, and she didn't want Isla to see it or interfere.{w} So now tell us, Atsuki: why did you say that none of us could've done it?"
     new "你们都听见 Isla 的话了吧？Erina 临死前让她待在那间房里。她知道要去质问那个自己认定的凶手，也不想让 Isla 看见，或者插手。{w}那么，Atsuki，你来说说：你为什么说我们之中没人做得到？"
@@ -32934,7 +32934,7 @@ translate zh_cn strings:
     new "对，我就是这个意思。不过我想不通这到底是怎么做到的，也想不通她为什么要穿越到过去。我想，这至少说明未来一定还会有人使用 Sekimeiya。{w} 严格来说，Erina 只要不穿越到过去就能平安无事。可她非去不可……否则已经发生的事就说不通了。"
 
     old "Don't you find something strange? How come Erina didn't hear her own words if she was in hallway A? Isla should have too, right? Didn't you say that she yelled?"
-    new "你不觉得奇怪吗？如果 Erina 当时在 A走廊，怎么会没听见自己的声音？Isla 也该听见吧？你不是说她喊了吗？"
+    new "你不觉得奇怪吗？如果 Erina 当时在 A 走廊，怎么会没听见自己的声音？Isla 也该听见吧？你不是说她喊了吗？"
 
     old "Yes. Are you suspecting me again?"
     new "没错。你又在怀疑我了？"
@@ -33297,7 +33297,7 @@ translate zh_cn strings:
     new "……我怎么可能已经没拿着它了？它肯定还在布中间。先把搜查做完吧。"
 
     old "Sai dropped the ball on the floor of hallway A, where he could view the staircase as well. He grabbed one edge of the sheet and began to unroll it."
-    new "Sai 把球放到 A走廊的地上，那里也能看见楼梯。他抓住布的一角，开始把布摊开。"
+    new "Sai 把球放到 A 走廊的地上，那里也能看见楼梯。他抓住布的一角，开始把布摊开。"
 
     old "...I think it's still he—"
     new "……我觉得它还在里面——"
@@ -33333,7 +33333,7 @@ translate zh_cn strings:
     new "它没有发出任何声响。……难道是 Sekimeiya？"
 
     old "Sai uncovered the cabinet's curtain, but that time, it was empty and still unlocked. I noticed that the hallway B door was slightly open—I thought that had changed too."
-    new "Sai 掀开展示柜的遮布，可这一次里面空着，依旧没上锁。我发现 B走廊的门虚掩着——心想这里应该也和之前不一样了。"
+    new "Sai 掀开展示柜的遮布，可这一次里面空着，依旧没上锁。我发现 B 走廊的门虚掩着——心想这里应该也和之前不一样了。"
 
     old "This is going way beyond me. If there's someone on this floor, let's just fucking find them.{w} I have no idea if we were right. Maybe if the Sekimeiya overheats, it teleports away, but only this time it happened when it was touched."
     new "这已经远远超出我的理解范围了。这层要是真有人，就他妈把人揪出来。{w}我根本不知道我们猜得对不对。也许 Sekimeiya 过热后就会传送离开，只是这一次，它是在被碰到时才传送的。"
@@ -33354,7 +33354,7 @@ translate zh_cn strings:
     new "和先前一样，Erina 和 Isla 留在外面，我们其余人则逐个房间查看。"
 
     old "I was first to enter room A1. Within one of the cabinets, I found the Sekimeiya."
-    new "我第一个走进 A1房间，在其中一个展示柜里找到了 Sekimeiya。"
+    new "我第一个走进 A1 房间，在其中一个展示柜里找到了 Sekimeiya。"
 
     old "I hesitated a little, but I had no reason to keep it to myself anymore, and it was going to be found anyway. I made sure not to touch it directly and brought it to the hallway."
     new "我迟疑了一瞬，但事到如今也没有再隐瞒的必要，况且它迟早会被找到。我刻意不直接触碰它，把它带到了走廊上。"
@@ -33426,7 +33426,7 @@ translate zh_cn strings:
     new "你说得对……"
 
     old "Erina had kept Isla close to hallway C so that she wouldn't go near the lobby. Hammered by a thousand new questions, we confirmed there was nothing in the room below us. Afterward, I had something to say."
-    new "Erina 让 Isla 留在 C走廊附近，免得她走近大厅。无数新问题涌上来，我们还是确认了下面的房间里空无一物。之后，我有件事要说。"
+    new "Erina 让 Isla 留在 C 走廊附近，免得她走近大厅。无数新问题涌上来，我们还是确认了下面的房间里空无一物。之后，我有件事要说。"
 
     old "The Sekimeiya isn't getting hotter yet. That's not normal, right?"
     new "Sekimeiya 还没有变热。这不太正常，对吧？"
@@ -33435,7 +33435,7 @@ translate zh_cn strings:
     new "哦，又失灵了吗？"
 
     old "Sai felt my sleeve and confirmed that it wasn't hot at all."
-    new "Sai摸了摸我的衣袖，确认它一点都不热。"
+    new "Sai 摸了摸我的衣袖，确认它一点都不热。"
 
     old "It's just like before. After teleporting, it doesn't work."
     new "和之前一样。传送之后，它就不起作用了。"
@@ -33444,22 +33444,22 @@ translate zh_cn strings:
     new "……嗯。"
 
     old "We'll just leave it in the cabinet. We only have hallway B left."
-    new "先把它放回展示柜吧。只剩B走廊了。"
+    new "先把它放回展示柜吧。只剩 B 走廊了。"
 
     old "Knowing that thinking about anything would be useless until every room was searched, we entered hallway B. There, the same procedure started."
-    new "明知在把所有房间搜完之前想什么都是白费，我们还是走进了B走廊。在那里，同样的搜查又开始了。"
+    new "明知在把所有房间搜完之前想什么都是白费，我们还是走进了 B 走廊。在那里，同样的搜查又开始了。"
 
     old "We moved in coordination from room to room, looking at every cabinet along the way. Rapidly, the number of remaining places decreased as we approached the bathrooms."
     new "我们分工配合，一个房间接一个房间地查，沿途不放过任何一个展示柜。随着我们接近洗手间，尚未搜查的地方迅速减少。"
 
     old "Finally, there were none left. In no location had there been a person or either of the bodies that had vanished. In addition, according to Sai, the storeroom door hadn't opened again. The answer, no matter what it was, must've hinged on the Sekimeiya."
-    new "最终，所有地方都搜遍了。哪里都没有人，消失的两具尸体也一具都没看到。此外，按Sai的说法，储藏室的门没有再开过。不管答案是什么，关键一定在Sekimeiya身上。"
+    new "最终，所有地方都搜遍了。哪里都没有人，消失的两具尸体也一具都没看到。此外，按 Sai 的说法，储藏室的门没有再开过。不管答案是什么，关键一定在 Sekimeiya 身上。"
 
     old "...There's nothing else we can do. Even if there really is someone with us, they know how to not be found. It's very clear that whatever's been happening here is way over our heads."
     new "……我们已经无计可施了。就算真有人和我们同在这层，对方也知道如何藏得滴水不漏。很显然，这里发生的一切早已超出我们的理解。"
 
     old "Sai felt my sleeve again. Failing to notice any heat, he touched the Sekimeiya, and nothing happened."
-    new "Sai又摸了摸我的衣袖。没感觉到任何热度，他便碰了碰Sekimeiya，结果什么也没发生。"
+    new "Sai 又摸了摸我的衣袖。没感觉到任何热度，他便碰了碰 Sekimeiya，结果什么也没发生。"
 
     old "Don't touch it again. Our priority at this point is just to make it out of here safely."
     new "别再碰它了。我们现在唯一要做的，就是平安离开这里。"
@@ -33522,13 +33522,13 @@ translate zh_cn strings:
     new "Katei 是被那扇敞开的门引过来的，那时电脑已经关机了。他说一定要把事情查个水落石出，我们便留他一个人在那间房里忙。"
 
     old "Despite Erina saying that she and Isla would go back to the attic after we finished searching, they were still on the crystal floor. Two corpses had disappeared, and the search indicated that one of us was likely the culprit, so Erina had no problem accepting Isla's request to stay in room A1."
-    new "Erina 说过，搜查结束后就和 Isla 回阁楼，可她们仍旧待在水晶层。两具尸体凭空消失，搜查又表明凶手很可能就在我们之中，于是 Erina 便爽快地答应了 Isla 的请求，一起留在 A1房间。"
+    new "Erina 说过，搜查结束后就和 Isla 回阁楼，可她们仍旧待在水晶层。两具尸体凭空消失，搜查又表明凶手很可能就在我们之中，于是 Erina 便爽快地答应了 Isla 的请求，一起留在 A1 房间。"
 
     old "It finally began to feel like our goal was waiting for the exit to unlock. For many minutes, nothing happened."
     new "终于，我们开始觉得目标就是等出口解锁。过了好几分钟，什么都没发生。"
 
     old "Sai and Akaro were in the lobby, avoiding the sight of the blood flowing out of Naomi's head. Atsuki sat on the staircase in hallway C.{w} ...I roamed around the floor a couple of times, and none of those positions changed."
-    new "Sai 和 Akaro 待在大厅，不去看 Naomi 头部流出的那片血迹。Atsuki 坐在 C走廊的楼梯上。{w}……我在这一层转了两圈，他们谁都没有挪动过位置。"
+    new "Sai 和 Akaro 待在大厅，不去看 Naomi 头部流出的那片血迹。Atsuki 坐在 C 走廊的楼梯上。{w}……我在这一层转了两圈，他们谁都没有挪动过位置。"
 
     old "There were five hours left until {time=21}, and I'd never been good at waiting around. It didn't seem like anyone had more business with the Sekimeiya or any interest in continuing to argue. While that was the ideal scenario, having to simply wait began to stress me out."
     new "距离 {time=21} 还有五个小时，而我一向不擅长干等。看来没人再要动 Sekimeiya，也没人想继续争执下去。这本该是最好的局面，可只能干等着，反倒让我越来越烦躁。"
@@ -33726,7 +33726,7 @@ translate zh_cn strings:
     new "两具尸体连同几乎所有的血迹都不见了，只剩那道卷帘门。我半信半疑，怯生生地向大厅中央走了几步，才看清那里空得彻底。"
 
     old "When I opened the hallway B door, the sensation was identical. Was it possible I was alone?"
-    new "推开B走廊的门，感觉如出一辙。难道真的只剩我一个人了？"
+    new "推开 B 走廊的门，感觉如出一辙。难道真的只剩我一个人了？"
 
     old "The urge to find someone increased. I didn't want to go back to the attic despite knowing it was inhabited. I tried to uncoil my tightly wound muscles and opened my mouth."
     new "想找到人的念头越来越强烈。明知阁楼里有人，我却不想回去。我试着放松紧绷的身体，张开了嘴。"
@@ -33765,7 +33765,7 @@ translate zh_cn strings:
     new "那只能是那个东西。我满腹疑问，脑中却一片空白。昏暗的缝隙后，一个轮廓渐渐成形，我的手不由自主地伸了过去，穿过狭窄的空隙触碰到了它——我拼尽全力祈愿，愿自己能回到那个等待已久的时刻。"
 
     old "However, hallway A was my next sight."
-    new "然而，我看到的却是 A走廊。"
+    new "然而，我看到的却是 A 走廊。"
 
     old "{w=1.0}Then, I fell to the floor immediately after appearing."
     new "{w=1.0}可我刚一现身，便立刻跌倒在地。"
@@ -33822,7 +33822,7 @@ translate zh_cn strings:
     new "我从阁楼逃了出来，可就算想回去，此刻也未必还有人待在那里。"
 
     old "Hallway B was still empty, but I understood my situation. Any room could've been hiding a new death."
-    new "B走廊依旧空无一人，但我清楚自己的处境。任何一间房里，都可能藏着新的死亡。"
+    new "B 走廊依旧空无一人，但我清楚自己的处境。任何一间房里，都可能藏着新的死亡。"
 
     old "Now the staff room is closed, unlike many others... Is someone going to enter it soon?"
     new "现在员工室关着，和许多别的房间不一样……是不是有人很快就要进去了？"
@@ -33948,7 +33948,7 @@ translate zh_cn strings:
     new "……{w}哦，对了……！它能把人送到过去。"
 
     old "I left to hallway B, unsettled by Erina's attitude, a part of me wondering if she was trying to deceive me."
-    new "我动身前往 B走廊。Erina 的态度让我很不安，心里有点怀疑她是不是想骗我。"
+    new "我动身前往 B 走廊。Erina 的态度让我很不安，心里有点怀疑她是不是想骗我。"
 
     old "...Have you gone to the past?"
     new "……你去过过去吗？"
@@ -34011,7 +34011,7 @@ translate zh_cn strings:
     new "哪个房间？"
 
     old "We entered hallway A, and Erina brought me to the farthest crystal room."
-    new "我们走进 A走廊，Erina 把我带到了最里面的那间水晶展室。"
+    new "我们走进 A 走廊，Erina 把我带到了最里面的那间水晶展室。"
 
     old "In the center of the smoke-stained walls, one of the cabinets was open. Within it, Isla rested, with a pale and somewhat peaceful expression."
     new "在布满烟痕的墙壁中央，有一个展示柜敞开着。Isla 就躺在里面，面色苍白，神情甚至有几分安详。"
@@ -34089,7 +34089,7 @@ translate zh_cn strings:
     new "我顾不上 Erina 的惊讶，冲出了房间。"
 
     old "The voice was coming from hallway B. Did that mean she was down there as well?"
-    new "声音是从 B走廊传来的。这么说，她也在下面？"
+    new "声音是从 B 走廊传来的。这么说，她也在下面？"
 
     old "I rapidly reached the staircase and went up half of the way. From behind the gray door, I saw Erina's feet as she wandered in confusion."
     new "我快步走到楼梯口，上了半层。隔着灰色的门，我看见 Erina 的脚——她正茫然地来回踱步。"
@@ -34113,7 +34113,7 @@ translate zh_cn strings:
     new "我很好奇自己露面后他们会说些什么，可比起弄清到底他妈发生了什么，这点顾虑实在算不上什么。"
 
     old "Erina wasn't there anymore. As I approached hallway B, the voices came back."
-    new "Erina 已经不在了。我走近 B走廊，声音又传了过来。"
+    new "Erina 已经不在了。我走近 B 走廊，声音又传了过来。"
 
     old "...earing them earlier, were you...?"
     new "……你刚才就听见了吧……？"
@@ -34287,7 +34287,7 @@ translate zh_cn strings:
     new "……！{w} 门关上了……！可我没关过啊。"
 
     old "The Sekimeiya had seemingly vanished by itself. I'd just had an epiphany, but instead of trying to think everything through, I opened the door and ran to hallway C."
-    new "Sekimeiya 似乎是自己凭空消失的。我刚刚灵光一闪，却顾不上细想，推开门便朝 C走廊奔去。"
+    new "Sekimeiya 似乎是自己凭空消失的。我刚刚灵光一闪，却顾不上细想，推开门便朝 C 走廊奔去。"
 
     old "There's still no blood here."
     new "这里还是没有血。"
@@ -35043,10 +35043,10 @@ translate zh_cn strings:
     new "我不管你是怎么做到的，但你说得没错：电梯又被用过，所以他们一定还在这里。他们是穿越回了过去，还是单纯躲开了我，我都不在乎。"
 
     old "I had a theory ready that entailed Shiroya waiting for the elevator sound on the second floor and activating the Sekimeiya so that you'd all travel. After all, what's most strange is that the Sekimeiya was on the second floor right after you took the elevator up."
-    new "我原本有一套推论：Shiroya在二楼等电梯的声音，然后启动Sekimeiya，让你们所有人穿越。毕竟最蹊跷的是，你们刚乘电梯上去，Sekimeiya就出现在二楼。"
+    new "我原本有一套推论：Shiroya 在二楼等电梯的声音，然后启动 Sekimeiya，让你们所有人穿越。毕竟最蹊跷的是，你们刚乘电梯上去，Sekimeiya 就出现在二楼。"
 
     old "With all the waiting, you probably had a somewhat thought-out plan ready. However, that hardly matters. What matters is that you're not getting the chance to take the Sekimeiya out again."
-    new "等了这么久，你大概也准备好了一套还算周密的计划。不过那都不重要。重要的是，我不会再给你把Sekimeiya带出去的机会。"
+    new "等了这么久，你大概也准备好了一套还算周密的计划。不过那都不重要。重要的是，我不会再给你把 Sekimeiya 带出去的机会。"
 
     old "Did you think we'd all just go looking now? You're not moving from here."
     new "你以为我们现在会全体出动去找人？你哪儿也别想去。"
@@ -35067,7 +35067,7 @@ translate zh_cn strings:
     new "不管你和那女的盘算着什么，只要我们还守在这儿，就别想得逞。"
 
     old "Sai moved to hallway A and went to the storeroom."
-    new "Sai 走到 A走廊，进了储藏室。"
+    new "Sai 走到 A 走廊，进了储藏室。"
 
     old "It seems she didn't take the sole chance she had to escape. I'm not letting the storeroom out of my sight again, so the police will definitely catch this person who's supposedly dead."
     new "看来她并没有抓住唯一一次逃跑的机会。这次我不会再让储藏室离开我的视线，那个据说已经死了的人，一定会被警察抓住。"
@@ -35076,7 +35076,7 @@ translate zh_cn strings:
     new "Shiroya 和 Erina 之中，至少有一个肯定在这里。不过多半是两个都在，而且她们不会自己露面。"
 
     old "The best thing is that there's no need to search for them. The Sekimeiya is shut in here, so they can't activate it to escape. The storeroom is out of the question too. They're basically trapped."
-    new "最省事的是，根本不用去找。Sekimeiya锁在这里，她们没法启动它逃走。储藏室更不用提。她们基本上已经无路可走了。"
+    new "最省事的是，根本不用去找。Sekimeiya 锁在这里，她们没法启动它逃走。储藏室更不用提。她们基本上已经无路可走了。"
 
     old "It's currently {time=19:32.} There's no need to search for them, but don't worry—they'll be found as soon as the police enter the building. If you really do want that, you're not opposed, right?"
     new "现在是{time=19:32.} 没必要去找她们，不过你放心——警察一进大楼，她们就会被找到。如果你真的希望那样，应该也不会反对吧？"
@@ -35097,7 +35097,7 @@ translate zh_cn strings:
     new "事情似乎就这么定下来了。几分钟后，我第一个坐到地上，靠着脏兮兮的墙壁。"
 
     old "Everyone in the room was silently on alert. Eventually, Sai's taunting attitude receded, and he started to look doubtful."
-    new "房间里每个人都在默默戒备。到后来，Sai那副讥讽的态度渐渐收敛，脸上开始显出疑虑。"
+    new "房间里每个人都在默默戒备。到后来，Sai 那副讥讽的态度渐渐收敛，脸上开始显出疑虑。"
 
     old "However, {time=21} kept approaching at a steady pace, and nobody seemed against that. I wanted to get rid of the note in my purse, but I couldn't go to the bathroom to flush it away. When no one was looking at me, I stuffed it inside one of my shoes. The police would probably search us after we left, so my purse wasn't a good place to hide it."
     new "然而{time=21}仍在稳步逼近，似乎没有人反对。我想处理掉包里的那张纸条，却不能去洗手间把它冲掉。趁没人注意我，我把它塞进了一只鞋里。离开之后警察多半会搜身，放在包里并不稳妥。"
@@ -35130,7 +35130,7 @@ translate zh_cn strings:
     new "要不要让嫌疑较小的几个人去找其他人，其余人留在活动室等候？考虑到剩下的时间，这既冒险又没有必要。"
 
     old "But Miiya kept thinking about one thing."
-    new "但Miiya心里始终放不下一件事。"
+    new "但 Miiya 心里始终放不下一件事。"
 
     old "\"I want to search the building again.\""
     new "「我想再搜一遍大楼。」"
@@ -35181,7 +35181,7 @@ translate zh_cn strings:
     new "什么？不行，你——"
 
     old "Miiya didn't give anyone a chance to object. She sprinted toward the hallway A door, and before Akaro had time to react, she ran to the stairs."
-    new "Miiya 没给任何人反对的机会。她朝 A走廊的门冲去，Akaro 还没来得及反应，她已经跑到了楼梯口。"
+    new "Miiya 没给任何人反对的机会。她朝 A 走廊的门冲去，Akaro 还没来得及反应，她已经跑到了楼梯口。"
 
     old "What the fuck!? Stop! What the fuck are you doing!?"
     new "搞什么！？站住！你他妈到底想干什么！？"
@@ -35463,16 +35463,16 @@ translate zh_cn strings:
     new "Miiya 不见踪影。直到 Atsuki 死去，他的话才开始有了分量。他们想，他果然没有和她串通。"
 
     old "Akaro and Katei couldn't move. A killer was near them, but where? Could it be that one of them had done it while they'd each looked at a different bedroom?"
-    new "Akaro和Katei僵在原地。凶手就在身边，可究竟在哪里？难道是他们两人分头查看卧室时，其中一个动的手？"
+    new "Akaro 和 Katei 僵在原地。凶手就在身边，可究竟在哪里？难道是他们两人分头查看卧室时，其中一个动的手？"
 
     old "...No. Miiya was the killer; they couldn't think anything else. If another person had done it, she would've yelled. If she had run away, she probably would've been heard. Therefore, the only possible conclusion was that she had killed Atsuki and walked away."
-    new "……不。凶手只能是Miiya，他们想不出别的可能。若是别人下的手，她一定会叫喊；若是她逃走，他们多半会听见动静。所以，唯一的结论就是她杀了Atsuki，然后离开了。"
+    new "……不。凶手只能是 Miiya，他们想不出别的可能。若是别人下的手，她一定会叫喊；若是她逃走，他们多半会听见动静。所以，唯一的结论就是她杀了 Atsuki，然后离开了。"
 
     old "Why? Such a question was irrelevant. If she had shown her true colors openly, everyone was in immense danger."
     new "为什么？这个问题已经无关紧要。她若公然露出真面目，所有人都将命悬一线。"
 
     old "Akaro approached the elevator, but he couldn't open its door."
-    new "Akaro走到电梯前，却打不开电梯门。"
+    new "Akaro 走到电梯前，却打不开电梯门。"
 
     old "It was brought down."
     new "有人把电梯降下去了。"
@@ -35484,7 +35484,7 @@ translate zh_cn strings:
     new "他们的性命随时可能被夺走。他们和一名手持凶器、已经将近十二个小时没被抓住的凶手困在一起。这最后一段路，他们能撑过去吗？"
 
     old "An attack could've been waiting around any corner, but the thought of Erina and Isla pushed them onward."
-    new "每个转角后都可能藏着袭击，但一想到Erina和Isla，他们便继续向前。"
+    new "每个转角后都可能藏着袭击，但一想到 Erina 和 Isla，他们便继续向前。"
 
     old "However, as they sped down the stairs, they were oblivious to the nightmarish yells that resounded at the bottom of the tower."
     new "然而，他们疾奔下楼时，并未听见塔底回荡的噩梦般的惨叫。"
@@ -35505,19 +35505,19 @@ translate zh_cn strings:
     new "……Katei，钥匙在你身上吧？"
 
     old "She must want everyone dead. We need to lock ourselves up somewhere, but get the Sekimeiya out! If we're attacked, we'll be able to escape by touching it."
-    new "她一定是想把所有人都杀掉。我们得找个地方把自己锁起来，不过得先把Sekimeiya取出来！万一遭到袭击，只要碰到它就能逃掉。"
+    new "她一定是想把所有人都杀掉。我们得找个地方把自己锁起来，不过得先把 Sekimeiya 取出来！万一遭到袭击，只要碰到它就能逃掉。"
 
     old "Agreeing that it was the best course of action, Katei ran to the cabinet and unlocked it."
-    new "Katei也认为这是唯一的办法，便跑向展示柜，打开了锁。"
+    new "Katei 也认为这是唯一的办法，便跑向展示柜，打开了锁。"
 
     old "Moments later, the hallway B door opened."
-    new "片刻之后，B走廊的门开了。"
+    new "片刻之后，B 走廊的门开了。"
 
     old "After a minute had gone by, a third body lay between Erina and Isla."
-    new "一分钟过去，Erina和Isla之间多出了第三具尸体。"
+    new "一分钟过去，Erina 和 Isla 之间多出了第三具尸体。"
 
     old "It was Akaro's. It had been pierced multiple times in the stomach, and no trace of life dwelled in it."
-    new "那是Akaro。他的腹部被刺了数下，已经毫无生气。"
+    new "那是 Akaro。他的腹部被刺了数下，已经毫无生气。"
 
     old "Next to the cabinet was the gray Sekimeiya."
     new "灰色 Sekimeiya 就在展示柜旁。"
@@ -35535,10 +35535,10 @@ translate zh_cn strings:
     new "活动室里躺着 Erina、Isla 和 Akaro 的尸体。"
 
     old "In hallway C, Miiya's.{w} On the first staircase, Katei's.{w} Close to them, thrown on the floor, was a screwdriver covered in more than one person's blood."
-    new "C走廊里躺着 Miiya 的尸体。{w}第一段楼梯上躺着 Katei 的尸体。{w}在他们附近，地板上扔着一把螺丝刀，沾着不止一个人的血。"
+    new "C 走廊里躺着 Miiya 的尸体。{w}第一段楼梯上躺着 Katei 的尸体。{w}在他们附近，地板上扔着一把螺丝刀，沾着不止一个人的血。"
 
     old "In the attic, Atsuki and Sai rested."
-    new "阁楼里，躺着Atsuki和Sai。"
+    new "阁楼里，躺着 Atsuki 和 Sai。"
 
     old "All of them were dead. In addition, it was confirmed that all of them had died instantly. That meant that they couldn't have killed each other.{w} However, the police raided the whole building and didn't find anyone else."
     new "所有人都死了。而且，经确认所有人都是当场死亡。这意味着他们不可能互相残杀。{w}然而，警方搜遍了整栋楼，没有发现其他人。"
@@ -35673,7 +35673,7 @@ translate zh_cn strings:
     new "声音是从大厅那边传来的。"
 
     old "Five minutes later, we heard a rough sound. Upon stepping into hallway A, it became clear the lobby was the source."
-    new "五分钟后，我们听到一阵刺耳的声响。走进 A走廊，立刻听出声音是从大厅传来的。"
+    new "五分钟后，我们听到一阵刺耳的声响。走进 A 走廊，立刻听出声音是从大厅传来的。"
 
     old "Wait, isn't that...?"
     new "等等，那不是……？"
@@ -36159,7 +36159,7 @@ translate zh_cn strings:
     new "外面的人等得焦躁，那五名警员则分头散开，逐一打开每个房间，搜遍所有看不见的角落。他们熟悉这栋楼的布局，也拿到了能打开每一处上锁地方的办法。"
 
     old "One man confirmed that the mechanical room was barren and rushed back up to enter hallway B, its walls nearly as dark.{w} There, an old friend of his frantically tried to find the people who should've been trapped inside. A great deal of blood was on the floor toward the end of the hallway, which only compounded the officers' uneasiness."
-    new "一名警员确认机械室里空无一物，便急忙折回，进入 B走廊，墙壁几乎同样漆黑。{w} 那里，他的一位老友正拼命寻找本该被困在里面的人。走廊尽头的地面上有大片血迹，令警员们越发不安。"
+    new "一名警员确认机械室里空无一物，便急忙折回，进入 B 走廊，墙壁几乎同样漆黑。{w} 那里，他的一位老友正拼命寻找本该被困在里面的人。走廊尽头的地面上有大片血迹，令警员们越发不安。"
 
     old "When he entered one of the crystal rooms on the right side, he saw the first person and stopped in place, turning around to confirm with the man behind him that what he was seeing was real."
     new "他走进右侧的一间水晶展室时看见了第一个人，随即僵在原地，回头向身后的人确认自己看到的是不是真的。"
@@ -36192,7 +36192,7 @@ translate zh_cn strings:
     new "Suripo 仍在等候自己的队伍赶到，耳边只剩下人群困惑的低语。身旁的 Lei 明显绷紧了神经。"
 
     old "One of their men appeared from hallway A with a girl who seemed to be in pain."
-    new "一名警员从 A走廊出来，身边跟着一个看上去正忍着疼痛的女孩。"
+    new "一名警员从 A 走廊出来，身边跟着一个看上去正忍着疼痛的女孩。"
 
     old "\"...Are you okay?\" Suripo asked.{w} The girl nodded faintly and looked away from him."
     new "「……你还好吗？」Suripo 问道。{w} 女孩轻轻点了点头，随即将视线移开。"
@@ -37866,7 +37866,7 @@ translate zh_cn strings:
     new "我早就想去洗手间了，而且待会儿要穿过整栋楼，必须先解决。按 Sai 的说法还剩四十分钟，可那不能信。等我回来，我们就得去找 Sekimeiya。"
 
     old "I knew he'd insist on stopping me, so I went over to the hallway B door."
-    new "我知道他一定会拦我，便朝 B走廊的门走去。"
+    new "我知道他一定会拦我，便朝 B 走廊的门走去。"
 
     old "I entered the left bathroom."
     new "我进了左边的洗手间。"
@@ -38019,13 +38019,13 @@ translate zh_cn strings:
     new "是我的手机。屏幕上的时间显示为 {time=21:10}，但我只想看日期。我往设置菜单更深处翻，找出当前日期，然后盯着屏幕，一遍又一遍地看。"
 
     old "November 30th."
-    new "11月30日。"
+    new "11 月 30 日。"
 
     old "Wait... that... doesn't make any sense."
     new "等等……这……说不通啊。"
 
     old "November 30th? Did I go fifteen days to the past?"
-    new "11月30日？我回到了十五天前？"
+    new "11 月 30 日？我回到了十五天前？"
 
     old "That day, at that time, I was already in a coma. I'd fallen from that ceiling up there, and I woke up in a hospital room days later."
     new "那一天的那个时候，我已经昏迷了。我从上面那处天花板掉下来，几天后才在病房里醒来。"
@@ -38193,7 +38193,7 @@ translate zh_cn strings:
     new "……{w}黑暗已彻底吞没了一切。那一天，Sekimeiya 一定就在某处。既然芦屋的声明早已公开，他们多半把它存放在塔内的某个地方。"
 
     old "I walked for minutes, every individual step feeling surreal, and the bright image of the screen frozen in my mind. November 30th..."
-    new "我走了好几分钟，每一步都恍如梦境，屏幕上那明亮的画面仍定格在脑海里。11月30日……"
+    new "我走了好几分钟，每一步都恍如梦境，屏幕上那明亮的画面仍定格在脑海里。11 月 30 日……"
 
     old "I kept going, hugging the wall next to me. At one point, the path began to slant up, making every step tougher."
     new "我贴着身旁的墙壁继续前行。走着走着，通道开始向上倾斜，每一步都愈发吃力。"
@@ -38328,7 +38328,7 @@ translate zh_cn strings:
     new "当务之急是回到床上。其他事都先放到一边——反正此刻我什么也做不了。"
 
     old "Why am I so tired? I feel different from when I was in the tower. ...Is it because this is how I was at this time on November 30th?"
-    new "我怎么会这么累？和在塔里时完全不一样。……是因为11月30日的这个时候，我本来就是这种状态吗？"
+    new "我怎么会这么累？和在塔里时完全不一样。……是因为 11 月 30 日的这个时候，我本来就是这种状态吗？"
 
     old "My apartment was close by, and I needed to rest. At that time of night, nobody should've been there."
     new "公寓就在附近，我需要休息。这个时间点，那里不该有任何人。"
@@ -38337,7 +38337,7 @@ translate zh_cn strings:
     new "寒气渐渐渗进身体，我边走边把大衣裹紧。我不慌不忙地走着，一路打量着四周——目之所及，都覆着同样一层白雪。"
 
     old "What will I do...? I can only hope that I'll understand everything better tomorrow, but I should have enough time to think about it. If I'm right... my parents aren't even in Japan, I'm about to spend a week in the hospital, and then I'll go to live with Atsuki. I can just be at my apartment until the 15th comes again."
-    new "我该怎么办……？只能指望明天能把一切想得更明白些，好在时间还算充裕。如果我没记错……父母根本不在日本，我接下来要在医院待上一周，之后会去和 Atsuki 同住。那么在15日再次到来之前，我只要待在公寓里就行。"
+    new "我该怎么办……？只能指望明天能把一切想得更明白些，好在时间还算充裕。如果我没记错……父母根本不在日本，我接下来要在医院待上一周，之后会去和 Atsuki 同住。那么在 15 日再次到来之前，我只要待在公寓里就行。"
 
     old "But then what? Should I try to make us not go to the tower? How would I attempt to prevent the attack from happening? Even if Atsuki and I don't go, there are people who will die.{w} And in both cases, I'm giving up on going to the past again to save Miiya. If the past can be changed, I can't just leave her to die."
     new "可那之后呢？难不成要设法让我们别去那座塔？我又要怎么阻止那场袭击？就算我和 Atsuki 不去，也还是会有人死。{w} 无论走哪条路，我都等于放弃再次回到过去救 Miiya。既然过去可以改变，我就不能眼睁睁看着她死去。"
@@ -38379,13 +38379,13 @@ translate zh_cn strings:
     new "电灯开关在哪，我自然一清二楚，于是一边伸手摸过去，一边环视四周。天花板亮起来后，映入眼中的是见过无数次的玄关。"
 
     old "Next to the door, I saw my reflection in the mirror. I looked a lot better than I'd imagined, probably because the body I was in hadn't made it to December yet."
-    new "门旁的镜子里映出我的身影。气色比我想象中好得多——大概因为这具身体还没撑到12月吧。"
+    new "门旁的镜子里映出我的身影。气色比我想象中好得多——大概因为这具身体还没撑到 12 月吧。"
 
     old "I closed the door and stood in the middle of the room, not much warmer. I still felt uneasy, so instead of taking off my shoes, I opened the door to the living room."
     new "我关上门，站在屋子中央，并没暖和多少。心里仍不安稳，便没脱鞋，直接推开了通往客厅的门。"
 
     old "There was a large window with its blinds closed, and in the center of the room, a wooden table on top of a green carpet. Everything looked like it had when I'd left on the 30th."
-    new "大窗的百叶帘拉着，房间正中，一张木桌摆在绿色地毯上。一切都和我30日离开时一模一样。"
+    new "大窗的百叶帘拉着，房间正中，一张木桌摆在绿色地毯上。一切都和我 30 日离开时一模一样。"
 
     old "I really was at home. There was an old TV on top of a low stand that I rarely used due to the poor signal, and colored cushions were scattered all over the floor."
     new "这里确实是我的家。矮柜上摆着一台旧电视，信号太差，我很少开；彩色的坐垫散落了一地。"
@@ -38430,7 +38430,7 @@ translate zh_cn strings:
     new "我刚在封闭的芦屋塔里熬过十二个多小时，能重新躺回床上，舒服得简直难以言喻。可看样子，我是一下子落到了这一切开始的那一天。"
 
     old "In the distance of the town must've been Atsuki, crying about the possibility of losing his two closest friends. Somewhere else, other people were surely thinking about the attack they'd orchestrate on December 15th."
-    new "在小镇远处的某个地方，Atsuki 想必正为可能失去两位挚友而哭泣。而在别处，也一定有人正在盘算着12月15日要发动的那场袭击。"
+    new "在小镇远处的某个地方，Atsuki 想必正为可能失去两位挚友而哭泣。而在别处，也一定有人正在盘算着 12 月 15 日要发动的那场袭击。"
 
     old "I soon felt like I should've turned on the heater, but I couldn't get out of bed. My mind went through most of the events I'd been caught up in, and I still didn't reach a single conclusion. I had wanted to change the past, but comfortable as I was beneath two blankets, that was comparable to moving a mountain by hand."
     new "我很快觉得该去开暖气了，却怎么也起不了床。我把卷入其中的那些事在脑中过了一遍又一遍，却仍没得出任何结论。我明明想改变过去，可裹着两层毯子实在舒服，真要去做，简直如同徒手移山。"
@@ -39024,7 +39024,7 @@ translate zh_cn strings:
     new "「不明男子逃离牢房」。{w}这个标题勾起了我的兴趣，我接着往下读正文。"
 
     old "\"In the afternoon of November 24th, the camera of a prison cell recorded a prisoner escaping from it.\""
-    new "「11月24日下午，一间牢房的监控摄像头拍下了一名囚犯从牢中逃脱的画面。」"
+    new "「11 月 24 日下午，一间牢房的监控摄像头拍下了一名囚犯从牢中逃脱的画面。」"
 
     old "What...? Is it talking about a prison here?{w} I don't think there's a proper one in Yushibana, so maybe it's just talking about holding cells in the police department."
     new "什么……？说的是这里的监狱吗？{w}丰花应该没有正规的监狱，大概指的是警局里的拘留室吧。"
@@ -39162,10 +39162,10 @@ translate zh_cn strings:
     new "我想 Umi 应该在屋里。门上开着一个洞，他们俩都能从那里进出。"
 
     old "If nothing changes, what will happen on the 15th? I still don't understand what was up with the recording.{w} Could it really be that the exit will be locked for a month? If so, the police should take care of these two, right...?"
-    new "如果什么都没改变，15号那天会怎么样？我到现在还是不明白那段录音到底是怎么回事。{w}出口真的会被锁上一个月吗？真是那样的话，警察总该会照顾这两个家伙吧……？"
+    new "如果什么都没改变，15 号那天会怎么样？我到现在还是不明白那段录音到底是怎么回事。{w}出口真的会被锁上一个月吗？真是那样的话，警察总该会照顾这两个家伙吧……？"
 
     old "I looked at Maxi's face as he happily stared back at me. If I remembered well, he was eight and had been born on May 26th."
-    new "我看着 Maxi 的脸，他也高兴地回望着我。我没记错的话，他已经八岁，生日是5月26日。"
+    new "我看着 Maxi 的脸，他也高兴地回望着我。我没记错的话，他已经八岁，生日是 5 月 26 日。"
 
     old "What if Atsuki was wrong and the past can't be changed? I could change it by ringing the doorbell right now, but that's not something I want to do."
     new "万一 Atsuki 说错了，过去根本改变不了呢？我现在按响门铃就能改变过去——可我不想那么做。"
@@ -39183,10 +39183,10 @@ translate zh_cn strings:
     new "我什么时候才能弄清事情到底能不能改变？总该有什么办法能证实这一点吧。"
 
     old "And I suppose that if it can't happen in the end, it's a given that the version of me they saw on the 15th will end up being me."
-    new "而如果真的改变不了，那他们15号见到的那个我，到头来自然也就是我。"
+    new "而如果真的改变不了，那他们 15 号见到的那个我，到头来自然也就是我。"
 
     old "Could it be that I'll have failed to conclude whether I can change the past even by the 15th? If I haven't been able to touch the Sekimeiya by then, I'll go to the tower. It just doesn't make sense that I would let everything repeat..."
-    new "难不成直到15号，我还是没能弄清自己究竟能不能改变过去？要是到那时还碰不到 Sekimeiya，我就去那座塔。我总不能眼睁睁看着一切重演吧……"
+    new "难不成直到 15 号，我还是没能弄清自己究竟能不能改变过去？要是到那时还碰不到 Sekimeiya，我就去那座塔。我总不能眼睁睁看着一切重演吧……"
 
     old "I could prevent the recording from occurring so that Maxi and Umi aren't in danger. What if I decide to be the one who removed the handle in the storeroom and keep it so that I can leave at any time? Would that make any sense...?"
     new "我可以阻止那段录音发生，这样 Maxi 和 Umi 就不会有危险。要是我决定由自己拆下储藏室的门把手，自己留着，好随时能离开呢？这样行得通吗……？"
@@ -39213,10 +39213,10 @@ translate zh_cn strings:
     new "我沿着街道一路走去，回到了拉蒙街较为宽阔的那一段。"
 
     old "I seriously need to know if I'm going to be able to change what happened, and pretty urgently too. If it's not possible, then every attempt I make at getting to the Sekimeiya before the 15th is automatically bound to fail."
-    new "我真的很想知道自己到底能不能改变已经发生的事，而且得尽快知道。如果根本改不了，那我在15号之前为了接触到 Sekimeiya 所做的一切尝试，注定都会失败。"
+    new "我真的很想知道自己到底能不能改变已经发生的事，而且得尽快知道。如果根本改不了，那我在 15 号之前为了接触到 Sekimeiya 所做的一切尝试，注定都会失败。"
 
     old "The time Katei said that someone from Xyn had tried to steal the Sekimeiya... There's no way I'll be the person behind that, right? Would he have said so if he'd known about it? I guess if the past can't be changed and someone did attempt to steal the Sekimeiya on the 30th, I have a guarantee that I won't be caught because he didn't mention that."
-    new "Katei 说过，Xyn 那边有人试图偷走 Sekimeiya……那个人总不会是我吧？他要是知道内情，还会那样说吗？我想，如果过去确实改不了，而30号那天真有人去偷 Sekimeiya，那反倒能保证我不会被抓——因为他没提过这种事。"
+    new "Katei 说过，Xyn 那边有人试图偷走 Sekimeiya……那个人总不会是我吧？他要是知道内情，还会那样说吗？我想，如果过去确实改不了，而 30 号那天真有人去偷 Sekimeiya，那反倒能保证我不会被抓——因为他没提过这种事。"
 
     old "A lot more people than I remembered were walking up and down the stone path. As usual, most of the snow had been removed so it didn't hinder anyone."
     new "石板路上来往的人比我记忆中要多得多。和往常一样，积雪大多已被清走，不会碍着谁。"
@@ -39252,13 +39252,13 @@ translate zh_cn strings:
     new "……我走开了，目光落在自己的脚上。"
 
     old "...What if I draw something on the door of my apartment? I know that when I went home after waking up in the hospital, I didn't see anything. I think that was on the 8th, when I came home and just slept before calling Atsuki."
-    new "……要是我在自己公寓的门上画点什么，会怎么样？我记得出院回家那天，门上什么都没有。那应该是8号，我回到家就睡了，之后才给 Atsuki 打电话。"
+    new "……要是我在自己公寓的门上画点什么，会怎么样？我记得出院回家那天，门上什么都没有。那应该是 8 号，我回到家就睡了，之后才给 Atsuki 打电话。"
 
     old "It's very possible that the past will only change if I intend my actions to cause a change. This means that everything I've done up until now could've always happened. If I put something on my door with the intent to change the past, that could prove it can happen."
     new "很有可能，只有当我打算用行动改变过去时，过去才会改变。也就是说，我一直以来做过的每件事，或许本来就都发生过。如果我带着改变过去的意图在门上留下点什么，就能证明过去确实可以被改变。"
 
     old "I guess it wouldn't be absolute, though. I could only be sure if it's still there on the 8th. It wouldn't be an instant confirmation."
-    new "不过这也算不上绝对。只有到了8号，看到那东西还在，我才能确定。这不是立刻就能验证的。"
+    new "不过这也算不上绝对。只有到了 8 号，看到那东西还在，我才能确定。这不是立刻就能验证的。"
 
     old "One of the purposes of changing the past is to prevent Atsuki and myself from going to the tower. What if I send a warning to him saying not to go? If that ends up being all I'll be able to do, I shouldn't let Erina and Isla go either, but I don't know where they live."
     new "改变过去的目的之一，就是阻止我和 Atsuki 去那座塔。要是我给他发个警告，叫他别去呢？如果到头来我能做的只有这些，那我也不能让 Erina 和 Isla 去，可我不知道她们住在哪儿。"
@@ -39720,7 +39720,7 @@ translate zh_cn strings:
     new "「这就是我梦到的。太离奇了，我至今都觉得那可能真的发生过。所以我才想把它发出来，万一它真有什么意义。如果那个活动真的办了，千万别去。有人甚至被困在了里面，可他们后来怎么样，我不知道。」"
 
     old "\"I think something might be wrong with me... I don't know why, but I'm not home. I can hardly believe it's still the 24th, and I don't know what I'm doing at my parents' house.\""
-    new "「我觉得自己可能出了什么问题……不知为什么，我不在自己家里。我几乎无法相信现在还是24号，也不知道自己为什么会在父母家。」"
+    new "「我觉得自己可能出了什么问题……不知为什么，我不在自己家里。我几乎无法相信现在还是 24 号，也不知道自己为什么会在父母家。」"
 
     old "\"Sorry to rant about this, but I need to let it out somewhere. I've been suffering from a few mental issues, but nothing has been as bad as this. I've been living alone for two years while my condition has gotten worse and worse. I feel I can't continue on my own, and letting people around me know it might be a horrible idea.\""
     new "「抱歉在这里倒这些苦水，可我总得找个地方说出来。我一直有些精神方面的毛病，但从没像这次这么严重。我独自生活了两年，状况却越来越糟。我觉得一个人撑不下去了，而让身边的人知道这件事，也许是个糟糕透顶的主意。」"
@@ -39738,13 +39738,13 @@ translate zh_cn strings:
     new "……{w}这是谁？{w}这绝不可能是策划那场袭击的人发的。Sekimeiya 当时还没交到芦屋手上，而且警报的存在本该是秘密，他们不可能知道有人会被困在里面。"
 
     old "Could it be that someone from Ashiya posted this? If not, they must not have seen it, because it reveals that someone knew about the alarm. ...Even though Ashiya didn't have the Sekimeiya on the 24th, is it possible this person knew they'd obtain a gem to use as bait and what they'd name it?"
-    new "难道是芦屋的人发的？如果不是，那芦屋一定没看到这帖子——它暴露了有人知道警报的事。……24号那天芦屋还没拿到 Sekimeiya，可这个人会不会早就知道他们会拿到一颗宝石当诱饵，甚至连名字都猜到了？"
+    new "难道是芦屋的人发的？如果不是，那芦屋一定没看到这帖子——它暴露了有人知道警报的事。……24 号那天芦屋还没拿到 Sekimeiya，可这个人会不会早就知道他们会拿到一颗宝石当诱饵，甚至连名字都猜到了？"
 
     old "...There's no way. This can only be one thing.{w} ...Someone who traveled from the future—from the 15th. If it's not that, whoever posted this knew about the Sekimeiya's powers."
-    new "……不可能。那就只剩下一种解释。{w}……有人从未来穿越回来——来自15号。若非如此，发帖的人就是知道 Sekimeiya 的力量。"
+    new "……不可能。那就只剩下一种解释。{w}……有人从未来穿越回来——来自 15 号。若非如此，发帖的人就是知道 Sekimeiya 的力量。"
 
     old "\"I can hardly believe it's still the 24th, and I don't know what I'm doing at my parents' house.\" Did they appear there from the future...?"
-    new "「我几乎无法相信现在还是24号，也不知道自己为什么会在父母家。」难道这个人是从未来穿越到那里的……？"
+    new "「我几乎无法相信现在还是 24 号，也不知道自己为什么会在父母家。」难道这个人是从未来穿越到那里的……？"
 
     old "\"Some people even got trapped inside, but I don't know what happened to them.\"{w} ...If I'm right, this person must have been outside of the tower. They knew some of us had gotten trapped, but not what was happening inside. Then, before {time=21}, they traveled to the past."
     new "「有人甚至被困在了里面，可他们后来怎么样，我不知道。」{w}……如果我猜得没错，这个人当时就在塔外。他知道我们中有人被困住了，却不知道里面发生了什么。然后在 {time=21} 之前，他穿越回了过去。"
@@ -39753,10 +39753,10 @@ translate zh_cn strings:
     new "我琢磨了一阵。这种事真的可能发生吗？"
 
     old "If they were outside the tower and suddenly traveled, did people see that? Did someone from inside the building travel to the 24th and bring this person with them?{w} That can't be, right? It's the same thing I thought about regarding my own travel. It would've had an immense range, and it would've picked up so many more people, including me."
-    new "如果他在塔外突然穿越，会被人看见吗？会不会是楼里的人穿越到24号时，把他一起带了过去？{w}不可能吧？我对自己那次穿越也是这么想的。那样的话，范围会大得离谱，还会把更多人卷进来，包括我在内。"
+    new "如果他在塔外突然穿越，会被人看见吗？会不会是楼里的人穿越到 24 号时，把他一起带了过去？{w}不可能吧？我对自己那次穿越也是这么想的。那样的话，范围会大得离谱，还会把更多人卷进来，包括我在内。"
 
     old "Maybe I have this wrong. If the recording was genuine, the exit wouldn't have unlocked after {time=21.} That could be why this person doesn't know what happened to us, and they could've traveled after the 15th. Maybe when they did, nobody else was outside the tower, and that's why only one person traveled."
-    new "也许是我弄错了。如果那段录音是真的，出口在 {time=21.} 之后就不会解锁。这或许就是这个人不知道我们遭遇了什么的原因，而他可能是在15号之后才穿越的。也许他穿越的时候，塔外再没有别人，所以才只有他一个人穿越。"
+    new "也许是我弄错了。如果那段录音是真的，出口在 {time=21.} 之后就不会解锁。这或许就是这个人不知道我们遭遇了什么的原因，而他可能是在 15 号之后才穿越的。也许他穿越的时候，塔外再没有别人，所以才只有他一个人穿越。"
 
     old "I got really confused. None of my ideas seemed very reasonable."
     new "我越想越糊涂。哪一个推测都站不住脚。"
@@ -39765,13 +39765,13 @@ translate zh_cn strings:
     new "这是否说明我们对范围的判断完全错了？如今说不通的，已经不只我那次穿越了。"
 
     old "There's no way this person knew all this without being present on the 15th. Even if they somehow knew what would happen, what's the reason to post it online? The only people who would know about the alarm ahead of time would be Xyn members or Ashiya, two groups that would never publicly post this. Traveling from the future and posting it makes far more sense."
-    new "这个人若没在15号那天在场，绝不可能知道这些。就算他不知怎么预知了会发生什么，又有什么理由把它发到网上？能提前知道警报的，只有 Xyn 的人和芦屋；而这两方都绝不会公开贴出这种东西。相比之下，从未来穿越回来再发帖，要合理得多。"
+    new "这个人若没在 15 号那天在场，绝不可能知道这些。就算他不知怎么预知了会发生什么，又有什么理由把它发到网上？能提前知道警报的，只有 Xyn 的人和芦屋；而这两方都绝不会公开贴出这种东西。相比之下，从未来穿越回来再发帖，要合理得多。"
 
     old "I read it one more time, and what they described sounded exactly like they had been sent fairly far back in time."
     new "我又读了一遍。他描述的情形，分明就是被送回了相当久远的过去。"
 
     old "But if that's it, who made that travel happen? Whoever did would've disappeared from the tower.{w} ...Was it Akaro?{w} When we left the attic's bedroom, we found the Sekimeiya powered off in a hallway B room. After that time, I didn't see Akaro again, and he could've touched it. ...Also, the rest of us but Sai were in the attic, so maybe that's why we didn't travel alongside Akaro."
-    new "可若真是这样，那次穿越又是谁触发的？触发穿越的人本该从塔里消失。{w}……是 Akaro 吗？{w}我们离开阁楼那间卧室时，发现 Sekimeiya 已经关机，放在 B走廊的一个房间里。那之后我就再没见过 Akaro，他有机会碰到它。……而且，除了 Sai，我们几个当时都在阁楼里，也许正因如此才没跟着 Akaro 一起被传送走。"
+    new "可若真是这样，那次穿越又是谁触发的？触发穿越的人本该从塔里消失。{w}……是 Akaro 吗？{w}我们离开阁楼那间卧室时，发现 Sekimeiya 已经关机，放在 B 走廊的一个房间里。那之后我就再没见过 Akaro，他有机会碰到它。……而且，除了 Sai，我们几个当时都在阁楼里，也许正因如此才没跟着 Akaro 一起被传送走。"
 
     old "But... much later, Atsuki said that he'd seen him.{w} ...Maybe I'm wrong. If the range isn't an obstacle, anyone could've gone so far back. Then, they either could've reentered through the storeroom or been inside since that morning."
     new "可是……很久之后，Atsuki 说他见过那个人。{w}……也许我错了。如果范围不是障碍，那谁都有可能回到那么早的过去。那样的话，这个人要么是从储藏室重新进来的，要么从那天早上起就一直待在楼里。"
@@ -39795,13 +39795,13 @@ translate zh_cn strings:
     new "……发帖人叫「IloveAgathodaemon」。我继续往下翻，又看到一条楼主自己的回复。"
 
     old "\"I'm telling the truth. I've cooled off, but I still feel like I shouldn't be here. I am not the crazy one. I just spoke to my parents, and they also said I shouldn't be here. There is no way it's the 24th. I can't believe any of this.\""
-    new "「我说的是真话。我已经冷静下来了，可我还是觉得自己不该在这里。疯的人不是我。我刚跟父母谈过，他们也说我不该在这里。现在绝对不可能是24号。这一切我都没法相信。」"
+    new "「我说的是真话。我已经冷静下来了，可我还是觉得自己不该在这里。疯的人不是我。我刚跟父母谈过，他们也说我不该在这里。现在绝对不可能是 24 号。这一切我都没法相信。」"
 
     old "The next reply had been posted one day later. Below it, the dated entry showed it had been sent on the 25th of November, at {time=20.}"
-    new "下一条回复是一天后发的。下面的日期显示，发送时间是11月25日 {time=20.}。"
+    new "下一条回复是一天后发的。下面的日期显示，发送时间是 11 月 25 日 {time=20.}。"
 
     old "\"But where's my lottery number? I was excited to go buy my ticket. I don't know if you're just bored, but there's not much time until the 15th. Don't worry. I promise you I won't go if what you're saying happens.\""
-    new "「可我的彩票号码呢？我还兴冲冲地准备去买呢。我不知道你是不是闲得无聊，但离15号可没多少时间了。放心吧，如果真像你说的那样，我保证不去。」"
+    new "「可我的彩票号码呢？我还兴冲冲地准备去买呢。我不知道你是不是闲得无聊，但离 15 号可没多少时间了。放心吧，如果真像你说的那样，我保证不去。」"
 
     old "Next, a third person had left a comment. Their name was \"RentALiver\"."
     new "接着，第三个人留了言。名字是「RentALiver」。"
@@ -39816,10 +39816,10 @@ translate zh_cn strings:
     new "是那家和芦屋有过冲突的公司吗？……一定是了。那家公司不是丰花本地的，这人多半就是因为这个才那么说。"
 
     old "There was another reply posted early on the 26th by the original poster."
-    new "26号一早，楼主又发了一条回复。"
+    new "26 号一早，楼主又发了一条回复。"
 
     old "\"I am from Yushibana. It's where I am right now. I just came back from my parents', but my memories of the days leading up to the 15th only intensified. It's impossible I dreamed all that. I really have no idea what happened to me.\""
-    new "「我就是丰花的人。我现在就在这儿。我刚从父母家回来，可我对15号之前那几天的记忆反而越来越清晰。那不可能只是一场梦。我真的不知道自己身上发生了什么。」"
+    new "「我就是丰花的人。我现在就在这儿。我刚从父母家回来，可我对 15 号之前那几天的记忆反而越来越清晰。那不可能只是一场梦。我真的不知道自己身上发生了什么。」"
 
     old "...A picture?"
     new "……一张照片？"
@@ -39837,7 +39837,7 @@ translate zh_cn strings:
     new "就这些了……"
 
     old "This person definitely traveled from the 15th. They even said their memories end there, so that's the day they went to the past."
-    new "这个人确实是从15号穿越过来的。他甚至说自己的记忆就断在那里，可见他就是那天回到过去的。"
+    new "这个人确实是从 15 号穿越过来的。他甚至说自己的记忆就断在那里，可见他就是那天回到过去的。"
 
     old "It doesn't make sense, though. How did that happen...?"
     new "可这说不通啊。到底是怎么发生的……？"
@@ -40032,7 +40032,7 @@ translate zh_cn strings:
     new "我想干脆等着面泡好，可脑子里总忍不住回想刚才读到的内容。"
 
     old "...Who had written those posts, and where had they been on the 15th? Since they'd traveled back, on that day, two versions of them should have existed simultaneously."
-    new "……那些帖子是谁写的？15号那天，那个人又在哪里？既然对方回到了过去，那一天就该同时存在着两个他。"
+    new "……那些帖子是谁写的？15 号那天，那个人又在哪里？既然对方回到了过去，那一天就该同时存在着两个他。"
 
     old "My mind clouded as soon as I tried to think about it, so I knew it was a bad idea trying to get anywhere before eating."
     new "刚试着去想，脑子就乱成一团，所以我知道，吃饭前再怎么想也是白费。"
@@ -40083,13 +40083,13 @@ translate zh_cn strings:
     new "……查清这个人是谁，会有用吗？……也许会有。"
 
     old "I'm not sure how much I can do. I really doubt I could stop the incident from happening myself, but I should try to learn as much as I can about it. ...What really happened on the 15th? There were a lot of strange things about the attack."
-    new "我不确定自己能做多少。我实在不觉得自己能阻止那起事件发生，但至少该尽量多了解一些。……15号究竟发生了什么？那次袭击有太多蹊跷之处。"
+    new "我不确定自己能做多少。我实在不觉得自己能阻止那起事件发生，但至少该尽量多了解一些。……15 号究竟发生了什么？那次袭击有太多蹊跷之处。"
 
     old "There's also the chance the person who posted the thread is someone I know. Assuming I manage to travel back in time again, it's definitely possible that they'll still go all the way back as long as the incident occurs. It shouldn't even matter if Atsuki and I don't go.{w} I'll definitely have to go to the tower before the 15th. I guess the best I can hope for is that I'll be able to touch the Sekimeiya and go far enough back to save Miiya. Most likely, the biggest issue right now is not knowing how to make myself go so far back again."
-    new "发帖人也可能是我认识的人。假设我还能再次穿越回过去，那么只要那起事件发生，对方仍有可能照样一路回到过去。即使我和 Atsuki 不去，应该也无所谓。{w}我无论如何都得在15号之前去一趟芦屋塔。我能指望的最好结果，大概就是碰触 Sekimeiya，并回到足够早的过去救下 Miiya。眼下最大的问题，恐怕是我不知道怎样才能让自己再次回到那么早的过去。"
+    new "发帖人也可能是我认识的人。假设我还能再次穿越回过去，那么只要那起事件发生，对方仍有可能照样一路回到过去。即使我和 Atsuki 不去，应该也无所谓。{w}我无论如何都得在 15 号之前去一趟芦屋塔。我能指望的最好结果，大概就是碰触 Sekimeiya，并回到足够早的过去救下 Miiya。眼下最大的问题，恐怕是我不知道怎样才能让自己再次回到那么早的过去。"
 
     old "But if I can pull that off, alongside saving Miiya, the ideal scenario would be to obtain the Sekimeiya myself. What if I go many days into the past, before the 27th? I could find the Sekimeiya on the mountain, which would save Miiya and prevent the incident from happening."
-    new "但如果真能做到，最理想的情况，就是在救下 Miiya 的同时，由我拿到 Sekimeiya。要是我回到许多天前，回到27号之前呢？我可以在山上找到 Sekimeiya，这样既能救下 Miiya，也能阻止那起事件发生。"
+    new "但如果真能做到，最理想的情况，就是在救下 Miiya 的同时，由我拿到 Sekimeiya。要是我回到许多天前，回到 27 号之前呢？我可以在山上找到 Sekimeiya，这样既能救下 Miiya，也能阻止那起事件发生。"
 
     old "...I suppose Ashiya would find a replacement for the Sekimeiya to bait Xyn, but that doesn't really matter as long as people don't get trapped with something that causes time travel. That could outright stop any deaths from happening just by itself."
     new "……我想芦屋会找个 Sekimeiya 的替代品来引诱 Xyn；不过只要没人跟那种能引发时间穿越的东西一起被困住，也就无所谓。光是这一点，或许就足以彻底避免死亡。"
@@ -40113,16 +40113,16 @@ translate zh_cn strings:
     new "我躺回地毯上，一时拿不定主意。"
 
     old "I also keep thinking that before the 15th, if I haven't been able to use the Sekimeiya, I'll prevent Atsuki and myself from going to the tower. How exactly do I plan to do that...?"
-    new "我也一直在想，如果在15号之前还是用不上 Sekimeiya，我就得阻止自己和 Atsuki 去芦屋塔。可我究竟打算怎么阻止……？"
+    new "我也一直在想，如果在 15 号之前还是用不上 Sekimeiya，我就得阻止自己和 Atsuki 去芦屋塔。可我究竟打算怎么阻止……？"
 
     old "...There's no way writing an anonymous note would be enough."
     new "……光写一张匿名纸条，肯定不够。"
 
     old "Oh, actually, it should be simple.{w} When I woke up in the hospital, it was the afternoon of the 8th, and Atsuki was there. So I know for a fact that he'll be out at that time."
-    new "啊，其实应该很简单。{w}我在医院醒来时是8号下午，Atsuki 就在那里。所以我确定，那个时间他不在家。"
+    new "啊，其实应该很简单。{w}我在医院醒来时是 8 号下午，Atsuki 就在那里。所以我确定，那个时间他不在家。"
 
     old "I could go to his house then and take the tickets we bought. The three of them should be in the purse Miiya used, and the pamphlet advised people to hurry before they ran out. There were so many people at the tower when the shutter closed that I bet they sold out, too. We didn't look at those tickets again until the 14th, so that'll definitely be too late to buy new ones."
-    new "到时我可以去他家，把我们买的票拿走。三张票应该在 Miiya 用过的那个手提包里。宣传册也提醒过人们，要趁票卖完前赶快买。卷帘门落下时，塔里人那么多，我敢说票早就卖光了。我们直到14号才又去看那些票，所以那时再想买新票，肯定已经太迟。"
+    new "到时我可以去他家，把我们买的票拿走。三张票应该在 Miiya 用过的那个手提包里。宣传册也提醒过人们，要趁票卖完前赶快买。卷帘门落下时，塔里人那么多，我敢说票早就卖光了。我们直到 14 号才又去看那些票，所以那时再想买新票，肯定已经太迟。"
 
     old "I should be able to enter his house when he's out. I know where he keeps a hidden key close to his door just in case he ever forgets his inside. If it's not there anymore, I might be able to open the window of his bedroom as long as the shutter isn't down. He doesn't usually lock it."
     new "他不在家时，我应该进得去。我知道他在门附近藏了一把备用钥匙，以防哪天把钥匙忘在屋里。要是那里已经没有钥匙了，只要卷帘窗没放下，我也许能打开他卧室的窗户。他一般不给窗户上锁。"
@@ -40413,7 +40413,7 @@ translate zh_cn strings:
     new "……他一定知道会发生什么。"
 
     old "Someone broke into this place a few days ago... He appeared at his parents' house on the 24th, and later on, he replied again from this apartment, when he took that picture."
-    new "几天前，有人闯进了这里……他在24号出现在父母家，后来又从这间公寓回了消息——那张照片就是那时拍的。"
+    new "几天前，有人闯进了这里……他在 24 号出现在父母家，后来又从这间公寓回了消息——那张照片就是那时拍的。"
 
     old "Did he break into his own house...? If he appeared at his parents' without the keys, that could have happened. Maybe he did have them and his original self noticed someone had entered."
     new "难道是他闯进了自己家……？如果他没带钥匙就出现在父母家，那倒说得通。又或者他其实带着钥匙，是原来的自己发现有人进来过。"
@@ -40575,16 +40575,16 @@ translate zh_cn strings:
     new "在我权衡究竟是否该出手之前，能做的也只有借此分神。我把那份悄然蔓延的恐惧尽量深埋，转而又去想公寓里的那个男人。"
 
     old "The thread had said that he'd appeared at his parents' house on the 24th. I found myself going back to that."
-    new "帖子里说，他是在24号出现在父母家的。我的思绪又绕回了这一点。"
+    new "帖子里说，他是在 24 号出现在父母家的。我的思绪又绕回了这一点。"
 
     old "And his parents said that he shouldn't have been there. That contradicts what I thought yesterday regarding my own travel."
     new "而他父母说，他本不该出现在那里。这与我昨天对自己那次穿越的推测相矛盾。"
 
     old "I thought that on the 30th, I appeared underground at {time=21:10} where I'd been only minutes prior. Plenty of travels that happened in the tower can fit that idea, but there were already some that didn't, and neither does this one."
-    new "我原以为，30号那天我在{time=21:10}出现在地下，而那正是我几分钟前待过的地方。塔里发生的许多次穿越都能套用这个说法，但已经有些对不上，这一例同样不符。"
+    new "我原以为，30 号那天我在{time=21:10}出现在地下，而那正是我几分钟前待过的地方。塔里发生的许多次穿越都能套用这个说法，但已经有些对不上，这一例同样不符。"
 
     old "If his parents said that he shouldn't have been there on the 24th, it can't be that it was a coordinate mere minutes away from the point he appeared.{w} But of course, his parents' house isn't a random position. It definitely had to have been based on one from his past."
-    new "既然他父母说他24号本不该在那里，那它就不可能是他出现前几分钟所在的地点。{w}不过话说回来，他父母家也并非随意选定的位置。那必定是基于他过去的某个地点。"
+    new "既然他父母说他 24 号本不该在那里，那它就不可能是他出现前几分钟所在的地点。{w}不过话说回来，他父母家也并非随意选定的位置。那必定是基于他过去的某个地点。"
 
     old "Admittedly, thinking about that was frustrating. I'd gone over similar thoughts so many times, but it didn't seem like reaching a conclusion was feasible, and especially not when I couldn't know if the Sekimeiya was consistent."
     new "平心而论，想这些只会令人烦躁。类似的念头我已反复琢磨过许多遍，却似乎根本得不出结论，何况我连 Sekimeiya 是否自洽都无从知晓。"
@@ -40776,7 +40776,7 @@ translate zh_cn strings:
     new "不过，真要说起来，说不定这也算件好事……？"
 
     old "...{w}I should just try not to think about it too much. Even if I was being followed, what's most important is still that the Sekimeiya could be taken before the 15th."
-    new "……{w}还是别想太多了。就算真有人跟踪我，最重要的仍然是：Sekimeiya 可能会在 15号之前被夺走。"
+    new "……{w}还是别想太多了。就算真有人跟踪我，最重要的仍然是：Sekimeiya 可能会在 15 号之前被夺走。"
 
     old "...And if I try to enter the tower during the night and I'm caught before I can trigger the alarm, it could all fail.{w} My main two worries are not knowing where the Sekimeiya is and not knowing how to travel a lot of days back in time."
     new "……再说，要是我夜里进塔，还没触发警报就被抓住，整个计划就可能失败。{w}我最担心的两点，一是不知道 Sekimeiya 在哪里，二是不知道怎么回到许多天之前。"
@@ -40794,7 +40794,7 @@ translate zh_cn strings:
     new "不过，就算我们必须在里面待满十二个小时，那种情况也未必会重演。他们跟我们解释过，在达到最长时间之前，有办法打开出口。监控室的人和芦屋可以合力拆下卷帘门。"
 
     old "On the 15th, this system didn't appear to be working for either of them... I can't be sure the same will happen before that day, though. What if interfering with the mechanism was part of the attack? If so, it's very possible it'll still work properly before the 15th."
-    new "15号那天，这套系统对他们两人似乎都没有起作用……可我无法确定在那天之前是否也会如此。万一干扰机关本就是袭击的一环呢？若真是这样，15号之前它很可能还能正常运作。"
+    new "15 号那天，这套系统对他们两人似乎都没有起作用……可我无法确定在那天之前是否也会如此。万一干扰机关本就是袭击的一环呢？若真是这样，15 号之前它很可能还能正常运作。"
 
     old "I can't assume I'll have half a day to experiment with the Sekimeiya. To avoid being seen through the cameras, I could go to a place without them. The attic would be locked, so there wouldn't be many options."
     new "我不能指望自己能有半天时间拿 Sekimeiya 做试验。为了避开摄像头，我可以去没有摄像头的地方。阁楼应该锁着，能选的地方并不多。"
@@ -40836,7 +40836,7 @@ translate zh_cn strings:
     new "怎么才能阻止出口被人提前打开？监控室那边一定会跟我通话，我或许可以答话，装成 Xyn 的人。{w}能不能设法拖上几个小时，或者想办法说服他们不要提前开门？"
 
     old "If I could think of something to say so that they keep me there, I could be in hallway A all the time.{w} Assuming twelve hours pass, I could run to touch the Sekimeiya just before the deadline. And if at least one stored minute means two minutes traveled, I would go 24 hours into the past. As long as I can make it to the previous night, to a time before the tower is open to the public, I could change the past and repeat the process.{w} I could progressively go days back without understanding how to travel such a long distance at once."
-    new "只要能想出说辞把他们拖住，我就能一直待在 A走廊。{w}等快到十二个小时的时候，赶在时限前跑回去碰 Sekimeiya。如果蓄能一分钟至少能穿越两分钟，我就能回到二十四小时之前。只要回到前一晚、回到塔还没对外开放的时刻，我就能改变过去，再把这套流程重来一遍。{w}这样一天天往回退，哪怕我始终不明白怎样才能一次穿越那么长的距离。"
+    new "只要能想出说辞把他们拖住，我就能一直待在 A 走廊。{w}等快到十二个小时的时候，赶在时限前跑回去碰 Sekimeiya。如果蓄能一分钟至少能穿越两分钟，我就能回到二十四小时之前。只要回到前一晚、回到塔还没对外开放的时刻，我就能改变过去，再把这套流程重来一遍。{w}这样一天天往回退，哪怕我始终不明白怎样才能一次穿越那么长的距离。"
 
     old "While I considered my options further, I went to the kitchen and left the bowl in the sink."
     new "我一边继续盘算着各种办法，一边走进厨房，把碗搁进水池。"
@@ -41130,7 +41130,7 @@ translate zh_cn strings:
     new "会的。知道真相以后，我还没想好接下来该怎么办，不过总有办法。希望你也一样。你还有别的想知道的事吗？"
 
     old "Uh...{w} yes.{w} Do you know exactly when you traveled through time on the 15th?"
-    new "呃……{w}有。{w}你知道自己15号是几点穿越的吗？"
+    new "呃……{w}有。{w}你知道自己 15 号是几点穿越的吗？"
 
     old "The time? ...It might've been close to {time=16}, I think."
     new "时间？……我想，大概快到{time=16}的时候吧。"
@@ -41172,10 +41172,10 @@ translate zh_cn strings:
     new "现在总算理清了不少，我也安心了。……我透露了自己穿越过时间，应该没关系吧。{w}在{time=16}的时候，我们还在阁楼里，我记得 Sai 和 Akaro 已经逃出卧室了……我之前想的说不定没错。"
 
     old "I forgot to ask, but Xyn definitely didn't approach him. It seems that all the information he could give them would be the very basic details behind the alarm, although I really doubt he would. He knows he's in the past, so if someone approaches him asking questions without knowledge of what happened on the 15th, it'll be easy to conclude they're not good people."
-    new "我忘了问，不过 Xyn 肯定没有去找过他。看来他能透露给他们的，最多也只是那个警报系统最基本的情况——虽然我实在怀疑他会不会说。他知道自己在过去，所以如果有人跑来问他，却对15号发生的事一无所知，他很容易就会判断对方不怀好意。"
+    new "我忘了问，不过 Xyn 肯定没有去找过他。看来他能透露给他们的，最多也只是那个警报系统最基本的情况——虽然我实在怀疑他会不会说。他知道自己在过去，所以如果有人跑来问他，却对 15 号发生的事一无所知，他很容易就会判断对方不怀好意。"
 
     old "It didn't sound like he was taking it that badly, though. I guess he'll be at his parents' house from now on. If everything were to repeat, his original self would still live in his apartment until the 15th, when he'd travel to the past."
-    new "不过听他的语气，倒也没那么难以承受。我想他接下来会待在父母家吧。如果一切重来一遍，原本的他会一直住在公寓里，直到15号才回到过去。"
+    new "不过听他的语气，倒也没那么难以承受。我想他接下来会待在父母家吧。如果一切重来一遍，原本的他会一直住在公寓里，直到 15 号才回到过去。"
 
     old "I figured I didn't have to think too hard about it, so after wondering if there was anything else important I could ask him, I shut my eyes and buried my face in my pillow."
     new "我想自己不必在这件事上钻得太深。琢磨过还有没有别的要紧事该问他之后，我合上眼，把脸埋进枕头里。"
@@ -41184,7 +41184,7 @@ translate zh_cn strings:
     new "过了一会儿，我走到走廊。冬天我向来不太爱淋浴，但暖气开了一整天，这时洗个澡感觉倒也不错。……而且，我单纯想找点事做。"
 
     old "Technically, I'd showered two days earlier, on the 30th. I went to my bedroom and selected the clothes I usually slept in."
-    new "严格说来，两天前的30号我才洗过澡。我回卧室挑了一套平常睡觉穿的衣服。"
+    new "严格说来，两天前的 30 号我才洗过澡。我回卧室挑了一套平常睡觉穿的衣服。"
 
     old "I had a bathtub in the bathroom, as my apartment wasn't big enough to have a dedicated room for it. I wasn't good at taking short showers, so I generally opted to take baths and avoid using up all the hot water."
     new "我的公寓没大到能单独隔出浴室，所以浴缸就装在卫生间里。我淋浴总是拖很久，一般干脆泡澡，也免得把热水用光。"
@@ -41208,7 +41208,7 @@ translate zh_cn strings:
     new "……过不了多久就得在塔里过上一整夜了，现在这样下去，可不一定撑得住。"
 
     old "I'd had a pretty sad thought in the bathtub. My birthday was on the 19th of December, and Atsuki's was on the 21st. Earlier that year, the three of us had celebrated Miiya's, but it could end up being the first year I could remember where Atsuki and I wouldn't be together those two days."
-    new "泡澡时，我想到了一件挺难过的事。我的生日是12月19日，Atsuki 的是21日。今年早些时候，我们三个人还一起给 Miiya 庆祝过生日，可这一年说不定会成为我记忆中第一次，Atsuki 和我在那两天没能一起过生日。"
+    new "泡澡时，我想到了一件挺难过的事。我的生日是 12 月 19 日，Atsuki 的是 21 日。今年早些时候，我们三个人还一起给 Miiya 庆祝过生日，可这一年说不定会成为我记忆中第一次，Atsuki 和我在那两天没能一起过生日。"
 
     old "If we'd continued in the tower and the exit hadn't opened, we would've spent them locked inside. I was already moving the world away from that reality... The thought of having to miss those days was pretty disheartening, even if they would technically happen with another version of me present."
     new "如果我们留在塔里，出口又没打开，我们就会在那两天里被困在塔内度过。而我已经在让这个世界远离那种现实……一想到可能错过那两天，我还是很失落，哪怕从某种意义上说，另一个版本的我也照样会经历它们。"
@@ -41223,10 +41223,10 @@ translate zh_cn strings:
     new "我关掉走廊的灯，走到床边。百叶窗还拉着，我便也关了房里的灯，再裹上被子。刚泡过澡，被褥的柔软触感格外分明。"
 
     old "I'm gonna wake up on December 3rd..."
-    new "等我醒来，就是12月3日了……"
+    new "等我醒来，就是 12 月 3 日了……"
 
     old "...Atsuki's probably suffering by himself in his house. ...Or maybe he's in the hospital. This is about the time I woke up on the 8th, and he was there."
-    new "……Atsuki 现在大概正一个人在家里受苦吧。……又或者躺在医院里。我8号醒来的时候，差不多也是这个时间，那时他就在医院。"
+    new "……Atsuki 现在大概正一个人在家里受苦吧。……又或者躺在医院里。我 8 号醒来的时候，差不多也是这个时间，那时他就在医院。"
 
     old "No matter what I do, things won't ever be the same, will they?"
     new "不管我做什么，事情都再也回不到原样了，对吧？"
@@ -41238,7 +41238,7 @@ translate zh_cn strings:
     new "躺在床上的舒适感让我几乎无法相信，再过几个小时，自己也许就会活在一个不再真正是自己的世界里。{w}又或者，最终落得身陷牢房的下场。眼前的选择固然让我感到自由，却也令人望而生畏。"
 
     old "...{w}If I changed the past, I would pretty much be sacrificing myself. It's already changed in a very minor way, but that might not matter.{w} Even if I can't ever use the Sekimeiya again, if I simply prevent Atsuki and myself from going to the tower on the 15th, the other version of me will never travel through time, so both of us will persist.{w} ...That is assuming I don't get dematerialized by a paradox. Since the past can be changed, I should probably not be worried about that. Hopefully."
-    new "……{w}如果我改变过去，就等于牺牲我自己。过去确实已经发生了很细微的改变，不过那也许无关紧要。{w}就算我再也用不了 Sekimeiya，只要阻止 Atsuki 和我在15号去塔里，另一个我就不会去穿越时间，两个我都能继续存在。{w}……前提是我不会被悖论抹消。既然过去可以改变，我大概不必担心这一点。但愿如此。"
+    new "……{w}如果我改变过去，就等于牺牲我自己。过去确实已经发生了很细微的改变，不过那也许无关紧要。{w}就算我再也用不了 Sekimeiya，只要阻止 Atsuki 和我在 15 号去塔里，另一个我就不会去穿越时间，两个我都能继续存在。{w}……前提是我不会被悖论抹消。既然过去可以改变，我大概不必担心这一点。但愿如此。"
 
     old "It was just so frustrating to think about. Like in the bathroom, I forced the thoughts away and tried to breathe calmly."
     new "光是想到这些就令人烦躁不已。就像在洗手间时那样，我强压下这些念头，试着平稳地呼吸。"
@@ -41265,13 +41265,13 @@ translate zh_cn strings:
     new "嗯……我会梦见这种事，倒也有点意思。"
 
     old "The body I'm currently in was never in the tower. The part of me that's causing these dreams traveled alongside my consciousness from the 15th."
-    new "我现在这具身体从未进过塔。让我做这些梦的，是随意识一同从15号穿越而来的那一部分。"
+    new "我现在这具身体从未进过塔。让我做这些梦的，是随意识一同从 15 号穿越而来的那一部分。"
 
     old "I was no expert on how dreams worked, and there wasn't much I could really glean from that anyway."
     new "我对梦的机制并不了解，再说，就算了解，也从中得不出多少有用的线索。"
 
     old "Actually, wait a second. I went fifteen days back in time, but mentally, I still aged those fifteen days. I'm not sure exactly how old my body actually is after doing that, but wouldn't that mean that my birthday is technically on December 4th from now on instead? So, tomorrow."
-    new "等等。我穿越回了十五天前，但精神上又确实度过了这十五天。这样一来，我这具身体究竟算几岁，我也说不准；不过照理说，从今以后我的生日岂不是要变成12月4日了？也就是明天。"
+    new "等等。我穿越回了十五天前，但精神上又确实度过了这十五天。这样一来，我这具身体究竟算几岁，我也说不准；不过照理说，从今以后我的生日岂不是要变成 12 月 4 日了？也就是明天。"
 
     old "Huh. I'm just going to ignore that. It seems easier."
     new "哈。我还是别去想这件事了，这样似乎更省心。"
@@ -41496,7 +41496,7 @@ translate zh_cn strings:
     new "「哦？」{w} 他这才注意到我在跟他说话，神情一紧，侧过耳朵想听清我的声音。"
 
     old "Um... is it normal that everything is closed? Shouldn't Ina be open already?"
-    new "那个……所有店都关着，这正常吗？Ina不是早该开门了吗？"
+    new "那个……所有店都关着，这正常吗？Ina 不是早该开门了吗？"
 
     old "...Huh? I-Ina...?"
     new "……嗯？I、Ina……？"
@@ -41508,7 +41508,7 @@ translate zh_cn strings:
     new "我没进去过，不过那家店平常确实开着。{w} 你觉得它现在该开门了？"
 
     old "Yes. I think so.{w} It's not only Ina, though. Everything's closed."
-    new "是的，我想是这样。{w}不过不止Ina，所有店都关着门。"
+    new "是的，我想是这样。{w}不过不止 Ina，所有店都关着门。"
 
     old "...He looked all around him."
     new "……他环顾四周。"
@@ -41808,7 +41808,7 @@ translate zh_cn strings:
     new "Darfee 察觉到了这一点——沉默重新降临后，他再没有开口。"
 
     old "There was nothing else I thought I could do on December 3rd. The only thing that remained was going to the tower and learning what would come next."
-    new "12月3日这天，我想不出还能做别的什么。剩下的只有去那座塔，看看接下来会发生什么。"
+    new "12 月 3 日这天，我想不出还能做别的什么。剩下的只有去那座塔，看看接下来会发生什么。"
 
     old "Before that, there was only an optional step. It was deciding.{w} I still had the ability to choose. It wasn't true that going to the tower was essential for that."
     new "在那之前，只剩下一个可做可不做的步骤——做决定。{w}我仍然有权选择。去塔里并不是做决定的必要条件。"
@@ -41820,7 +41820,7 @@ translate zh_cn strings:
     new "但也许我想错了。即便最终决定不去改写历史，我也不该认定触碰 Sekimeiya 是徒劳。我正在度过的这些日子，对我而言确实有意义。"
 
     old "...What would actually happen if I step aside and choose not to go to the tower again? I don't think that'd actually be so simple either.{w} Late on the 15th, I disappeared from the tower, leaving the others behind. If everything happens as it did, Atsuki will try to travel to the past himself, and the problem of the recording will come back in full force."
-    new "……如果我抽身而退，选择不再去那座塔，究竟会发生什么？我想事情也不会那么简单。{w}15日深夜，我从塔里消失，把其他人留在那里。若一切照旧发生，Atsuki 就会自己尝试穿越回过去，而录音的问题也会卷土重来。"
+    new "……如果我抽身而退，选择不再去那座塔，究竟会发生什么？我想事情也不会那么简单。{w}15 日深夜，我从塔里消失，把其他人留在那里。若一切照旧发生，Atsuki 就会自己尝试穿越回过去，而录音的问题也会卷土重来。"
 
     old "There really wasn't a single good option, so maybe deciding simply wasn't possible."
     new "确实没有一个好选项，也许根本无从决定。"
@@ -41838,7 +41838,7 @@ translate zh_cn strings:
     new "如果我不改变过去，Miiya 就永远活不过来，塔里死去的那些人也是。若十二小时后出口没有打开，连 Atsuki 都可能同样丧命。到那时，我也许可以试着从储藏室进入大楼，或者让警方从那里进去；可如果那扇门并不通向外面，那段录音就仍可能在一个月后成为现实。"
 
     old "Even though I'd changed the past by calling my mother, that wouldn't necessarily prevent the events of the 15th from occurring—the version of me in the hospital at that moment could still travel back in time the same way I had.{w} I knew that could be wrong. If I still went back in time after my mom told me about the call she got when I was in the hospital, I wouldn't ever try to change the past by calling her. The distinction between that Shiroya and me already somewhat existed."
-    new "即便我曾给母亲打过电话、改动了过去，也未必能阻止15日的事件发生——那一刻躺在医院里的那个我，仍可能像我当初一样回到过去。{w}但我知道这也未必。如果母亲告诉过我，我住院时她接到过那通电话，而我仍然回到了过去，那我就绝不会再试图通过给她打电话改变过去。那个 Shiroya 与我之间，某种程度上已经有所不同。"
+    new "即便我曾给母亲打过电话、改动了过去，也未必能阻止 15 日的事件发生——那一刻躺在医院里的那个我，仍可能像我当初一样回到过去。{w}但我知道这也未必。如果母亲告诉过我，我住院时她接到过那通电话，而我仍然回到了过去，那我就绝不会再试图通过给她打电话改变过去。那个 Shiroya 与我之间，某种程度上已经有所不同。"
 
     old "So if that's not the case, and I further change the past, the only negative is that the self of mine currently in the hospital will stop being me, and I'll have to abandon my current life. I'm... not really sure I could do that."
     new "那么，如果情况并非如此，而我又进一步改写过去，唯一的坏处就是此刻在医院里的那个我将不再是我，而我也必须舍弃现在的人生。我……不确定自己真能做到。"
@@ -41874,7 +41874,7 @@ translate zh_cn strings:
     new "你就说吧。来得这么勤还不付钱，我心里过意不去。"
 
     old "That's mean...{w} It's ¥300."
-    new "真伤人……{w}300日元。"
+    new "真伤人……{w}300 日元。"
 
     old "I took my wallet out and paid with the exact amount."
     new "我掏出钱包，付了正好 300 日元。"
@@ -42066,7 +42066,7 @@ translate zh_cn strings:
     new "四下望去，只能看见覆着白雪的枯灌木，还有零星散布的高大树木。我知道这座山常有人来，却看不出任何有人涉足的痕迹。"
 
     old "I'd turned to that path due to the conversation I'd had with Atsuki in one of the hallway A crystal rooms. It had been so long since both of us had taken that path, but walking up all by myself was still somehow familiar."
-    new "我之所以走上这条路，是因为曾在 A走廊的一间水晶展室里和 Atsuki 交谈过。我们俩已经很久没走过这条路了，可独自一人爬上来，竟仍觉得有种说不出的熟悉。"
+    new "我之所以走上这条路，是因为曾在 A 走廊的一间水晶展室里和 Atsuki 交谈过。我们俩已经很久没走过这条路了，可独自一人爬上来，竟仍觉得有种说不出的熟悉。"
 
     old "Would we ever go up together again? That was also something I had to choose."
     new "我们还有机会一起上去吗？这也是我必须做出的选择。"
@@ -42111,7 +42111,7 @@ translate zh_cn strings:
     new "我不知道自己能否做到，但这个选择的关键只在于要不要去尝试。我可能被警察抓住，也可能被另一个来自未来的人抢先一步。若是后者，那就等于我袖手旁观、任由它发生，是我自己的错。{w}一切都乱成一团，而且无论如何都注定会乱。我想再和 Miiya 说说话，可就算救了她，这也办不到。{w}她本不该死，那么我可以和她互换位置。我这么做甚至不是为了某种扭曲的认可——没有人会知道发生了什么；另一个我会取代我的位置，而我退到一旁。"
 
     old "I looked at the tower, knowing the Sekimeiya was inside.{w} Who else in that town knew about what had happened on the 15th? I wished I could know that."
-    new "我望着那座塔，知道 Sekimeiya 就在里面。{w}这座镇子上，还有谁知道15号那天发生了什么？我真希望能知道。"
+    new "我望着那座塔，知道 Sekimeiya 就在里面。{w}这座镇子上，还有谁知道 15 号那天发生了什么？我真希望能知道。"
 
     old "I just have to go in, find where the Sekimeiya is, and check if I can open the door in the storeroom. I just have to do that, determine what I can do, and enter again during the night."
     new "我只要进去，找到 Sekimeiya 在哪里，再确认自己能否打开储藏室的门。做完这些，弄清自己能做什么，然后夜里再进去一趟就行。"
@@ -42306,16 +42306,16 @@ translate zh_cn strings:
     new "她已经确知：Atsuki 就在那一天当场身亡。"
 
     old "The incident of the 15th had already occurred, and in the distance, she could see Ashiya Tower.{w} It had been a while ago when she'd touched the Sekimeiya in the bathroom, but she hadn't set foot in that building again."
-    new "15日的事件早已发生，远处能望见芦屋塔。{w} 她在洗手间触碰到 Sekimeiya 已是许久之前的事，自那以后，她再没有踏进过那栋楼。"
+    new "15 日的事件早已发生，远处能望见芦屋塔。{w} 她在洗手间触碰到 Sekimeiya 已是许久之前的事，自那以后，她再没有踏进过那栋楼。"
 
     old "And she wouldn't. It didn't matter anymore."
     new "她也不会再踏进去了。一切都已经没有意义。"
 
     old "She didn't know where to find the Sekimeiya or what had happened to her life. The day she opened the door to her apartment again... was January 11th of 2012."
-    new "她不知道 Sekimeiya 的下落，也不知道自己的生活究竟出了什么变故。她再次推开公寓房门的那天……是2012年1月11日。"
+    new "她不知道 Sekimeiya 的下落，也不知道自己的生活究竟出了什么变故。她再次推开公寓房门的那天……是 2012 年 1 月 11 日。"
 
     old "What had happened on the 15th of December? She had heard about it."
-    new "12月15日究竟发生了什么？她听说过那件事。"
+    new "12 月 15 日究竟发生了什么？她听说过那件事。"
 
     old "At {time=21}, the main shutter had unlocked. However, nobody had been found alive inside."
     new "{time=21}，主卷帘门解锁了。然而，里面没有发现任何生还者。"
@@ -42339,13 +42339,13 @@ translate zh_cn strings:
     new "分析之后，仍无法辨明那是什么物质。消息传开后，事态的处理变得更加棘手，因为那种气体及其来源都无人认得。"
 
     old "This was the first public statement:{w} \"Five people who were trapped in Ashiya Tower on the 15th are still to be found. The deaths of Naomi Cabca and Isla Majutsu are being investigated. However, access to Ashiya Tower is strictly prohibited, as a potentially dangerous gas was found within it in high quantities.{w} While investigating the motive behind the attack is not the highest priority, aside from the gemstones found immediately after the authorities secured the situation, no other valuable items were found to be missing, indicating that theft may not have been the goal.\""
-    new "这是首次公开声明：{w}「15日被困在芦屋塔的五人至今下落不明。Naomi Cabca 与 Isla Majutsu 的死亡正在调查中。然而，由于楼内发现了大量可能具有危险性的气体，芦屋塔严禁进入。{w} 虽然查清袭击动机并非当务之急，但除了当局控制现场后立即发现的宝石之外，没有发现其他贵重物品失窃，这表明盗窃或许并非目的。」"
+    new "这是首次公开声明：{w}「15 日被困在芦屋塔的五人至今下落不明。Naomi Cabca 与 Isla Majutsu 的死亡正在调查中。然而，由于楼内发现了大量可能具有危险性的气体，芦屋塔严禁进入。{w} 虽然查清袭击动机并非当务之急，但除了当局控制现场后立即发现的宝石之外，没有发现其他贵重物品失窃，这表明盗窃或许并非目的。」"
 
     old "Shiroya couldn't see the walls of her apartment without feeling her heart shrinking. When she finally went back, she wondered what she was supposed to do."
     new "一看见公寓的墙壁，她的心便不由得揪紧。终于回到这里时，她也不知道自己究竟该做些什么。"
 
     old "She had spoken to her parents over the phone, and she'd been forced to speak about Atsuki's death and everything the police had asked her. Even though she'd been released without being considered guilty of anything, she hadn't been able to answer any questions about the attack on the 15th."
-    new "她和父母通过电话，不得不谈起 Atsuki 的死，也不得不告诉他们警方都问了她些什么。虽然她最终获释，也没有被认定犯有任何罪行，但关于15日那场袭击，她什么也答不上来。"
+    new "她和父母通过电话，不得不谈起 Atsuki 的死，也不得不告诉他们警方都问了她些什么。虽然她最终获释，也没有被认定犯有任何罪行，但关于 15 日那场袭击，她什么也答不上来。"
 
     old "Lately, she'd had to talk a lot, but when she found herself at home, she didn't think she had the ability to produce a single sound."
     new "最近她不得不说了很多话，可一回到家里，她觉得自己连一点声音都发不出来。"
@@ -42372,16 +42372,16 @@ translate zh_cn strings:
     new "芦屋家族过去的所作所为或许并不广为人知，但众所周知的是，当那座塔变成私人展览中心后，新一批人涌入了这座城镇。"
 
     old "That was the fundamental dispute in Yushibana. The older citizens, aware of the way Ashiya had once been, were becoming outnumbered by the recent influx of people Ashiya had brought, who supported the now-corporation due to financial reasons and were ignorant of its roots.{w} After the 15th of December, the backlash Ashiya had received had been enormous. Through their poor security measures, they'd let two people be killed, and they hadn't publicly responded well to the ordeal, blinded by their battle against Xyn."
-    new "这正是丰花最根本的矛盾。熟知芦屋昔日作风的老一辈市民，正逐渐在人数上被芦屋近来引入的大批外来者超过；这些外来者出于经济上的理由支持如今这家企业，却对其根源一无所知。{w} 12月15日之后，芦屋遭到猛烈声讨。由于安保措施不力，他们让两人丢了性命；又因为被与 Xyn 的争斗蒙蔽了双眼，面对这场变故也没能在公众面前妥善应对。"
+    new "这正是丰花最根本的矛盾。熟知芦屋昔日作风的老一辈市民，正逐渐在人数上被芦屋近来引入的大批外来者超过；这些外来者出于经济上的理由支持如今这家企业，却对其根源一无所知。{w} 12 月 15 日之后，芦屋遭到猛烈声讨。由于安保措施不力，他们让两人丢了性命；又因为被与 Xyn 的争斗蒙蔽了双眼，面对这场变故也没能在公众面前妥善应对。"
 
     old "Unlike previously, the protests were so strong and visible that the supportive part of Yushibana joined in as well. Everything Ashiya had done to combat Xyn was being revealed, so the older citizens took the chance to expose all they knew about Ashiya's past, and rumors about the missing people and the unknown gas continued to circulate."
     new "与以往不同，这次的抗议声势浩大、随处可见，连丰花那些支持芦屋的人也加入了进来。芦屋为对抗 Xyn 所做的一切正被逐一揭露，老一辈市民便借机公开他们所知的芦屋往事；有关失踪者与不明气体的传言也愈传愈烈。"
 
     old "All Ashiya kept saying was that they were still investigating what had happened—that they would find the missing people and expose those working as part of Xyn. Then, the tower would quickly open again.{w} However, everyone knew that nobody had entered that building since the 15th due to the unknown gas, so those statements were seen as a haphazard, lacking defense."
-    new "芦屋只是一再声称，他们仍在调查发生了什么，会找到失踪者，也会把为 Xyn 效力的人揪出来。随后，塔会很快重新开放。{w} 然而人人都知道，自15日以来，由于不明气体，没人进过那栋楼，因此这些说辞被视为草率而站不住脚的辩解。"
+    new "芦屋只是一再声称，他们仍在调查发生了什么，会找到失踪者，也会把为 Xyn 效力的人揪出来。随后，塔会很快重新开放。{w} 然而人人都知道，自 15 日以来，由于不明气体，没人进过那栋楼，因此这些说辞被视为草率而站不住脚的辩解。"
 
     old "Where were the remaining people? Why had they not been in the tower?{w} One of them had died in a car accident, and another one had been unable to explain anything to the police. It didn't make sense; they should've been in the tower, late on the 15th. ...And what about the other three? They hadn't been found anywhere."
-    new "其余的人在哪里？他们为什么不在塔里？{w} 其中一人死于车祸，另一人对警方什么也解释不了。这说不通——15日深夜，他们本该在塔里。……那另外三人呢？到处都找不到他们。"
+    new "其余的人在哪里？他们为什么不在塔里？{w} 其中一人死于车祸，另一人对警方什么也解释不了。这说不通——15 日深夜，他们本该在塔里。……那另外三人呢？到处都找不到他们。"
 
     old "Soon, Ashiya went quiet. After days spent repeating themselves, it seemed they'd chosen to drop the subject entirely."
     new "不久，芦屋沉默了。连续几天重复同一套说辞之后，他们似乎决定彻底不再提这件事。"
@@ -42447,22 +42447,22 @@ translate zh_cn strings:
     new "为什么买下它只是为了拆掉？是为了实现那个由来已久却难以实现的愿望，让芦屋彻底消失吗？还是希望和那栋楼有关的传言就此散去，好建起完全不同的东西？整个丰花对此只有猜测，再无别的。"
 
     old "Weeks had passed, but any answers remained staunchly concealed. However, a date had already been appointed: on October 4th, the building would be destroyed."
-    new "几周过去，仍然没人知道答案。不过日期已经定下：10月4日，那栋建筑将被拆除。"
+    new "几周过去，仍然没人知道答案。不过日期已经定下：10 月 4 日，那栋建筑将被拆除。"
 
     old "It was a tall and wide structure, so demolishing it wasn't simple. As no buildings were directly next to it, though, there was little danger to any of the surroundings."
     new "那栋建筑又高又宽，拆除并不简单。不过，由于没有建筑紧挨着它，对周边一带几乎没有危险。"
 
     old "At some point, the unanswered questions had almost faded. Who had caused the incident on the 15th of December? Who had killed the two victims? Where were the remaining people? Given the blood that had been found, the worst had been assumed by all."
-    new "不知从什么时候起，那些未解的疑问几乎淡出了人们的视线。12月15日的事件是谁造成的？两名死者是谁杀的？其余的人又在哪里？因为现场发现了血迹，所有人都往最坏处想了。"
+    new "不知从什么时候起，那些未解的疑问几乎淡出了人们的视线。12 月 15 日的事件是谁造成的？两名死者是谁杀的？其余的人又在哪里？因为现场发现了血迹，所有人都往最坏处想了。"
 
     old "After so long, there was a reason why Shiroya and her cat had their heads out their window.{w} It was October 4th, and the sight they were beholding would no longer exist the following day."
-    new "过了这么久，Shiroya 和她的猫之所以把头探出窗外，是有原因的。{w} 今天是10月4日，而他们眼前的景象，到了明天就不复存在了。"
+    new "过了这么久，Shiroya 和她的猫之所以把头探出窗外，是有原因的。{w} 今天是 10 月 4 日，而他们眼前的景象，到了明天就不复存在了。"
 
     old "In the distance, the building stretching past the others was soon to fall. It could've been dangerous to get close to it, so many people were also watching from within their houses. Some of them were about to have a familiar view returned to them. Others, like Shiroya, could hardly imagine what a Yushibana without Ashiya Tower would be like."
     new "远处，那栋高出其他建筑的楼即将倒下。靠近它可能有危险，因此许多人也在自家屋里观望。有些人即将重新见到熟悉的景色。另一些人，比如 Shiroya，则几乎无法想象没有芦屋塔的丰花会是什么样子。"
 
     old "At {time=12}, the demolition would begin. There'd been no correspondence from Ashiya in months. The facts behind the unknown gas and the deaths within the tower were still shrouded in darkness.{w} The interior of the building had been investigated a few times after the 15th, but nothing useful had been figured out. Ashiya had removed everything of value, so after it was verified by the new owner, the demolition seemed to pose no risk aside from the dust it would scatter across the hill behind the tower."
-    new "到了{time=12}，拆除便会开始。芦屋已经几个月没有任何联络。不明气体与塔内死亡事件背后的真相，仍笼罩在黑暗之中。{w} 15日之后，楼内被调查过几次，却始终没能查出什么有用的东西。芦屋已将值钱之物尽数搬走，经新主人确认后，此次拆除除了会让尘土散落到塔后的山丘上，似乎不会造成其他风险。"
+    new "到了{time=12}，拆除便会开始。芦屋已经几个月没有任何联络。不明气体与塔内死亡事件背后的真相，仍笼罩在黑暗之中。{w} 15 日之后，楼内被调查过几次，却始终没能查出什么有用的东西。芦屋已将值钱之物尽数搬走，经新主人确认后，此次拆除除了会让尘土散落到塔后的山丘上，似乎不会造成其他风险。"
 
     old "A minute before the appointed time, many pairs of eyes looked on from behind windows all over town."
     new "约定时间前一分钟，整座城镇无数双眼睛都在窗后注视着。"
@@ -42633,7 +42633,7 @@ translate zh_cn strings:
     new "我会……改变过去。我有办法救 Miiya、Atsuki、Isla、Katei、Naomi、Erina……"
 
     old "I had traveled from the 15th to change the past alone, and even though I hadn't been aware of what would happen, I had considered the outcome with my other self."
-    new "我是为了改变过去，才独自一人从15日穿越而来。尽管不清楚会发生什么，我还是和另一个自己一起考虑过后果。"
+    new "我是为了改变过去，才独自一人从 15 日穿越而来。尽管不清楚会发生什么，我还是和另一个自己一起考虑过后果。"
 
     old "Looking at the small town had finally brought me to lean toward an option. I'd decided to do my best to change the past, as the possible consequences didn't outweigh what good could be achieved."
     new "望着这座小镇，我终于倾向了其中一个选择。我决定尽力去改变过去——可能付出的代价，终究抵不上能换来的东西。"
@@ -42651,7 +42651,7 @@ translate zh_cn strings:
     new "就算救了 Miiya，我也不会在她、Atsuki 和另一个我面前现身——尽管那时我还不知道自己究竟会怎么做。"
 
     old "So the issue to solve was the possibility of a knowledgeable enemy who could change the past on their own and steal the Sekimeiya before the 15th."
-    new "所以，真正要解决的问题是：敌人知晓内情，能自行改变过去，抢在15日之前偷走 Sekimeiya——这种可能性。"
+    new "所以，真正要解决的问题是：敌人知晓内情，能自行改变过去，抢在 15 日之前偷走 Sekimeiya——这种可能性。"
 
     old "I couldn't do much to combat that aside from rushing in, which I found far too risky. So I settled on another course of action and accepted that I would take it."
     new "除了贸然闯入，我几乎没有别的手段应对，而那实在太冒险。于是我另定了一条路，并说服自己接受它。"
@@ -42669,7 +42669,7 @@ translate zh_cn strings:
     new "到时候多半会有人问起 Sekimeiya。活动说不定就在活动室举行。"
 
     old "We had bought entrance tickets for the 15th many days prior, but when we'd waited in the lobby, I'd heard people trying to buy them at the reception desk. They'd all been sold out, but if you could buy the tickets directly there, it was probably common to do so on the day of less important events."
-    new "我们在许多天前就买好了15日的入场券，可在大厅等候时，我听见有人在接待处求购。票早已卖光，不过既然能直接在那里买票，遇上不太重要的活动当天再买，大概也很常见。"
+    new "我们在许多天前就买好了 15 日的入场券，可在大厅等候时，我听见有人在接待处求购。票早已卖光，不过既然能直接在那里买票，遇上不太重要的活动当天再买，大概也很常见。"
 
     old "And if there are none left, I'll just pay for a normal visit. Joining whatever special event will happen isn't essential."
     new "要是票卖光了，我就按普通参观的价格买票进去。参不参加那场特别活动，并不重要。"
@@ -42852,13 +42852,13 @@ translate zh_cn strings:
     new "我停下脚步，一边是紧张，一边是安心，两相拉扯。"
 
     old "The person who was following me was arrested... Maybe I was right that they were someone else who traveled from the 15th. Depending on what happened, just that alone could've led to their arrest."
-    new "跟踪我的人被抓走了……也许我猜得没错，那确实是另一个从15号穿越过来的人。看当时的情形，单凭这一点，就足以让他被抓。"
+    new "跟踪我的人被抓走了……也许我猜得没错，那确实是另一个从 15 号穿越过来的人。看当时的情形，单凭这一点，就足以让他被抓。"
 
     old "What mattered was that someone who potentially wanted to steal the Sekimeiya was out of the picture. Being able to feel a little calmer in that regard was immensely beneficial."
     new "重要的是，一个可能想偷走 Sekimeiya 的人已经出局。光是能在这方面稍微安心一点，就已经很值得了。"
 
     old "...And he said that their identity would be made public. When's that gonna be, though? Assuming everything up until the 15th repeats itself, it won't be before that day, right? Otherwise, someone who went to the tower would've known a future self of theirs had been arrested."
-    new "……他还说，那人的身份会公开。可什么时候公开呢？假设直到15号为止的一切都会重演，那肯定不会早于那天吧？否则，去过塔的人早该知道未来的自己被逮捕了。"
+    new "……他还说，那人的身份会公开。可什么时候公开呢？假设直到 15 号为止的一切都会重演，那肯定不会早于那天吧？否则，去过塔的人早该知道未来的自己被逮捕了。"
 
     old "I didn't know what to think, but it seemed someone had really identified me and been following me. Added to their arrest, assuming that they'd traveled from the future seemed the most likely scenario."
     new "我不知道该怎么想，但看来确实有人认出了我，还一路跟着我。再加上那人被抓，推测他是从未来穿越而来，似乎是最合理的解释。"
@@ -43116,7 +43116,7 @@ translate zh_cn strings:
     new "原来如此。……能不能买当天就开奖的号码？"
 
     old "Yes, but only before {time=17.} You don't have to worry about this today since the next Lotus-6 will be held on the 5th, this Thursday."
-    new "可以，不过得在 {time=17.} 之前买。今天不用着急，下一期 Lotus-6 是这周四（5号）开奖。"
+    new "可以，不过得在 {time=17.} 之前买。今天不用着急，下一期 Lotus-6 是这周四（5 号）开奖。"
 
     old "Ah, I understand. I think I'll come back, then. I'd like to think about the number I want."
     new "啊，我明白了。那我改天再来吧，我想好好想想选哪组号码。"
@@ -43458,85 +43458,85 @@ translate zh_cn strings:
     new "我又坐回椅子上。当然，这并非巧合。"
 
     old "The person who'd been arrested had been following me, meaning that it was very likely they had come from the future. Then, the person from the article had appeared in the cell on the 24th, a day I knew for a fact people had arrived at from the 15th."
-    new "被捕的那个人一直在跟踪我，可见他极可能来自未来。而报道中的那人，是在24日出现在牢房里的；我确切知道，曾有人从15日穿越到那一天。"
+    new "被捕的那个人一直在跟踪我，可见他极可能来自未来。而报道中的那人，是在 24 日出现在牢房里的；我确切知道，曾有人从 15 日穿越到那一天。"
 
     old "What the hell was going on, then? Could they have been the same person? A few days earlier, they'd appeared in that cell. The previous day, they'd been arrested.{w} What kind of coincidence was that? Had he been sent to the same cell? Had the police not realized that he was the person who'd escaped on the 24th? And why was his identity unknown if they thought he was a Xyn member?"
-    new "那么，究竟发生了什么？会不会是同一个人？几天前，那人出现在那间牢房里；而昨天，他又被捕了。{w}这算什么样的巧合？他是被关进了同一间牢房吗？警方难道没发现，他就是24日逃掉的那个人？可既然他们认为他是Xyn成员，为什么又不知道他的身份？"
+    new "那么，究竟发生了什么？会不会是同一个人？几天前，那人出现在那间牢房里；而昨天，他又被捕了。{w}这算什么样的巧合？他是被关进了同一间牢房吗？警方难道没发现，他就是 24 日逃掉的那个人？可既然他们认为他是 Xyn 成员，为什么又不知道他的身份？"
 
     old "I was baffled, but an important piece of the puzzle came back to me. Once again, it was what Katei told us."
-    new "我一时理不清头绪，但拼图中重要的一块又浮现在脑海里。又是Katei对我们说过的那件事。"
+    new "我一时理不清头绪，但拼图中重要的一块又浮现在脑海里。又是 Katei 对我们说过的那件事。"
 
     old "Xyn had attempted to steal the Sekimeiya once before the 15th. They failed, and while the police had the chance to catch a Xyn member, they escaped.{w} I couldn't remember the exact way it was phrased, but that had happened once before the 15th..."
-    new "Xyn曾在15日之前试图偷走Sekimeiya。他们失败了，警方本有机会抓住一名Xyn成员，却还是让对方逃掉了。{w}我记不清原话是怎么说的，但15日之前确实发生过这样一件事……"
+    new "Xyn 曾在 15 日之前试图偷走 Sekimeiya。他们失败了，警方本有机会抓住一名 Xyn 成员，却还是让对方逃掉了。{w}我记不清原话是怎么说的，但 15 日之前确实发生过这样一件事……"
 
     old "What is the connection between the article and this arrest...?"
     new "那篇报道和这次逮捕之间，到底有什么联系……？"
 
     old "I couldn't help but feel that something was incredibly backward. The resemblance between both events was undeniable. Even Darfee immediately noticed it, unaware of the extra links I knew regarding the person and the Sekimeiya's travel."
-    new "我不由得觉得，有什么地方完全反了。两件事的相似之处无可否认。连Darfee都立刻注意到了，只是他并不知道我还掌握着那人与Sekimeiya穿越之间的额外关联。"
+    new "我不由得觉得，有什么地方完全反了。两件事的相似之处无可否认。连 Darfee 都立刻注意到了，只是他并不知道我还掌握着那人与 Sekimeiya 穿越之间的额外关联。"
 
     old "They caught a Xyn member for the first time.{w} ...But they'll escape before the 15th. Katei and the article prove that."
-    new "他们第一次抓住了一名Xyn成员。{w}……但在15日之前，那人会逃掉。Katei和那篇报道都能证明这一点。"
+    new "他们第一次抓住了一名 Xyn 成员。{w}……但在 15 日之前，那人会逃掉。Katei 和那篇报道都能证明这一点。"
 
     old "It couldn't be so straightforward because the article discussed an event from November 24th. While both events couldn't be the very same, they couldn't be separate either."
-    new "事情不可能这么简单，因为报道讲的是11月24日的事。两件事虽然不可能是同一件，却又不可能彼此无关。"
+    new "事情不可能这么简单，因为报道讲的是 11 月 24 日的事。两件事虽然不可能是同一件，却又不可能彼此无关。"
 
     old "I ate what remained of the pastry, trying to clear the cloudy confusion that had arisen in my mind. Behind both of those events was the Sekimeiya—that by itself already gave away that something unnatural was at work."
-    new "我吃掉剩下的点心，想把脑中那片混沌驱散。两件事背后都有Sekimeiya——单凭这一点，就已经说明有某种超乎常理的东西在起作用。"
+    new "我吃掉剩下的点心，想把脑中那片混沌驱散。两件事背后都有 Sekimeiya——单凭这一点，就已经说明有某种超乎常理的东西在起作用。"
 
     old "There's something crucial that I can't ignore.{w} In both cases, someone ended up in a prison cell. I don't know if the same person was caught both times, but it's very likely they came from the future. So, anything regarding them could differ from the reality I know."
     new "有一点至关重要，我不能忽略。{w}两起事件里，都有人被关进了牢房。我不知道两次被抓的是不是同一个人，但那人极有可能来自未来。所以，任何与他有关的事，都可能和我所知道的现实不同。"
 
     old "The Xyn member who traveled from the 15th could've already changed this. If he got arrested after traveling in this reality, there would be a second Xyn member caught after the first time—the person from the future who was following me."
-    new "从15日穿越来的Xyn成员可能已经改变了这一点。若他在这个现实中穿越后被捕，那就会是在第一次之后被抓的第二名Xyn成员——也就是那个来自未来、一直在跟踪我的人。"
+    new "从 15 日穿越来的 Xyn 成员可能已经改变了这一点。若他在这个现实中穿越后被捕，那就会是在第一次之后被抓的第二名 Xyn 成员——也就是那个来自未来、一直在跟踪我的人。"
 
     old "...{w}Trying to work it all out, I'd locked up."
     new "……{w}我试图理清这一切，脑子却僵住了。"
 
     old "Wasn't there something else Katei said? ...That Ashiya or the police chose not to reveal that they'd almost caught a Xyn member before they'd escaped."
-    new "Katei是不是还说过别的？……芦屋或警方选择不公开他们差点抓到一名Xyn成员、但最终还是让对方逃掉的事。"
+    new "Katei 是不是还说过别的？……芦屋或警方选择不公开他们差点抓到一名 Xyn 成员、但最终还是让对方逃掉的事。"
 
     old "Doesn't this fit all too well with the article? If both events are connected, the fact that the person in the cell was a Xyn member must match as well. However, in the article, that wasn't revealed. ...Could that be the original event that Katei told us about?{w} That person escaped and managed to get to the tower. After that, they traveled to the past and got caught again when they were following me. Somehow, the police still didn't know their identity, but this time it was revealed that they were a Xyn member."
-    new "这和那篇报道未免也太吻合了吧？如果两件事有关联，那么牢房里那人是Xyn成员这一点也应该对得上。可报道里并没有提到这一点。……Katei说过的原本那起事件，会不会就是这个？{w}那个人逃掉后设法到了塔里，之后又穿越回过去，在跟踪我时再次被抓。不知为何，警方仍然不知道他的身份，但这一次，他是Xyn成员的事被公开了。"
+    new "这和那篇报道未免也太吻合了吧？如果两件事有关联，那么牢房里那人是 Xyn 成员这一点也应该对得上。可报道里并没有提到这一点。……Katei 说过的原本那起事件，会不会就是这个？{w}那个人逃掉后设法到了塔里，之后又穿越回过去，在跟踪我时再次被抓。不知为何，警方仍然不知道他的身份，但这一次，他是 Xyn 成员的事被公开了。"
 
     old "That's right. This must be a change made by a person who traveled from the 15th. After all, someone from Xyn was just revealed to have been caught, which never happened in our reality."
-    new "没错。这一定是从15日穿越而来的人造成的改变。毕竟，刚刚公开了一名Xyn成员被捕的消息，而在我们的现实里，这种事从未发生过。"
+    new "没错。这一定是从 15 日穿越而来的人造成的改变。毕竟，刚刚公开了一名 Xyn 成员被捕的消息，而在我们的现实里，这种事从未发生过。"
 
     old "...But what I just came up with doesn't make sense either."
     new "……可我刚想到的这套说法也说不通。"
 
     old "It doesn't make sense if the person from the 24th really teleported to the cell. Which must have happened, given what I know happened to Vaisude..."
-    new "如果24日那个人真的是被传送到牢房的，那就说不通了。可我知道Vaisude身上发生了什么，所以这一定发生过……"
+    new "如果 24 日那个人真的是被传送到牢房的，那就说不通了。可我知道 Vaisude 身上发生了什么，所以这一定发生过……"
 
     old "If whoever that person was traveled to the cell from the 15th, they couldn't have been the same person to be caught yesterday, because the second arrest must be a new event.{w} Could it be that history was changed, but I still remember the one that both I and that man came from because I also traveled from it?"
-    new "不管那人是谁，既然他是从15日穿越到牢房的，他就不可能是昨天被抓的同一人，因为第二次逮捕必定是新增的事件。{w}难道说，历史真的被改写了，而我和那个男人都来自原来的历史——因为我也是从那里穿越来的，所以还记得它？"
+    new "不管那人是谁，既然他是从 15 日穿越到牢房的，他就不可能是昨天被抓的同一人，因为第二次逮捕必定是新增的事件。{w}难道说，历史真的被改写了，而我和那个男人都来自原来的历史——因为我也是从那里穿越来的，所以还记得它？"
 
     old "I noticed a mistake I'd made."
     new "我察觉到自己犯了一个错误。"
 
     old "On the 24th, it's very likely a Xyn member appeared in a cell from the future. Now that I think of it, though, it can't be that he was actually caught and then escaped while Ashiya decided not to reveal he was from Xyn."
-    new "24日，极有可能是一名Xyn成员从未来出现在了牢房里。可仔细一想，他不可能真的是被抓到后又逃走，芦屋也不可能决定不公开他是Xyn成员。"
+    new "24 日，极有可能是一名 Xyn 成员从未来出现在了牢房里。可仔细一想，他不可能真的是被抓到后又逃走，芦屋也不可能决定不公开他是 Xyn 成员。"
 
     old "That doesn't match because Katei said they were caught after trying to steal the Sekimeiya before the 15th. It hadn't even been found on the 24th."
-    new "这说不通，因为Katei说过，他们是在15日之前试图偷走Sekimeiya后被捕的。可24日时，Sekimeiya甚至还没被找到。"
+    new "这说不通，因为 Katei 说过，他们是在 15 日之前试图偷走 Sekimeiya 后被捕的。可 24 日时，Sekimeiya 甚至还没被找到。"
 
     old "I had very little information, so I looked at the screen when I heard the news had come back. Unfortunately, they began to talk about a different topic, and Darfee quickly turned down the volume and looked at me."
-    new "我掌握的信息太少，所以听到新闻重新开始播放时，便看向屏幕。可惜他们很快又聊起了别的话题，Darfee也立刻调低音量，转头看向我。"
+    new "我掌握的信息太少，所以听到新闻重新开始播放时，便看向屏幕。可惜他们很快又聊起了别的话题，Darfee 也立刻调低音量，转头看向我。"
 
     old "Nonetheless, it was probably a good thing. A member from Xyn who'd traveled from the 15th had been caught, and since that had been revealed, there was no reason to think he would escape. It was an event that hadn't occurred when we'd originally stepped into the tower."
-    new "不过，这大概是件好事。一名从15日穿越来的Xyn成员被捕了，而且这件事已经公开，按理说他就没有理由再逃掉了。这是我们最初进入塔里时未曾发生的事。"
+    new "不过，这大概是件好事。一名从 15 日穿越来的 Xyn 成员被捕了，而且这件事已经公开，按理说他就没有理由再逃掉了。这是我们最初进入塔里时未曾发生的事。"
 
     old "Piecing all the details together with what I knew seemed almost impossible, as no possibility made total sense."
     new "要结合我所知道的一切来拼凑所有细节，几乎是不可能的，因为没有哪一种可能完全说得通。"
 
     old "Hm... I did wonder before why he appeared in a jail cell on the 24th.{w} From the 15th, it's very likely he'd appear somewhere he'd been before in the past."
-    new "嗯……我之前就纳闷过，他为什么会在24日出现在牢房里。{w}从15日穿越的话，他极有可能出现在自己过去曾待过的地方。"
+    new "嗯……我之前就纳闷过，他为什么会在 24 日出现在牢房里。{w}从 15 日穿越的话，他极有可能出现在自己过去曾待过的地方。"
 
     old "And now this could fit. If the arrest from yesterday always occurred, the position on the 24th could be based on today."
-    new "而现在这就对得上了。如果昨天的逮捕一直都会发生，那么他24日出现的位置，也许就是以今天为基准确定的。"
+    new "而现在这就对得上了。如果昨天的逮捕一直都会发生，那么他 24 日出现的位置，也许就是以今天为基准确定的。"
 
     old "But then questions like how he was in the tower on the 15th or why he was following me start to crop up."
-    new "可这样一来，又冒出新的疑问：他15日怎么会在塔里，又为什么跟踪我？"
+    new "可这样一来，又冒出新的疑问：他 15 日怎么会在塔里，又为什么跟踪我？"
 
     old "I slowed down, sensing a headache. No matter what the truth was, it was messy."
     new "我感到一阵头痛，思路也慢了下来。不管真相是什么，事情都乱成一团。"
@@ -43548,25 +43548,25 @@ translate zh_cn strings:
     new "等我内心平静下来，便觉得其中一种可能比其他几种更站得住脚。"
 
     old "I believed that the 30th of November was the day somebody attempted to steal the Sekimeiya. That was probably correct since nobody was caught and no connection to Xyn was made. Katei would've been talking about this."
-    new "我原本认为11月30日就是有人试图偷走Sekimeiya的日子。这个判断大概没错，因为那时没人被捕，也没有查出与Xyn的关联。Katei说的应该就是这件事。"
+    new "我原本认为 11 月 30 日就是有人试图偷走 Sekimeiya 的日子。这个判断大概没错，因为那时没人被捕，也没有查出与 Xyn 的关联。Katei 说的应该就是这件事。"
 
     old "On the 15th, a Xyn member traveled to the 24th and appeared in an unlocked cell. Due to that, he was able to escape."
-    new "15日，一名Xyn成员穿越到了24日，出现在一间没有上锁的牢房里。正因如此，他才能逃掉。"
+    new "15 日，一名 Xyn 成员穿越到了 24 日，出现在一间没有上锁的牢房里。正因如此，他才能逃掉。"
 
     old "After following me, he was caught yesterday. That changed the past because no Xyn member had been caught yet on the 15th."
-    new "后来他跟踪我，在昨天被捕。这改变了过去，因为在15日时，还没有任何Xyn成员被捕。"
+    new "后来他跟踪我，在昨天被捕。这改变了过去，因为在 15 日时，还没有任何 Xyn 成员被捕。"
 
     old "What's iffy about this? That their identity was unknown, that the cell could've been the same one...?{w} The fact that they appeared in a cell on the 24th might also be a contradiction—they wouldn't have been there before traveling. I feel like there are more problems, but I don't know how to identify them."
-    new "这套说法哪里有问题？他的身份不明，那间牢房又可能是同一间……？{w}他24日出现在牢房里这一点也可能自相矛盾——穿越之前，他根本不可能在那里。我感觉还有更多问题，却说不清具体是什么。"
+    new "这套说法哪里有问题？他的身份不明，那间牢房又可能是同一间……？{w}他 24 日出现在牢房里这一点也可能自相矛盾——穿越之前，他根本不可能在那里。我感觉还有更多问题，却说不清具体是什么。"
 
     old "...But if this is what happened, Xyn must be in disarray. Someone from their group was arrested when they're all still free. Could this make them rethink their attack? That could be bad.{w} Maybe Ashiya won't care about using the Sekimeiya as bait now that a Xyn member's been caught, but the event should still happen..."
-    new "……可如果事情真是这样，Xyn内部一定乱作一团。他们组里有人被抓，其他人却还都逍遥法外。这会不会让他们重新考虑袭击计划？那就糟了。{w}如今有Xyn成员被捕，芦屋也许不会再在意拿Sekimeiya当诱饵，但那件事仍然应该会发生……"
+    new "……可如果事情真是这样，Xyn 内部一定乱作一团。他们组里有人被抓，其他人却还都逍遥法外。这会不会让他们重新考虑袭击计划？那就糟了。{w}如今有 Xyn 成员被捕，芦屋也许不会再在意拿 Sekimeiya 当诱饵，但那件事仍然应该会发生……"
 
     old "Oh, one thing definitely is strange, though.{w} On the 24th, the police weren't able to identify the person who appeared in the cell. But he was arrested in the street yesterday, and that policeman almost seemed like he knew that it was a good arrest to make.{w} That doesn't make any sense. That man was in the tower on the 15th, so if the police were fine with arresting him yesterday, it follows they would've also arrested him immediately on the morning of the 15th."
-    new "哦，不过有一点确实很奇怪。{w}24日，警方没能查明出现在牢房里的人的身份。可他昨天在街上被捕，那名警察几乎像是知道这次抓对了人。{w}这完全说不通。那个男人15日就在塔里，如果警方昨天愿意逮捕他，那他们15日一早也该立刻逮捕他才对。"
+    new "哦，不过有一点确实很奇怪。{w}24 日，警方没能查明出现在牢房里的人的身份。可他昨天在街上被捕，那名警察几乎像是知道这次抓对了人。{w}这完全说不通。那个男人 15 日就在塔里，如果警方昨天愿意逮捕他，那他们 15 日一早也该立刻逮捕他才对。"
 
     old "...Could it be that didn't happen because he entered the tower through the storeroom? And, if what happened on the 24th somehow made the police arrest him yesterday, wouldn't they have said that he'd been the one who had appeared in the cell on the 24th?"
-    new "……之所以没发生，会不会是因为他是从储藏室进入塔里的？还有，如果24日发生的事以某种方式促使警方昨天逮捕了他，那他们难道不会说，他就是24日出现在牢房里的那个人吗？"
+    new "……之所以没发生，会不会是因为他是从储藏室进入塔里的？还有，如果 24 日发生的事以某种方式促使警方昨天逮捕了他，那他们难道不会说，他就是 24 日出现在牢房里的那个人吗？"
 
     old "Whatever the case, it seemed like an enigma that I probably had to put aside. It was at least good that the person following me had been caught. It could only have been beneficial to my plan."
     new "看来这个谜团我大概只能先放到一边。至少跟踪我的人被抓了，这点是好事。这对我的计划只会有利。"
@@ -43575,7 +43575,7 @@ translate zh_cn strings:
     new "你在想那条新闻吗？"
 
     old "Darfee addressed me after I'd been in thought for a few minutes."
-    new "我沉思了几分钟后，Darfee开口问我。"
+    new "我沉思了几分钟后，Darfee 开口问我。"
 
     old "A bit. It just threw me off."
     new "有点。刚才那消息让我有些措手不及。"
@@ -43767,31 +43767,31 @@ translate zh_cn strings:
     new "我琢磨着接下来该怎么办。改变过去已经不再是障碍，我可以自由地做任何决定。"
 
     old "Isla should be at school, but I don't know about Erina, and I don't know if anyone else lives here. ...How the hell can I take their tickets for the event when I don't even know where they're keeping them?"
-    new "Isla现在应该在学校，但Erina就说不准了，我也不知道这里还住着谁。……连她们把票放在哪儿都不清楚，我到底要怎么把活动门票弄到手？"
+    new "Isla 现在应该在学校，但 Erina 就说不准了，我也不知道这里还住着谁。……连她们把票放在哪儿都不清楚，我到底要怎么把活动门票弄到手？"
 
     old "...{w}I considered two important facts: in the attic, Erina had implied they'd bought the tickets pretty early. That meant they were likely to already have them."
-    new "……{w}我想到两个要紧的事实。在阁楼里，Erina曾暗示她们的票买得相当早。也就是说，票多半已经在她们手上了。"
+    new "……{w}我想到两个要紧的事实。在阁楼里，Erina 曾暗示她们的票买得相当早。也就是说，票多半已经在她们手上了。"
 
     old "Secondly, before locking ourselves in the bedroom, everyone's possessions had been looked at. While tickets for the event had been found on almost everyone who'd been a visitor, none had been in Erina's purse."
-    new "第二，在我们把自己锁进卧室之前，所有人的随身物品都被检查过。几乎每个来访者身上都搜出了活动的门票，可Erina的钱包里一张也没有。"
+    new "第二，在我们把自己锁进卧室之前，所有人的随身物品都被检查过。几乎每个来访者身上都搜出了活动的门票，可 Erina 的钱包里一张也没有。"
 
     old "They were probably inside Isla's, then. Could they already be there...?"
-    new "那么票多半在Isla的包里。说不定现在就已经在了……？"
+    new "那么票多半在 Isla 的包里。说不定现在就已经在了……？"
 
     old "The pressure of being in a crucial moment was getting to me. I stepped out and slowly approached the door."
     new "身处关键时刻的紧张感压得我喘不过气。我从藏身处走出来，慢慢靠近那扇门。"
 
     old "If Erina and Isla didn't go to the tower, different people would in their place. It was overwhelmingly likely that as long as Ashiya had the Sekimeiya, people would get trapped in that building. However, Isla's fate could be averted."
-    new "如果Erina和Isla不去那座塔，就会有别的人顶替她们。只要芦屋还握着Sekimeiya，几乎可以肯定，总会有人被困在那栋楼里。不过，Isla的命运或许还能改变。"
+    new "如果 Erina 和 Isla 不去那座塔，就会有别的人顶替她们。只要芦屋还握着 Sekimeiya，几乎可以肯定，总会有人被困在那栋楼里。不过，Isla 的命运或许还能改变。"
 
     old "...And I could change the past. When I was in front of the door, I stared at the tiny white bell at its side."
     new "……而我可以改变过去。站在门前，我盯着门边那只小小的白色门铃。"
 
     old "Erina and Isla don't know me. I can just press it."
-    new "Erina和Isla都不认识我。直接按下去就行。"
+    new "Erina 和 Isla 都不认识我。直接按下去就行。"
 
     old "But what about Isla's friend? What was the truth behind that...? Is someone else really living here with them?"
-    new "可Isla的那位朋友呢？那背后的真相究竟是什么……？真的还有别人和她们住在一起吗？"
+    new "可 Isla 的那位朋友呢？那背后的真相究竟是什么……？真的还有别人和她们住在一起吗？"
 
     old "My arm reached out and touched the cold doorbell almost unconsciously, like it was another organism."
     new "我的手臂几乎不由自主地伸了过去，碰到了冰冷的门铃，仿佛那门铃是另一个活物。"
@@ -43821,10 +43821,10 @@ translate zh_cn strings:
     new "她又出门了吗？"
 
     old "I'd wondered about it already, but my intention was to take the tickets from Erina and Isla. If I did that, Isla couldn't travel to the past... so her \"friend\" might no longer have existed."
-    new "这事我先前就琢磨过，但我的打算是从Erina和Isla手里拿走那些票。一旦得手，Isla就无法穿越到过去……那么她的那位「朋友」或许也就不复存在了。"
+    new "这事我先前就琢磨过，但我的打算是从 Erina 和 Isla 手里拿走那些票。一旦得手，Isla 就无法穿越到过去……那么她的那位「朋友」或许也就不复存在了。"
 
     old "But I'd seen her from the café during school hours. That had to be an Isla who'd traveled from the future.{w} Why had she been out of her house? I figured she wouldn't have wanted to show herself anywhere, which was why she wasn't opening the door."
-    new "可是，我在上课时间从咖啡馆里看见过她。那一定是从未来穿越而来的Isla。{w}她为什么会走出家门？我猜想，她不愿在任何地方露面，所以才不肯开门。"
+    new "可是，我在上课时间从咖啡馆里看见过她。那一定是从未来穿越而来的 Isla。{w}她为什么会走出家门？我猜想，她不愿在任何地方露面，所以才不肯开门。"
 
     old "Isla, are you here?"
     new "Isla，你在吗？"
@@ -44016,10 +44016,10 @@ translate zh_cn strings:
     new "要留意的事太多，犯下这么大的疏漏，我其实也不该感到意外。"
 
     old "I took Isla's and Erina's tickets to prevent them from going to the tower on the 15th. It sounded like a good idea because they could've sold out quickly...{w} I completely ignored that they could simply print them out again. ...I don't think they'd have to buy new ones."
-    new "我拿走了 Isla 和 Erina 的票，是为了阻止她们在15号去芦屋塔。当时觉得这主意不错，因为票很可能很快售罄……{w} 却完全忽略了她们只要重新打印一份就行。……我想她们应该不用再买新票。"
+    new "我拿走了 Isla 和 Erina 的票，是为了阻止她们在 15 号去芦屋塔。当时觉得这主意不错，因为票很可能很快售罄……{w} 却完全忽略了她们只要重新打印一份就行。……我想她们应该不用再买新票。"
 
     old "I sighed, exasperated. I'd never had a printer, so I hadn't thought it through. I knew Atsuki and I hadn't checked our tickets until the 14th, but we would've been able to print new ones if they hadn't been there."
-    new "我无奈地叹了口气。我从来没有过打印机，所以根本没往这方面想。我知道我和 Atsuki 直到14号才查看门票，可要是票不在，我们本可以重新打印。"
+    new "我无奈地叹了口气。我从来没有过打印机，所以根本没往这方面想。我知道我和 Atsuki 直到 14 号才查看门票，可要是票不在，我们本可以重新打印。"
 
     old "How the hell do I do this, then? Unless Erina and Isla don't notice that their tickets are gone until they're in the tower, they can just go anyway.{w} At least in the case of Atsuki and myself, it was seeing our tickets that made us decide to go through with attending the event, so we might actually not go if I do take them."
     new "那我到底该怎么做？除非 Erina 和 Isla 一直到进了芦屋塔才发现票没了，否则她们照样可以去。{w} 至少对我和 Atsuki 来说，是看到票之后才决定去参加活动的，所以如果我把票拿走，我们说不定真就不会去了。"
@@ -44112,7 +44112,7 @@ translate zh_cn strings:
     new "可我怎么也睡不着。就算睡着了，也会立刻醒来；看过手机屏幕的光之后，那画面就一直在我脑子里，怎么也赶不走。"
 
     old "The entrance fee on the 15th had been pretty expensive... I believed I had enough money in my wallet, but if not, I still had the option of buying a normal visit."
-    new "15号的入场费相当高……我觉得钱包里的钱应该够，就算不够，也还能买普通参观票。"
+    new "15 号的入场费相当高……我觉得钱包里的钱应该够，就算不够，也还能买普通参观票。"
 
     old "I rolled onto my back. Being there was getting unbearable."
     new "我翻了个身，仰面躺着。再这样待下去，我快要受不了了。"
@@ -44127,7 +44127,7 @@ translate zh_cn strings:
     new "我又拿起手机。时间是 {time=5:30.}"
 
     old "On the 15th, we'd gone to the tower during the night because we hadn't been able to fall asleep. ...It was still very early, though."
-    new "15号夜里，我们睡不着，就去了塔那边。……不过，那时候其实还早。"
+    new "15 号夜里，我们睡不着，就去了塔那边。……不过，那时候其实还早。"
 
     old "If I go before sleeping, I could come back later and rest until the afternoon. If I'll have to spend a long time in the tower the next night, that'll help me not be exhausted."
     new "趁睡前先去一趟，回来还能休息到下午。要是明晚得在塔里待很久，这样也不至于累垮。"
@@ -44142,7 +44142,7 @@ translate zh_cn strings:
     new "头还有些晕，但我还是在黑暗中小心地站起身，走出了房间。"
 
     old "More than three hours remained until {time=9}, when the tower's halls would open to the public. On the 15th, though, Atsuki and I had been in the lobby since much earlier."
-    new "距离塔内对外开放的 {time=9} 还有三个多小时。可15号那天，我和 Atsuki 早得多就在大厅里了。"
+    new "距离塔内对外开放的 {time=9} 还有三个多小时。可 15 号那天，我和 Atsuki 早得多就在大厅里了。"
 
     old "I didn't know if it was a bad idea, but I grabbed my coat and stepped into the pair of boots on the floor. I gripped the door and slowly pushed it open."
     new "不知道这算不算个坏主意，我还是抓起外套，踩进地上的那双靴子。我抓住门，慢慢把它推开。"
@@ -44199,7 +44199,7 @@ translate zh_cn strings:
     new "我小心地后退几步，想感受一下周围的环境。{w}……结果只确定了一件事：我完全是一个人。"
 
     old "On the 15th, that door had been highlighted by the warm light behind it, and we'd entered it at {time=6.}"
-    new "15日那天，那扇门被背后的暖光照亮，我们是在 {time=6.} 进去的。"
+    new "15 日那天，那扇门被背后的暖光照亮，我们是在 {time=6.} 进去的。"
 
     old "That time was very close, but I began to wonder whether that had been a special occasion. Maybe they'd anticipated people would come very early and that was why the tower had been open at {time=6.}"
     new "那个时间已经很近了，但我开始怀疑那天是不是特殊情况。也许他们预料到会有人很早就来，所以塔才在 {time=6.} 就开了门。"
@@ -44226,7 +44226,7 @@ translate zh_cn strings:
     new "{time=6:03.}..{w}才过了几分钟，屏幕上依旧显示着「无服务」。"
 
     old "I'd also looked at my phone on the 15th, before we'd been asked to leave them behind with the guards. By {time=6:03}, we'd already been allowed to step in."
-    new "15日那天，在他们要求我们把手机交给警卫保管之前，我也看过手机。到 {time=6:03} 时，我们已经获准进去了。"
+    new "15 日那天，在他们要求我们把手机交给警卫保管之前，我也看过手机。到 {time=6:03} 时，我们已经获准进去了。"
 
     old "How much longer do I have to be here...? Is the tower not going to open until {time=9}?"
     new "我还要在这里待多久……？塔难道要等到 {time=9} 才开门吗？"
@@ -44250,7 +44250,7 @@ translate zh_cn strings:
     new "我再看时间，已经是 {time=6:28.}。又一次，过去半小时仿佛只在一瞬，而接下来的半小时却会漫长得像永远。"
 
     old "Why was nothing happening? Even though it was so early, why was I alone? On the 15th, the group of people waiting for the event had begun hours before it started. Had that never been the case before?"
-    new "为什么一点动静都没有？明明这么早，为什么只有我一个人？15日那天，等着活动开始的人群提前好几个小时就聚起来了。难道以前从未有过这种情况？"
+    new "为什么一点动静都没有？明明这么早，为什么只有我一个人？15 日那天，等着活动开始的人群提前好几个小时就聚起来了。难道以前从未有过这种情况？"
 
     old "Even so, when would the door open? It was horrible not knowing how long I'd have to be there for."
     new "即便如此，门究竟什么时候才开？不知道自己还要在这里待多久，实在太难熬了。"
@@ -44520,7 +44520,7 @@ translate zh_cn strings:
     new "我又小心翼翼地迈了一步，摸到一种柔软的触感。我确实在储藏室里。我碰到的是我们之前见过的那张破损沙发，它就靠在墙边。"
 
     old "I couldn't see anything, but I knew the door to hallway A was in front of me. ...Was it open or closed? While I couldn't know that, what I did know was that the lights were off on the other side."
-    new "我什么也看不见，但我知道通往A走廊的门就在前方。……那扇门是开是关？这我无从得知，但我能确定，门另一侧的灯是灭的。"
+    new "我什么也看不见，但我知道通往 A 走廊的门就在前方。……那扇门是开是关？这我无从得知，但我能确定，门另一侧的灯是灭的。"
 
     old "There was no camera in the storeroom, but as soon as I opened the next door, I would be recorded. ...The question was whether the security room was vacant or not."
     new "储藏室里没有摄像头，可只要我打开下一扇门，就会被拍下来。……问题在于，监控室里究竟有没有人。"
@@ -44538,10 +44538,10 @@ translate zh_cn strings:
     new "我摸到一个金属门把，转动了它。门开后，黑暗依旧。"
 
     old "I couldn't see hallway A, but I knew I was there. I was immediately certain that I wasn't in a dream due to my senses.{w} It was the smell. The same strange smell that had characterized the building on that long day tinged the air again."
-    new "我看不见 A走廊，却知道自己正站在那里。感官让我立刻确信，这不是梦。{w}是那股气味。在那个漫长的一天里，弥漫整栋楼的奇异气味，此刻又飘散在空气里。"
+    new "我看不见 A 走廊，却知道自己正站在那里。感官让我立刻确信，这不是梦。{w}是那股气味。在那个漫长的一天里，弥漫整栋楼的奇异气味，此刻又飘散在空气里。"
 
     old "But I knew it wasn't the scent of the building itself. On the evening of the 15th, I'd identified the real source.{w} The Sekimeiya. When we'd been close to it, the smell had strengthened, and when we'd been farther from it, it had always been weaker."
-    new "可我知道，那并非建筑本身的气味。15日傍晚，我已经找出了真正的源头。{w}是 Sekimeiya。我们靠近它时，气味就变浓；离得远了，便总是淡下去。"
+    new "可我知道，那并非建筑本身的气味。15 日傍晚，我已经找出了真正的源头。{w}是 Sekimeiya。我们靠近它时，气味就变浓；离得远了，便总是淡下去。"
 
     old "As I'd thought, the Sekimeiya had to be there, somewhere in the building. ...And going off the intensity, it was close."
     new "果然，Sekimeiya 就在这栋楼里的某处。……而且从气味的浓淡来看，它离我很近。"
@@ -44562,7 +44562,7 @@ translate zh_cn strings:
     new "监控室里一定空无一人——可我不愿相信。这个念头几乎已被证实，我却仍无法接受。我放轻脚步，慢慢朝那扇金属门走去。"
 
     old "An occurrence from the 15th was repeating. In just the short time I'd been there, the smell had blended in, becoming harder and harder to notice despite its prior strength."
-    new "15日的一幕正在重演。我才站了这么一会儿，那股气味便已融入四周，明明先前那么浓，如今却越来越难察觉。"
+    new "15 日的一幕正在重演。我才站了这么一会儿，那股气味便已融入四周，明明先前那么浓，如今却越来越难察觉。"
 
     old "...The first time we noticed this smell, wasn't Katei confused about it too? ...But if it came from the Sekimeiya, he should've smelled it during the previous two weeks..."
     new "……我们第一次注意到这股气味时，Katei 不也觉得很奇怪吗？……可如果气味来自 Sekimeiya，那他之前那两周里就应该闻到过才对……"
@@ -44607,7 +44607,7 @@ translate zh_cn strings:
     new "桌上的东西散落各处，几乎所有抽屉都半开着。"
 
     old "...What had happened? On the 15th, when we'd stepped inside for the first time, the room had looked considerably different."
-    new "……发生过什么？15日我们第一次走进这里时，房间的样子和现在差得很远。"
+    new "……发生过什么？15 日我们第一次走进这里时，房间的样子和现在差得很远。"
 
     old "Had someone tried to find something? ...I began to feel uneasy."
     new "是有人在找什么东西吗？……我心里开始不安起来。"
@@ -44622,7 +44622,7 @@ translate zh_cn strings:
     new "……一把褐色的钥匙，个头不小，已经生锈。我把它凑到光前，确认正是我猜想的那一把。"
 
     old "It's the key we found on the floor of hallway A... We later thought it could've been for the storeroom door."
-    new "这是我们在A走廊地上捡到的那把钥匙……后来我们还猜，它可能是储藏室的门钥匙。"
+    new "这是我们在 A 走廊地上捡到的那把钥匙……后来我们还猜，它可能是储藏室的门钥匙。"
 
     old "And... it was in the security room."
     new "而它……竟然在监控室里。"
@@ -44640,7 +44640,7 @@ translate zh_cn strings:
     new "太多事情让我不安，我走向门口，呼吸已经开始急促。"
 
     old "The key was still in my hand. It was potentially an essential part of the culprit's plan, so I took it with me, accepting that the past could change. If there was no copy of it, it wouldn't be found in hallway A anymore, and the entire attack could fail depending on its importance."
-    new "钥匙仍在我手里。它或许是凶手计划中不可或缺的一环，所以我还是带走了它，哪怕过去可能因此改变。如果没有备用钥匙，它就再也不会出现在A走廊；而整场袭击会不会因此失败，就要看它有多重要了。"
+    new "钥匙仍在我手里。它或许是凶手计划中不可或缺的一环，所以我还是带走了它，哪怕过去可能因此改变。如果没有备用钥匙，它就再也不会出现在 A 走廊；而整场袭击会不会因此失败，就要看它有多重要了。"
 
     old "I felt around the lobby door until I found its knob."
     new "我摸索着找到大厅门的门把。"
@@ -44742,7 +44742,7 @@ translate zh_cn strings:
     new "我回到大厅。……Sekimeiya 会被放在哪里？我知道有几处地方该优先去找。"
 
     old "I walked to hallway B, hitting the hard column with my shoulder."
-    new "我朝 B走廊走去，肩膀撞上了坚硬的柱子。"
+    new "我朝 B 走廊走去，肩膀撞上了坚硬的柱子。"
 
     old "The green lights on the cameras were still there, but my legs moved automatically, recalling the steps needed to reach the place called the event room."
     new "监控上的绿灯依旧亮着，而我的腿已经不自觉地迈开，凭着记忆朝那间活动室走去。"
@@ -44865,7 +44865,7 @@ translate zh_cn strings:
     new "寂静重新降临，我却还是没能镇定下来。"
 
     old "Of course, the past had changed—the alarm had been activated before the 15th. ...But why?"
-    new "果然，过去被改写了——警报在15号之前就响过。……可为什么会这样？"
+    new "果然，过去被改写了——警报在 15 号之前就响过。……可为什么会这样？"
 
     old "...I looked at the Sekimeiya, still faintly glowing. I should've had enough time to escape with it, and I didn't know if the world would return to normal on its own."
     new "……我望向仍在微微发光的 Sekimeiya。我本该有足够的时间带着它逃走，可世界会不会自行恢复原状，我并不知道。"
@@ -44913,7 +44913,7 @@ translate zh_cn strings:
     new "我后背一阵发凉。他们来过这里。"
 
     old "But why...? They shouldn't have attacked until the 15th. Was it as I'd feared? Had one of the members traveled from the 15th, changing history with an early attack?"
-    new "可为什么……？他们本该等到15日才动手。难道真被我料中了？是其中一人从15日穿越回来，提前发动袭击、改写了历史？"
+    new "可为什么……？他们本该等到 15 日才动手。难道真被我料中了？是其中一人从 15 日穿越回来，提前发动袭击、改写了历史？"
 
     old "I stared at the Sekimeiya... Most importantly, why was it still there if Xyn had already attacked?"
     new "我盯着那个 Sekimeiya……最要紧的是，Xyn 明明已经发动过袭击，它为什么还留在这里？"
@@ -44925,7 +44925,7 @@ translate zh_cn strings:
     new "我唯一能确定的，是它周围的空气灼热逼人。那热度高得离谱，把展示柜里的寒气彻底压了下去。我冻僵的手探进那层热气——仅凭温度，我就知道 Sekimeiya 的能量和它还在水箱里时不相上下。"
 
     old "Would touching it bring back life to the world? From the 15th, I'd gone fifteen days back. It didn't matter that I'd have nowhere to stay; I would have time to work all those matters out. I just had to go back in time and root out the problem by obtaining the Sekimeiya before anyone else did."
-    new "碰上去，世界真能重新活过来吗？我从15日回到了十五天前。即便无处安身也无妨，我有的是时间把这些事慢慢理清。我只需要回到过去，赶在所有人之前拿到 Sekimeiya，把问题连根拔起。"
+    new "碰上去，世界真能重新活过来吗？我从 15 日回到了十五天前。即便无处安身也无妨，我有的是时间把这些事慢慢理清。我只需要回到过去，赶在所有人之前拿到 Sekimeiya，把问题连根拔起。"
 
     old "My hand, cold as it was, began to burn painfully. I was so close to the Sekimeiya and to leaving behind yet another reality.{w} I shut my eyes, mustering up the will to move my hand farther. I expected that by the next time I opened them, my surroundings would have morphed entirely."
     new "我的手本就冰凉，此刻却开始灼痛。Sekimeiya 近在咫尺，我又要把一个现实抛在身后了。{w}我闭上眼，硬起心肠把手再往前探。我以为，等我再次睁眼时，周遭的一切定已彻底换了模样。"
@@ -44964,7 +44964,7 @@ translate zh_cn strings:
     new "等、等等，那个……"
 
     old "I followed his eyes toward the hallway B door. When I gave it a closer look, I saw the crucial detail I'd missed.{w} Its edges were dark. I'd seen it before, so I didn't have to wonder what it meant."
-    new "我顺着他的视线望向B走廊的门。再仔细一看，我才发现了先前漏掉的关键之处。{w}门边发黑。这景象我见过，不必再猜它意味着什么。"
+    new "我顺着他的视线望向 B 走廊的门。再仔细一看，我才发现了先前漏掉的关键之处。{w}门边发黑。这景象我见过，不必再猜它意味着什么。"
 
     old "...It's the smoke, right?"
     new "……是烟雾吧？"
@@ -44976,10 +44976,10 @@ translate zh_cn strings:
     new "我也不清楚这是哪儿。我也是突然出现在这里的。"
 
     old "As he said that, he approached the door. Unlike mine, his clothes were the ones he'd worn on the 15th, but they were clean."
-    new "说着，他朝门走去。他穿的衣服和我的不同，是15日那天穿的那身，却干干净净。"
+    new "说着，他朝门走去。他穿的衣服和我的不同，是 15 日那天穿的那身，却干干净净。"
 
     old "A sound that came from hallway B made Atsuki stop."
-    new "B走廊里传来一声响动，Atsuki 顿时停住了脚。"
+    new "B 走廊里传来一声响动，Atsuki 顿时停住了脚。"
 
     old "A door had closed. He went still, trying to stay silent, and I did the same."
     new "是有扇门关上了。他僵在原地，屏息不动，我也照做。"
@@ -44997,7 +44997,7 @@ translate zh_cn strings:
     new "就在我们旁边，地上躺着三个人：Erina、Isla 和 Sai，都是刚刚失去意识的。"
 
     old "A-Are we on the morning of the 15th?"
-    new "我、我们是在15日的早上？"
+    new "我、我们是在 15 日的早上？"
 
     old "After staring at the scene with perplexity, Atsuki's face slowly turned to me, and he spoke in a quiet voice."
     new "Atsuki 茫然地盯着眼前这一幕，随后才慢慢把脸转向我，压低了声音开口。"
@@ -45018,10 +45018,10 @@ translate zh_cn strings:
     new "出了什么事？你怎么会到这儿来？"
 
     old "H-Huh? A lot of things! Do you remember everything? Late into the day, we were in the lobby, and I went to the bathroom. There, I activated the Sekimeiya and appeared on the 30th of November, below that gem shop.{w} Then... a few days later, I entered the tower and touched the Sekimeiya. That's how I just appeared here."
-    new "啊？很、很多事！你全都记得吗？那天很晚了，我们在大厅，我去了洗手间。就在那儿，我启动了 Sekimeiya，出现在11月30日，就在那家宝石店的下方。{w}然后……过了几天，我进了塔，碰到了 Sekimeiya。于是我就出现在了这里。"
+    new "啊？很、很多事！你全都记得吗？那天很晚了，我们在大厅，我去了洗手间。就在那儿，我启动了 Sekimeiya，出现在 11 月 30 日，就在那家宝石店的下方。{w}然后……过了几天，我进了塔，碰到了 Sekimeiya。于是我就出现在了这里。"
 
     old "That was why... the image my brain was receiving didn't make any sense. How could it be real? How could that have been the start of December 15th?"
-    new "原来如此……难怪我脑子里收到的画面怎么也说不通。那怎么可能是真的？那怎么会是12月15日刚开始时的景象？"
+    new "原来如此……难怪我脑子里收到的画面怎么也说不通。那怎么可能是真的？那怎么会是 12 月 15 日刚开始时的景象？"
 
     old "W-Wait, that's all...? What about appearing after you'd gone to the bathroom? Do you remember that?"
     new "等、等等，就这些……？那你上完洗手间之后突然现身那件事呢？你记得吗？"
@@ -45030,7 +45030,7 @@ translate zh_cn strings:
     new "什么？不、不记得……？我在马桶的水箱里找到了 Sekimeiya，然后回到了很久以前。"
 
     old "...{w}Are you really... the real Shiroya? I don't really understand what you're telling me."
-    new "……{w}你真的是……Shiroya本人吗？你说的话我实在听不明白。"
+    new "……{w}你真的是……Shiroya 本人吗？你说的话我实在听不明白。"
 
     old "I didn't either. Had he just appeared there at the same time as me? Didn't that mean that he'd been encompassed by the range of my travel?"
     new "我也一样。难道他是和我同时出现在那里的？那不就说明，他也被我那次穿越的范围波及了吗？"
@@ -45093,13 +45093,13 @@ translate zh_cn strings:
     new "你说的是真话？之后发生了什么，你真的不知道？"
 
     old "I don't...! I just told you. I appeared on the 30th of November.{w} I stayed at my apartment while my past self was in the hospital, and a few days later, I entered the tower.{w} I have no idea what happened there, though. The Sekimeiya was already in the cabinet, and I touched it since nobody was in the security room. After that, I appeared in the lobby with you. Now we're here."
-    new "我不知道……！我不是刚说了吗。我是在11月30日出现的。{w}过去的我住院时，我一直待在自己的公寓里；几天后，我进了芦屋塔。{w}不过塔里发生了什么，我完全不清楚。Sekimeiya 那时已经在展示柜里了，我见监控室里没人，就伸手碰了它。之后，我便和你一起出现在大厅里。再然后，就是现在这里。"
+    new "我不知道……！我不是刚说了吗。我是在 11 月 30 日出现的。{w}过去的我住院时，我一直待在自己的公寓里；几天后，我进了芦屋塔。{w}不过塔里发生了什么，我完全不清楚。Sekimeiya 那时已经在展示柜里了，我见监控室里没人，就伸手碰了它。之后，我便和你一起出现在大厅里。再然后，就是现在这里。"
 
     old "As soon as he took what I was saying as sincere, his way of looking at me changed entirely. I finally felt like the person in front of me was the Atsuki I'd wanted to be back with."
     new "他把我说的当真之后，看我的眼神彻底变了。我终于觉得，眼前的人就是我盼着能回到身边的那个 Atsuki。"
 
     old "Wait, you said you traveled to the 30th? Did you try to save Miiya?"
-    new "等等，你说你时间穿越到了30日？你试过去救 Miiya 吗？"
+    new "等等，你说你时间穿越到了 30 日？你试过去救 Miiya 吗？"
 
     old "I couldn't... I appeared too late for that, but I did change the past—"
     new "我没能……我出现得太晚，已经来不及了，但我确实改变了过去——"
@@ -45126,13 +45126,13 @@ translate zh_cn strings:
     new "等等，什么……？"
 
     old "Yes, it did happen. It wasn't a trick.{w} It still doesn't make any sense, though. I can't wrap my head around what happened.{w} You said that you touched the Sekimeiya in the event room days before the 15th, right?"
-    new "对，那确实发生过。不是骗人的把戏。{w}可我还是完全想不通，怎么也理不清发生了什么。{w}你说过，15日的前几天，你在活动室里碰过 Sekimeiya，对吧？"
+    new "对，那确实发生过。不是骗人的把戏。{w}可我还是完全想不通，怎么也理不清发生了什么。{w}你说过，15 日的前几天，你在活动室里碰过 Sekimeiya，对吧？"
 
     old "I see. What the fuck, then...? I don't get anything.{w} I thought I got caught up in your travel and both of us appeared in front of the hallway B door, the location where we were on the morning of the 15th."
-    new "我明白了。那他妈到底是怎么回事……？我完全搞不懂。{w}我本来以为，自己被卷进了你的时间穿越，两个人才会一起出现在B走廊门前——也就是15日早上我们所在的地方。"
+    new "我明白了。那他妈到底是怎么回事……？我完全搞不懂。{w}我本来以为，自己被卷进了你的时间穿越，两个人才会一起出现在 B 走廊门前——也就是 15 日早上我们所在的地方。"
 
     old "But that makes no sense...! And look at my clothes, I wasn't wearing these on the 15th!"
-    new "但这根本说不通……！而且你看看我的衣服，15日那天我穿的可不是这身！"
+    new "但这根本说不通……！而且你看看我的衣服，15 日那天我穿的可不是这身！"
 
     old "Only my purse and coat matched what I'd worn on that day."
     new "我全身上下，只有手提包和大衣跟那天一样。"
@@ -45249,7 +45249,7 @@ translate zh_cn strings:
     new "我们只得立刻捂住口鼻。这根本说不通，可烟雾仍然未散。至少脚步声不会听错，最初的惊愕过后，我们朝两边望去。"
 
     old "...We couldn't see anyone, but the sound hadn't faded away. It seemed they'd run to hallway C."
-    new "……一个人也看不见，声音却还没有远去。看来那人跑向了 C走廊。"
+    new "……一个人也看不见，声音却还没有远去。看来那人跑向了 C 走廊。"
 
     old "Atsuki tugged my sleeve, telling me to follow. It was likely the culprit was there—the one who'd just left the Sekimeiya behind. But I hesitated a bit, frowning as I kept staring at the lobby side. Were my eyes playing tricks on me?"
     new "Atsuki 拽了拽我的袖子，示意我跟上。那个人多半就在那里——刚刚丢下 Sekimeiya 的家伙。可我还是迟疑了一下，皱着眉，目光一直停在通往大厅的那一侧。是眼睛在骗我吗？"
@@ -45261,7 +45261,7 @@ translate zh_cn strings:
     new "脚步声正迅速在远处消散。我们对视一眼，确认彼此都听见了——那声音是往楼上去了。"
 
     old "We bolted to them and were met with the gray door, fully open. Early on the 15th, Katei had acted surprised to see it unlocked, but where was he at that moment if not running up the floors?"
-    new "我们飞奔过去，迎面便是那扇敞开着的灰色门。15号一早，Katei 见它没上锁时还装出惊讶的样子；可此刻，他若不是正往楼上跑，又会身在何处？"
+    new "我们飞奔过去，迎面便是那扇敞开着的灰色门。15 号一早，Katei 见它没上锁时还装出惊讶的样子；可此刻，他若不是正往楼上跑，又会身在何处？"
 
     old "We stepped onto the second floor. It was a scene I'd thought I wouldn't see again, causing my face to unconsciously screw up in disgust."
     new "我们踏上了二楼。眼前的景象我原以为再也不会见到，我不禁厌恶地皱起了脸。"
@@ -45453,7 +45453,7 @@ translate zh_cn strings:
     new "刚才跑上来的时候，我竟没注意到。"
 
     old "It was the beginning of the incident. There were probably next to no people who were conscious, but it was possible someone had faked being knocked out. As I silently walked to hallway B, I couldn't help but wonder what I'd witness."
-    new "那是事件的开端。当时醒着的人大概寥寥无几，但也可能有人装作昏迷。我默默走向B走廊，心里忍不住猜想，自己究竟会看到什么。"
+    new "那是事件的开端。当时醒着的人大概寥寥无几，但也可能有人装作昏迷。我默默走向 B 走廊，心里忍不住猜想，自己究竟会看到什么。"
 
     old "They're already up."
     new "他们已经起来了。"
@@ -45477,19 +45477,19 @@ translate zh_cn strings:
     new "难道镜头干净只是我的错觉？"
 
     old "And strangely, behind the three of them, the door to the lobby looked just like it had right before we'd run up. Had it actually moved since Atsuki and I had gone through it? I hadn't the faintest idea. Questioning reality and myself had become roughly equivalent concepts."
-    new "奇怪的是，在他们三人身后，通往大厅的那扇门和我们跑上来之前一模一样。自从我和Atsuki穿过它之后，它当真移动过吗？我毫无头绪。怀疑现实与怀疑自己，如今已几乎是同一回事。"
+    new "奇怪的是，在他们三人身后，通往大厅的那扇门和我们跑上来之前一模一样。自从我和 Atsuki 穿过它之后，它当真移动过吗？我毫无头绪。怀疑现实与怀疑自己，如今已几乎是同一回事。"
 
     old "...If Atsuki's still here, both of us will try to stay away from the group, so we should find each other quickly."
-    new "……如果Atsuki还在这里，我们俩都会尽量避开人群，所以应该很快就能碰到对方。"
+    new "……如果 Atsuki 还在这里，我们俩都会尽量避开人群，所以应该很快就能碰到对方。"
 
     old "Was he there, though? ...Or had he disappeared entirely? I couldn't tell which option the locked attic door pointed to."
     new "可他真的在这里吗？……还是说，他已经彻底消失了？阁楼的门锁着，我看不出这究竟意味着哪一种。"
 
     old "There was nothing I could do. I had no idea if the Sekimeiya had teleported to its cabinet, and I couldn't leave through the storeroom. Still unable to believe the sight of those dark walls, I stared from a distance, waiting for the imminent, unending day to begin."
-    new "我无计可施。不知道Sekimeiya是否已经传送回了展示柜，我也无法从储藏室离开。望着那片漆黑的墙壁，我依旧觉得难以置信，只能远远等待那即将开始、漫无止境的一天。"
+    new "我无计可施。不知道 Sekimeiya 是否已经传送回了展示柜，我也无法从储藏室离开。望着那片漆黑的墙壁，我依旧觉得难以置信，只能远远等待那即将开始、漫无止境的一天。"
 
     old "I heard a door opening and saw three people slowly emerging from the event room. They were Atsuki, Akaro, and myself, stained by the dry substance."
-    new "我听见开门声，看见三个人从活动室里缓缓走出来。是Atsuki、Akaro，还有我自己，身上都沾着干涸的污渍。"
+    new "我听见开门声，看见三个人从活动室里缓缓走出来。是 Atsuki、Akaro，还有我自己，身上都沾着干涸的污渍。"
 
     old "Speechless, I saw my old self slowly walking to the others, facing the dark floor. Once they all saw each other, they began to speak."
     new "我无言地望着过去的自己缓步走向另外两人，目光落在昏暗的地面上。三人彼此照面之后，便开口交谈起来。"
@@ -45498,16 +45498,16 @@ translate zh_cn strings:
     new "他们的声音太轻，听不清内容，可我知道他们在说什么。我真的回到了那一天的开头。"
 
     old "But wait.{w} Where's Katei...?"
-    new "可是等等。{w}Katei人呢……？"
+    new "可是等等。{w}Katei 人呢……？"
 
     old "There was no tall figure in a uniform next to them. ...When we'd left the event room for the first time, he'd already been there with the other group."
     new "他们身旁没有那个身穿制服的高个子身影。……当初我们第一次走出活动室时，他已经和另一群人待在那里了。"
 
     old "I verified that I wasn't mistaken. Katei was nowhere to be seen."
-    new "我反复确认，自己没有看错。Katei确实不见踪影。"
+    new "我反复确认，自己没有看错。Katei 确实不见踪影。"
 
     old "Then... this isn't the start of the day we know. Everything is bound to differ.{w} ...Could Katei have seen me here, which made him hesitant to show himself?"
-    new "那么……这就不是我们所知道的那一天的开始了。一切肯定会变得不一样。{w}……会不会是Katei看见我在这里，才迟迟不肯现身？"
+    new "那么……这就不是我们所知道的那一天的开始了。一切肯定会变得不一样。{w}……会不会是 Katei 看见我在这里，才迟迟不肯现身？"
 
     old "Just what had happened to the world...!? Where exactly was I, and how had I ended up there!? Failing to know such fundamentals made my head spin."
     new "这个世界究竟出了什么事……！？我到底身在何处，又是怎么来到这里的！？连这些最基本的事都弄不明白，我的脑子一阵发晕。"
@@ -45516,7 +45516,7 @@ translate zh_cn strings:
     new "也就是说，一切都会不一样了。这一定是因为有我在，而第一次我并不在场。发生过的事，没有一件注定会重演。"
 
     old "The Atsuki I'd just been with couldn't exist anymore, but he couldn't have disappeared because of something I'd done! After all, I would've vanished with him."
-    new "刚才和我在一起的Atsuki不可能继续存在了，但他绝不可能是因为我做了什么才消失的！毕竟，若真是那样，我也会随他一起消失。"
+    new "刚才和我在一起的 Atsuki 不可能继续存在了，但他绝不可能是因为我做了什么才消失的！毕竟，若真是那样，我也会随他一起消失。"
 
     old "I really wanted to find him again and get out. I'd tried to internalize that I'd never talk to him again, but I'd evidently failed, as I could feel relief while the people near the entrance met each other for the first time."
     new "我真的很想再找到他，一起逃出去。我本已努力让自己接受再也无法和他说话的事实，可显然没能做到——看着入口附近的几人初次相遇，我竟感到一阵安心。"
@@ -45534,13 +45534,13 @@ translate zh_cn strings:
     new "我冒出一个相当荒唐的念头。{w}「既然我能进阁楼，那不如换上那边的衣服，再编个借口，比如太冷了，或者说烟尘弄得衣服发痒？」"
 
     old "Of course, that brought my mind to the self of mine Atsuki had once seen. According to him, she had been wearing clothes from the attic."
-    new "当然，这也让我想起了Atsuki曾经见过的那个我。据他说，她穿的正是阁楼里的衣服。"
+    new "当然，这也让我想起了 Atsuki 曾经见过的那个我。据他说，她穿的正是阁楼里的衣服。"
 
     old "...This wouldn't make any sense."
     new "……这说不通。"
 
     old "I'm not in that reality anymore. The person Atsuki saw can't be me. ...It's impossible."
-    new "我已经不在那个现实里了。Atsuki看见的人不可能是我。……绝不可能。"
+    new "我已经不在那个现实里了。Atsuki 看见的人不可能是我。……绝不可能。"
 
     old "I had no idea how the universe worked. Was it remotely possible for me to go back to that world? It shouldn't have been, but if I could, I wanted to finish that circle."
     new "我完全不懂这个宇宙是怎么运作的。我还有哪怕一丝可能回到那个世界吗？按理说不可能，可如果能回去，我想把那个循环走完。"
@@ -45549,16 +45549,16 @@ translate zh_cn strings:
     new "我曾经主动舍弃了那个现实，后来才慢慢明白那是个错误。那里还有我无法割舍的东西。"
 
     old "Didn't it work like this a few times on the 15th...?"
-    new "15号那天，这种情况不也发生过好几次吗……？"
+    new "15 号那天，这种情况不也发生过好几次吗……？"
 
     old "If I go to the attic and put on clothes from the wardrobe, what would the reason be? To hope I'll end up in that reality again, where a version of me with those clothes existed? ...Doesn't that not make sense? Like Atsuki and I talked about, it's an event with no origin, a paradox."
-    new "要是我去阁楼，从衣柜里取出衣服换上，理由又能是什么？是盼着自己再次落入那个现实——那个现实里有一个穿着这身衣服的我吗？……这不是说不通吗？就像我和Atsuki讨论过的，那是一个没有起因的事件，是悖论。"
+    new "要是我去阁楼，从衣柜里取出衣服换上，理由又能是什么？是盼着自己再次落入那个现实——那个现实里有一个穿着这身衣服的我吗？……这不是说不通吗？就像我和 Atsuki 讨论过的，那是一个没有起因的事件，是悖论。"
 
     old "But the reason I just thought about changing my clothes was to conceal myself as part of this reality, not just to complete a loop where it already happened. Would I have thought of this even if I didn't know about the version of me Atsuki saw?"
-    new "可是我刚想到换衣服，本是为了让自己融入这个现实、不被人识破，而不只是为了补全一个早已发生过的循环。如果我根本不知道Atsuki见过的那个我，还会想到这个办法吗？"
+    new "可是我刚想到换衣服，本是为了让自己融入这个现实、不被人识破，而不只是为了补全一个早已发生过的循环。如果我根本不知道 Atsuki 见过的那个我，还会想到这个办法吗？"
 
     old "Naomi was just in the attic. On the 15th, we found two dead versions of her, but that doesn't have to repeat. My original world should be long gone..."
-    new "Naomi 刚才就在阁楼里。15号那天，我们发现了两个已经死去的 Naomi，但那一幕未必会重演。我原本的世界应该早已不在了……"
+    new "Naomi 刚才就在阁楼里。15 号那天，我们发现了两个已经死去的 Naomi，但那一幕未必会重演。我原本的世界应该早已不在了……"
 
     old "But right now, I'm not there, and I can get the clothes that me was wearing. ...If they lead me back to that reality, it would explain why we still found them in the attic when we ran up. They had never been taken out."
     new "可现在我不在那里，而我能拿到另一个我身上穿的衣服。……如果那些衣服能把我带回那个现实，那也就能解释，为什么我们跑上来时，它们还在阁楼里。它们从未被取走。"
@@ -45570,7 +45570,7 @@ translate zh_cn strings:
     new "阁楼的门依然没有上锁。"
 
     old "It was me who unlocked it. On the 15th, we couldn't get it to open when we came across it because Naomi had shut herself inside.{w} ...Since it hasn't been locked again, she must not have left yet."
-    new "锁是我打开的。15号那天，我们走到这里时打不开门，因为 Naomi 把自己关在了里面。{w}……既然门没有再被锁上，说明她还没有离开。"
+    new "锁是我打开的。15 号那天，我们走到这里时打不开门，因为 Naomi 把自己关在了里面。{w}……既然门没有再被锁上，说明她还没有离开。"
 
     old "I slowly ascended the steps, unsure what to think of Naomi."
     new "我缓步拾级而上，心里拿不准该怎么看待 Naomi。"
@@ -45693,28 +45693,28 @@ translate zh_cn strings:
     new "我穿越之后，究竟发生了什么？他最初看我的眼神满是怀疑，可那是为什么……？如果我不是「真正的 Shiroya」，我又是谁？"
 
     old "It's going to be quite a few hours until the time he saw me with these clothes in hallway B. Will I be there by that time somehow?"
-    new "距离他在 B走廊看见我穿这身衣服，还有好几个小时。到那时，我会以某种方式出现在那里吗？"
+    new "距离他在 B 走廊看见我穿这身衣服，还有好几个小时。到那时，我会以某种方式出现在那里吗？"
 
     old "I knew my goals were slightly contradictory. After all, that reality wasn't where the Atsuki I was searching for was. However, if I really got there, I could show myself to the others as soon as I traveled to the past from the bathroom. Then, I would suddenly be the original me again."
     new "我知道自己的目标有些自相矛盾。毕竟，我要找的 Atsuki 并不在那个现实里。可如果我当真回到那里，只要从浴室穿越到过去，就能立刻出现在其他人面前。那样一来，我便又会突然变回原本的我。"
 
     old "I went down the multiple staircases, feeling the odd touch of my new clothes. When I got to the last one, I noticed voices coming from hallway C."
-    new "我走过一重又一重楼梯，新衣服贴在身上的触感格外陌生。走到最后一段时，我听见 C走廊传来人声。"
+    new "我走过一重又一重楼梯，新衣服贴在身上的触感格外陌生。走到最后一段时，我听见 C 走廊传来人声。"
 
     old "They quickly faded, and I realized the group was moving to hallway B. I silently looked past the gray door."
-    new "声音很快远去，我意识到那群人正转向 B走廊。我默默望向灰门那边。"
+    new "声音很快远去，我意识到那群人正转向 B 走廊。我默默望向灰门那边。"
 
     old "Katei's still not with them.{w} There's no way they talked to the outside.{w} Why is Katei not showing himself? He still has to be here, doesn't he...?"
     new "Katei 还是没跟他们在一起。{w}他们绝不可能跟外界联系过。{w}可 Katei 为什么迟迟不现身？他一定还在这里，不是吗……？"
 
     old "I could hear doors opening, the sound of them searching through hallway B. I knew they'd soon go up the floors, so if I wasn't careful, I could easily be found. The storeroom and the attic were the only somewhat unreachable places."
-    new "我能听见一扇扇门被推开，那是他们在 B走廊搜查的动静。我知道他们很快就会往楼上走，若不留神，轻易就会被他们发现。眼下勉强算得上难以抵达的地方，只有储藏室和阁楼。"
+    new "我能听见一扇扇门被推开，那是他们在 B 走廊搜查的动静。我知道他们很快就会往楼上走，若不留神，轻易就会被他们发现。眼下勉强算得上难以抵达的地方，只有储藏室和阁楼。"
 
     old "Where could Atsuki be!? Is it possible he went to the past and was teleported outside the tower?{w} ...Even if that happened, would he not have entered it again? I suppose not if the incident had already started."
     new "Atsuki 到底在哪里！？会不会是他去了过去，结果被传送到了塔外？{w}……就算真是那样，他难道不会重新进去吗？除非那时事件已经开始了。"
 
     old "When I was sure hallway C was empty, I stepped down and silently walked to A."
-    new "确认 C走廊里空无一人后，我才走下台阶，不声不响地朝 A走廊走去。"
+    new "确认 C 走廊里空无一人后，我才走下台阶，不声不响地朝 A 走廊走去。"
 
     old "Eventually, as I'd expected, the group came closer again."
     new "最终，正如我所料，那群人又靠近了。"
@@ -45735,7 +45735,7 @@ translate zh_cn strings:
     new "发现电梯用不了之后，他们便大声说着话上了楼梯。少了 Katei，他们的脚步快了许多，也没觉得通往二楼的门没锁有什么奇怪。"
 
     old "...And they didn't find the suitcase in hallway C."
-    new "……而且，他们没在 C走廊发现那只手提箱。"
+    new "……而且，他们没在 C 走廊发现那只手提箱。"
 
     old "On that day, we'd been beset with questions from the word go. Who discarded that suitcase? ...What caused the computer's shutdown?"
     new "那一天，我们从一开始就被重重疑问缠住。是谁丢下了那只手提箱？……电脑又是为什么关机的？"
@@ -45765,7 +45765,7 @@ translate zh_cn strings:
     new "大厅里只有那道卷帘门。那时还没有流过血，光可鉴人的地面依旧一尘不染。"
 
     old "Aside from the darker tone, the case was identical in hallway B. I looked up at the closest camera and confirmed every part of it had been covered by the smoke."
-    new "除了色调更暗，B走廊的情况如出一辙。我抬头看向最近的那台摄像头，确认它整个都被烟雾罩住了。"
+    new "除了色调更暗，B 走廊的情况如出一辙。我抬头看向最近的那台摄像头，确认它整个都被烟雾罩住了。"
 
     old "At first glance, nobody else was on the crystal floor."
     new "一眼望去，水晶层上再没有别人。"
@@ -45819,7 +45819,7 @@ translate zh_cn strings:
     new "我满腹疑惑，想弄清为什么此刻竟能走出这栋楼。{w}……15 号那天，把手已经被拆掉了。我夜里进塔的时候，它早就不在了。既然如此，它此刻怎么会还装在上面？"
 
     old "There was a line of reasoning that made a bit of sense.{w} In the morning of that day, we had found a rusty key on the floor of hallway A. ...It was a key I had in my purse at that very moment."
-    new "有一条思路勉强说得通。{w}那天早上，我们在 A走廊的地上捡到过一把生锈的钥匙。……而此刻，那把钥匙正躺在我的手包里。"
+    new "有一条思路勉强说得通。{w}那天早上，我们在 A 走廊的地上捡到过一把生锈的钥匙。……而此刻，那把钥匙正躺在我的手包里。"
 
     old "After feeling its rough surface, I took it out and inserted it into the keyhole. Upon turning it, I successfully locked the door."
     new "我摸了摸钥匙粗糙的表面，把它取出来插进锁孔。一转，门便锁上了。"
@@ -45840,13 +45840,13 @@ translate zh_cn strings:
     new "可刚才门是开着的，这就说不通了——何况我当初从那扇门进入塔里时，把手就已经不见了。"
 
     old "I see. ...The handle was removed days before the 15th, but this didn't repeat this time, so the door is unlocked. Someone who traveled far to the past must have removed the handle, aware of the alarm and secret door thanks to their future knowledge.{w} But... did they see the handle removed before they traveled and then remove it in the past, making it a loop with no start...?"
-    new "原来如此。……那个世界的把手早在15日的好几天前就被拆掉了，这次却没有重演，所以门才没锁。一定是有人穿越到很久以前，拆下了把手——他凭着来自未来的知识，知道警报，也知道暗门。{w}可是……会不会是他穿越前见过把手被拆，于是回到过去亲手拆掉了它，这样就形成了一个没有起点的循环……？"
+    new "原来如此。……那个世界的把手早在 15 日的好几天前就被拆掉了，这次却没有重演，所以门才没锁。一定是有人穿越到很久以前，拆下了把手——他凭着来自未来的知识，知道警报，也知道暗门。{w}可是……会不会是他穿越前见过把手被拆，于是回到过去亲手拆掉了它，这样就形成了一个没有起点的循环……？"
 
     old "In any case, this isn't that same world. In this one, the handle wasn't taken off days in advance by anyone. I'm not sure what the cause of these differences is, but there is another major one that must be related."
     new "总之，这里不是那个世界。在这个世界里，没有人提前几天拆掉把手。这些差异是怎么来的，我还说不清，但另有一处重大的不同，肯定跟它有关。"
 
     old "...Katei's absence. I don't think he's in the building right now.{w} In the past, I found the key for this door in his security room. On the 15th, we found it in hallway A, where I bet he dropped it. ...I wonder why he didn't go back for it.{w} Was Katei responsible for all this? That doesn't make a ton of sense, but he had this key. He was ready to leave through this door because he knew the alarm would go off and block every other method of escape. If someone hadn't removed the handle in the past, we might never have even seen him."
-    new "……Katei 不在了。我想他现在并不在这栋楼里。{w}在那个世界，我是在他的监控室里找到这扇门的钥匙的。15日那天，我们在 A走廊捡到了它，我猜是他掉在那里的。……不知他为什么没有回去捡。{w}这一切都是 Katei 做的吗？这么说不太说得通，可钥匙确实在他手上。他早就准备从这扇门离开，因为他知道警报会响，其他所有逃路都会被封死。若不是有人在过去拆掉了把手，我们恐怕根本见不到他。"
+    new "……Katei 不在了。我想他现在并不在这栋楼里。{w}在那个世界，我是在他的监控室里找到这扇门的钥匙的。15 日那天，我们在 A 走廊捡到了它，我猜是他掉在那里的。……不知他为什么没有回去捡。{w}这一切都是 Katei 做的吗？这么说不太说得通，可钥匙确实在他手上。他早就准备从这扇门离开，因为他知道警报会响，其他所有逃路都会被封死。若不是有人在过去拆掉了把手，我们恐怕根本见不到他。"
 
     old "So what happened here?"
     new "那这里究竟发生了什么？"
@@ -46113,7 +46113,7 @@ translate zh_cn strings:
     new "我说过了！我不知道他们到底在搞什么名堂，但他们就是在躲着我们！"
 
     old "Shiroya isn't doing anything! It has to be Naomi!{w} Shiroya! If you're here, please come out!"
-    new "Shiroya什么都没做！一定是Naomi！{w}Shiroya！你要是在这儿，就出来吧！"
+    new "Shiroya 什么都没做！一定是 Naomi！{w}Shiroya！你要是在这儿，就出来吧！"
 
     old "What was I hearing? It was clear something had happened, but I couldn't discern what."
     new "我听到的到底是什么？显然出了事，可我听不出究竟发生了什么。"
@@ -46125,22 +46125,22 @@ translate zh_cn strings:
     new "我不管你是不是在说谎！她不会做这种事！"
 
     old "Listen to me! Not only is she hiding with Naomi, but you're incredibly suspicious! They're obviously doing this shit for a reason, but we won't find them if we don't split up."
-    new "你听我说！不只是她跟Naomi一起躲了起来，你自己也相当可疑！他们这么干显然是有原因的，但不分头行动就找不到人。"
+    new "你听我说！不只是她跟 Naomi 一起躲了起来，你自己也相当可疑！他们这么干显然是有原因的，但不分头行动就找不到人。"
 
     old "He's right. They must have the Sekimeiya, so this has to be part of their plan."
-    new "他说得没错。Sekimeiya肯定在他们手上，这一定是他们计划的一部分。"
+    new "他说得没错。Sekimeiya 肯定在他们手上，这一定是他们计划的一部分。"
 
     old "What plan!? She has no plan!"
     new "什么计划！？她根本没有什么计划！"
 
     old "Then where is she? If she's not involved, why would Naomi do that?"
-    new "那她在哪儿？如果她跟这件事无关，Naomi为什么要那么做？"
+    new "那她在哪儿？如果她跟这件事无关，Naomi 为什么要那么做？"
 
     old "...I don't know!"
     new "……我不知道！"
 
     old "I could tell it was Atsuki who began to open the hallway doors. After loudly opening the storeroom's, he rapidly moved on."
-    new "我听得出是Atsuki开始一扇扇打开走廊的门。他用力拉开储藏室的门之后，又快步走开了。"
+    new "我听得出是 Atsuki 开始一扇扇打开走廊的门。他用力拉开储藏室的门之后，又快步走开了。"
 
     old "Shiroya! Holy shit, please!"
     new "Shiroya！求你了！"
@@ -46158,19 +46158,19 @@ translate zh_cn strings:
     new "……尸体能藏在哪儿？难道监控室被打开了？"
 
     old "Naomi had possessed the key to the attic, so her killer could've obtained it. But how would both bodies have been brought up when the elevator didn't work?"
-    new "阁楼的钥匙在Naomi手上，凶手很可能就是从她那里弄到的。可电梯当时不能用，两具尸体又是怎么被搬上去的？"
+    new "阁楼的钥匙在 Naomi 手上，凶手很可能就是从她那里弄到的。可电梯当时不能用，两具尸体又是怎么被搬上去的？"
 
     old "I could notice a couple people still wandering nearby. Katei wasn't there, so their knowledge of the attic was limited."
-    new "我留意到还有几个人在附近走动。Katei不在，他们对阁楼的了解也就有限。"
+    new "我留意到还有几个人在附近走动。Katei 不在，他们对阁楼的了解也就有限。"
 
     old "Once some time had passed, most of them ended up back on the crystal floor. In hallway C, they were discussing what could've happened after not finding anything."
-    new "过了一阵，大多数人又回到了水晶层。他们一无所获，正在C走廊讨论究竟发生了什么。"
+    new "过了一阵，大多数人又回到了水晶层。他们一无所获，正在 C 走廊讨论究竟发生了什么。"
 
     old "...es, they have to be on the Ashiya floor. That's why this was done.{w} The elevator wasn't working earlier, so they prevented us from using it as soon as it was up and running again."
     new "……没错，他们一定在芦屋层。所以他们才搞了这一出。{w}电梯之前一直不能用，他们就是不想让电梯一恢复就被我们用上。"
 
     old "...roya is not doing this...! She must have been locked in there."
-    new "……Shiroya不会做这种事……！她一定是被关在里面了。"
+    new "……Shiroya 不会做这种事……！她一定是被关在里面了。"
 
     old "...ound it!"
     new "……找到了！"
@@ -46191,43 +46191,43 @@ translate zh_cn strings:
     new "那就奇怪了。他们应该就在芦屋层吧？为什么要把 Sekimeiya 藏到别的地方去？"
 
     old "Hell if I know, but you were right. Their plan was to take the Sekimeiya. Now that we found it, we have to hold on to it until this situation is resolved."
-    new "我哪知道，不过你说对了。他们的计划就是夺走Sekimeiya。既然我们找回来了，就得一直守着，直到这件事解决。"
+    new "我哪知道，不过你说对了。他们的计划就是夺走 Sekimeiya。既然我们找回来了，就得一直守着，直到这件事解决。"
 
     old "So what are you saying we should do?"
     new "那你到底想让我们怎么做？"
 
     old "If we stay in a room, whatever they're trying won't work. They won't be able to get the Sekimeiya again, and none of us will leave it alone. Don't think you're in the clear, either."
-    new "只要我们都待在一个房间里，他们想做什么都成不了。他们别想再拿到Sekimeiya，我们也不会让它离开视线。你也别以为自己就洗脱嫌疑了。"
+    new "只要我们都待在一个房间里，他们想做什么都成不了。他们别想再拿到 Sekimeiya，我们也不会让它离开视线。你也别以为自己就洗脱嫌疑了。"
 
     old "I'm telling you that Shiroya isn't part of this...! I have no idea what Naomi wanted, but she brought her to the attic! There's no way I'm staying anywhere without finding her!"
-    new "我都说了，Shiroya跟这件事无关……！我不知道Naomi想干什么，但她把Shiroya带去了阁楼！找不到她，我绝不会留在原地！"
+    new "我都说了，Shiroya 跟这件事无关……！我不知道 Naomi 想干什么，但她把 Shiroya 带去了阁楼！找不到她，我绝不会留在原地！"
 
     old "I think we should do what Akaro says, Atsuki. If you're right, there's nothing we can do. No matter what their intent is, they're screwed if we stay with the Sekimeiya."
-    new "Atsuki，我觉得该照Akaro说的做。如果你说得对，那我们也没别的办法。不管他们打的什么主意，只要我们守着Sekimeiya，他们就完了。"
+    new "Atsuki，我觉得该照 Akaro 说的做。如果你说得对，那我们也没别的办法。不管他们打的什么主意，只要我们守着 Sekimeiya，他们就完了。"
 
     old "I'm not going to just sit around! We need to find her!"
     new "我才不会干坐着！我们得找到她！"
 
     old "...{w}Was Akaro the killer? When he proposed staying somewhere, an idea came to mind."
-    new "……{w}难道Akaro就是凶手？他一提找个地方待着，我心里就浮起一个念头。"
+    new "……{w}难道 Akaro 就是凶手？他一提找个地方待着，我心里就浮起一个念头。"
 
     old "Nobody had been found, so the Atsuki I'd briefly reunited with was likely nowhere. I knew he didn't have the key to the attic, so if he was elsewhere, they would've seen him."
     new "谁都没有被找到，看来我先前短暂重逢过的那个自己，此刻多半哪儿都不在。我知道他没有阁楼钥匙，所以他要是在别处，他们应该早就看见他了。"
 
     old "Atsuki, you need to listen to us. If what you're saying is true, we're out of options. However, the Sekimeiya has already been taken once, and they're the only people who could've done this. Even if someone else got trapped, the reality is the same. Whatever plan they have won't work now, so cooperate with us."
-    new "Atsuki，你听我们的。如果你说的是真的，那我们确实别无他法。可Sekimeiya已经被夺走过一次，而能做这事的只有他们。就算还有别人被困住，事实也不会改变。不管他们有什么计划，如今都行不通了，所以配合我们吧。"
+    new "Atsuki，你听我们的。如果你说的是真的，那我们确实别无他法。可 Sekimeiya 已经被夺走过一次，而能做这事的只有他们。就算还有别人被困住，事实也不会改变。不管他们有什么计划，如今都行不通了，所以配合我们吧。"
 
     old "I mean, you're free not to. You can keep searching around, but it's evident they're hidden someplace we can't access. Until we can leave, we have to stay somewhere. Splitting ourselves up might just be what they need."
     new "当然，你不愿意也没人拦你。你可以继续到处找，但他们显然躲在我们去不了的地方。在能离开之前，我们总得待在某个地方。我们一旦分开，说不定正好合了他们的意。"
 
     old "You're all insane! We don't know how long that'll take! Naomi's the one who did this, so we have to find Shiroya right now!"
-    new "你们都疯了！谁知道那要耗到什么时候！这件事是Naomi干的，我们必须现在就去找到Shiroya！"
+    new "你们都疯了！谁知道那要耗到什么时候！这件事是 Naomi 干的，我们必须现在就去找到 Shiroya！"
 
     old "Akaro had found the Sekimeiya. Was it the one he hid? If he hadn't lied about its whereabouts, it wasn't either of the two I'd seen."
-    new "Akaro找到了Sekimeiya。那是他藏起来的那个吗？如果他在藏匿地点上没说谎，那就不是我见过的那两个之一。"
+    new "Akaro 找到了 Sekimeiya。那是他藏起来的那个吗？如果他在藏匿地点上没说谎，那就不是我见过的那两个之一。"
 
     old "They were sure someone else had to be in the building, and that definitely had something to do with the metallic sound I'd heard after everyone went upstairs. Something had happened while they'd been together, so from their point of view, someone else was there and took the Sekimeiya."
-    new "他们确信楼里一定还有别人，而这必然和众人上楼后我听到的那声金属响有关。他们待在一起的时候出过事，所以在他们看来，是另一个人在场，拿走了Sekimeiya。"
+    new "他们确信楼里一定还有别人，而这必然和众人上楼后我听到的那声金属响有关。他们待在一起的时候出过事，所以在他们看来，是另一个人在场，拿走了 Sekimeiya。"
 
     old "But it wasn't me or Naomi. Could it have been Katei, or was he long gone? ...There was one last explanation."
     new "但动手的不是我，也不是 Naomi。会是 Katei 吗？可他早已不在了吧？……还剩最后一种解释。"
@@ -46239,7 +46239,7 @@ translate zh_cn strings:
     new "不能再把它留在活动室了。以防万一，我们得把它藏好，别让他们找到。"
 
     old "Akaro's voice distanced as he spoke, and everyone followed him to hallway B. From the other side, I could still hear Atsuki's muddled refusal."
-    new "Akaro 边说边往外走，声音渐渐远了，众人跟在他身后走向 B走廊。从另一头，我仍能听见 Atsuki 含混的拒绝。"
+    new "Akaro 边说边往外走，声音渐渐远了，众人跟在他身后走向 B 走廊。从另一头，我仍能听见 Atsuki 含混的拒绝。"
 
     old "...On my end, I had made up my mind. I slowly opened both doors in front of me and stepped out of the storeroom."
     new "……而我这边，已经下定了决心。我缓缓推开面前的两扇门，走出了储藏室。"
@@ -46251,10 +46251,10 @@ translate zh_cn strings:
     new "那两具尸体应该不在阁楼里，只要 Atsuki 找得够仔细，说不定就会发现。在找到我之前，他不肯和大家一起待在房间里。这也是我放弃藏身之处的原因之一。{w}我没法把他一个人丢下，哪怕我心里盼着世界就此改变。要是他找不到我，就会独自煎熬好几个小时。……可即便如此，一望见走廊，我还是止不住发抖。我真的很想装作什么都没发生，去和他说说话。"
 
     old "Nobody heard the sound of my steps. Who had killed me and Naomi? That question also brought me to leave the storeroom.{w} If it wasn't anyone in hallway B, I wouldn't be safe staying by myself. If it was one of them, I would be safe as long as we were all together, and it was possible I could determine who was responsible.{w} As long as nothing tricky happened, we would remain in one place. If I made sure that continued, it was a good way to let the time advance until the afternoon. It would almost guarantee that the interior of the tower remained calm."
-    new "没有人听见我的脚步声。究竟是谁杀了我和 Naomi？这个问题也促使我离开了储藏室。{w}若凶手不在 B走廊这些人里，我独自待着并不安全；若凶手就在他们之中，只要大家待在一起，我就没事，说不定还能查出是谁下的手。{w}只要不出什么岔子，我们就会一直待在同一个地方。我若能盯住这一点，正好可以让时间一点点推进到下午，几乎就能保证塔里平安无事。"
+    new "没有人听见我的脚步声。究竟是谁杀了我和 Naomi？这个问题也促使我离开了储藏室。{w}若凶手不在 B 走廊这些人里，我独自待着并不安全；若凶手就在他们之中，只要大家待在一起，我就没事，说不定还能查出是谁下的手。{w}只要不出什么岔子，我们就会一直待在同一个地方。我若能盯住这一点，正好可以让时间一点点推进到下午，几乎就能保证塔里平安无事。"
 
     old "I was also curious to know what had been happening. When I turned to hallway C, I instantly understood what the sound I'd heard really was."
-    new "我也想知道外面究竟在发生什么。转头望向 C走廊的那一刻，我立刻明白刚才听见的声音到底是什么了。"
+    new "我也想知道外面究竟在发生什么。转头望向 C 走廊的那一刻，我立刻明白刚才听见的声音到底是什么了。"
 
     old "Oh... The panel was taken off..."
     new "啊……面板被人拆下来了……"
@@ -46359,7 +46359,7 @@ translate zh_cn strings:
     new "总之，那都不重要了。Sekimeiya 已经找回来了，在能离开之前，我们就守在一间屋子里看着它，免得再被偷走。"
 
     old "Only one door was open in hallway B."
-    new "B走廊上只有一扇门敞着。"
+    new "B 走廊上只有一扇门敞着。"
 
     old "...Was that where you were going?"
     new "……你们是要去那间屋子？"
@@ -46626,7 +46626,7 @@ translate zh_cn strings:
     new "……时间一点点过去，大家都各待各的。Sai 依旧倚着门，目光只落在脚下的地板上。其他人跟他相处的时间大概还不够长，既摸不清他的性子，也看不出他这副样子有多反常。"
 
     old "I realized I no longer had the pendant I'd worn on the 15th. It didn't seem like anyone had noticed, but I would have no excuse if someone did."
-    new "我这才意识到，自己15号戴的那条吊坠不见了。似乎没人注意到，可一旦有人问起，我找不出任何说辞。"
+    new "我这才意识到，自己 15 号戴的那条吊坠不见了。似乎没人注意到，可一旦有人问起，我找不出任何说辞。"
 
     old "...So Naomi hasn't shown up.{w} Did she not say anything when she locked herself inside the top floor?"
     new "「……Naomi 还是没露面。{w} 她把自己关在顶层的时候，什么都没说吗？」"
@@ -46926,7 +46926,7 @@ translate zh_cn strings:
     new "这到底是怎么回事！？"
 
     old "Both bodies were there, near the hallway A door. Like before, my own looked at the ceiling with empty eyes, while drops of blood had stained the floor beneath Naomi's head.{w} In addition, all the ceiling lights were on, even the ones that the alarm had disabled and weren't working in the morning."
-    new "两具尸体都在，就在 A走廊门口附近。和先前一样，我自己的那具尸体睁着空洞的双眼望着天花板，Naomi 头下的地板则被滴落的血染红了。{w}此外，天花板上的灯全亮着，连早晨因警报而失效、本该不亮的那些也亮了。"
+    new "两具尸体都在，就在 A 走廊门口附近。和先前一样，我自己的那具尸体睁着空洞的双眼望着天花板，Naomi 头下的地板则被滴落的血染红了。{w}此外，天花板上的灯全亮着，连早晨因警报而失效、本该不亮的那些也亮了。"
 
     old "I knew Sai had once tried to kill us, but those bodies couldn't have been his doing alone. Recalling the faint sounds I'd heard from inside the room, I slowly stepped to the other door."
     new "我知道 Sai 曾经想杀我们，但那两具尸体不可能都是他一人下的手。回想起刚才从房间里隐约听到的声响，我慢慢朝另一扇门走去。"
@@ -46947,7 +46947,7 @@ translate zh_cn strings:
     new "我的心猛地沉了下去。我移开视线，不忍再看她的尸体，却还是得强忍住眼泪。"
 
     old "Had the killer been outside all along?{w} It was too overwhelming—I couldn't bear it anymore. But the next thing I heard was footsteps from hallway B, causing my heart to drop even further."
-    new "难道凶手一直就在外面？{w}这一切太沉重，我再也承受不住。可紧接着，B走廊传来的脚步声让我的心又往下沉了一截。"
+    new "难道凶手一直就在外面？{w}这一切太沉重，我再也承受不住。可紧接着，B 走廊传来的脚步声让我的心又往下沉了一截。"
 
     old "I ran as fast as I could, but I was too late. All I saw was Atsuki's figure disappearing into the lobby."
     new "我拼命跑去，却还是晚了一步。只看见 Atsuki 的身影消失在大厅里。"
@@ -46986,7 +46986,7 @@ translate zh_cn strings:
     new "我听见 Akaro 短促的脚步声，随后是一道门关上的声音。"
 
     old "...But before I could think about it, I realized Atsuki was in hallway A, slowly approaching Erina."
-    new "……可还没等我细想，就发现 Atsuki 正在 A走廊里，慢慢朝 Erina 走去。"
+    new "……可还没等我细想，就发现 Atsuki 正在 A 走廊里，慢慢朝 Erina 走去。"
 
     old "I had nowhere to hide. As a last-ditch effort, I darted to the bathrooms, which I could see were empty."
     new "我无处可藏。走投无路之下，我冲进洗手间——我能看见里面空无一人。"
@@ -47010,7 +47010,7 @@ translate zh_cn strings:
     new "我不愿去想这件事。他看见我死了，我甚至无法想象，如果换作我站在他的立场，会是什么感受。"
 
     old "Once his steps had disappeared, I continued to pay attention so that I could hear what was happening in hallway B."
-    new "等他的脚步声消失后，我仍留心听着，想弄清 B走廊里有什么动静。"
+    new "等他的脚步声消失后，我仍留心听着，想弄清 B 走廊里有什么动静。"
 
     old "But nothing did. Since Akaro had shut himself in a room, I'd heard no new movement."
     new "可什么也没发生。自 Akaro 把自己关进房间后，我就再没听到新的动静。"
@@ -47043,13 +47043,13 @@ translate zh_cn strings:
     new "这里真的一个人都没有？"
 
     old "The silence persisted once I stepped out. I'd wanted to run straight to the storeroom, but I noticed that all the doors in hallway B were closed."
-    new "我走出洗手间，四周依旧静悄悄的。我本想直奔储藏室，却发现 B走廊的每一扇门都关着。"
+    new "我走出洗手间，四周依旧静悄悄的。我本想直奔储藏室，却发现 B 走廊的每一扇门都关着。"
 
     old "What about Isla? She can't see Erina's body."
     new "Isla 怎么办？不能让她看到 Erina 的尸体。"
 
     old "I approached room B4 as soon as a thought came to mind."
-    new "这个念头刚一冒出，我便走向 B4房间。"
+    new "这个念头刚一冒出，我便走向 B4 房间。"
 
     old "After a deep breath, I twisted the doorknob."
     new "深吸一口气，我拧动了门把手。"
@@ -47085,7 +47085,7 @@ translate zh_cn strings:
     new "我……得把 Sekimeiya 带去储藏室。"
 
     old "Without thinking twice, I ran to hallway A."
-    new "我想都没想，便朝 A走廊跑去。"
+    new "我想都没想，便朝 A 走廊跑去。"
 
     old "I looked both ways to confirm that nobody was there and gripped the doorknob."
     new "我左右张望，确认四下无人，才握住门把手。"
@@ -47103,7 +47103,7 @@ translate zh_cn strings:
     new "地板上只剩我自己的尸体。旁边 Naomi 的那摊血还在，可血的主人却不见了。"
 
     old "The sensation that had once faded came back, reminding me of where I was. Inexplicable mysteries were bound to occur on December 15th."
-    new "曾经淡去的感觉又回来了，提醒我此刻身在何处。12月15日，注定会有无法解释的怪事发生。"
+    new "曾经淡去的感觉又回来了，提醒我此刻身在何处。12 月 15 日，注定会有无法解释的怪事发生。"
 
     old "I turned around; trying to think it through was useless. Even though I didn't know what I was waiting for, it was clear anything could happen, so going back to my own world wasn't far-fetched."
     new "我转过身。再怎么想也无济于事。虽然不知道自己还在等什么，但既然什么都可能发生，回到自己的世界也不足为奇。"
@@ -47334,7 +47334,7 @@ translate zh_cn strings:
     new "那不祥的寂静持续了一阵，我决定打开面前那面墙上的门。"
 
     old "...Hallway A.{w} Immediately, I noticed something that differed."
-    new "……A走廊。{w}我立刻察觉到了异样。"
+    new "……A 走廊。{w}我立刻察觉到了异样。"
 
     old "The elevator button is in place."
     new "电梯按钮重新装上了。"
@@ -47538,7 +47538,7 @@ translate zh_cn strings:
     new "才过了几分钟，我就开始怀疑刚才还确定无疑的事。我怀疑自己是不是真的回到了那个世界。"
 
     old "I glanced at hallway A. Nobody was there, but I believed it was easy to confirm where I was."
-    new "我瞥了一眼 A走廊。那里空无一人，但我相信要确认自己身在何处并不难。"
+    new "我瞥了一眼 A 走廊。那里空无一人，但我相信要确认自己身在何处并不难。"
 
     old "Cautiously, I walked to the lobby door. I opened it slowly, creating the tiniest gap."
     new "我小心翼翼地走到大厅门口，缓缓把门推开一道极细的缝。"
@@ -47559,7 +47559,7 @@ translate zh_cn strings:
     new "我总不可能没回来吧？"
 
     old "I had to be, and a way to be sure was in hallway B. But something else grabbed my attention as soon as I stepped in."
-    new "我肯定回来了，而能确认这一点的地方就在 B走廊。可我刚踏进去，另一样东西就吸引了我的目光。"
+    new "我肯定回来了，而能确认这一点的地方就在 B 走廊。可我刚踏进去，另一样东西就吸引了我的目光。"
 
     old "A door was open. It belonged to the farthest crystal room, B6."
     new "有扇门开着。那是走廊尽头的水晶展室 B6。"
@@ -47838,7 +47838,7 @@ translate zh_cn strings:
     new "我一直都是一步一步来的，所以没意识到自己做的事已经直接造成了这个结果。"
 
     old "After finding Erina, we went to the event room, and Atsuki sat next to the hallway A door."
-    new "找到 Erina 后，我们去了活动室，Atsuki 则坐到了 A走廊的门旁。"
+    new "找到 Erina 后，我们去了活动室，Atsuki 则坐到了 A 走廊的门旁。"
 
     old "I finally understood... The reason why he'd seen me, and why that would repeat."
     new "我终于明白了……他为什么会看见我，又为什么那一幕会重演。"
@@ -47910,7 +47910,7 @@ translate zh_cn strings:
     new "……我一离开，过去的我们就会去阁楼。等他们回来时，电梯会在半途被截下，Sai 会去追他们。"
 
     old "They'll all end up in the event room, where Sai's attitude will flip. Something we didn't figure out was how he managed to not be found in hallway B when Atsuki searched through every room."
-    new "他们最后都会到活动室，Sai 的态度也会在那里突然转变。当时有一点我们一直没想通：Atsuki 把每个房间都搜遍了，Sai 究竟是怎么在 B走廊里躲过搜查的。"
+    new "他们最后都会到活动室，Sai 的态度也会在那里突然转变。当时有一点我们一直没想通：Atsuki 把每个房间都搜遍了，Sai 究竟是怎么在 B 走廊里躲过搜查的。"
 
     old "If I left the Sekimeiya in that cabinet, that would've given him a way out. He could've disappeared by touching it. That was why I'd thought that he might've been about to investigate the room and find out that a Sekimeiya was there."
     new "如果我把 Sekimeiya 留在那个展示柜里，就等于给了他一条脱身之路。他只要碰它一下，就能消失。正因如此，我才觉得他可能正准备查看那个房间，并发现那里有 Sekimeiya。"
@@ -47931,7 +47931,7 @@ translate zh_cn strings:
     new "……{w}奇怪的地方就在这里。在那之前，我做的每一件事，凡是与已经经历过的过去吻合的，都有它的目的。衣服、现身、电梯……我重复任何一件事都有理由。{w}那么，到底是怎么回事？我难道会把 Sekimeiya 留在那里，只为了给 Sai 一条脱身之路？……仅仅为了不改变过去？"
 
     old "It was weird. Because I had realized it, I had no reason to leave the Sekimeiya in that cabinet. Even though I wanted to hide it far from me, it didn't have to be in hallway B.{w} I didn't want to leave the Sekimeiya there. Aside from the fact that it would be consistent with my experiences, it would only bring negative consequences."
-    new "这很奇怪。既然我已经意识到了这一点，就没有理由再把 Sekimeiya 留在那个展示柜里。我固然想把它藏到离自己远点的地方，但未必非要放在 B走廊。{w}我不想把 Sekimeiya 留在那里。除了能和我的经历对得上之外，这么做只会带来坏处。"
+    new "这很奇怪。既然我已经意识到了这一点，就没有理由再把 Sekimeiya 留在那个展示柜里。我固然想把它藏到离自己远点的地方，但未必非要放在 B 走廊。{w}我不想把 Sekimeiya 留在那里。除了能和我的经历对得上之外，这么做只会带来坏处。"
 
     old "But didn't that mean Sai would still manage to hide anyway? After all, I wouldn't {i}not{/i} be doing it to change the past; disregarding my own interests purely to be consistent with what I'd already experienced wasn't how everything had worked so far.{w} That was what I was curious about and what I wanted to observe from a distance. How was Sai going to escape detection?"
     new "可这不就说明，Sai 到头来还是会藏起来吗？毕竟，我做这件事并不是为了{i}不{/i}改变过去；一味为了和已经经历过的事保持一致，就不顾自己的利益——到目前为止，事情并不是这样运作的。{w}这正是我好奇、也想从远处观察的地方。Sai 究竟要怎么逃过搜查？"
@@ -47946,7 +47946,7 @@ translate zh_cn strings:
     new "下定主意后，我看向房门。门没有完全关好，我便悄无声息地把缝隙推大了一些。"
 
     old "...It was as I'd thought. I could see Atsuki sleeping next to the hallway A door."
-    new "……果然如我所想。我看见 Atsuki 睡在 A走廊门边。"
+    new "……果然如我所想。我看见 Atsuki 睡在 A 走廊门边。"
 
     old "I took one step forward."
     new "我向前迈出一步。"
@@ -47997,16 +47997,16 @@ translate zh_cn strings:
     new "该放在哪里好……"
 
     old "Thinking about it, I walked to hallway C, where a sudden sound startled me."
-    new "我一边想着，一边走向 C走廊，忽然一阵声响吓了我一跳。"
+    new "我一边想着，一边走向 C 走廊，忽然一阵声响吓了我一跳。"
 
     old "I retreated immediately.{w} ...In hallway A, I'd just seen Sai. He hadn't seen me in return, but something was very odd.{w} He'd been exiting the storeroom with a knife in his hand and was visibly shocked after looking at the stairs, where there was nothing."
-    new "我立刻退了回去。{w}……刚才在 A走廊，我看见了 Sai。他没有看到我，可有件事很不对劲。{w}他手里握着刀，正从储藏室里出来，朝楼梯那边看了一眼——那里什么都没有，他却明显吃了一惊。"
+    new "我立刻退了回去。{w}……刚才在 A 走廊，我看见了 Sai。他没有看到我，可有件事很不对劲。{w}他手里握着刀，正从储藏室里出来，朝楼梯那边看了一眼——那里什么都没有，他却明显吃了一惊。"
 
     old "Slowly, I kept stepping back until I reached the lobby."
     new "我一步步缓缓后退，一直退到了大厅。"
 
     old "The sound of his footsteps came from hallway B. Then, he started to open doors."
-    new "他的脚步声从 B走廊传来。接着，他开始一扇扇地开门。"
+    new "他的脚步声从 B 走廊传来。接着，他开始一扇扇地开门。"
 
     old "Did he notice me?"
     new "他发现我了吗？"
@@ -48018,19 +48018,19 @@ translate zh_cn strings:
     new "说我会死的人就是他。……就是那个把我关进阁楼的 Sai。"
 
     old "When he started getting closer, I approached hallway A."
-    new "等他开始靠近，我便往 A走廊那边靠过去。"
+    new "等他开始靠近，我便往 A 走廊那边靠过去。"
 
     old "That way, I avoided being seen as I returned to hallway C."
-    new "这样一来，我回到 C走廊时就不会被看见。"
+    new "这样一来，我回到 C 走廊时就不会被看见。"
 
     old "Sai appeared from the lobby and started to open doors in hallway A as well."
-    new "Sai 从大厅出来，也开始一扇扇打开 A走廊的门。"
+    new "Sai 从大厅出来，也开始一扇扇打开 A 走廊的门。"
 
     old "What the hell is he doing...? It seems like he's being silent on purpose."
     new "他到底在干什么……？看上去，他是故意不出声的。"
 
     old "I knew he'd soon go up the floors, so I circled back to hallway B."
-    new "我知道他很快就会上楼，便绕回 B走廊。"
+    new "我知道他很快就会上楼，便绕回 B 走廊。"
 
     old "My heart rate was increasing. I couldn't feel safe anymore. ...Why had Sai said that I would die, and why had he chased us with a knife?"
     new "我的心跳越来越快，再没有半点安全感。……Sai 为什么说我会死？又为什么提着刀追我们？"
@@ -48042,7 +48042,7 @@ translate zh_cn strings:
     new "还有他手里那把刀……是从哪里弄来的？这事值得琢磨。"
 
     old "I'd seen him exiting the storeroom, but he was searching through hallway A. ...So, he'd been in the storeroom before inspecting its hallway."
-    new "我看见他从储藏室出来，可他却在查看 A走廊。……也就是说，他先进了储藏室，之后才去查看 A走廊。"
+    new "我看见他从储藏室出来，可他却在查看 A 走廊。……也就是说，他先进了储藏室，之后才去查看 A 走廊。"
 
     old "...Could he have come from the outside door? It can't be, can it? But it would explain the knife and how he was in the storeroom right after I left it."
     new "……他会不会是从外面那扇门进来的？不可能吧？可这样一来，刀的事，还有我前脚离开储藏室、他后脚就在里面的事，就都说得通了。"
@@ -48054,7 +48054,7 @@ translate zh_cn strings:
     new "那是谁？"
 
     old "Someone had been in hallway B. When I considered it, I concluded it had to be Erina."
-    new "刚才 B走廊里有人。我仔细想了想，断定那只能是 Erina。"
+    new "刚才 B 走廊里有人。我仔细想了想，断定那只能是 Erina。"
 
     old "I froze, wondering if she could've seen me. I still had the Sekimeiya, but I really didn't want to activate it."
     new "我僵在原地，担心她是否看见了我。Sekimeiya 还在我手上，可我实在不想启动它。"
@@ -48066,7 +48066,7 @@ translate zh_cn strings:
     new "我不知道外面发生了什么，只能待在这里。好一阵子，什么动静也没有。"
 
     old "That changed when someone started to get closer. The steps came from hallway C."
-    new "直到有人靠近，情况才有了变化。脚步声是从 C走廊传来的。"
+    new "直到有人靠近，情况才有了变化。脚步声是从 C 走廊传来的。"
 
     old "Are they coming over here? That's someone else, right?"
     new "是朝这边来了吗？那应该是另一个人吧？"
@@ -48078,7 +48078,7 @@ translate zh_cn strings:
     new "这脚步声……一定是 Sai。"
 
     old "Was he circling the floor again? He'd come from hallway C and disappeared toward the lobby side."
-    new "他又在绕这一层吗？他从 C走廊过来，又朝大厅那个方向去了。"
+    new "他又在绕这一层吗？他从 C 走廊过来，又朝大厅那个方向去了。"
 
     old "...{w}It didn't sound like he'd looked into all the rooms again, so I didn't understand."
     new "……{w}听这动静，他不像是又把每个房间都看了一遍。我不明白为什么。"
@@ -48132,7 +48132,7 @@ translate zh_cn strings:
     new "我听见了那阵预料之中的微弱奔跑声。我们要去活动室了。"
 
     old "Shortly after they faded, the same sound repeated, and it quickly approached me.{w} It was Sai. He had appeared from hallway B, running into Atsuki."
-    new "脚步声刚远去不久，同样的声音又响了起来，并且迅速朝我逼近。{w} 是 Sai。他从 B走廊出现，撞上了 Atsuki。"
+    new "脚步声刚远去不久，同样的声音又响了起来，并且迅速朝我逼近。{w} 是 Sai。他从 B 走廊出现，撞上了 Atsuki。"
 
     old "To avoid being heard, he slowed down momentarily until he bumped against Atsuki."
     new "为了不让人听见，他稍稍放慢速度，直到撞上 Atsuki 才停下。"
@@ -48144,7 +48144,7 @@ translate zh_cn strings:
     new "我不能留在原地，否则会被 Atsuki 看见。我紧张地转动门把，慢慢推开门。"
 
     old "The event room was open, and I could faintly hear our voices. I carefully slipped to hallway C."
-    new "活动室的门开着，隐约能听见我们的说话声。我小心翼翼地溜到 C走廊。"
+    new "活动室的门开着，隐约能听见我们的说话声。我小心翼翼地溜到 C 走廊。"
 
     old "I'll be fine here."
     new "我待在这里没事。"
@@ -48156,7 +48156,7 @@ translate zh_cn strings:
     new "「只要我不打算改变过去，过去就不会改变。」只要这个前提成立，我就可以从原地探出头去，而不必担心被人看见。"
 
     old "...He didn't have enough time to go to hallway C, did he...?"
-    new "……他根本没时间跑到 C走廊吧……？"
+    new "……他根本没时间跑到 C 走廊吧……？"
 
     old "I didn't think so, and even if he had, his reappearance still wouldn't make sense."
     new "我不觉得他去了。而且就算他真去了，后来重新出现也说不通。"
@@ -48231,7 +48231,7 @@ translate zh_cn strings:
     new "已经有一阵子没听到过去的我们的动静了，看来我们多半已经穿越完了。"
 
     old "Someone was walking in hallway A. Since I didn't know who it was, that meant my past self wasn't there anymore."
-    new "A走廊里有人在走动。我不知道那是谁，说明过去的我已经不在那里了。"
+    new "A 走廊里有人在走动。我不知道那是谁，说明过去的我已经不在那里了。"
 
     old "Who was it? It could've been Atsuki, Erina, or Akaro. Even though Sai had escaped from the attic, I didn't think it could've been him yet unless he traveled to the past."
     new "会是谁？Atsuki、Erina，还是 Akaro？Sai 虽然已经逃出了阁楼，但除非他穿越回过去，否则应该还不可能出现在这里。"
@@ -48255,7 +48255,7 @@ translate zh_cn strings:
     new "……多半是 Atsuki。"
 
     old "I moved to hallway B and walked to the crystal room in front."
-    new "我转到 B走廊，朝前面的水晶展室走去。"
+    new "我转到 B 走廊，朝前面的水晶展室走去。"
 
     old "Next to Naomi's body, the red curtain lay by itself. Without wasting time, I did what I'd planned earlier and left the Sekimeiya sealed away in the very first cabinet where we'd found it. When I closed it, a sound indicated it had locked automatically.{w} The wheel appeared damaged, but it still worked, so I was able to set the temperature to 0 °C."
     new "Naomi 的尸体旁，红色遮布孤零零地落在地上。我没有耽搁，按先前想好的做法，把 Sekimeiya 封进我们最初发现它的那个展示柜里。关上柜门时，一声轻响表明它已自动上锁。{w} 转盘看上去有损坏，但还能用，我便把温度设成了 0 °C。"
@@ -48300,13 +48300,13 @@ translate zh_cn strings:
     new "是我幻听了吗……？我走了进去，视线又一次被前方的血迹吸引过去。毫无疑问，那里正是先前那摊较大血迹所在的位置。"
 
     old "...!{w} I didn't imagine it this time. There's someone in hallway A."
-    new "……！{w} 这次不是错觉。A走廊里有人。"
+    new "……！{w} 这次不是错觉。A 走廊里有人。"
 
     old "I retreated slowly."
     new "我慢慢退了回去。"
 
     old "Wait. There's someone in hallway B as well...!"
-    new "等等，B走廊里也有人……！"
+    new "等等，B 走廊里也有人……！"
 
     old "I doubted what to do as I approached the mechanical room."
     new "我走到机械室前，心里拿不定主意。"
@@ -48387,7 +48387,7 @@ translate zh_cn strings:
     new "我的声音像卡在喉咙里，思绪也乱成一团。……我待在阁楼的时候，这段对话每次都会发生吗？"
 
     old "I stopped myself. From hallway C, a figure approached."
-    new "我打住了话头。有人正从 C走廊那边走来。"
+    new "我打住了话头。有人正从 C 走廊那边走来。"
 
     old "...It was Erina. The look in her eyes and her way of walking had cut me off.{w} When Atsuki turned around, he hardly reacted, so I was unsure if he already knew what had happened to her."
     new "……是 Erina。她的眼神和走路的姿态让我把话咽了回去。{w}Atsuki 回过头，却几乎没什么反应，我拿不准他是否已经知道她出了什么事。"
@@ -48453,7 +48453,7 @@ translate zh_cn strings:
     new "Erina 掀开玻璃罩，把 Sekimeiya 拨进手袋里，暂时不想让皮肤碰到它。随后，她立刻把遮布放了下来。"
 
     old "After a long silence, the hallway A door opened. When we looked over, someone was stepping into the room."
-    new "漫长的沉默之后，A走廊的门打开了。我们望过去时，有人正走进房间。"
+    new "漫长的沉默之后，A 走廊的门打开了。我们望过去时，有人正走进房间。"
 
     old "It was Sai. He had already escaped from the attic."
     new "是 Sai。他已经从阁楼逃出来了。"
@@ -48513,43 +48513,43 @@ translate zh_cn strings:
     new "Erina 瞪大了眼睛，死死盯着自己的手提包。……里面空空如也。"
 
     old "Wait, what...?{w} The Sekimeiya disappeared?"
-    new "等等，什么……？{w} Sekimeiya不见了？"
+    new "等等，什么……？{w} Sekimeiya 不见了？"
 
     old "Perplexed, Atsuki walked to the cabinet. When he raised the curtain, we saw the Sekimeiya sitting comfortably behind the glass."
-    new "Atsuki一脸困惑地走向展示柜。他掀起遮布，只见Sekimeiya安安稳稳地待在玻璃后面。"
+    new "Atsuki 一脸困惑地走向展示柜。他掀起遮布，只见 Sekimeiya 安安稳稳地待在玻璃后面。"
 
     old "Did it... teleport to the cabinet? This has to be what Atsuki talked about."
-    new "它……传送回展示柜了？这肯定就是Atsuki说过的那种情况。"
+    new "它……传送回展示柜了？这肯定就是 Atsuki 说过的那种情况。"
 
     old "No... That's not it."
     new "不……不是这样。"
 
     old "The Sekimeiya didn't teleport. ...That's wrong."
-    new "Sekimeiya并没有传送。……这种说法不对。"
+    new "Sekimeiya 并没有传送。……这种说法不对。"
 
     old "I thought back on what had just happened."
     new "我回想了一遍刚刚发生的事。"
 
     old "\"Erina opened the glass and rolled the Sekimeiya into her purse, not wanting to touch it for the time being. Following that, she immediately let the curtain fall back down.\""
-    new "Erina打开玻璃罩，暂时不想碰到Sekimeiya，便把它拨进了自己的手提包。随后，她立刻把遮布放了下来。"
+    new "Erina 打开玻璃罩，暂时不想碰到 Sekimeiya，便把它拨进了自己的手提包。随后，她立刻把遮布放了下来。"
 
     old "\"Perplexed, Atsuki walked to the cabinet. When he raised the curtain, we saw the Sekimeiya sitting comfortably behind the glass.\""
-    new "Atsuki一脸困惑地走向展示柜。他掀起遮布，只见Sekimeiya安安稳稳地待在玻璃后面。"
+    new "Atsuki 一脸困惑地走向展示柜。他掀起遮布，只见 Sekimeiya 安安稳稳地待在玻璃后面。"
 
     old "She didn't close the glass before lowering the curtain, but it's closed right now anyway. ...The Sekimeiya didn't teleport."
-    new "她放下遮布之前并没有关上玻璃，可现在玻璃却是关着的。……Sekimeiya没有传送。"
+    new "她放下遮布之前并没有关上玻璃，可现在玻璃却是关着的。……Sekimeiya 没有传送。"
 
     old "I looked at the floor, and my heart skipped a beat. There was no drop of blood."
     new "我看向地面，心脏猛地一跳。那里没有一滴血。"
 
     old "Then, the reason why only Sai disappeared..."
-    new "那么，只有Sai消失的原因……"
+    new "那么，只有 Sai 消失的原因……"
 
     old "Before we could react, Atsuki went to hallway B. I left Erina behind and saw him entering the staff room."
-    new "我们还没回过神，Atsuki已经走向B走廊。我把Erina留在原地，看着他走进了员工室。"
+    new "我们还没回过神，Atsuki 已经走向 B 走廊。我把 Erina 留在原地，看着他走进了员工室。"
 
     old "Oh, was I right? ...But I don't get it. The Sekimeiya shouldn't have been in the cabinet."
-    new "哦，我猜对了？……可我还是不明白。Sekimeiya本来不该在展示柜里。"
+    new "哦，我猜对了？……可我还是不明白。Sekimeiya 本来不该在展示柜里。"
 
     old "He promptly came back out."
     new "他很快就出来了。"
@@ -48603,7 +48603,7 @@ translate zh_cn strings:
     new "那么，那个 Atsuki……他在这里吗？Naomi 碰到 Sekimeiya 的时候，我肯定他留在了那边。"
 
     old "Before he could say anything, I took off for hallway C."
-    new "他还没来得及开口，我已经朝 C走廊跑去。"
+    new "他还没来得及开口，我已经朝 C 走廊跑去。"
 
     old "There was a reason I had to do that."
     new "我这么做，是有原因的。"
@@ -48894,7 +48894,7 @@ translate zh_cn strings:
     new "那个人就是 Sai。"
 
     old "Puzzled, he stepped into hallway B. ...What had just happened?{w} Out of nowhere, the Sekimeiya had disappeared."
-    new "他满腹疑惑，走进了 B走廊。……刚才究竟发生了什么？{w} Sekimeiya 竟凭空消失了。"
+    new "他满腹疑惑，走进了 B 走廊。……刚才究竟发生了什么？{w} Sekimeiya 竟凭空消失了。"
 
     old "He wondered if he'd traveled through time. Even though he hadn't touched the Sekimeiya, something peculiar had occurred."
     new "他怀疑自己是不是经历了时间穿越。明明没有碰过 Sekimeiya，怪事却发生了。"
@@ -49092,13 +49092,13 @@ translate zh_cn strings:
     new "他环顾四周，绝望得几乎又要哭出来。他多希望 Shiroya 的尸体也只是幻觉，却始终没有勇气去确认。"
 
     old "He staggered to hallway B. Perhaps Akaro and Isla were still in that room."
-    new "他踉跄着走向 B走廊。也许 Akaro 和 Isla 还在那个房间里。"
+    new "他踉跄着走向 B 走廊。也许 Akaro 和 Isla 还在那个房间里。"
 
     old "They weren't. The room was empty."
     new "他们不在。房间里空无一人。"
 
     old "The lobby door wasn't closed, but Atsuki quickly looked away. Instead, he went to hallway C, wondering if Erina had truly disappeared."
-    new "大厅的门没有关，但 Atsuki 飞快地移开了视线。他转而走向 C走廊，想确认 Erina 是否真的消失了。"
+    new "大厅的门没有关，但 Atsuki 飞快地移开了视线。他转而走向 C 走廊，想确认 Erina 是否真的消失了。"
 
     old "...She had. She really wasn't there."
     new "……是的，她确实消失了。她真的不在那里。"
@@ -49125,7 +49125,7 @@ translate zh_cn strings:
     new "门的另一侧还有一具尸体。旁边是一大片血迹，死者是一名年长女性。她的头撞在台阶上，当场毙命。"
 
     old "What exactly had happened during the twelve hours when the tower had been sealed off? The officers were speechless as they stared at the corpses.{w} However, that was nothing compared to what awaited in hallway B."
-    new "塔被封锁的这十二个小时里，究竟发生了什么？警官们盯着那些尸体，说不出话来。{w} 然而，和 B走廊里等着他们的景象相比，这根本不算什么。"
+    new "塔被封锁的这十二个小时里，究竟发生了什么？警官们盯着那些尸体，说不出话来。{w} 然而，和 B 走廊里等着他们的景象相比，这根本不算什么。"
 
     old "Dimly lit, its entire floor was red. It took a moment for the first officer to realize that it was blood, not lighting.{w} Then, when he saw its source, the wind was knocked out of him.{w} He froze, knowing that would be the most gruesome image he'd ever see—the sad remains of what had once been a human being."
     new "走廊光线昏暗，整片地面却是红的。走在前头的警官愣了一瞬，才明白那是血，不是灯光。{w} 等他看清血的源头，胸口猛地一窒，气都提不上来。{w} 他僵在原地，知道那会是他这辈子见过最惨烈的画面——曾经活生生的一个人，如今只剩凄惨的残骸。"
@@ -49146,7 +49146,7 @@ translate zh_cn strings:
     new "Lei 已告知他们 Sekimeiya 的外观，以及必须低温保存。他们知道，Sekimeiya 是两颗一模一样的蛋形石头。"
 
     old "It didn't take long for them to be found. One was in the storeroom, behind a secret wall. The other had been hidden inside a crystal room in hallway B. As instructed, an officer brought them to their cabinet, but he felt something strange. Through his protective suit, he noticed one of the stones was hot. The other, however, was not."
-    new "没过多久，两颗石头就被找到了。一颗在储藏室里，藏在一道暗墙之后；另一颗被藏进 B走廊的一间水晶展室。一名警官遵照指示将它们送回展示柜，却察觉出异样。隔着防护服，他感到其中一颗石头是热的，另一颗却没有温度。"
+    new "没过多久，两颗石头就被找到了。一颗在储藏室里，藏在一道暗墙之后；另一颗被藏进 B 走廊的一间水晶展室。一名警官遵照指示将它们送回展示柜，却察觉出异样。隔着防护服，他感到其中一颗石头是热的，另一颗却没有温度。"
 
     old "Even when the police climbed to the highest floor, no one else had been found."
     new "警察一直搜到最高一层，也没有再发现任何人。"
@@ -49209,7 +49209,7 @@ translate zh_cn strings:
     new "最终，芦屋的声音也沉寂了下去。他们再也无能为力。"
 
     old "Many weeks had passed since December 15th. Lonely, Atsuki looked at the sky through the glass of a window."
-    new "自12月15日以来，已经过去了许多个星期。Atsuki 孤身一人，透过窗玻璃望着天空。"
+    new "自 12 月 15 日以来，已经过去了许多个星期。Atsuki 孤身一人，透过窗玻璃望着天空。"
 
     old "He could not yet believe what his life had become, and imagining the worst years ahead of him, he could only cry."
     new "他还无法相信自己的人生已变成这副模样；想到前方那些最糟糕的年月，他唯有落泪。"
@@ -49560,25 +49560,25 @@ translate zh_cn strings:
     new "第二天傍晚，他照例看着电视，屏幕上出现了一张熟悉的面孔。他居住的镇上，有一名少女失踪了。"
 
     old "Kyuuka wasn't remotely surprised. They didn't operate in shadows; there was no need to do so."
-    new "Kyuuka一点也不意外。他们行事从不遮遮掩掩，也没那个必要。"
+    new "Kyuuka 一点也不意外。他们行事从不遮遮掩掩，也没那个必要。"
 
     old "...She was the daughter of someone with strong ties to the town's leadership. That made sense. His brother was just carrying out something that was both productive and fun for him."
     new "……她是镇上掌权者亲信的女儿。这就说得通了。哥哥只是在做一件对他而言既有好处又有趣的事。"
 
     old "Hours later, his older brother came down from upstairs. He looked cheerful and left after silently waving to Kyuuka."
-    new "几个小时后，哥哥从楼上下来。他一脸愉快，默默朝Kyuuka挥了挥手，便出门了。"
+    new "几个小时后，哥哥从楼上下来。他一脸愉快，默默朝 Kyuuka 挥了挥手，便出门了。"
 
     old "He'd learned the girl's name: Anora. It made no difference. Regardless of her name, she was locked in the same room as always.{w} Soon, he heard plaintive cries coming from above."
     new "他知道了那名少女的名字：Anora。这并没有什么不同。不管她叫什么，都还是像往常一样被锁在那个房间里。{w} 不久，楼上传来凄楚的哭喊声。"
 
     old "Kyuuka responded by turning up the volume."
-    new "Kyuuka把电视音量调大了。"
+    new "Kyuuka 把电视音量调大了。"
 
     old "Eventually, his brother came back with some bags he hadn't left with."
     new "后来，哥哥回来了，手里提着几个他出门时没带的袋子。"
 
     old "A day had passed with no minute full of silence. In the living room, Kyuuka tried to ignore the muffled noise. Whenever those situations occurred, he went to school just to get away from it for a while, but he had to come home eventually."
-    new "一天过去，没有哪一分钟是安宁的。Kyuuka待在客厅里，尽量不去理会那阵沉闷的动静。每次遇上这种情形，他都会去学校躲上一阵，可终究还是要回家。"
+    new "一天过去，没有哪一分钟是安宁的。Kyuuka 待在客厅里，尽量不去理会那阵沉闷的动静。每次遇上这种情形，他都会去学校躲上一阵，可终究还是要回家。"
 
     old "He didn't like it. He knew that girl was suffering, and he didn't want that.{w} However, he wouldn't talk his brother out of it, and he didn't want to annoy him. Furthermore, the room upstairs was always locked, and he couldn't bring himself to let anybody know."
     new "他不喜欢这样。他知道那个女孩正在受苦，他并不想看到这种事。{w} 可他不会去劝哥哥收手，也不想惹他心烦。再说，楼上的房间总是锁着，他实在没法鼓起勇气告诉别人。"
@@ -49596,7 +49596,7 @@ translate zh_cn strings:
     new "是一把钥匙。{w} 哥哥抱着一堆买回来的东西上楼时，把钥匙忘在了锁孔里。"
 
     old "Kyuuka silently stood up and walked over. He looked back, confirming his brother wasn't coming."
-    new "Kyuuka无声地起身，走了过去。他回头望了一眼，确认哥哥没有下楼。"
+    new "Kyuuka 无声地起身，走了过去。他回头望了一眼，确认哥哥没有下楼。"
 
     old "Then, he detached one of the keys from the ring and stored it in his pocket."
     new "然后，他从钥匙串上取下一把，收进了口袋。"
@@ -49614,7 +49614,7 @@ translate zh_cn strings:
     new "他问自己：值得去做吗？"
 
     old "Answering that was difficult for Kyuuka. He didn't like people. They were rude, selfish, and just too much effort to deal with. If any of them had cared about him, he might have thought differently."
-    new "Kyuuka很难回答这个问题。他不喜欢跟人打交道。他们粗鲁、自私，应付起来又太费力气。若是有人曾真正关心过他，他或许会有别的想法。"
+    new "Kyuuka 很难回答这个问题。他不喜欢跟人打交道。他们粗鲁、自私，应付起来又太费力气。若是有人曾真正关心过他，他或许会有别的想法。"
 
     old "On the other hand, he knew that he'd barely tried to speak to anyone in a long time, and his brother wasn't exactly deserving of anyone's attention, let alone approval."
     new "可另一方面，他也清楚自己很久没有主动和谁说过话了；而哥哥这样的人，本就不值得谁来关心，更谈不上认可。"
@@ -49626,28 +49626,28 @@ translate zh_cn strings:
     new "既然他做得到，那就理应去做。这样一想，他便下了决心。"
 
     old "The next day, Kyuuka stayed home. As soon as his parents left the house, he went up the stairs."
-    new "第二天，Kyuuka留在家里。父母一出家门，他便上了楼。"
+    new "第二天，Kyuuka 留在家里。父母一出家门，他便上了楼。"
 
     old "The phone was there. Quietly, he dialed the police's number.{w} When they picked up, he anonymously revealed Anora's whereabouts, claiming to have heard yells coming from the house. Then, before his brother could hear him, he slipped back to his sofa."
-    new "电话就在那里。他悄悄拨了报警电话。{w} 接通后，他匿名说出了Anora的下落，只说自己听见那栋房子里传出喊叫声。随后，趁哥哥还没察觉，他又溜回了沙发上。"
+    new "电话就在那里。他悄悄拨了报警电话。{w} 接通后，他匿名说出了 Anora 的下落，只说自己听见那栋房子里传出喊叫声。随后，趁哥哥还没察觉，他又溜回了沙发上。"
 
     old "There was no way out for his brother. He hadn't asked about the missing key, so thanks to that, he knew Anora would be found."
-    new "哥哥已无路可逃。他没有问起那把不见的钥匙，也正因如此，Kyuuka知道Anora一定会被发现。"
+    new "哥哥已无路可逃。他没有问起那把不见的钥匙，也正因如此，Kyuuka 知道 Anora 一定会被发现。"
 
     old "Many years earlier, Kyuuka's parents had added a secret to their house. An entrance, or exit, nobody would notice. Kyuuka had seen it being used a handful of times."
-    new "许多年前，Kyuuka的父母给这栋房子添了一个秘密。一处谁也不会留意的入口——或者说出口。Kyuuka曾见它被用过几次。"
+    new "许多年前，Kyuuka 的父母给这栋房子添了一个秘密。一处谁也不会留意的入口——或者说出口。Kyuuka 曾见它被用过几次。"
 
     old "The rumors about the mansion were known by the whole town. The first time that someone had disappeared, the police had quickly shown up.{w} Yet, thanks to that well-hidden exit, Kyuuka's brother had avoided being caught."
-    new "这栋宅子的传闻，全镇无人不知。第一次有人失踪时，警察很快就赶来了。{w} 可凭着那处藏得极深的出口，Kyuuka的哥哥躲过了抓捕。"
+    new "这栋宅子的传闻，全镇无人不知。第一次有人失踪时，警察很快就赶来了。{w} 可凭着那处藏得极深的出口，Kyuuka 的哥哥躲过了抓捕。"
 
     old "Kyuuka knew that when the police appeared, his brother would try to escape with the girl. However, with the key that he had taken, that would be impossible."
-    new "Kyuuka知道，警察一到，哥哥一定会带着那个女孩一起逃。可钥匙已经被Kyuuka拿走，他就不可能逃了。"
+    new "Kyuuka 知道，警察一到，哥哥一定会带着那个女孩一起逃。可钥匙已经被 Kyuuka 拿走，他就不可能逃了。"
 
     old "Hey, Kyuuka. What was that?"
     new "喂，Kyuuka。刚才那是什么？"
 
     old "His brother had appeared from upstairs. Internally panicking, Kyuuka responded."
-    new "哥哥从楼上下来了。Kyuuka心里一惊，应道。"
+    new "哥哥从楼上下来了。Kyuuka 心里一惊，应道。"
 
     old "What was what?"
     new "什么什么？"
@@ -49668,13 +49668,13 @@ translate zh_cn strings:
     new "你每次都这么说。算了。我回去继续了。你要是不想学家里的生意，那就多去学校，成绩别落下。嘿嘿。"
 
     old "He went back upstairs. A few minutes had passed since Kyuuka had gotten off the phone. He'd accidentally alerted his brother, but that danger was gone. All he had to worry about from that point on was looking like an accomplice."
-    new "他回了楼上。Kyuuka挂掉电话才过了几分钟。他刚才不慎惊动了哥哥，可那点风险已经过去。从现在起，他唯一要担心的，是自己看起来像个同伙。"
+    new "他回了楼上。Kyuuka 挂掉电话才过了几分钟。他刚才不慎惊动了哥哥，可那点风险已经过去。从现在起，他唯一要担心的，是自己看起来像个同伙。"
 
     old "Barely seconds after his brother had gone back to the room, a sharp sound came from it."
     new "哥哥回房不过几秒，房里便传出一声尖锐的响动。"
 
     old "No more yelling. No more anything. It was silent. A horrible feeling like being submerged in icy water overtook Kyuuka."
-    new "喊声停了。什么声音都没有了。一片死寂。一种如被冰水浸没般的恶寒攫住了Kyuuka。"
+    new "喊声停了。什么声音都没有了。一片死寂。一种如被冰水浸没般的恶寒攫住了 Kyuuka。"
 
     old "His brother had a gun. He knew that. What he didn't know was why he would just shoot the girl."
     new "哥哥有枪，这他知道。他不知道的是，哥哥为什么就这样把那个女孩打死了。"
@@ -49683,22 +49683,22 @@ translate zh_cn strings:
     new "警察马上就到，哥哥绝无可能脱身，至少也要背上一桩杀人罪。他罪有应得，可这样突然就把人打死，实在难以想象。几秒钟之前，他可一点也没露出那种迹象。"
 
     old "Kyuuka stood up and stepped up the stairs, eyeing the door warily. Each of his footsteps was carefully placed to prevent a repeat of being detected."
-    new "Kyuuka站起身，走上楼梯，警惕地盯着那扇门。每一步都落得极轻，免得再被察觉。"
+    new "Kyuuka 站起身，走上楼梯，警惕地盯着那扇门。每一步都落得极轻，免得再被察觉。"
 
     old "The door wasn't locked. He gingerly nudged it open, not afraid that he'd see something worse than what he had before, but afraid that he might be shot by reflex."
     new "门没有上锁。他小心地把门推开，不是怕看见比先前更糟的景象，而是怕对方条件反射般开枪。"
 
     old "The body of Kyuuka's brother was on the floor, completely immobile. There was no doubt in his mind that he was dead."
-    new "Kyuuka的哥哥倒在地上，一动不动。他心里很清楚，他已经死了。"
+    new "Kyuuka 的哥哥倒在地上，一动不动。他心里很清楚，他已经死了。"
 
     old "Something connected in his mind. His brother hadn't gone up just to shoot her right away. She had shot him. His noise had been the distraction that allowed her to escape confinement and get a weapon."
     new "他忽然把整件事串联了起来。哥哥上楼，并不是为了立刻开枪杀她。是她先开枪打死了哥哥。是他弄出的动静引开了哥哥的注意，让她得以挣脱束缚，拿到武器。"
 
     old "The girl wasn't in the usual chair he used. Around it was an untied rope, and bloodstains much older than the ones surrounding Kyuuka's brother."
-    new "那个女孩不在哥哥常用的那把椅子上。椅子周围散着解开的绳索，还有比Kyuuka哥哥身边那些陈旧得多的血迹。"
+    new "那个女孩不在哥哥常用的那把椅子上。椅子周围散着解开的绳索，还有比 Kyuuka 哥哥身边那些陈旧得多的血迹。"
 
     old "But Kyuuka didn't see her anywhere. The girl had vanished. Bewildered, he stepped into the room."
-    new "可Kyuuka哪里都没看见她。女孩不见了。他满心困惑，走进了房间。"
+    new "可 Kyuuka 哪里都没看见她。女孩不见了。他满心困惑，走进了房间。"
 
     old "In an instant, she emerged from behind the door and shoved a gun up to his face. The barrel took up almost his entire field of vision."
     new "刹那间，她从门后闪出，把枪抵到他脸上。枪口几乎占满了他的整个视野。"
@@ -49824,7 +49824,7 @@ translate zh_cn strings:
     new "有件事 Katei 已经盘算很久了。他想利用那些没有摄像头的区域，揪出混进来的人。"
 
     old "Before arriving at the tower, he'd been told that footage of hallway A had been erased. That was why he'd been nervous all morning."
-    new "来塔里之前，他听说 A走廊的录像被抹掉了。所以整个上午他都心神不宁。"
+    new "来塔里之前，他听说 A 走廊的录像被抹掉了。所以整个上午他都心神不宁。"
 
     old "But he had to be careful. Opening that folder might've been a bad idea."
     new "但他必须小心。打开那个文件夹，也许并不是个好主意。"
@@ -49857,16 +49857,16 @@ translate zh_cn strings:
     new "Katei 一直在等那一刻到来。正因如此，他冲出监控室时，才没有把门关上。"
 
     old "The footage from hallway A had been erased, but had Xyn accounted for Katei's idea? During that time, another camera had been recording part of the hallway."
-    new "A走廊的录像已经被抹掉，但 Xyn 有没有算到 Katei 这一手？在那段时间里，另一台摄像头录下了走廊的一部分。"
+    new "A 走廊的录像已经被抹掉，但 Xyn 有没有算到 Katei 这一手？在那段时间里，另一台摄像头录下了走廊的一部分。"
 
     old "The computer's webcam, tucked behind one of the monitors. It spent most of the time turned off, but that time, it had been recording the hallway through the open door.{w} Katei had pressed a button behind the camera to begin the recording, and it wasn't a new device in the tower. There was no way Xyn had learned of his plan."
     new "那是电脑的摄像头，藏在其中一台显示器后面。它平时大多关着，可那一次，它正透过敞开的门，录下走廊里的情形。{w} Katei 按下了摄像头背后的按钮开始录像，而这并不是塔里新添的设备。Xyn 不可能得知他的计划。"
 
     old "Katei played the video, his trembling hand advancing it to the time he'd left the room. That had been the only time of the day when he hadn't monitored hallway A, so Xyn must've wanted to hide those few seconds."
-    new "Katei 播放录像，颤抖的手把进度拖到他离开房间的那一刻。那是他当天唯一没有盯着 A走廊的时候，所以 Xyn 想遮掩的，一定就是那几秒。"
+    new "Katei 播放录像，颤抖的手把进度拖到他离开房间的那一刻。那是他当天唯一没有盯着 A 走廊的时候，所以 Xyn 想遮掩的，一定就是那几秒。"
 
     old "The time was before {time=9.} When Katei saw his face disappearing from the video, he let go of the mouse.{w} Then, he saw all he needed to see.{w} Through hallway A, someone he knew passed by. They were pushing a cleaning cart."
-    new "时间停在 {time=9.} 之前。看到自己的脸从画面中消失，Katei 松开了鼠标。{w} 随后，该看的他都看到了。{w} 一个他认识的人推着清洁推车，从 A走廊经过。"
+    new "时间停在 {time=9.} 之前。看到自己的脸从画面中消失，Katei 松开了鼠标。{w} 随后，该看的他都看到了。{w} 一个他认识的人推着清洁推车，从 A 走廊经过。"
 
     old "That was what Xyn had wanted to hide. Finally, he knew the identity of the infiltrator.{w} Ido, the janitor."
     new "Xyn 想遮掩的就是这个。他终于知道了潜入者的身份。{w} 清洁工 Ido。"
@@ -49992,19 +49992,19 @@ translate zh_cn strings:
     new "我明白了。我会试着找一件合适的。"
 
     old "Perfect. We should hurry up before they attack again.{w} If I'm not mistaken, the event for the 15th of next month was hindered. It was going to be a guided tour to cover the last wave of gems, but that can't be done anymore."
-    new "很好。得赶在他们下次动手之前抓紧时间。{w}如果我没记错，下个月15号的活动已经出了状况。原定要办一场导览，介绍最后一批宝石，现在办不成了。"
+    new "很好。得赶在他们下次动手之前抓紧时间。{w}如果我没记错，下个月 15 号的活动已经出了状况。原定要办一场导览，介绍最后一批宝石，现在办不成了。"
 
     old "That's right. It's canceled as of now."
     new "没错。目前已经取消了。"
 
     old "When you find a suitable gemstone, announce it'll be shown on that Thursday. This way, if Xyn doesn't attack beforehand, we'll still solve that problem."
-    new "等找到合适的宝石，就宣布它将在那个周四展出。这样一来，即便Xyn没有提前动手，这个问题也能解决。"
+    new "等找到合适的宝石，就宣布它将在那个周四展出。这样一来，即便 Xyn 没有提前动手，这个问题也能解决。"
 
     old "That's a very good idea. I'll do that."
     new "这个主意很好。就这么办。"
 
     old "Katei nodded slowly. That was what he'd needed the most.{w} The 15th was a Thursday, and also the middle point of the month. That meant that it was the day his work shift would change. In the first half of the month, Katei worked during the night, and in the second half, he worked during the morning.{w} Up until the 15th, he'd be in the tower all night, ready for Xyn's attack. However, he'd also learned Xyn made daylight moves. So, if the attack didn't happen before the 15th, Katei would be present during the event."
-    new "Katei缓缓点头。这正是他最需要的。{w}15号是周四，也正好是月中，也就是说，那天他的班次会调换。上半月Katei值夜班，下半月值早班。{w}15号之前，他整夜都会守在塔里，等着Xyn来袭。不过他也已经知道，Xyn会在白天动手。所以，如果袭击没在15号前发生，Katei也会在活动当天在场。"
+    new "Katei 缓缓点头。这正是他最需要的。{w}15 号是周四，也正好是月中，也就是说，那天他的班次会调换。上半月 Katei 值夜班，下半月值早班。{w}15 号之前，他整夜都会守在塔里，等着 Xyn 来袭。不过他也已经知道，Xyn 会在白天动手。所以，如果袭击没在 15 号前发生，Katei 也会在活动当天在场。"
 
     old "I will do my best to find something appropriate. When it's ready, we'll put it in a prepared cabinet, and you will enable the system on the tower's computer."
     new "我会尽力找一件合适的。准备好之后，我们把它放进预留的展示柜，然后由你在塔里的电脑上启用系统。"
@@ -50016,7 +50016,7 @@ translate zh_cn strings:
     new "不行，那样容易出岔子。改动那些门更容易被人察觉，而且房里的人动作够快的话，还可能在封死之前逃出去。"
 
     old "Katei's voice was stern. He couldn't waver in initiating the plan."
-    new "Katei的语气很严厉。启动这个计划时，他不能有半点动摇。"
+    new "Katei 的语气很严厉。启动这个计划时，他不能有半点动摇。"
 
     old "You think so? I was thinking about a mechanical lock, not a shutter."
     new "你这么觉得？我想的是机械锁，不是卷帘门。"
@@ -50025,16 +50025,16 @@ translate zh_cn strings:
     new "那行不通。他们可以让门一直开着，在门和墙之间塞个硬东西，门就锁不上。我知道我的办法更复杂，但我们不能冒这个险。"
 
     old "All right, we'll talk about it further.{w} I will let Cou know about this when he leaves, and I'll speak to Wis. Is that fine?"
-    new "好，我们再详谈。{w}Cou走的时候我会把这件事告诉他，也会跟Wis说一声。这样可以吗？"
+    new "好，我们再详谈。{w}Cou 走的时候我会把这件事告诉他，也会跟 Wis 说一声。这样可以吗？"
 
     old "Katei nodded after a pause. Cou and Wis were the first people he'd personally investigated, as they shared his job. He couldn't be completely certain, but he really didn't think they were part of Xyn.{w} Katei's shift was about to start, so he bowed and stepped into the tower. As he walked to the security room, he sighed, relieved Lei hadn't put more pressure on him.{w} That would've prevented what he had in mind. It was something only he could do, and it was thanks to a key that had once saved him."
-    new "Katei停顿了一下，才点了点头。Cou和Wis跟他做着同样的工作，是他最先亲自调查的两个人。他无法完全确定，但他实在不觉得他们是Xyn的人。{w}Katei的值班时间快到了，他鞠了一躬，走进塔里。走向监控室时，他松了口气——幸好Lei没有进一步向他施压。{w}否则他心里盘算的事就行不通了。那件事只有他能做到，靠的是一把曾经救过他的钥匙。"
+    new "Katei 停顿了一下，才点了点头。Cou 和 Wis 跟他做着同样的工作，是他最先亲自调查的两个人。他无法完全确定，但他实在不觉得他们是 Xyn 的人。{w}Katei 的值班时间快到了，他鞠了一躬，走进塔里。走向监控室时，他松了口气——幸好 Lei 没有进一步向他施压。{w}否则他心里盘算的事就行不通了。那件事只有他能做到，靠的是一把曾经救过他的钥匙。"
 
     old "It was the 6th of December. Katei had been shut in the security room for a few hours."
-    new "那是12月6日。Katei已经把自己关在监控室里好几个小时。"
+    new "那是 12 月 6 日。Katei 已经把自己关在监控室里好几个小时。"
 
     old "He was staring at the screens, knowing Xyn's attack could come at any time."
-    new "他盯着屏幕，知道Xyn随时可能动手。"
+    new "他盯着屏幕，知道 Xyn 随时可能动手。"
 
     old "Suddenly, an alarm blared. Immediately, he knew they were in the building.{w} But he didn't understand how that could be. Through the monitors, he couldn't see anyone anywhere."
     new "忽然，警报大作。他立刻明白，他们已经进楼了。{w}可他不懂这怎么可能。他把监控画面全看了一遍，哪里都不见人影。"
@@ -50043,34 +50043,34 @@ translate zh_cn strings:
     new "啊，原来如此。安防系统被入侵了。差一点就成功了。"
 
     old "Katei smirked. Before the alarm ceased, he found the anomaly in the system. Xyn had sabotaged it without being noticed."
-    new "Katei冷笑一声。警报还没停，他就找出了系统里的异常。Xyn在无人察觉的情况下动了手脚。"
+    new "Katei 冷笑一声。警报还没停，他就找出了系统里的异常。Xyn 在无人察觉的情况下动了手脚。"
 
     old "When Katei fixed the problem, all the screens updated, and through one, he saw a man in the event room. He looked disconcerted, desperately glancing around him."
-    new "Katei排除故障后，所有画面都刷新了，其中一格画面显示活动室里有个男人。他神色慌张，正拼命四下张望。"
+    new "Katei 排除故障后，所有画面都刷新了，其中一格画面显示活动室里有个男人。他神色慌张，正拼命四下张望。"
 
     old "Katei moved the microphone close to his mouth and turned it on. When he spoke, his voice played everywhere in the building."
-    new "Katei把麦克风移到嘴边，打开开关。他一开口，声音便传遍整栋楼。"
+    new "Katei 把麦克风移到嘴边，打开开关。他一开口，声音便传遍整栋楼。"
 
     old "We knew you would come. The gemstone in front of you was all we needed to draw you here."
     new "我们早就知道你会来。你面前那颗宝石，就足以把你引到这里。"
 
     old "The man looked up, trying to find the source of the audio. Because his face was covered, Katei couldn't tell who he was."
-    new "男人抬起头，想找出声音的来源。他的脸被遮住了，Katei认不出他是谁。"
+    new "男人抬起头，想找出声音的来源。他的脸被遮住了，Katei 认不出他是谁。"
 
     old "Unfortunately, you have been trapped. You won't be able to leave this building."
     new "可惜，你已经被困住了。你出不了这栋楼。"
 
     old "When he heard that, the man ran to the lobby. He disappeared from Katei's sight, but he soon reappeared, dashing toward the staircase."
-    new "听到这话，男人朝大厅跑去。他从Katei的视野里消失，但很快又出现了，正冲向楼梯。"
+    new "听到这话，男人朝大厅跑去。他从 Katei 的视野里消失，但很快又出现了，正冲向楼梯。"
 
     old "It's futile. The way to the second floor is locked, and the elevator has been disabled."
     new "没用的。通往二楼的通道已经锁死，电梯也停用了。"
 
     old "The man ignored Katei's voice and took out a key."
-    new "男人没有理会Katei的声音，掏出一把钥匙。"
+    new "男人没有理会 Katei 的声音，掏出一把钥匙。"
 
     old "Oh, Xyn even has that key? I'm impressed."
-    new "哦，Xyn连那把钥匙都有？真让我佩服。"
+    new "哦，Xyn 连那把钥匙都有？真让我佩服。"
 
     old "With it, he unlocked the door protecting the next floor. However, when he saw the windows, he slowed down, unable to accept it."
     new "他用它打开了通往上一层的门。然而看到那些窗户时，他的脚步慢了下来，无法接受眼前的事实。"
@@ -50079,10 +50079,10 @@ translate zh_cn strings:
     new "哈哈，白费力气！所有窗户都封死了。你逃不掉。"
 
     old "The man didn't give up. Instead, he turned around and ran to where Katei was."
-    new "男人没有放弃，反而转身朝Katei所在的方向跑去。"
+    new "男人没有放弃，反而转身朝 Katei 所在的方向跑去。"
 
     old "He arrived at the security room, slamming into the door behind Katei."
-    new "他冲到监控室，狠狠撞上Katei身后的门。"
+    new "他冲到监控室，狠狠撞上 Katei 身后的门。"
 
     old "This door is perfectly shut. You will not open it."
     new "这扇门关得严严实实。你打不开的。"
@@ -50094,7 +50094,7 @@ translate zh_cn strings:
     new "现在你明白自己的处境了。{w}警报响起时，芦屋那边已经收到通知。不出十分钟他们就会赶到。{w}在那之前，我有件事要告诉你。"
 
     old "Slowly, the man looked up, once again trying to determine where Katei's voice was coming from."
-    new "男人缓缓抬头，又一次想辨明Katei的声音从哪里传来。"
+    new "男人缓缓抬头，又一次想辨明 Katei 的声音从哪里传来。"
 
     old "It is not possible for me to unlock the exit. For that, Ashiya's input is needed.{w} However, I know of a secret way out."
     new "出口不是我一个人能解锁的，那需要芦屋那边介入。{w}不过，我知道一条秘密的出路。"
@@ -50103,7 +50103,7 @@ translate zh_cn strings:
     new "听到这话，男人又站了起来。是他听错了吗？"
 
     old "In this building, there's a hidden door. I have also hidden the key you'll need to unlock it somewhere here.{w} If you don't waste time, you can leave before Ashiya comes.{w} This alarm has never been activated before. I will tell them that a malfunction set it off. If nobody's found when the building is unlocked, they will believe my word.{w} If you want that, there are two conditions you must agree on.{w} You have stolen from us countless times—it is undeniable that Xyn must be a wealthy group. For your liberty, you will provide me with 50 million yen. I believe that is a fair sum.{w} Secondly, you must reveal your identity in front of the cameras.{w} I know you, Xyn. I know a lot more than you think.{w} Ido is the mole; I know where you gather, and I've investigated many of you.{w} Just like I know you, you know me. For that reason, if anything were to happen to me, this recording and all the information I have will be immediately exposed.{w} Do you agree to these conditions?"
-    new "这栋楼里有一扇暗门。开这扇门要用的钥匙，我也藏在了这里的某处。{w}只要你抓紧时间，就能在芦屋赶到之前离开。{w}这道警报以前从未响过。我会告诉他们，是设备故障触发了它。解锁之后若没找到人，他们会信我的话。{w}如果你想这样，就得答应我两个条件。{w}你们从我们这里偷过无数次东西——不可否认，Xyn必定是个财力雄厚的组织。为了你的自由，给我五千万日元。我认为这个数目很公道。{w}第二，你必须在镜头前露脸。{w}我了解你，Xyn。我掌握的比你想象的多得多。{w}Ido是内鬼；我知道你们在哪儿聚集，也调查过你们中的不少人。{w}就像我了解你一样，你也了解我。正因如此，若我出了什么事，这段录音和我手上的所有情报都会立刻公开。{w}这些条件，你答应吗？"
+    new "这栋楼里有一扇暗门。开这扇门要用的钥匙，我也藏在了这里的某处。{w}只要你抓紧时间，就能在芦屋赶到之前离开。{w}这道警报以前从未响过。我会告诉他们，是设备故障触发了它。解锁之后若没找到人，他们会信我的话。{w}如果你想这样，就得答应我两个条件。{w}你们从我们这里偷过无数次东西——不可否认，Xyn 必定是个财力雄厚的组织。为了你的自由，给我五千万日元。我认为这个数目很公道。{w}第二，你必须在镜头前露脸。{w}我了解你，Xyn。我掌握的比你想象的多得多。{w}Ido 是内鬼；我知道你们在哪儿聚集，也调查过你们中的不少人。{w}就像我了解你一样，你也了解我。正因如此，若我出了什么事，这段录音和我手上的所有情报都会立刻公开。{w}这些条件，你答应吗？"
 
     old "The loud voice faded with static. Before the silence could grow uncomfortable, the man nodded.{w} Then, he slowly took off his mask."
     new "洪亮的声音在杂音中渐渐消失。还没等沉默变得尴尬，男人就点了点头。{w}然后，他缓缓摘下面罩。"
@@ -50112,16 +50112,16 @@ translate zh_cn strings:
     new "哥……{w=0.2}哥？"
 
     old "When Katei saw his brother's face, he snapped out of his daydream."
-    new "看到哥哥的脸，Katei才从白日梦里回过神来。"
+    new "看到哥哥的脸，Katei 才从白日梦里回过神来。"
 
     old "It was going to work; Lei hadn't suspected him at all. After going over his plan and stepping into the security room, he reassured himself."
-    new "这计划行得通，Lei丝毫没起疑。他把计划在心里过了一遍，走进监控室，又给自己打了打气。"
+    new "这计划行得通，Lei 丝毫没起疑。他把计划在心里过了一遍，走进监控室，又给自己打了打气。"
 
     old "Katei got home and took something out of a drawer. He finally had a use for it."
-    new "Katei回到家，从抽屉里取出一样东西。它终于能派上用场了。"
+    new "Katei 回到家，从抽屉里取出一样东西。它终于能派上用场了。"
 
     old "All staff members were often checked despite their positions, and they had to leave their phones behind before beginning their work.{w} That was the reason Katei had set an alarm so early."
-    new "无论职位高低，员工都常被抽查，上班前还必须把手机留在外面。{w}正因如此，Katei才把闹钟定得那么早。"
+    new "无论职位高低，员工都常被抽查，上班前还必须把手机留在外面。{w}正因如此，Katei 才把闹钟定得那么早。"
 
     old "Before the sun had risen, he was outside the tower."
     new "太阳还没升起，他已经站在了塔外。"
@@ -50133,7 +50133,7 @@ translate zh_cn strings:
     new "几个小时过去，他离开监控室，沿着走廊走去。{w}他进了储藏室，没多久又出来了。"
 
     old "He had seen Ido cleaning those hallways countless times. He knew Ido was given multiple keys, which he often had at the front of the cleaning cart.{w} Katei waited for Ido to exit the building. Snow had just stopped falling, and Ashiya always wanted to keep the plaza outside the tower free of any buildup."
-    new "他无数次见过Ido打扫那几条走廊。他知道Ido手上有好几把钥匙，平时总放在清洁车的前头。{w}Katei等到Ido离开大楼。雪刚停，而芦屋一向要求塔外的广场保持整洁，不留积雪。"
+    new "他无数次见过 Ido 打扫那几条走廊。他知道 Ido 手上有好几把钥匙，平时总放在清洁车的前头。{w}Katei 等到 Ido 离开大楼。雪刚停，而芦屋一向要求塔外的广场保持整洁，不留积雪。"
 
     old "That was when Katei walked to the cleaning room. The cart was there—Ido didn't always bring it with him, so he examined it carefully. However, he was surprised to find what he wanted on one of the shelves instead. It was the key he needed."
     new "就在这时，Katei 走向清洁间。推车就放在那里——Ido 并不总把它随身带着，于是他仔细查看了一番。没想到，他要找的东西反而放在架子上。那正是他需要的那把钥匙。"
@@ -50403,7 +50403,7 @@ translate zh_cn strings:
     new "不。我们知道的已经够多了。"
 
     old "Ashiya said they will pick it up tomorrow as opposed to having it brought. We know that means the source is established and from Yushibana. It was found on the 27th, so that Ashiya will already have it tomorrow confirms it's currently here.{w} There are a few established points in contact with Ashiya, but not many. There are a couple of amateur collectors that try to sell all their findings to them. If it was found on the 27th and Ashiya already knew they would obtain it yesterday, it's likely they were immediately called about it in hopes they'd buy it.{w} The 27th is a Sunday, the day Gan closes his shop to go to the caves. It's highly possible it was him who found it. It was also given a name before Ashiya obtained it, which is something he has done in the past."
-    new "芦屋那边说，明天会自己来取，而不是让人送过去。这就说明货源已经确定，而且出自丰花。东西是27号被发现的，芦屋明天就能拿到手，可见它眼下就在这里。{w} 与芦屋有往来的固定卖家不多，只有几位业余收藏家，挖到什么都会想卖给他们。如果东西是27号发现的，而芦屋昨天就已经知道能拿到，那多半是有人发现后立刻打电话通知，指望他们买下。{w} 27号是周日，正是 Gan 关店去山洞的日子。发现它的人极有可能就是他。而且这东西在芦屋拿到之前就已经有了名字——这种事他以前也干过。"
+    new "芦屋那边说，明天会自己来取，而不是让人送过去。这就说明货源已经确定，而且出自丰花。东西是 27 号被发现的，芦屋明天就能拿到手，可见它眼下就在这里。{w} 与芦屋有往来的固定卖家不多，只有几位业余收藏家，挖到什么都会想卖给他们。如果东西是 27 号发现的，而芦屋昨天就已经知道能拿到，那多半是有人发现后立刻打电话通知，指望他们买下。{w} 27 号是周日，正是 Gan 关店去山洞的日子。发现它的人极有可能就是他。而且这东西在芦屋拿到之前就已经有了名字——这种事他以前也干过。"
 
     old "...I understand. We don't know how it looks, though.{w} Should Ido try to obtain that information?"
     new "……我明白了。不过，我们还不知道它长什么样。{w} 要不要让 Ido 去打听一下？"
@@ -50445,7 +50445,7 @@ translate zh_cn strings:
     new "计划很简单。{w} Atase 要冒充芦屋的人。为了以后不容易被认出来，他的外形得稍微伪装一下；声音方面，他也有办法改变。"
 
     old "On November 30th, snow began to fall. Xyn had been preparing their move, and Ashiya did the same."
-    new "11月30日，雪开始飘落。Xyn 一直在为行动做准备，芦屋那边也一样。"
+    new "11 月 30 日，雪开始飘落。Xyn 一直在为行动做准备，芦屋那边也一样。"
 
     old "Minutes before {time=21}, a car parked outside Musashi Gemstones. Atase emerged from inside it, wearing a long coat.{w} Stepping into the snow, he approached the bright window, leaving the prints of a new pair of shoes behind."
     new "{time=21} 前几分钟，一辆车停在武藏宝石门外。Atase 穿着长外套，从车里下来。{w} 他踏进雪中，朝那扇明亮的橱窗走去，身后留下一串新鞋的脚印。"
@@ -50682,7 +50682,7 @@ translate zh_cn strings:
     new "在家里，Lei 还没能平静下来。武藏宝石有个小女孩死了，她已经得知了初步情况。"
 
     old "Xyn had impersonated Ashiya. Yet again, they had possessed confidential information to carry out their plan."
-    new "Xyn冒充了芦屋的人。他们又一次掌握了机密情报，才得以实施计划。"
+    new "Xyn 冒充了芦屋的人。他们又一次掌握了机密情报，才得以实施计划。"
 
     old "However, they hadn't known about the second Sekimeiya. After being given one, they had released a potent gas in the small shop which had put everyone to sleep."
     new "可他们并不知道还有第二个 Sekimeiya。拿到其中一个后，他们在小店里释放了强效气体，让所有人都昏睡过去。"
@@ -50697,10 +50697,10 @@ translate zh_cn strings:
     new "你们捅的篓子可不小。"
 
     old "Atase and Faiten had explained the events to his boss. They'd managed to slip away and safely arrived at the meeting place."
-    new "Atase和Faiten已经向老板说明了经过。他们设法脱身，平安抵达了会合地点。"
+    new "Atase 和 Faiten 已经向老板说明了经过。他们设法脱身，平安抵达了会合地点。"
 
     old "Jiro looked stern. He wasn't a man to grow uncontrollably angry, but his eyes showed how displeased he was."
-    new "Jiro神情严峻。他不是那种会任由怒火失控的人，但眼里已写满了不快。"
+    new "Jiro 神情严峻。他不是那种会任由怒火失控的人，但眼里已写满了不快。"
 
     old "Are you convinced you won't be tracked here?"
     new "你确定他们不会追到这里来？"
@@ -50733,7 +50733,7 @@ translate zh_cn strings:
     new "……可那不是我们的错。我们都是按计划行事的。"
 
     old "You're right. All you did was draw the police to you and lose the Sekimeiya. You both should've been arrested, but now you're going to land us all in hot water."
-    new "说得对。你们做的，不过是把警察引到自己身上，再把Sekimeiya弄丢。你们俩本该被抓进去，可现在你们要把我们全都拖下水。"
+    new "说得对。你们做的，不过是把警察引到自己身上，再把 Sekimeiya 弄丢。你们俩本该被抓进去，可现在你们要把我们全都拖下水。"
 
     old "...{w}I don't think I'll be recognized."
     new "……{w}我想不会有人认出我吧。"
@@ -50742,7 +50742,7 @@ translate zh_cn strings:
     new "Atase，闭嘴。你也许已经完了。"
 
     old "I'm going to ask you the same thing I did once already. Did everything truly go as planned on the 24th?"
-    new "有件事我之前已经问过你了，现在再问一遍。24号那天，一切真的都照计划走了吗？"
+    new "有件事我之前已经问过你了，现在再问一遍。24 号那天，一切真的都照计划走了吗？"
 
     old "Y-Yes. Why are you asking this again?"
     new "是、是的。为什么又问这个？"
@@ -50757,7 +50757,7 @@ translate zh_cn strings:
     new "你嘴上这么说，可那些记录已经被我们抹掉了。{w}我不知道你那边到底在搞什么鬼，但刚才发生的事不能就这么算了。现在你因为闹出人命被追捕，警察还拦了你们的车。到这一步，你们两个基本上就是弃子。"
 
     old "Atase couldn't believe what he was hearing. He'd been part of Xyn for many years, and he'd never been told something like that."
-    new "Atase不敢相信自己的耳朵。他在Xyn里待了这么多年，从没听过这样的话。"
+    new "Atase 不敢相信自己的耳朵。他在 Xyn 里待了这么多年，从没听过这样的话。"
 
     old "...Then what should we do?"
     new "……那我们该怎么办？"
@@ -50775,7 +50775,7 @@ translate zh_cn strings:
     new "我凭什么帮你们？我们第一次败在芦屋手上，就是你们害的。我不会为你们冒这种险。从今往后，凡是跟你们沾边的事都会麻烦得要命。"
 
     old "...What about the Sekimeiya?"
-    new "……那Sekimeiya呢？"
+    new "……那 Sekimeiya 呢？"
 
     old "What about it?"
     new "它怎么了？"
@@ -50784,7 +50784,7 @@ translate zh_cn strings:
     new "我们……还要对它做些什么吗？"
 
     old "Jiro didn't have an immediate answer for that question."
-    new "Jiro一时答不上来。"
+    new "Jiro 一时答不上来。"
 
     old "Did you see it?"
     new "你见到它了？"
@@ -50799,7 +50799,7 @@ translate zh_cn strings:
     new "大概比这根手指长一点。"
 
     old "Jiro was pensive for a while. His plan had been so close to working, but he couldn't blindly throw out a new move."
-    new "Jiro沉思了一会儿。他的计划本来差一点就成功了，但他不能贸然再出新招。"
+    new "Jiro 沉思了一会儿。他的计划本来差一点就成功了，但他不能贸然再出新招。"
 
     old "Go home for now.{w} Atase, I want you here tomorrow at {time=14.}"
     new "先回家去吧。{w}Atase，明天{time=14.}我要你到这里来。"
@@ -50814,7 +50814,7 @@ translate zh_cn strings:
     new "Atase 回到家时已是深夜。他独居多年，不必担心吵醒谁。{w}他做的第一件事，就是查看最近的新闻。"
 
     old "As he'd been told, he came across an article from the 24th of November. Someone had escaped from a prison cell, but the story was enigmatic.{w} It hadn't been him; as he'd said, he had been in Ashiya Tower at the time. However, he couldn't help but feel that the man in the attached picture did strangely resemble him."
-    new "他按吩咐去查，翻到了一篇11月24日的报道。有人从牢房里逃了出来，但报道写得语焉不详。{w}那并不是他；正如他所说，当时他人在芦屋塔。然而，他忍不住觉得，报道所附照片里的那个男人，竟和他莫名地相似。"
+    new "他按吩咐去查，翻到了一篇 11 月 24 日的报道。有人从牢房里逃了出来，但报道写得语焉不详。{w}那并不是他；正如他所说，当时他人在芦屋塔。然而，他忍不住觉得，报道所附照片里的那个男人，竟和他莫名地相似。"
 
     old "When the sun rose, Atase still hadn't managed to fall asleep."
     new "直到太阳升起，Atase 始终没能睡着。"
@@ -50850,7 +50850,7 @@ translate zh_cn strings:
     new "附和芦屋说法的人多得惊人。看来 Sekimeiya 的活动声势越来越大，外界的兴趣相当浓厚。"
 
     old "Do you remember what Ido was told? Katei Kuiji's information was real, and he said they're doing their best to catch us before the 15th. They were sending the Sekimeiya to the tower, expecting our attack before the event."
-    new "还记得 Ido 打听到的话吗？Katei Kuiji 的情报是真的，他说他们正竭尽全力要在15号之前抓住我们。他们把 Sekimeiya 送进塔里，就是料到我们会在活动之前动手。"
+    new "还记得 Ido 打听到的话吗？Katei Kuiji 的情报是真的，他说他们正竭尽全力要在 15 号之前抓住我们。他们把 Sekimeiya 送进塔里，就是料到我们会在活动之前动手。"
 
     old "There was a knock at the door."
     new "门外传来敲门声。"
@@ -50928,7 +50928,7 @@ translate zh_cn strings:
     new "他想出了一个试探的办法。为了确认原先的程序是否还在，他在那个路径上放了一个不同的文件。它一旦被执行，就会向一台网络服务器发送请求，然后自行删除。{w}请求已经收到，Jiro 由此知道再次感染芦屋的电脑是可行的。然而，他迟迟下不了决心。"
 
     old "The event will be on the 15th, but until then, it seems the Sekimeiya will be in the event room, merely locked inside a cabinet. Nothing we can do should involve breaking it open.{w} It'll be there for two weeks; they definitely expect our attack, and they think it'll happen during any night.{w} You said the cabinet looks different than all the others, right? It was prepared specifically for this, and the computer was cleaned up. I'll repeat that Katei Kuiji said their intent is to catch us before the 15th.{w} There's one more thing that caught my attention. You were told that they'd only made one key for the day of the event. This means the key will be used on the 15th."
-    new "活动在15号举行。在那之前，Sekimeiya 似乎会一直放在活动室，就锁在展示柜里。我们无论做什么，都不该走撬柜子这条路。{w}它要在那里放两个星期；他们显然料到我们会动手，而且认为会在某一个夜里发生。{w}你说过，那个展示柜和别的都不一样，对吧？它是为这次活动专门准备的，电脑也清理过了。我再重复一遍，Katei Kuiji 说他们的打算是在15号之前抓住我们。{w}还有一点让我在意。你听说他们只为活动当天配了一把钥匙。这意味着那把钥匙会在15号用上。"
+    new "活动在 15 号举行。在那之前，Sekimeiya 似乎会一直放在活动室，就锁在展示柜里。我们无论做什么，都不该走撬柜子这条路。{w}它要在那里放两个星期；他们显然料到我们会动手，而且认为会在某一个夜里发生。{w}你说过，那个展示柜和别的都不一样，对吧？它是为这次活动专门准备的，电脑也清理过了。我再重复一遍，Katei Kuiji 说他们的打算是在 15 号之前抓住我们。{w}还有一点让我在意。你听说他们只为活动当天配了一把钥匙。这意味着那把钥匙会在 15 号用上。"
 
     old "Oh, yes. He said he'd let me be the first to touch it and warned me to be very gentle."
     new "啊，对。他说会让我第一个摸它，还叮嘱我要非常小心。"
@@ -50940,7 +50940,7 @@ translate zh_cn strings:
     new "两名部下都听得聚精会神，渐渐明白了 Jiro 的意思。"
 
     old "If we're going to attack, there are many reasons why it should be on the very day of the event. Now that Ashiya are putting so much effort into this, we can't follow along with their expectations.{w} ...And there's another important reason why we shouldn't try to steal the Sekimeiya any day before the 15th.{w} Since the announcement, Ashiya haven't stopped building excitement for this mysterious gemstone; they're likely being excessive on purpose. Today, the Sekimeiya's value is already greater than yesterday's. Every day it's kept as a mystery, Ashiya are artificially inflating its value.{w} On the 15th, the Sekimeiya's value will be the highest it can be. That is when we want it."
-    new "既然要动手，就有很多理由说明该选在活动当天。芦屋现在投入了这么多心力，我们偏不能顺着他们的预想来。{w}……而且还有一个重要的理由，说明我们不该在15号之前的任何一天去偷 Sekimeiya。{w}自公布以来，芦屋一直在为这块神秘宝石造势，恐怕是故意做得过头。今天 Sekimeiya 的价值已经超过昨天。它每多神秘一天，芦屋就在人为地抬高它的价值。{w}到15号，Sekimeiya 的价值会达到顶点。那才是我们下手的时候。"
+    new "既然要动手，就有很多理由说明该选在活动当天。芦屋现在投入了这么多心力，我们偏不能顺着他们的预想来。{w}……而且还有一个重要的理由，说明我们不该在 15 号之前的任何一天去偷 Sekimeiya。{w}自公布以来，芦屋一直在为这块神秘宝石造势，恐怕是故意做得过头。今天 Sekimeiya 的价值已经超过昨天。它每多神秘一天，芦屋就在人为地抬高它的价值。{w}到 15 号，Sekimeiya 的价值会达到顶点。那才是我们下手的时候。"
 
     old "...How would we actually get it, though? It will always be guarded when the cabinet's open, and there's a security camera in the room."
     new "……可我们究竟要怎么拿到它？柜子打开的时候，它一定有人看守，而且活动室里还装着监控摄像头。"
@@ -51039,7 +51039,7 @@ translate zh_cn strings:
     new "……还不止这些。我们还要做一件事，把怀疑从 Ido 身上引开。{w} 毕竟，就算计划成功，我们也还没完全脱身。遭到这么大规模的袭击后，芦屋真的会相信什么都没丢吗？如果他们谨慎些，或许不会信，最后还是会找到真正的 Sekimeiya。{w} 所以，我们要给他们一个相信的理由。{w} 他们的注意力会放在 Sekimeiya 上；那才是他们预期会被下手的目标，而他们采取的戒备显然也围绕着它——新的展示柜和只有一把钥匙就是证明。相比之下，去针对另一个展室，麻烦会小得多。{w} 早上活动开始前，监控会有人盯着。但摄像头比监视器多，同一时间只会显示走廊和少数几个水晶展室，对吧，Ido？"
 
     old "...Yes. I've never seen the smaller one in hallway A being displayed. It's normally just the hallway."
-    new "……对。我从没见过 A走廊里那台小一点的摄像头画面被调出来。平时只显示走廊。"
+    new "……对。我从没见过 A 走廊里那台小一点的摄像头画面被调出来。平时只显示走廊。"
 
     old "Exactly. This means that if you put all the gems there into a case, you won't be seen. We would usually never do this, as it makes you the only suspect, but this isn't an issue this time.{w} The curtains aren't raised until {time=9:10}, so you'll leave all of them down. You'll also leave the case in the room, in the corner beneath the camera, so that we can have a visitor be there when the smoke is released, crouching right as it happens. If they keep their head near the floor as they exit the tower with the case, they won't fall unconscious.{w} Two minutes after the smoke has been released, he will attempt to flee. This will make Ashiya think their expectations were subverted and that the failed attack had that room as its final target.{w} ...I doubt Faiten will be willing to take this job under any circumstances, but I'll find the right person without telling them the full extent of the plan."
     new "正是如此。也就是说，只要你把那里的宝石全装进箱子，就不会被拍到。平时我们绝不会这么做，因为那样你就成了唯一的嫌疑人，但这次没关系。{w} 遮布要到 {time=9:10} 才会拉起，所以你要让它们一直垂着。你还要把箱子留在那个房间里，放在摄像头下方的角落。这样烟雾释放时，我们可以安排一名访客正好在场，并在那一刻蹲下。只要他带着箱子离开塔时把头贴近地面，就不会昏过去。{w} 烟雾释放两分钟后，他会尝试逃走。这会让芦屋以为他们的预想落空了，以为那场失败的袭击最终针对的其实是那个房间。{w} ……我怀疑 Faiten 无论如何都不肯接这活，但我会找到合适的人，并且不把计划的全部内容告诉他。"
@@ -51087,13 +51087,13 @@ translate zh_cn strings:
     new "这套系统是 Katei 设计的，他知道 Xyn 无法访问塔里的电脑。如果他改动系统，让警报在那个时候自动触发，不会有人知道。{w} 他可以把 Xyn 困在塔里，并亲自接管他们计划的剩余部分。此外，Katei 触发警报还有另一个理由：在他介入之前先帮 Xyn 一把。他们的计划唯一可能失败的地方，就是外面的人不顾烟雾迅速冲进大楼。而警报恰好能阻止这种事。"
 
     old "Katei's initial idea was promising, and he could develop it further.{w} Xyn would disable the hallway A cameras, where the security room and the storeroom were. That meant that before the attack, Katei could quickly go to the lobby to discuss what to do during the event with the police. That would be the last recording of hallway A.{w} Upon seeing the smoke, everyone would rapidly evacuate, unaware that the alarm was soon to be activated. Then, during the chaos, Katei would reenter the hallway."
-    new "Katei 最初的想法很有前景，而且他还能进一步完善。{w} Xyn 会关掉 A走廊的摄像头，而监控室和储藏室都在那边。这意味着，在袭击发生前，Katei 可以迅速去大厅，与警察商量活动期间该如何应对。那会成为 A走廊的最后一段录像。{w} 一看到烟雾，所有人都会迅速疏散，没人知道警报即将启动。随后，在混乱之中，Katei 会重新进入走廊。"
+    new "Katei 最初的想法很有前景，而且他还能进一步完善。{w} Xyn 会关掉 A 走廊的摄像头，而监控室和储藏室都在那边。这意味着，在袭击发生前，Katei 可以迅速去大厅，与警察商量活动期间该如何应对。那会成为 A 走廊的最后一段录像。{w} 一看到烟雾，所有人都会迅速疏散，没人知道警报即将启动。随后，在混乱之中，Katei 会重新进入走廊。"
 
     old "That would no longer be caught by the cameras. As he'd heard Xyn's discussion, he knew that by crawling, he would avoid falling unconscious.{w} He knew what Atase's movements would be—the alarm wouldn't influence them. He would go to the cleaning room, so Katei had the opportunity to take the Sekimeiya out of the cabinet if it was unlocked. If it wasn't, he'd go take it from the cleaning cart after Atase finished his job."
     new "这样便不会再被摄像头拍到。他听过 Xyn 的商议，知道只要匍匐爬行，就能避免失去意识。{w} 他清楚 Atase 的行动会如何展开——警报不会改变那些步骤。Atase 会去清洁间，因此只要展示柜未上锁，Katei 就有机会取出 Sekimeiya。若柜子锁着，他就等 Atase 做完清洁，再从清洁车里取走。"
 
     old "Then, he could rapidly go to the storeroom and leave the Sekimeiya behind the movable wall. Lei had told him it couldn't be kept at a warm temperature, but the storeroom's corridor was colder than the rest of the tower due to its lack of insulation and air conditioning.{w} Lastly, he would leave using his unique key. Everyone would be in front of the entrance, so he wouldn't be seen stepping out of the building. Then, he would appear from behind them, as if he had evacuated, which hallway A's camera would corroborate."
-    new "接着，他可以迅速前往储藏室，把 Sekimeiya 留在可移动墙后面。Lei 告诉过他，Sekimeiya 不能保存在温暖的环境中；储藏室的走廊没有隔热层，也没有空调，因此比塔内其他地方更冷。{w} 最后，他会用自己的专属钥匙离开。所有人都会聚在入口前，所以没人会看见他走出大楼。然后，他会从人群后方现身，仿佛自己也是刚撤离出来，而 A走廊的摄像头会印证这一点。"
+    new "接着，他可以迅速前往储藏室，把 Sekimeiya 留在可移动墙后面。Lei 告诉过他，Sekimeiya 不能保存在温暖的环境中；储藏室的走廊没有隔热层，也没有空调，因此比塔内其他地方更冷。{w} 最后，他会用自己的专属钥匙离开。所有人都会聚在入口前，所以没人会看见他走出大楼。然后，他会从人群后方现身，仿佛自己也是刚撤离出来，而 A 走廊的摄像头会印证这一点。"
 
     old "Nobody would be in the security room, so after twelve hours, the shutter would open. Then, someone inside the building would be guaranteed to be a member of Xyn and responsible for triggering the alarm."
     new "监控室里不会有人，因此十二小时后，卷帘门会打开。届时，楼内必定会有一个 Xyn 成员，而警报正是由他触发的。"
@@ -51150,7 +51150,7 @@ translate zh_cn strings:
     new "芦屋塔开门时，在外等候的只有 Atase 一人。天这么冷，他却穿得很单薄。"
 
     old "He bowed at the receptionist and stepped in slowly. A man walked up to him, asking for his ticket. After showing it and confirming that he didn't have a phone, he stepped to the hallway B door."
-    new "他向接待员鞠了一躬，缓缓走入。一名男子迎上来，请他出示门票。他出示了门票，又确认自己没有带手机，然后走到 B走廊门口。"
+    new "他向接待员鞠了一躬，缓缓走入。一名男子迎上来，请他出示门票。他出示了门票，又确认自己没有带手机，然后走到 B 走廊门口。"
 
     old "It was very early in the morning. For a while, all he heard was the receptionist shuffling a bunch of papers behind the desk."
     new "这时天还很早。有好一阵子，他耳边只有接待员在柜台后翻动一叠文件的窸窣声。"
@@ -51201,7 +51201,7 @@ translate zh_cn strings:
     new "那么，她是谁？{w} Atase 很快就会知道。"
 
     old "At {time=9}, the door to hallway B opened. Through it came Naomi Cabca, who gave a brief explanation of the event.{w} It was time. Only four minutes were left."
-    new "到了{time=9}，B走廊的门打开了。Naomi Cabca 从门里走出来，简短地说明了活动内容。{w} 时候到了。只剩四分钟。"
+    new "到了{time=9}，B 走廊的门打开了。Naomi Cabca 从门里走出来，简短地说明了活动内容。{w} 时候到了。只剩四分钟。"
 
     old "Quietly, the three people at the front of the line stepped into the hallway and were drawn to the room in the middle."
     new "队伍最前面的三人悄无声息地走进走廊，朝中间的房间走去。"
@@ -51246,7 +51246,7 @@ translate zh_cn strings:
     new "众人相继倒下后，一阵令人不安的死寂笼罩了房间。{w}外面究竟发生了什么？人都撤走了吗？宝石已经装进手提箱带出去了吗？Atase 不得不等上几秒，确认没有一个人还醒着。"
 
     old "He heard someone running through hallway A. It must have been the man with the gemstones, but why? Two minutes hadn't passed yet."
-    new "他听见有人从 A走廊跑过。那应该是带着宝石的那个男人，可为什么？两分钟明明还没到。"
+    new "他听见有人从 A 走廊跑过。那应该是带着宝石的那个男人，可为什么？两分钟明明还没到。"
 
     old "Atase's eyes widened. What the hell was that sound?"
     new "Atase 睁大了眼睛。那到底是什么声音？"
@@ -51261,7 +51261,7 @@ translate zh_cn strings:
     new "他抬起头，简直不敢相信自己还在同一个地方。天花板上透下的光所剩无几，墙壁也已暗了下来。"
 
     old "The three people who'd been with him were lying on the floor. Once he knew he could move, he silently stepped to hallway B."
-    new "刚才和他在一起的三个人都躺在地上。确认自己能动了之后，他悄无声息地走向 B走廊。"
+    new "刚才和他在一起的三个人都躺在地上。确认自己能动了之后，他悄无声息地走向 B 走廊。"
 
     old "Again, it was hard to believe it was the same place as before. However, nobody was there.{w} Covering his face, Atase dashed to the cleaning room."
     new "和刚才一样，他几乎无法相信这里还是同一个地方。可这里一个人也没有。{w}Atase 捂住脸，冲进清洁间。"
@@ -51291,7 +51291,7 @@ translate zh_cn strings:
     new "他摸到一块可以滑开的玻璃。随后，他尽量不让手指碰到宝石，把其中一颗取出来，换成了自己带来的那颗。{w}他仍满心惊愕，合上玻璃，放下遮布。"
 
     old "He ran back with the gem in his hands. After locating the door, he moved into hallway B and silently went to the cleaning room."
-    new "他捧着宝石跑回去。找到门后，他进入 B走廊，悄声来到清洁间。"
+    new "他捧着宝石跑回去。找到门后，他进入 B 走廊，悄声来到清洁间。"
 
     old "He dropped the Sekimeiya next to the grenade, and once he was done, Atase rushed back to the event room."
     new "他把 Sekimeiya 放在烟雾弹旁边。做完这些，Atase 便急忙赶回活动室。"
@@ -51348,7 +51348,7 @@ translate zh_cn strings:
     new "尽管没人看见他，他还是若无其事地朝走廊走去。前几天，他一直在琢磨合适的借口，好让自己能在那个时间点离开监控室。"
 
     old "Hallway A was empty, but as soon as Katei entered it, so did someone else. From the lobby came a man with long hair who he'd never seen before.{w} Paying no attention to Katei, he walked forward."
-    new "A走廊空无一人，可 Katei 刚走进去，另一个人也跟着进来了。那是个从大厅走来的长发男人，Katei 从没见过他。{w} 那人看都没看 Katei，径直向前走去。"
+    new "A 走廊空无一人，可 Katei 刚走进去，另一个人也跟着进来了。那是个从大厅走来的长发男人，Katei 从没见过他。{w} 那人看都没看 Katei，径直向前走去。"
 
     old "Behind the handrails, Katei knew the grenades were concealed. However, he couldn't look at them because that footage was going to be reviewed."
     new "Katei 知道栏杆后面藏着烟雾弹。可他不能朝那边看，因为这段录像之后会被人查看。"
@@ -51357,7 +51357,7 @@ translate zh_cn strings:
     new "Katei 不能分神。他表情自然地迈步走进大厅。"
 
     old "The room was full of people. All the visitors formed a line behind hallway B, while police officers conversed with Ashiya's guard.{w} Dote and Asfu, Katei's co-workers, greeted him with a smile. Their job was to uncover the cabinets in most of the crystal rooms, but they knew very few people there that day wanted to see those."
-    new "大厅里挤满了人。参观者都在B走廊后面排队，警察则与芦屋的警卫交谈。{w} Katei 的同事 Dote 和 Asfu 笑着向他打招呼。他们的职责是掀开大部分水晶展室里展示柜的遮布，但他们知道，今天在场的人里几乎没有谁想看那些东西。"
+    new "大厅里挤满了人。参观者都在 B 走廊后面排队，警察则与芦屋的警卫交谈。{w} Katei 的同事 Dote 和 Asfu 笑着向他打招呼。他们的职责是掀开大部分水晶展室里展示柜的遮布，但他们知道，今天在场的人里几乎没有谁想看那些东西。"
 
     old "One more person reacted to Katei's arrival: the janitor. However, only Katei noticed it, as Ido looked away immediately."
     new "还有一个人对 Katei 的到来有所反应：那个清洁工。不过，察觉到这一点的只有 Katei——Ido 立刻就移开了视线。"
@@ -51369,7 +51369,7 @@ translate zh_cn strings:
     new "Katei 的计划未必成功，但他本人不会有危险。烟雾一旦释放，他也许就再没机会回到走廊里了。要是有人示意他撤离，他就不能回头。{w} 不过这无所谓；袭击不会算到他头上，Xyn 的计划照样会失败。再说，他大可以先悄悄溜到外面，再从储藏室绕回楼里。"
 
     old "The time passed faster than Katei had imagined. All of a sudden, he noticed the light in hallway A disappear."
-    new "时间过得比 Katei 预想的快。忽然间，他注意到A走廊的灯光消失了。"
+    new "时间过得比 Katei 预想的快。忽然间，他注意到 A 走廊的灯光消失了。"
 
     old "Wh-What's this!?"
     new "这、这是什么！？"
@@ -51432,7 +51432,7 @@ translate zh_cn strings:
     new "他重新回到走廊。一切都在按计划进行，可他的呼吸急促得怎么也平复不下来。"
 
     old "The other Sekimeiya would be in the cleaning cart. Katei only had to be in the tower for a few more seconds.{w} Hallway C was still being recorded, so he skittered to the lobby. However, on the way, he abruptly stopped himself."
-    new "另一个 Sekimeiya 应该在清洁推车里。Katei 只需在塔里再待几秒。{w} C走廊仍在录像范围之内，于是他快步溜向大厅。可走到半路，他猛地停住了。"
+    new "另一个 Sekimeiya 应该在清洁推车里。Katei 只需在塔里再待几秒。{w} C 走廊仍在录像范围之内，于是他快步溜向大厅。可走到半路，他猛地停住了。"
 
     old "He stared at his hands in confusion. ...What had happened? There was no glow there.{w} It didn't make any sense: he could feel the Sekimeiya's touch, but it didn't look like it was there."
     new "他困惑地盯着自己的双手。……怎么回事？那里没有光芒。{w} 这说不通：他分明能感觉到 Sekimeiya 的触感，却看不出它就在手里。"
@@ -51447,7 +51447,7 @@ translate zh_cn strings:
     new "是自己弄坏它了吗？他紧张得冒出一身冷汗，于是改用自己的西装轻轻裹住 Sekimeiya，免得直接碰到它。"
 
     old "The view of hallway B was identical: not much could be seen a few steps ahead."
-    new "B走廊的景象也一样：往前几步就什么都看不清了。"
+    new "B 走廊的景象也一样：往前几步就什么都看不清了。"
 
     old "Atase had surely left the cleaning room already. Slowly, Katei turned its doorknob."
     new "Atase 肯定早就离开清洁间了。Katei 缓缓转动了门把手。"
@@ -51480,7 +51480,7 @@ translate zh_cn strings:
     new "Katei 僵在原地，把全身上下的口袋翻了个遍。{w}钥匙不在。{w}没有那把钥匙，他根本无路可逃。他急切地翻看手里所有的钥匙，却没有一把带着他最想摸到的那种锈迹。"
 
     old "He realized that he must have dropped it.{w} He didn't keep it with the others, and he'd verified that he had it in the security room. Therefore, he'd dropped it in hallway A, when he'd been crawling toward the event room. Since his pocket had been so close to the floor, he hadn't noticed the sound of it falling out."
-    new "他意识到钥匙一定是掉在路上了。{w}那把钥匙他从不与其他钥匙放在一起，而且在监控室里还确认过自己带着它。那么，就是在他爬向活动室时掉在了A走廊。{w}口袋离地面那么近，钥匙滑出去的声音他自然没能听见。"
+    new "他意识到钥匙一定是掉在路上了。{w}那把钥匙他从不与其他钥匙放在一起，而且在监控室里还确认过自己带着它。那么，就是在他爬向活动室时掉在了 A 走廊。{w}口袋离地面那么近，钥匙滑出去的声音他自然没能听见。"
 
     old "F-Fuck! No!"
     new "混、混蛋！不可能！"
@@ -51522,7 +51522,7 @@ translate zh_cn strings:
     new "趴在地上的 Katei 被一阵冰冷的恐惧吞没。他被人算计了——除此之外没有别的解释。"
 
     old "Two doors blocked his view into hallway A, but he was scared to leave. Xyn must've been there."
-    new "两道门挡住了他望向 A走廊的视线，可他又不敢离开。Xyn 一定就在那边。"
+    new "两道门挡住了他望向 A 走廊的视线，可他又不敢离开。Xyn 一定就在那边。"
 
     old "Katei waited. Were they going to come now that they'd defeated him?"
     new "Katei 等待着。既然对方已经击败了他，现在会过来吗？"
@@ -51537,7 +51537,7 @@ translate zh_cn strings:
     new "走廊里有人。{w}他缓缓起身，走出秘密通道，握住了门把手。"
 
     old "Hallway A was still dark, but a bit more light had begun to pass through the smoke cover. That was how he saw a human figure walking to the lobby as it carried his suitcase."
-    new "A走廊依旧昏暗，但已有微光透过烟雾。借着这点光，他看见一个人影提着他的行李箱，正朝大厅走去。"
+    new "A 走廊依旧昏暗，但已有微光透过烟雾。借着这点光，他看见一个人影提着他的行李箱，正朝大厅走去。"
 
     old "It was Naomi, one of the people he was certain had fallen unconscious. Given the conversations he'd heard, Katei knew she wasn't working with Xyn."
     new "那是 Naomi——他本以为肯定已经昏迷的几个人之一。从听来的那些对话判断，Katei 知道她没有和 Xyn 一伙。"
@@ -51546,7 +51546,7 @@ translate zh_cn strings:
     new "他立刻追到她身后。必须赶在所有人醒来之前和她谈一谈。{w}然而 Naomi 一听到他的动静，便猛地跑起来，想要甩开他。"
 
     old "When Katei set foot in the lobby, Naomi was nowhere to be seen. The hallway B door was slightly closed, but he couldn't rush. She could easily have been hiding behind the desk or in the room below."
-    new "Katei 踏进大厅时，Naomi 已不见踪影。B走廊的门半掩着，但他不能贸然冲过去。她完全可能藏在柜台后，或是楼下那间房里。"
+    new "Katei 踏进大厅时，Naomi 已不见踪影。B 走廊的门半掩着，但他不能贸然冲过去。她完全可能藏在柜台后，或是楼下那间房里。"
 
     old "He stepped forward slowly. His goal was to find Naomi as soon as possible—to learn how much she knew, what had happened, what she intended to do, and to retrieve the suitcase."
     new "他缓步向前。当务之急是尽快找到 Naomi——弄清她知道多少、发生了什么、她打算怎么做，还要夺回行李箱。"
@@ -51618,13 +51618,13 @@ translate zh_cn strings:
     new "她一时说不出话，只看见地上躺着刚认识不久的两个人——Atsuki 和 Shiroya。{w}可第三个人呢……？他们身边本来还有个男人，Naomi 却找不到他。"
 
     old "She grabbed her glasses from the floor. Immediately, her sight blackened, as the smoke had covered the lenses. Trying not to inhale what lingered of it in the air, she slowly staggered to hallway A, wondering how long she'd been asleep and cleaning her glasses with her sleeves."
-    new "她从地上抓起眼镜。镜片被烟熏黑，眼前顿时一暗。她屏住呼吸，尽量不吸入空气中残留的烟雾，一边用袖子擦着镜片，一边踉跄走向 A走廊，心里琢磨着自己究竟昏睡了多久。"
+    new "她从地上抓起眼镜。镜片被烟熏黑，眼前顿时一暗。她屏住呼吸，尽量不吸入空气中残留的烟雾，一边用袖子擦着镜片，一边踉跄走向 A 走廊，心里琢磨着自己究竟昏睡了多久。"
 
     old "Six people had fallen unconscious. When the smoke was released, Naomi had been looking at the cabinet; out of all of them, she'd been the farthest from the source, as everyone else had been next to a grenade.{w} Atase had faked his unconsciousness, meaning that in the event room, Naomi's was the only adult body to be knocked out. Added to the lesser quantity of smoke that she inhaled, she would've been the first to awaken.{w} Because of that, when Katei stepped next to her ears, she was brought back to reality minutes before everyone else."
     new "昏过去的一共六个人。烟雾释放时，Naomi 正在看展示柜；所有人里她离源头最远，因为其他人身边都有一颗烟雾弹。{w}Atase 是装昏的，也就是说，活动室里真正被放倒的成年人只有 Naomi 一个。再加上她吸入的烟雾更少，她本该是最先醒来的。{w}正因如此，当 Katei 的脚步声在她耳边响起时，她比其他人早了几分钟清醒过来。"
 
     old "She couldn't believe the appearance of the hallway. Like in the event room, a dark, sticky coating was everywhere, blocking out the light. Thanks to hallway C's ceiling light, though, she was able to see the storeroom closing."
-    new "走廊的样子让她难以置信。和活动室一样，到处覆着一层黏腻的黑色物质，把光都挡住了。多亏 C走廊的顶灯，她才看见储藏室的门正在合上。"
+    new "走廊的样子让她难以置信。和活动室一样，到处覆着一层黏腻的黑色物质，把光都挡住了。多亏 C 走廊的顶灯，她才看见储藏室的门正在合上。"
 
     old "It had been Katei, hadn't it...? She'd spoken to him a few times, but she'd never gotten a specific impression of him."
     new "那是 Katei 吧……？她和他说过几次话，却对他没什么具体印象。"
@@ -51654,7 +51654,7 @@ translate zh_cn strings:
     new "她放轻脚步，走近那点微光。光来自一只手提箱，两颗宝石似乎都在里面。她缓缓合上箱子，把它带出了房间。"
 
     old "Although she couldn't see anyone, she was able to perceive Katei nearby. He was there, in the hallway.{w} Wishing not to be seen, she sprinted toward hallway C."
-    new "她看不见任何人，却能感觉到 Katei 就在附近。他就在走廊里。{w}为了不被他发现，她朝 C走廊奔去。"
+    new "她看不见任何人，却能感觉到 Katei 就在附近。他就在走廊里。{w}为了不被他发现，她朝 C 走廊奔去。"
 
     old "Before she could breathe steadily, she heard Katei getting closer. Without moving her eyes, Naomi continued to take slow steps back."
     new "她还没喘匀气，就听见 Katei 越靠越近。Naomi 双眼紧盯着那边，缓缓后退。"
@@ -51666,7 +51666,7 @@ translate zh_cn strings:
     new "直到这时，Naomi 才意识到一切都透着古怪。那份寂静是怎么回事？她昏过去之后，究竟发生了什么？"
 
     old "From where she was, she could see that hallway B looked the same. Something of large scale had happened, so why was nobody else there?"
-    new "从她站的地方望过去，B走廊看起来也一样。出了这么大的事，怎么一个人都没有？"
+    new "从她站的地方望过去，B 走廊看起来也一样。出了这么大的事，怎么一个人都没有？"
 
     old "She felt frozen, and clueless as to what to do. ...At least, she had retrieved the Sekimeiya."
     new "她僵在原地，完全不知该如何是好。……至少，Sekimeiya 已经到手了。"
@@ -51690,7 +51690,7 @@ translate zh_cn strings:
     new "她的眼睛睁得比以往任何时候都大。门前是一道金属卷帘。{w}这根本说不通，但她没有时间思考，只能继续跑。"
 
     old "Covering her face, she ran through hallway B. When she returned to where she'd been, she confirmed she wasn't being chased anymore."
-    new "她捂着脸跑过B走廊。回到刚才的位置时，她确认已经没人追来了。"
+    new "她捂着脸跑过 B 走廊。回到刚才的位置时，她确认已经没人追来了。"
 
     old "She couldn't leave the building. It was ridiculous, but a huge piece of metal she'd never seen was blocking the way out. If Katei was the one who'd run behind her, there was only one place where she'd be safe."
     new "她出不去了。说来荒唐，一块她从未见过的大金属板堵住了出路。如果身后追她的人就是 Katei，那她能安全待着的地方只有一个。"
@@ -51792,7 +51792,7 @@ translate zh_cn strings:
     new "她人在哪儿……！？"
 
     old "Sai sounded confused too, near the end of hallway A."
-    new "Sai 的声音从 A走廊尽头传来，听起来同样困惑。"
+    new "Sai 的声音从 A 走廊尽头传来，听起来同样困惑。"
 
     old "She's not here? Could she mean...?"
     new "她不在这儿？难道是……"
@@ -51855,7 +51855,7 @@ translate zh_cn strings:
     new "我不知道。我完全不知道……！"
 
     old "Why was I the only one to not see that...? Could that indicate what happened?{w} Shiroya ran to hallway B and told us to not follow her. Was she going to the Sekimeiya in the cabinet?{w} Then, out of nowhere, the lights went off, and the shutter remained unmoving."
-    new "为什么只有我没看见……？那会不会恰好说明了什么？{w} Shiroya 跑向 B走廊，还叫我们别跟过去。她是要去取展示柜里的 Sekimeiya 吗？{w} 紧接着灯光毫无征兆地熄灭，卷帘门也始终没有动。"
+    new "为什么只有我没看见……？那会不会恰好说明了什么？{w} Shiroya 跑向 B 走廊，还叫我们别跟过去。她是要去取展示柜里的 Sekimeiya 吗？{w} 紧接着灯光毫无征兆地熄灭，卷帘门也始终没有动。"
 
     old "What the fuck had happened? Shiroya's face had looked the opposite of malicious, so why would she have done anything harmful? She couldn't have trapped us there for an entire month...!"
     new "到底出了什么事？Shiroya 当时的表情绝无半分恶意，又怎么会做出伤人的事？她不可能把我们困在这里整整一个月……！"
@@ -51930,7 +51930,7 @@ translate zh_cn strings:
     new "你问得好像我知情似的。"
 
     old "We trudged along, bit by bit. In hallway C, Sai tried to open the elevator."
-    new "我们一点一点往前挪。到了 C走廊，Sai 试着打开电梯。"
+    new "我们一点一点往前挪。到了 C 走廊，Sai 试着打开电梯。"
 
     old "It's not here."
     new "电梯不在这儿。"
@@ -52089,7 +52089,7 @@ translate zh_cn strings:
     new "如果他说的是真话……那我先前见到的 Akaro 又是谁？他的存在正变得越来越难以理解。"
 
     old "You're really saying the shutter is still there...?{w} We're in hallway C, right?"
-    new "你是说，卷帘门真的还在……？{w}这里是C走廊，对吧？"
+    new "你是说，卷帘门真的还在……？{w}这里是 C 走廊，对吧？"
 
     old "Hugging the wall, Akaro walked to the lobby."
     new "Akaro 贴着墙，朝大厅走去。"
@@ -52353,7 +52353,7 @@ translate zh_cn strings:
     new "我们真的有可能身处未来吗？甚至连是不是刚好过了一个月都无法保证。说不定已经过了一年。水蒸发之后究竟过了多久，根本无法确定。"
 
     old "And the security room is locked, so we can't see the date on the computer.{w} Is this what Shiroya wanted? Did she want this to happen for a reason...?{w} Everything she said in hallway C... She already knew about this."
-    new "而且监控室锁着，看不到电脑上的日期。{w}这就是 Shiroya 想要的结果吗？她希望这种事发生，是有原因的吗……？{w}她在 C走廊说的那些话……她早就知道会这样。"
+    new "而且监控室锁着，看不到电脑上的日期。{w}这就是 Shiroya 想要的结果吗？她希望这种事发生，是有原因的吗……？{w}她在 C 走廊说的那些话……她早就知道会这样。"
 
     old "I ran my fingers through my hair as I walked to the right bedroom. The inner handle was in the hallway, and the sheets were messy."
     new "我一边用手捋着头发，一边走向右边的卧室。内侧的门把手搁在走廊上，床单也乱着。"
@@ -52665,7 +52665,7 @@ translate zh_cn strings:
     new "我只想回到不久之前。这应该很简单。{w}这房间太冷了，想让 Sekimeiya 积蓄能量的话，待在这里恐怕不合适。"
 
     old "I walked to the hallway and entered room B5, which wasn't in range of the lower temperature. Then, I left the gemstone on the floor."
-    new "我走到走廊，进了 B5房间——那里不在低温波及的范围内。随后我把宝石放在了地上。"
+    new "我走到走廊，进了 B5 房间——那里不在低温波及的范围内。随后我把宝石放在了地上。"
 
     old "With how dark it is, even if the others search for me, I'll be hard to find."
     new "光线这么暗，就算其他人来找我，也很难发现我。"
@@ -52758,7 +52758,7 @@ translate zh_cn strings:
     new "成功了……！警报还没响！"
 
     old "However, when I tried to open the door, it was still locked. I had also been assaulted by a wave of tiredness and wished to lie down.{w} Suddenly, a sharp sound echoed in my ears. ...Had it come from hallway B?"
-    new "然而，我试着开门时，门依旧锁着。同时一阵强烈的倦意袭来，让我只想躺下。{w}忽然，一声尖锐的声响在耳边回荡。……是从 B走廊传来的吗？"
+    new "然而，我试着开门时，门依旧锁着。同时一阵强烈的倦意袭来，让我只想躺下。{w}忽然，一声尖锐的声响在耳边回荡。……是从 B 走廊传来的吗？"
 
     old "Someone's there."
     new "有人在那儿。"
@@ -52821,7 +52821,7 @@ translate zh_cn strings:
     new "我退后一步，尽可能轻地把脚放到地板上。随后摸着墙壁，走向下一扇门。"
 
     old "Hallway A extended beyond me. Was the other person still there? I couldn't hear anything."
-    new "A走廊在我前方延伸。那个人还在吗？我什么都听不见。"
+    new "A 走廊在我前方延伸。那个人还在吗？我什么都听不见。"
 
     old "I didn't want to run in case the door was closed. I stepped to the left wall and walked as I counted the rooms."
     new "我怕门是关着的，所以不敢跑。我走到左墙边，一边数着房间一边往前走。"
@@ -52860,7 +52860,7 @@ translate zh_cn strings:
     new "等等，那不就是……？"
 
     old "Behind her was the hallway B door, and on its edges was the dark outline caused by the smoke. However, it didn't look dry yet."
-    new "她身后是通往B走廊的门，门框边缘留着一道被烟熏黑的痕迹。可那痕迹看起来还没干透。"
+    new "她身后是通往 B 走廊的门，门框边缘留着一道被烟熏黑的痕迹。可那痕迹看起来还没干透。"
 
     old "She looked back and realized the same. And most of the ceiling lights were off, like they had been in the morning..."
     new "她回头一看，也察觉到了同样的事。而且天花板上的灯大半都熄着，和早上那时一样……"
@@ -52911,7 +52911,7 @@ translate zh_cn strings:
     new "对，那确实发生了。不是障眼法。{w}可我还是想不通。这件事我怎么想也想不明白。"
 
     old "You said that you touched the Sekimeiya in the event room days before the 15th, right?"
-    new "你说过，15日的前几天，你在活动室碰过 Sekimeiya，对吧？"
+    new "你说过，15 日的前几天，你在活动室碰过 Sekimeiya，对吧？"
 
     old "As she shook her head, my attention was grabbed by a cabinet I recognized."
     new "她摇了摇头，而我的目光被一个熟悉的展示柜吸引了过去。"
@@ -53124,7 +53124,7 @@ translate zh_cn strings:
     new "……Shiroya 不是说过，她是在监控室抽屉里找到那把生锈的钥匙吗？万一改变过去的人就是她呢？"
 
     old "If she grabbed it days ago, it wouldn't be in hallway A now.{w} And if the world changed independent of her actions, could the key currently be in the security room? I can't try to find it before everyone wakes up because the alarm locked the room..."
-    new "如果几天前她就拿走了钥匙，那现在它就不会在 A走廊。{w}可要是世界的改变与她的行动无关，钥匙此刻会不会就在监控室里？警报把监控室锁上了，我没法赶在大家醒来之前去找……"
+    new "如果几天前她就拿走了钥匙，那现在它就不会在 A 走廊。{w}可要是世界的改变与她的行动无关，钥匙此刻会不会就在监控室里？警报把监控室锁上了，我没法赶在大家醒来之前去找……"
 
     old "The key was in the security room days ago... Katei was surely who dropped it, then."
     new "几天前钥匙还在监控室……那么掉钥匙的人一定是 Katei。"
@@ -53199,7 +53199,7 @@ translate zh_cn strings:
     new "他们悄无声息地从储藏室外走过。"
 
     old "Following them, another person came from the stairs, crossing in front of the storeroom.{w} A few seconds later, someone else did too, but they didn't enter hallway A."
-    new "紧跟着，又有一个人从楼梯过来，从储藏室门前走过。{w}几秒后，另一个人也一样走过，却没有进 A走廊。"
+    new "紧跟着，又有一个人从楼梯过来，从储藏室门前走过。{w}几秒后，另一个人也一样走过，却没有进 A 走廊。"
 
     old "What the hell is happening here...!? Why is everyone silently walking around on their own!?"
     new "这到底是怎么回事……！？为什么每个人都一声不响地各走各的！？"
@@ -53223,7 +53223,7 @@ translate zh_cn strings:
     new "我从暗道里溜出来，把出口推开一道细缝。"
 
     old "Nobody was in hallway C."
-    new "C走廊里空无一人。"
+    new "C 走廊里空无一人。"
 
     old "I slowly moved the other way."
     new "我缓缓往另一个方向挪动。"
@@ -53352,7 +53352,7 @@ translate zh_cn strings:
     new "……{w}什么？"
 
     old "Was that Miiya...? ...I must be mistaken."
-    new "那是Miiya……？……多半是我听错了。"
+    new "那是 Miiya……？……多半是我听错了。"
 
     old "Suddenly, the storeroom door opened, and I had to fight to contain my panic.{w} It appeared my past self was looking for something, as he quickly moved on to the next crystal room."
     new "突然，储藏室的门开了，我拼命压住心里的惊慌。{w}看来过去的我正在找什么，很快又转向了下一间水晶展室。"
@@ -53361,19 +53361,19 @@ translate zh_cn strings:
     new "是她吧……？虽然只听见一个词，可那不就是她的声音吗……？"
 
     old "While it seemed impossible, her existence in the tower had been mentioned before. Erina, Sai, and Akaro had all claimed to have seen her."
-    new "尽管难以置信，但此前确实有人提过她在塔里。Erina、Sai和Akaro都说过自己见过她。"
+    new "尽管难以置信，但此前确实有人提过她在塔里。Erina、Sai 和 Akaro 都说过自己见过她。"
 
     old "Is she there, on the other side of the door?"
     new "她就在门那边吗？"
 
     old "Multiple people emerged from the lobby side and stopped in hallway C. Meanwhile, I could hear doors being opened."
-    new "好几个人从大厅那头过来，停在了C走廊。与此同时，我能听见开门的声音。"
+    new "好几个人从大厅那头过来，停在了 C 走廊。与此同时，我能听见开门的声音。"
 
     old "...you hear that?"
     new "……你听见了吗？"
 
     old "What are they doing? Searching for the Sekimeiya?"
-    new "他们在做什么？在找Sekimeiya吗？"
+    new "他们在做什么？在找 Sekimeiya 吗？"
 
     old "Stay the—{w=0.4} ...look at the mechani—"
     new "待在那儿——{w=0.4}……你看机械室——"
@@ -53382,7 +53382,7 @@ translate zh_cn strings:
     new "又是我自己的声音。"
 
     old "I think they moved over to hallway B."
-    new "他们好像挪到B走廊去了。"
+    new "他们好像挪到 B 走廊去了。"
 
     old "...right. Let's go."
     new "……好。走吧。"
@@ -53391,16 +53391,16 @@ translate zh_cn strings:
     new "现在他们上楼了。"
 
     old "I emerged from the hidden area so that I could hear a little bit better. It seemed everyone was walking up the stairs.{w} Had I actually heard Miiya? If she was there, I had to see her."
-    new "我从藏身处走出来，好听得更清楚些。看来所有人都上楼了。{w}我真的听到Miiya了吗？如果她就在那里，我一定要见到她。"
+    new "我从藏身处走出来，好听得更清楚些。看来所有人都上楼了。{w}我真的听到 Miiya 了吗？如果她就在那里，我一定要见到她。"
 
     old "I closed the secret wall. I assumed everyone's backs were facing me, so I peeked out from behind the door. If Miiya was with them, I didn't mind being seen, but half of me thought my mind had played a trick on me."
-    new "我合上暗墙，料想众人都背对着我，便从门后探出头去。如果Miiya和他们在一起，我不介意被发现；可我心里有一半觉得，那不过是自己听岔了。"
+    new "我合上暗墙，料想众人都背对着我，便从门后探出头去。如果 Miiya 和他们在一起，我不介意被发现；可我心里有一半觉得，那不过是自己听岔了。"
 
     old "Most of them had turned past the gray door; I could only see Sai's legs slowly disappearing."
-    new "大部分人已经拐过那扇灰门，我只看见Sai的腿慢慢消失在门后。"
+    new "大部分人已经拐过那扇灰门，我只看见 Sai 的腿慢慢消失在门后。"
 
     old "I approached the stairs, hoping I could watch them from a distance. However, all of a sudden, Sai stopped."
-    new "我走近楼梯，想远远看他们一眼。可Sai忽然停住了脚步。"
+    new "我走近楼梯，想远远看他们一眼。可 Sai 忽然停住了脚步。"
 
     old "Had he heard me? I stepped aside reflexively."
     new "他听见我了？我下意识地往旁边一闪。"
@@ -53415,13 +53415,13 @@ translate zh_cn strings:
     new "糟了，他们发现我了。"
 
     old "As their suspicion grew, I stepped back several times. By the time they came back down, I was in hallway B."
-    new "他们起了疑心，我连退了好几步。等他们折返下来时，我已经退到了B走廊。"
+    new "他们起了疑心，我连退了好几步。等他们折返下来时，我已经退到了 B 走廊。"
 
     old "Sai and Akaro approached the storeroom and were followed by Katei, Erina, and Isla."
-    new "Sai和Akaro朝储藏室走来，Katei、Erina和Isla跟在后面。"
+    new "Sai 和 Akaro 朝储藏室走来，Katei、Erina 和 Isla 跟在后面。"
 
     old "...What about Miiya? Is she not here?{w} My past self isn't either..."
-    new "……Miiya呢？她不在这里吗？{w}过去的我也不在……"
+    new "……Miiya 呢？她不在这里吗？{w}过去的我也不在……"
 
     old "I couldn't see what was happening from where I was, but suddenly, I heard gasps."
     new "从我这里看不到发生了什么，可忽然传来了几声倒抽冷气的声音。"
@@ -53448,7 +53448,7 @@ translate zh_cn strings:
     new "我没打算花上几个小时躲着所有人。真被发现了，我就把发生在我身上的事解释清楚。"
 
     old "At least a few of them were still in the storeroom, discussing what they'd found. Some minutes later, I was surprised by the sound of someone walking through hallway A."
-    new "至少还有几个人留在储藏室里，讨论着他们的发现。几分钟后，我听到有人穿过 A走廊的脚步声，吃了一惊。"
+    new "至少还有几个人留在储藏室里，讨论着他们的发现。几分钟后，我听到有人穿过 A 走廊的脚步声，吃了一惊。"
 
     old "What was strange was that they'd come from the lobby side. They'd come out of a crystal room to my left."
     new "奇怪的是，那人是从大厅那边过来的。他是从我左边的一间水晶展室里走出来的。"
@@ -53478,7 +53478,7 @@ translate zh_cn strings:
     new "也许他们继续往上走了……？"
 
     old "I stared at the crystal rooms in hallway A. There was only one farther ahead on the same wall as the event room: A1."
-    new "我盯着 A走廊里的水晶展室。再往前，与活动室位于同一侧的只剩一间：A1。"
+    new "我盯着 A 走廊里的水晶展室。再往前，与活动室位于同一侧的只剩一间：A1。"
 
     old "That person... Did they come out of here?"
     new "那个人……是从这里出来的吗？"
@@ -53556,7 +53556,7 @@ translate zh_cn strings:
     new "我走出去，沿楼梯下到一半。"
 
     old "Through the gray door, I saw Sai in hallway A, going from room to room."
-    new "透过灰色的门，我看见 Sai 在 A走廊里，正一间间地查看。"
+    new "透过灰色的门，我看见 Sai 在 A 走廊里，正一间间地查看。"
 
     old "What the hell is he doing now?{w} And what the hell is everyone else doing, letting him roam around freely?"
     new "他他妈在干什么？{w} 其他人又是怎么回事，竟然让他自由行动？"
@@ -53601,16 +53601,16 @@ translate zh_cn strings:
     new "声音渐渐清晰：一群人正往下走。{w}等他们下了楼梯，我才慢慢推开门。"
 
     old "I couldn't see anyone in hallway A."
-    new "A走廊里看不见任何人。"
+    new "A 走廊里看不见任何人。"
 
     old "They're not in hallway C either?"
-    new "C走廊也没有？"
+    new "C 走廊也没有？"
 
     old "...any of the—{w} Can you he—"
     new "……这些里面有没有——{w}你听得见——"
 
     old "Akaro's voice came from hallway B. From the stairs, I didn't have a good angle to observe."
-    new "Akaro 的声音从 B走廊传来。我站在楼梯上，角度不好，看不真切。"
+    new "Akaro 的声音从 B 走廊传来。我站在楼梯上，角度不好，看不真切。"
 
     old "I chose not to step down. If I was more patient, I would see them from afar without showing myself."
     new "我决定不下去。再多等一会儿，我就能不露面，从远处看清他们。"
@@ -53619,7 +53619,7 @@ translate zh_cn strings:
     new "搞什么……！……烫得要命！"
 
     old "Wait, did Katei find a Sekimeiya in hallway B?"
-    new "等等，Katei 在 B走廊找到了一个 Sekimeiya？"
+    new "等等，Katei 在 B 走廊找到了一个 Sekimeiya？"
 
     old "...it there?"
     new "……它在那边？"
@@ -53640,7 +53640,7 @@ translate zh_cn strings:
     new "脚步声渐渐远去，忽然，一声脆响划破了空气。"
 
     old "What was that...? It came from hallway B too."
-    new "那是什么声音……？也是从 B走廊传来的。"
+    new "那是什么声音……？也是从 B 走廊传来的。"
 
     old "I couldn't hear the others anymore. After waiting a bit behind the door, I stepped down cautiously."
     new "其他人的声音已经听不见了。我在门后又等了一阵，才小心翼翼地下了楼。"
@@ -53652,7 +53652,7 @@ translate zh_cn strings:
     new "似乎已经没人在了。那声响过后，水晶层特有的寂静又笼罩下来。"
 
     old "Keeping myself hidden, I peeked into hallway B.{w} Nobody was there, but I saw what had hit the floor next to the event room."
-    new "我藏起身形，朝 B走廊里张望。{w}那里空无一人，但我看见了掉在活动室旁地上的东西。"
+    new "我藏起身形，朝 B 走廊里张望。{w}那里空无一人，但我看见了掉在活动室旁地上的东西。"
 
     old "Snowmelt"
     new "融雪"
@@ -53757,7 +53757,7 @@ translate zh_cn strings:
     new "我找过厨房、浴室、储藏室，还有两间卧室……全都空无一人。"
 
     old "I... don't think the people who were in hallway B are currently here."
-    new "我觉得……之前在B走廊的那些人，现在应该不在这里。"
+    new "我觉得……之前在 B 走廊的那些人，现在应该不在这里。"
 
     old "I sat on the sofa. The Sekimeiya I'd seen weren't there anymore, likely because they were the same ones I was holding."
     new "我在沙发上坐下。先前见过的那些 Sekimeiya 已经不见了，多半是因为它们就是我手上这两个。"
@@ -53901,7 +53901,7 @@ translate zh_cn strings:
     new "大家都去哪了？两个 Sekimeiya 在水晶层上彼此靠近时，其中一个刚被启动，而其他人似乎已经不在这座塔里了。{w} 我是怎么来到这个世界的？难道这真的是我们短暂造访过的那个世界？{w} 今天早晨，Shiroya 和我亲眼看见 Sekimeiya 传送。可事情并不是这样——Sekimeiya 并没有在传送。它看起来是这样，只是因为整个世界都在改变。"
 
     old "When it happened, we found the Sekimeiya inside a cabinet in room B4. It's very possible the other one was hidden nearby.{w} That's why Naomi was running to the attic with both Sekimeiya immediately after it disappeared.{w} We chased her up, but in the attic's staircase, Shiroya disappeared.{w} When I looked at the living room, both Sekimeiya were next to each other, and one of them was gray. As a result, neither Naomi nor Shiroya are here."
-    new "那件事发生时，我们在 B4房间的展示柜里发现了 Sekimeiya。另一个很可能就藏在附近。{w} 所以它一消失，Naomi 就带着两个 Sekimeiya 跑向阁楼。{w} 我们追了上去，可就在阁楼的楼梯上，Shiroya 消失了。{w} 我看向客厅时，两个 Sekimeiya 并排放在一起，其中一个已经变成灰色。结果，Naomi 和 Shiroya 都不在这里了。"
+    new "那件事发生时，我们在 B4 房间的展示柜里发现了 Sekimeiya。另一个很可能就藏在附近。{w} 所以它一消失，Naomi 就带着两个 Sekimeiya 跑向阁楼。{w} 我们追了上去，可就在阁楼的楼梯上，Shiroya 消失了。{w} 我看向客厅时，两个 Sekimeiya 并排放在一起，其中一个已经变成灰色。结果，Naomi 和 Shiroya 都不在这里了。"
 
     old "Lastly, though... this would answer the question of how Naomi's corpse appeared two times.{w} If Naomi touched the Sekimeiya and the world around her changed, she would've appeared in the attic. Her keys had been left behind, so she had no way to leave.{w} That's what happened. That's what we saw on the floor of the living room. That's why we found Naomi dead twice.{w} The Naomi that Shiroya disappeared with was one of the two bodies that we found dead. ...Does this mean that version of Shiroya was there since the beginning?"
     new "最后……这也能解释 Naomi 的尸体为何会出现两次。{w} 如果 Naomi 触碰了 Sekimeiya，周围的世界随之改变，她就会出现在阁楼里。她的钥匙被留在了原地，所以她没法离开。{w} 事情就是这样。那就是我们在客厅地板上看到的情景。也正因如此，我们才会两次发现 Naomi 死去。{w} 和 Shiroya 一起消失的那个 Naomi，就是我们发现的两具尸体之一。……这是否意味着，那个 Shiroya 从一开始就在那里？"
@@ -53928,7 +53928,7 @@ translate zh_cn strings:
     new "我之前还在想，既然我们展开的搜索应该能找到我，我怎么可能在这里待了十二个小时还没被发现。当然，在这个世界里，这并不适用。所有人都不见了。"
 
     old "Where are they, though? Am I really correct in what I'm thinking?{w} Everyone who was in hallway B is no longer in this world. If that is the case, are they in the world I came from?"
-    new "可是，他们去哪了？我的想法真的正确吗？{w} 原本在B走廊的所有人都不在这个世界了。如果是这样，他们是在我来的那个世界吗？"
+    new "可是，他们去哪了？我的想法真的正确吗？{w} 原本在 B 走廊的所有人都不在这个世界了。如果是这样，他们是在我来的那个世界吗？"
 
     old "Is that possible? ...It might be, but it doesn't feel right. After all, if this is the world where I was when Erina touched the Sekimeiya, Sai and Akaro must eventually come back."
     new "有这种可能吗？……也许有，可总觉得不对。毕竟，如果这里就是 Erina 触碰 Sekimeiya 时我所在的世界，那么 Sai 和 Akaro 终究会回来。"
@@ -54015,7 +54015,7 @@ translate zh_cn strings:
     new "那么，“B”就是录音笔所在的世界。到了 {time=21}，Atsuki、Sai 和 Erina 没能逃出去。"
 
     old "By world switching from world A, people were brought to..."
-    new "从 A世界切换之后，众人被带到了……"
+    new "从 A 世界切换之后，众人被带到了……"
 
     old "Yes. This is the way the worlds looped."
     new "对。世界就是这样循环起来的。"
@@ -54024,10 +54024,10 @@ translate zh_cn strings:
     new "不对，答案是“B”。"
 
     old "You've seen a few instances of full loops. Miiya's group went from their own world, C, to world A. From world A they went to world B, and then from world B they went back to world C.{w} Shiroya, after traveling from January 5th to December 15th, went from world B to world C with Atsuki. In the attic, she went from world C to world A with Naomi, and she finally returned alone to world B. The order is A - B - C - A."
-    new "你已经见过几次完整的循环。Miiya 一行人从自己所在的 C世界前往 A世界。接着从 A世界到 B世界，再从 B世界回到 C世界。{w} Shiroya 从1月5日穿越到12月15日后，与 Atsuki 一同从 B世界来到 C世界。在阁楼里，她又和 Naomi 从 C世界到了 A世界，最后独自返回 B世界。顺序是 A - B - C - A。"
+    new "你已经见过几次完整的循环。Miiya 一行人从自己所在的 C 世界前往 A 世界。接着从 A 世界到 B 世界，再从 B 世界回到 C 世界。{w} Shiroya 从 1 月 5 日穿越到 12 月 15 日后，与 Atsuki 一同从 B 世界来到 C 世界。在阁楼里，她又和 Naomi 从 C 世界到了 A 世界，最后独自返回 B 世界。顺序是 A - B - C - A。"
 
     old "Worlds A and C were drastically different, as the worlds followed an intrinsic progression with each other. However, as strange as it might seem, there was only a single degree of separation between C and A."
-    new "A世界与 C世界差别极大，因为各世界之间是按内在顺序递进的。然而说来奇怪，C 与 A 之间却只隔了一步。"
+    new "A 世界与 C 世界差别极大，因为各世界之间是按内在顺序递进的。然而说来奇怪，C 与 A 之间却只隔了一步。"
 
     old "There is, isn't there? I'm sure you can find instances that didn't follow that order—all of which had something in common."
     new "确实有，不是吗？我相信你能找到一些不按这个顺序发生的例子——它们都有共同点。"
@@ -54039,16 +54039,16 @@ translate zh_cn strings:
     new "塔中的事件在三个世界里都发生过，结果却大相径庭。{w} 为什么？"
 
     old "The major difference in world A..."
-    new "A世界最大的不同在于……"
+    new "A 世界最大的不同在于……"
 
     old "In world A, many people died. The major difference from the beginning was Katei's absence."
-    new "在 A世界，许多人丧命。从一开始，最大的不同就是 Katei 不在。"
+    new "在 A 世界，许多人丧命。从一开始，最大的不同就是 Katei 不在。"
 
     old "The major difference from the beginning was Katei's absence."
     new "从一开始，最大的不同就是 Katei 不在。"
 
     old "In world A, only one Naomi was found. The major difference from the beginning was Katei's absence."
-    new "在 A世界，只找到了一个 Naomi。从一开始，最大的不同就是 Katei 不在。"
+    new "在 A 世界，只找到了一个 Naomi。从一开始，最大的不同就是 Katei 不在。"
 
     old "Katei put his plan into action: he put both real Sekimeiya in the suitcase he had prepared and moved to the secret door in the storeroom."
     new "Katei 开始执行他的计划：他把两个真正的 Sekimeiya 装进准备好的手提箱，然后来到储藏室的暗门前。"
@@ -54117,13 +54117,13 @@ translate zh_cn strings:
     new "他不敢相信——自己竟被人抢先一步。他一句话也说不出，僵在原地。"
 
     old "Of course, as the keyhole had been in the handle, he couldn't even attempt to unlock the door. That is why he didn't notice that he'd dropped the rusty key in hallway A, and it's why Naomi didn't have the chance to take his suitcase."
-    new "钥匙孔本就开在把手上，他连试着开锁都做不到。也正因如此，他没察觉自己把生锈的钥匙掉在了 A走廊；也正因如此，Naomi 才没机会拿走他的手提箱。"
+    new "钥匙孔本就开在把手上，他连试着开锁都做不到。也正因如此，他没察觉自己把生锈的钥匙掉在了 A 走廊；也正因如此，Naomi 才没机会拿走他的手提箱。"
 
     old "He understood that he would have to stay in the tower, but he didn't immediately give up. Xyn's Sekimeiya was still in the event room, and perhaps he could make use of it.{w} Katei sighed deeply, trying to figure out who could've known about the storeroom's secret."
     new "他明白自己只能留在塔里，却没有就此放弃。Xyn 的 Sekimeiya 还在活动室，或许还能派上用场。{w}Katei 深深叹了口气，思索着究竟有谁会知道储藏室的秘密。"
 
     old "Before anyone could see him, he went to a crystal room in hallway B; he had been told that refrigeration was essential to keep the Sekimeiya stable."
-    new "趁没人看见，他去了 B走廊的一间水晶展室；他听说过，要让 Sekimeiya 保持稳定，冷藏必不可少。"
+    new "趁没人看见，他去了 B 走廊的一间水晶展室；他听说过，要让 Sekimeiya 保持稳定，冷藏必不可少。"
 
     old "He had independently learned that Ashiya had two identical Sekimeiya, but it wasn't public knowledge. Hence, abusing Xyn's plan still seemed feasible: he could keep a Sekimeiya for himself as long as Ashiya found Xyn's fake in the cabinet. That was why he left each Sekimeiya inside different cabinets in room B4."
     new "他私下打听到，芦屋手上有两个一模一样的 Sekimeiya，但这件事并未公开。因此，他觉得仍可把 Xyn 的计划反过来利用：只要芦屋在展示柜里找到 Xyn 的赝品，他就能私吞一个 Sekimeiya。正因如此，他把两个 Sekimeiya 分别放进了水晶展室 B4 的两个展示柜。"
@@ -54144,7 +54144,7 @@ translate zh_cn strings:
     new "他走出展室，看见 Erina 一行人倒在走廊的地上。她微微动着，Katei 顿时觉得自己被困住了。他不愿她醒来时撞见自己离开。{w}他缓缓走过去，在那三个失去意识的人身旁蹲下。"
 
     old "So, doesn't this beg the same question? Why was the handle taken off in B?"
-    new "那么，这不就引出同一个问题了吗？B世界的门把手为什么会被卸下来？"
+    new "那么，这不就引出同一个问题了吗？B 世界的门把手为什么会被卸下来？"
 
     old "To begin with, who do you think was responsible for that?"
     new "那么首先，你觉得是谁干的？"
@@ -54153,7 +54153,7 @@ translate zh_cn strings:
     new "没错。是 Akaro A 干的。"
 
     old "That's not right.{w} The person who removed the secret door's handle in world B was Akaro A."
-    new "不对。{w}在B世界卸下暗门把手的人，是 Akaro A。"
+    new "不对。{w}在 B 世界卸下暗门把手的人，是 Akaro A。"
 
     old "He was the main person behind the attack. In his world, however, Xyn were outsmarted.{w} The alarm Xyn didn't know about went off, and the Sekimeiya Akaro had hidden in the cleaning cart was taken."
     new "他是这次袭击的主谋。然而在他的世界里，Xyn 却反遭算计。{w}Xyn 并不知道的警报响了，Akaro 藏在清洁车里的 Sekimeiya 也被人拿走。"
@@ -54162,13 +54162,13 @@ translate zh_cn strings:
     new "那究竟是谁干的？有一阵子，Akaro 毫无头绪。"
 
     old "However, eventually, he world switched to B with Isla."
-    new "不过，他最终还是和 Isla 一起世界切换到了B世界。"
+    new "不过，他最终还是和 Isla 一起世界切换到了 B 世界。"
 
     old "In that world, he was surprised to find out the attic was unlocked, and even more so to see that everyone was taking shelter inside a bedroom.{w} There, he learned about two things: Katei's presence in the tower and the existence of the storeroom's secret.{w} Naturally, he knew who Katei Kuiji was, but he shouldn't have been there. Akaro had suspected someone from Ashiya had hindered their plan, so he was internally taken aback when he heard details about that world's events."
     new "在那个世界，他惊讶地发现阁楼没有上锁，更惊讶的是所有人都在一间卧室里避难。{w}在那里，他得知了两件事：Katei 就在塔里，以及储藏室藏有一道暗门。{w}他自然知道 Katei Kuiji 是什么人，但那人本不该出现在那里。Akaro 一直怀疑是芦屋的人妨碍了他们的计划，所以听到那个世界里那场事件的细节时，他心里暗暗一惊。"
 
     old "Soon, that Akaro traveled to the past and appeared on the 24th of November. You remember what Shiroya thought, don't you?"
-    new "不久之后，那个 Akaro 穿越到过去，出现在了11月24日。你还记得 Shiroya 当时是怎么想的吧？"
+    new "不久之后，那个 Akaro 穿越到过去，出现在了 11 月 24 日。你还记得 Shiroya 当时是怎么想的吧？"
 
     old "Out of nowhere, he appeared in a detention cell, but he was able to leave it. Then, he realized he was in the far past.{w} He recalled the times Katei had chosen to speak to Ido: he must've been who had interfered with Xyn's plan."
     new "他毫无征兆地出现在一间拘留室里，却顺利离开了。随后他意识到，自己身处遥远的过去。{w}他回想起 Katei 几次主动找 Ido 说话的情形：干扰 Xyn 计划的人，一定就是他。"
@@ -54180,37 +54180,37 @@ translate zh_cn strings:
     new "Shiroya 是怎么死而复生的？……而且她显然知道他做过什么。{w}那她为什么一句都没说？Akaro 完全不明白她为何会回来，但他曾在 Shiroya 和 Atsuki 身边待了好几个小时；他亲眼看到，在自己害死他们的朋友之后，两人变成了什么样子。"
 
     old "At first, when he appeared in November, Akaro thought of what to do. He could take advantage of it—he knew what would happen.{w} Yet his remorse soon overcame him. His greatest wish was to walk away, and he had the opportunity to do so. The plan was going to be a failure, but he was no longer in his world. Perhaps he could let his other self take the blame while he tried to atone for his actions..."
-    new "刚出现在11月时，Akaro 还在盘算该怎么办。他本可以利用这一切——他知道接下来会发生什么。{w}可愧疚很快压过了这个念头。他最大的心愿就是一走了之，而现在他正好有这样的机会。计划注定要失败，但他已不在自己的世界里。或许他可以让另一个自己去背这个罪责，而自己设法赎罪……"
+    new "刚出现在 11 月时，Akaro 还在盘算该怎么办。他本可以利用这一切——他知道接下来会发生什么。{w}可愧疚很快压过了这个念头。他最大的心愿就是一走了之，而现在他正好有这样的机会。计划注定要失败，但他已不在自己的世界里。或许他可以让另一个自己去背这个罪责，而自己设法赎罪……"
 
     old "Of course, due to a certain perspective you've viewed, you know that's not what happened."
     new "当然，从你先前看到的某个视角来看，你知道事情并没有那样发展。"
 
     old "In any case, Akaro's actions significantly changed the start of world B's incident. Katei didn't know he'd dropped the rusty key, and Naomi didn't run to the attic with the suitcase."
-    new "总之，Akaro 的举动大大改变了B世界那场事件的开端。Katei 不知道自己弄丢了生锈的钥匙，Naomi 也没有拎着手提箱跑向阁楼。"
+    new "总之，Akaro 的举动大大改变了 B 世界那场事件的开端。Katei 不知道自己弄丢了生锈的钥匙，Naomi 也没有拎着手提箱跑向阁楼。"
 
     old "In worlds A and C, however, the same thing occurred. In the attic, Naomi touched the Sekimeiya and world switched.{w} When Naomi A touched it, she appeared in world B. Her keys remained in world A, and the elevator was disabled. Until that changed, she was trapped up there.{w} From her point of view, both Sekimeiya disappeared, as she brought the suitcase along as one of her possessions."
-    new "然而在A世界和C世界，发生的是同一件事。Naomi 在阁楼触碰到 Sekimeiya，世界切换了。{w}Naomi A 触碰它时，出现在B世界。Naomi A 的钥匙留在了A世界，电梯也无法使用。在情况改变之前，她一直被困在上面。{w}在她看来，两个 Sekimeiya 都消失了，因为她是把手提箱当作随身物品一起带过来的。"
+    new "然而在 A 世界和 C 世界，发生的是同一件事。Naomi 在阁楼触碰到 Sekimeiya，世界切换了。{w}Naomi A 触碰它时，出现在 B 世界。Naomi A 的钥匙留在了 A 世界，电梯也无法使用。在情况改变之前，她一直被困在上面。{w}在她看来，两个 Sekimeiya 都消失了，因为她是把手提箱当作随身物品一起带过来的。"
 
     old "However, Naomi C's outcome was different.{w} She world switched to world A, and the range encompassed Shiroya as well.{w} Even though the attic was locked, they weren't trapped. Not only did Shiroya have the key, but so did Naomi: although she'd changed worlds, she grabbed the keys Naomi A had left behind, unaware they were no longer hers."
-    new "但 Naomi C 的结果不同。{w}她世界切换到了A世界，Shiroya 也在重叠范围内。{w}尽管阁楼上了锁，她们却没有被困住。Shiroya 有钥匙，Naomi 也有：她虽已换了世界，却顺手拿上了 Naomi A 留下的钥匙，并不知道那已不属于她。"
+    new "但 Naomi C 的结果不同。{w}她世界切换到了 A 世界，Shiroya 也在重叠范围内。{w}尽管阁楼上了锁，她们却没有被困住。Shiroya 有钥匙，Naomi 也有：她虽已换了世界，却顺手拿上了 Naomi A 留下的钥匙，并不知道那已不属于她。"
 
     old "In addition, she brought the suitcase along too, but the Sekimeiya Naomi A had used were both still there. As both Naomis world switched at exactly the same time, for Naomi C, it only seemed as though the Sekimeiya she'd touched turned gray, even though it was the one Naomi A had activated.{w} Instinctively, what she did was touch the other Sekimeiya, unable to believe her finger had changed a gem's color. When she did, she traveled through time: since one of the Sekimeiya was powered off, there was no world switch."
     new "此外，她也把手提箱带了过来，但 Naomi A 用过的两个 Sekimeiya 都还在原处。由于两个 Naomi 是在同一瞬间切换世界的，所以在 Naomi C 看来，仿佛只有自己碰过的那个 Sekimeiya 变成了灰色——尽管那其实是 Naomi A 激活的那一个。{w}她无法相信自己的手指能让宝石变色，便本能地去碰了另一个 Sekimeiya。这一碰，她穿越了时间：因为其中一个 Sekimeiya 已经断电，所以没有发生世界切换。"
 
     old "Although these beginning sequences evolved into drastically different days, some of the differences between worlds came from before the 15th."
-    new "这些开端虽然发展成了截然不同的几天，但世界之间的某些差异，早在15日之前就已经存在。"
+    new "这些开端虽然发展成了截然不同的几天，但世界之间的某些差异，早在 15 日之前就已经存在。"
 
     old "Isla's friend only existed in world B. In the other worlds, Isla hadn't been assured everything would go smoothly; nobody had told her she'd be able to touch the Sekimeiya. Hence, her mood was more dampened, and Erina's was lighter."
-    new "Isla 的朋友只存在于B世界。在其他世界，没人向 Isla 保证一切都会顺利，也没人告诉她可以触碰 Sekimeiya。因此她情绪更低落，Erina 反倒轻松些。"
+    new "Isla 的朋友只存在于 B 世界。在其他世界，没人向 Isla 保证一切都会顺利，也没人告诉她可以触碰 Sekimeiya。因此她情绪更低落，Erina 反倒轻松些。"
 
     old "Sai sniffed out that something would occur on the day of the event. However, only in world B was he certain—he had read a forum thread that foretold what would unfold in the tower. In that world, he was much more active from the start."
-    new "Sai 察觉到活动当天会出事。但只有在B世界，他才确信无疑——他读过一篇论坛帖子，预告了塔中将会发生什么。在那个世界，他从一开始就活跃得多。"
+    new "Sai 察觉到活动当天会出事。但只有在 B 世界，他才确信无疑——他读过一篇论坛帖子，预告了塔中将会发生什么。在那个世界，他从一开始就活跃得多。"
 
     old "In world A, Akaro couldn't see Katei as his enemy, so his attitude toward the others was rougher and sterner.{w} In addition, the article detailing his escape from prison only existed in world B."
-    new "在A世界，Akaro 无法把 Katei 视为敌人，所以他对待其他人的态度更加粗暴严厉。{w}此外，详细报道他越狱的那篇文章只存在于B世界。"
+    new "在 A 世界，Akaro 无法把 Katei 视为敌人，所以他对待其他人的态度更加粗暴严厉。{w}此外，详细报道他越狱的那篇文章只存在于 B 世界。"
 
     old "In world C, Katei's Sekimeiya were taken by Naomi, so his priorities were very different. In world B, Katei had to step up to Erina's group, while in world C, he saw room A5 by himself before everyone else regained consciousness."
-    new "在C世界，Katei 的 Sekimeiya 被 Naomi 拿走了，所以他的当务之急就截然不同了。在B世界，Katei 不得不挺身面对 Erina 一行人；而在C世界，他趁其他人还没恢复意识，独自去查看了水晶展室 A5。"
+    new "在 C 世界，Katei 的 Sekimeiya 被 Naomi 拿走了，所以他的当务之急就截然不同了。在 B 世界，Katei 不得不挺身面对 Erina 一行人；而在 C 世界，他趁其他人还没恢复意识，独自去查看了水晶展室 A5。"
 
     old "Do you think there's a relation between all these changes?"
     new "你觉得这些变化之间有关联吗？"
@@ -54225,16 +54225,16 @@ translate zh_cn strings:
     new "不，它们是有源头的。真正的关联在于，它们全都是另一个世界的人造成的。"
 
     old "Up to the 24th of November, all the worlds were identical.{w} You might be familiar with the many-worlds interpretation. According to it, every choice splits the world, leading into infinite worlds which are infinitely different."
-    new "在11月24日之前，所有世界都完全相同。{w}你或许听说过多重世界诠释。照这种说法，每一个选择都会分裂世界，衍生出无穷多个彼此千差万别的世界。"
+    new "在 11 月 24 日之前，所有世界都完全相同。{w}你或许听说过多重世界诠释。照这种说法，每一个选择都会分裂世界，衍生出无穷多个彼此千差万别的世界。"
 
     old "In these three worlds, the initial difference came in November of 2011, and it was caused due to someone who had world switched from another world.{w} In other words, there was no change that wasn't influenced by another world—if zero world switches had occurred, each of the three worlds would've remained identical."
-    new "在这三个世界中，最初的差异出现在2011年11月，起因是有人从另一个世界切换而来。{w}换句话说，任何变化都受到另一个世界的影响——假如一次世界切换都不曾发生，这三个世界至今仍会完全相同。"
+    new "在这三个世界中，最初的差异出现在 2011 年 11 月，起因是有人从另一个世界切换而来。{w}换句话说，任何变化都受到另一个世界的影响——假如一次世界切换都不曾发生，这三个世界至今仍会完全相同。"
 
     old "Only they caused reality to differ. It was the world switches that shaped this maze—a maze whose walls could be broken."
     new "正是它们让现实出现了差异。是这些世界切换造就了这座迷宫——一座墙壁可以被打破的迷宫。"
 
     old "There are numerous enigmas around the world switch. Perhaps you have some lingering questions.{w} When Akaro A appeared in world B, the storeroom had been sealed by his future self. However, in part, that helped him go back in time and seal it. Doesn't that seem contradictory? If he had appeared in a world without a sealed storeroom, he wouldn't have been able to go back and seal it... You might find a number of similar cases.{w} For that, you can look at the people who world switched and the way they shaped their new world. If the answer escapes you, that's where you will find it, alongside the real form of the world switch."
-    new "围绕世界切换，还有许多谜团。你或许仍有疑问。{w}当 Akaro A 出现在B世界时，储藏室已经被他未来的自己封上了。可在某种程度上，正是这一点帮了他，让他能回到过去把储藏室封上。这不是自相矛盾吗？如果他出现的那个世界里储藏室没有被封，他就无法回去把它封上……类似的情形你或许还能找出不少。{w}为此，你可以去看看那些发生过世界切换的人，以及他们如何塑造自己的新世界。想不出答案的话，答案就在那里，世界切换的真实面貌也在那里。"
+    new "围绕世界切换，还有许多谜团。你或许仍有疑问。{w}当 Akaro A 出现在 B 世界时，储藏室已经被他未来的自己封上了。可在某种程度上，正是这一点帮了他，让他能回到过去把储藏室封上。这不是自相矛盾吗？如果他出现的那个世界里储藏室没有被封，他就无法回去把它封上……类似的情形你或许还能找出不少。{w}为此，你可以去看看那些发生过世界切换的人，以及他们如何塑造自己的新世界。想不出答案的话，答案就在那里，世界切换的真实面貌也在那里。"
 
     old "I couldn't just think that infinite worlds existed. After all, it was possible I was going back and forth between two.{w} The first time, Erina had brought us to a different world, but we had eventually returned. When we'd later traveled back to that morning, Shiroya and I had changed worlds, but I suspected that we'd appeared in the same one again. That was why thinking that infinite worlds existed was a bit of a leap."
     new "我不能就此认定存在无穷多个世界。毕竟，我也可能只是在两个世界之间来回。{w}第一次，Erina 把我们带到了另一个世界，但最后我们还是回去了。后来我们穿越回那天早晨时，Shiroya 和我切换了世界，可我怀疑我们又一次落在了同一个世界。所以说，断言存在无穷多个世界，还是有些操之过急。"
@@ -54486,10 +54486,10 @@ translate zh_cn strings:
     new "可穿越到过去呢？之前那几次也都是这样吗？"
 
     old "The first time I went to the past, I appeared in the lobby, right in front of the hallway A door. I later determined I'd gone about twenty minutes to the past."
-    new "第一次回到过去时，我出现在大厅，就在 A走廊门前。后来我推算出，我大约回到了二十分钟前。"
+    new "第一次回到过去时，我出现在大厅，就在 A 走廊门前。后来我推算出，我大约回到了二十分钟前。"
 
     old "So, twenty minutes after the point I touched the Sekimeiya...{w} I was in the lobby, right in front of the hallway A door. I was watching the hallway while the others looked through every room."
-    new "也就是说，在我触碰 Sekimeiya 之后二十分钟……{w}我就在大厅里，站在 A走廊门前。当时其他人逐个房间搜查，我则守着走廊。"
+    new "也就是说，在我触碰 Sekimeiya 之后二十分钟……{w}我就在大厅里，站在 A 走廊门前。当时其他人逐个房间搜查，我则守着走廊。"
 
     old "Seriously...? Is this what's been happening?"
     new "真的假的……？难道一直都是这样？"
@@ -54561,13 +54561,13 @@ translate zh_cn strings:
     new "可若真发生过……那又是怎么发生的呢？"
 
     old "Sai stared at both bodies momentarily. However, he didn't immediately understand that he was trapped."
-    new "Sai怔怔地看了两具尸体片刻，却没有立刻意识到自己已被困住。"
+    new "Sai 怔怔地看了两具尸体片刻，却没有立刻意识到自己已被困住。"
 
     old "Atsuki had pressed the stop button, so Sai couldn't leave the elevator."
-    new "Atsuki按下了停止按钮，Sai无法离开电梯。"
+    new "Atsuki 按下了停止按钮，Sai 无法离开电梯。"
 
     old "He couldn't move either—two bodies were on the floor. Eventually, when the replicated location took place, Sai was exactly where he'd appeared."
-    new "他也动不了——两具尸体就躺在地上。最终，到了复现地点该出现的时候，Sai仍待在他最初出现的位置。"
+    new "他也动不了——两具尸体就躺在地上。最终，到了复现地点该出现的时候，Sai 仍待在他最初出现的位置。"
 
     old "But... why? He was able to be there in the future because he had appeared there in the past. {tip=saielevator}Why had that been the location where he'd appeared?{/tip} Why not somewhere else?"
     new "可是……为什么？他之所以会在未来待在那里，是因为他过去曾在那里出现。{tip=saielevator}可为什么偏偏是那个地方？{/tip}为什么不是别处？"
@@ -54606,7 +54606,7 @@ translate zh_cn strings:
     new "一个能把这份知识付诸实践的办法……或许，只要我的认知足够准确……"
 
     old "I put the Sekimeiya that had sent me to the past in the refrigerator. After I waited a bit, I took it back out."
-    new "我把送我回到过去的那个Sekimeiya放进冰箱，等了一会儿，再取出来。"
+    new "我把送我回到过去的那个 Sekimeiya 放进冰箱，等了一会儿，再取出来。"
 
     old "I set the timer and waited half a minute. Then, I brought my hand toward its glow."
     new "我设好计时，等了半分钟，然后把手伸向它的光芒。"
@@ -54624,13 +54624,13 @@ translate zh_cn strings:
     new "十八秒后，我仍在那里。"
 
     old "Before touching the Sekimeiya, I had thought of what would happen. I had thought that eighteen seconds after appearing in the past, I would be in the living room.{w} Of course, if that was the case, it implied I would appear in the living room, so it was what had happened. Then, to make it possible, I'd remained there, exactly where I'd imagined myself appearing."
-    new "在碰Sekimeiya之前，我已经想过会发生什么。我心想，回到过去后，过十八秒，我会待在客厅。{w}如果真是这样，那就说明我会出现在客厅——而事实也确实如此。为了让这一切成立，我就一直待在自己想象中的出现地点。"
+    new "在碰 Sekimeiya 之前，我已经想过会发生什么。我心想，回到过去后，过十八秒，我会待在客厅。{w}如果真是这样，那就说明我会出现在客厅——而事实也确实如此。为了让这一切成立，我就一直待在自己想象中的出现地点。"
 
     old "I see. So this is the opposite of useless."
     new "原来如此。那这非但不是没用，反而很有用。"
 
     old "It's like the thought-up loops that I came up with. As long as the loop is in my head before touching the Sekimeiya, and as long as it can be executed, it will work.{w} \"As long as it can be executed\". Didn't I just travel from the 5th of January to the 15th of December?"
-    new "这就像我自己设想出来的那些循环。只要在碰Sekimeiya之前，循环已经在我脑中成形，而且它能够被执行，就会成立。{w}「只要能够被执行」——我不就刚从1月5日穿越到了12月15日吗？"
+    new "这就像我自己设想出来的那些循环。只要在碰 Sekimeiya 之前，循环已经在我脑中成形，而且它能够被执行，就会成立。{w}「只要能够被执行」——我不就刚从 1 月 5 日穿越到了 12 月 15 日吗？"
 
     old "I went 21 days into the past, and my knowledge of the replicated location came after the travel but before the location is replicated in the future. What the hell happens now?{w} I appeared in the lobby; does that confirm that I'll be alive in the future?"
     new "我回到了二十一天前。复现地点的事，我是在穿越之后才知道的，而那个地点要到未来才会复现。现在到底会怎样？{w}我出现在了大厅——这是否就能确认，未来我还活着？"
@@ -54639,13 +54639,13 @@ translate zh_cn strings:
     new "这次穿越不就真的强迫我那天必须待在大厅——"
 
     old "...{w}I went 21 days to the past.{w} 21 days after January 5th is a Thursday, January 26th..."
-    new "……{w}我回到了二十一天前。{w}1月5日往后二十一天，是1月26日，星期四……"
+    new "……{w}我回到了二十一天前。{w}1 月 5 日往后二十一天，是 1 月 26 日，星期四……"
 
     old "There was something there. That wasn't some random day.{w} Shiroya and I had talked with Miiya about it. We had said that we would go back to the tower on the 26th if we liked it the first time."
-    new "那天确实有些特别。那并不是随便哪一天。{w}我和Shiroya曾经跟Miiya聊起过。我们说过，如果第一次玩得尽兴，26号就再去一次塔里。"
+    new "那天确实有些特别。那并不是随便哪一天。{w}我和 Shiroya 曾经跟 Miiya 聊起过。我们说过，如果第一次玩得尽兴，26 号就再去一次塔里。"
 
     old "Miiya had died because of the Sekimeiya—without the Sekimeiya's existence, the explosion wouldn't have occurred, and Miiya would've kept on living. Ashiya held an event in the tower every Thursday, and on January 26th, a Thursday, an event that had grabbed our attention would take place.{w} If the Sekimeiya hadn't existed, we would've been in the tower on January 26th. Even after Miiya's death, if no travels had taken place, it was feasible that Shiroya and I would've returned to continue healing and moving forward. But from what I understood, our reason for returning would be different—to satisfy a travel that had already happened."
-    new "Miiya是因Sekimeiya而死的——若Sekimeiya不曾存在，那场爆炸就不会发生，Miiya也会继续活下去。芦屋每周四都会在塔里举办活动，而1月26日正是星期四，那天会有一场引起我们注意的活动。{w}若Sekimeiya不存在，1月26日我们本就会在塔里。即便Miiya死后、没有任何穿越发生，我和Shiroya也很有可能回到那里，继续疗伤、继续向前走。但据我所知，我们回去的理由会不一样——为了让一次已经发生过的穿越成立。"
+    new "Miiya 是因 Sekimeiya 而死的——若 Sekimeiya 不曾存在，那场爆炸就不会发生，Miiya 也会继续活下去。芦屋每周四都会在塔里举办活动，而 1 月 26 日正是星期四，那天会有一场引起我们注意的活动。{w}若 Sekimeiya 不存在，1 月 26 日我们本就会在塔里。即便 Miiya 死后、没有任何穿越发生，我和 Shiroya 也很有可能回到那里，继续疗伤、继续向前走。但据我所知，我们回去的理由会不一样——为了让一次已经发生过的穿越成立。"
 
     old "What was the exact truth hidden behind that? I didn't know, but it confirmed again that the locations where we appeared were in no way random."
     new "那背后究竟藏着怎样的真相？我不知道，但这再次证实了：我们出现的地点绝非随机。"
@@ -54654,7 +54654,7 @@ translate zh_cn strings:
     new "也就是说，我几乎能传送到任何想去的地方，对吧？{w}我只要想好自己未来会在哪里就行。限制只在于，那个地点必须能在规定时间内抵达。是这样吗？"
 
     old "I went to the kitchen and briefly put the Past Sekimeiya in the refrigerator. Once it had stored energy for thirty seconds, I touched it."
-    new "我去了厨房，把过去Sekimeiya放进冰箱里待了一会儿。等它蓄能三十秒后，我碰了它。"
+    new "我去了厨房，把过去Sekimeiya 放进冰箱里待了一会儿。等它蓄能三十秒后，我碰了它。"
 
     old "Once more, I appeared in the living room, where I'd wanted to appear.{w} I looked at my hands, but they were empty."
     new "我再一次出现在客厅，也就是我想出现的地方。{w}我看了看自己的手，手上空无一物。"
@@ -54663,10 +54663,10 @@ translate zh_cn strings:
     new "原来如此。看来那太荒唐了，自然不会成立。"
 
     old "Before touching the Sekimeiya, I had thought that I'd be in the living room with a chocolate bar in my hands. By appearing there with the chocolate, I would be able to have it in the future so that it could appear in the past.{w} Presumably, that hadn't worked because I could never have obtained that chocolate in the span of those seconds, so I went back to the kitchen after I waited the proper amount of time."
-    new "在碰Sekimeiya之前，我想的是：我会出现在客厅，手里拿着一块巧克力。只要我带着巧克力出现在那里，未来我就能拥有它，好让它出现在过去。{w}大概正因为在那几秒之内我根本不可能拿到那块巧克力，这招才没有奏效。于是等够时间后，我又回到厨房。"
+    new "在碰 Sekimeiya 之前，我想的是：我会出现在客厅，手里拿着一块巧克力。只要我带着巧克力出现在那里，未来我就能拥有它，好让它出现在过去。{w}大概正因为在那几秒之内我根本不可能拿到那块巧克力，这招才没有奏效。于是等够时间后，我又回到厨房。"
 
     old "Once again, I touched the Past Sekimeiya after it had gathered energy for thirty seconds."
-    new "等过去Sekimeiya完成三十秒蓄能，我再一次碰了它。"
+    new "等过去Sekimeiya 完成三十秒蓄能，我再一次碰了它。"
 
     old "After I appeared in the living room, I looked at my hands.{w} I was holding a pen."
     new "出现在客厅后，我看了看自己的手。{w}手里握着一支笔。"
@@ -54696,10 +54696,10 @@ translate zh_cn strings:
     new "所以，触碰 Sekimeiya 时，只要我认定自己会在时间结束前松手，或者认定自己届时不会持有它，我就不会带着它出现。这样一来，我不必真的把笔丢掉，就能让它当场湮灭。明明本该带着它出现，结果却没有。"
 
     old "Exactly. On January 5th, Shiroya traveled to December 15th and noticed that out of the things she'd been holding, only her phone had disappeared."
-    new "正是如此。1月5日，Shiroya 穿越到12月15日，随后发现：自己原本拿着的东西里，只有手机不见了。"
+    new "正是如此。1 月 5 日，Shiroya 穿越到 12 月 15 日，随后发现：自己原本拿着的东西里，只有手机不见了。"
 
     old "Why?{w} She appeared in the lobby of the tower, and the future coordinate was January 26th. I'm sure you haven't forgotten that phones are strictly prohibited in the tower: she couldn't have been there with it in the future, so she appeared without it in the past."
-    new "为什么？{w} 她出现在塔的大厅，而未来坐标是1月26日。想必你还记得，塔内严禁携带手机：在未来，她不可能带着手机待在那里，所以她在过去出现时，手机也就不在了。"
+    new "为什么？{w} 她出现在塔的大厅，而未来坐标是 1 月 26 日。想必你还记得，塔内严禁携带手机：在未来，她不可能带着手机待在那里，所以她在过去出现时，手机也就不在了。"
 
     old "You might have realized that the same thing happened to the \"XYN\" card, which she didn't think about, and her clothes. Unlike Atsuki, she didn't appear with the ones she'd been wearing. ...That's still strange, isn't it?"
     new "你可能已经想到了，那张她根本没放在心上的「XYN」卡，还有她身上的衣服，也是同样的情况。和 Atsuki 不同，她出现时穿的不是原先那一套。……这仍然很奇怪，不是吗？"
@@ -54708,7 +54708,7 @@ translate zh_cn strings:
     new "Shiroya 穿越到未来时，小刀从她的手包里消失了，因为她在过去并没有带着它，也就不可能带着它出现。"
 
     old "But on January 5th, when she traveled to December 15th, she noticed that out of the things she'd been holding, only her phone had disappeared. She didn't think about it, but the \"XYN\" card did as well, and her clothes had changed."
-    new "可是1月5日她穿越到12月15日时，发现手里拿着的东西中，只有手机不见了。她并未留意，但那张「XYN」卡同样消失了，她的衣服也变了。"
+    new "可是 1 月 5 日她穿越到 12 月 15 日时，发现手里拿着的东西中，只有手机不见了。她并未留意，但那张「XYN」卡同样消失了，她的衣服也变了。"
 
     old "The cleaning cart disappeared when Shiroya traveled to the future because she didn't have it in the past, so it would've been impossible for her to appear with it."
     new "Shiroya 穿越到未来时，清洁推车消失了，因为她在过去并没有推着它，也就不可能带着它出现。"
@@ -54783,7 +54783,7 @@ translate zh_cn strings:
     new "它还能用。{w} 不知道它当时关着到底有没有影响。"
 
     old "I repeated the same process but held the powered Past Sekimeiya with my sleeves for half a minute.{w} Then, I left it in the refrigerator to avoid overlapping ranges and went nine seconds to the future."
-    new "我又按同样的步骤做了一遍，只是这次隔着袖子，把启动中的过去Sekimeiya握了半分钟。{w} 然后，为了避免范围重叠，我把它放进冰箱，再穿越到九秒后。"
+    new "我又按同样的步骤做了一遍，只是这次隔着袖子，把启动中的过去Sekimeiya 握了半分钟。{w} 然后，为了避免范围重叠，我把它放进冰箱，再穿越到九秒后。"
 
     old "...{w}I didn't appear with the Sekimeiya. My hands looked to be holding something that wasn't there."
     new "……{w}我没有带着 Sekimeiya 出现。两手还保持着握东西的姿势，可手里空无一物。"
@@ -54816,7 +54816,7 @@ translate zh_cn strings:
     new "可是为什么？我想不通。{w}……等等，不对，我或许有点头绪。"
 
     old "I think it's due to the infinite loop concept I thought of.{w} If I had appeared with the powered-off Future Sekimeiya in the past, eighteen seconds later, it would've been closer to powering on. Once the infinite loop is applied, the Sekimeiya could've never appeared powered off, and when it's powered on, it doesn't count as a normal object. I believe that's why it didn't travel."
-    new "我想，这跟先前设想的无限循环有关。{w}如果关掉的未来Sekimeiya随我一起出现在过去，那么十八秒后，它就更接近启动状态。套用无限循环后，Sekimeiya 就绝不可能以关闭状态出现；而启动状态下，它又不算普通物体。我认为这就是它没有跟着我穿越的原因。"
+    new "我想，这跟先前设想的无限循环有关。{w}如果关掉的未来Sekimeiya 随我一起出现在过去，那么十八秒后，它就更接近启动状态。套用无限循环后，Sekimeiya 就绝不可能以关闭状态出现；而启动状态下，它又不算普通物体。我认为这就是它没有跟着我穿越的原因。"
 
     old "...What exactly would happen if I wait in the middle of the living room for a few seconds, move the sofa to where I'd been standing, and then travel to the future?"
     new "……如果我站在客厅中央等上几秒，把沙发挪到我刚才站的位置，再穿越到未来，究竟会发生什么？"
@@ -54945,7 +54945,7 @@ translate zh_cn strings:
     new "不过，如果我稍作改动呢？"
 
     old "Let's say I take the Past Sekimeiya out of the refrigerator. Two minutes later, I touch it and go 45 seconds back. I'm not even sure if this first travel would be needed, but it might be."
-    new "假设我把过去Sekimeiya从冰箱里拿出来。两分钟后，我碰它一下，回到 45 秒前。我还不确定这第一次穿越有没有必要，但也许有必要。"
+    new "假设我把过去Sekimeiya 从冰箱里拿出来。两分钟后，我碰它一下，回到 45 秒前。我还不确定这第一次穿越有没有必要，但也许有必要。"
 
     old "Then, 45 seconds later, my original self will disappear, and I'll spend two hours testing with both Sekimeiya to come up with the right formula. Once I have it, I'll go back in time to a point before I traveled the 45 seconds and write down the formula."
     new "接着，45 秒之后，原本的我会消失，而我将用两个小时，拿两个 Sekimeiya 反复试验，推出正确的公式。一旦得到公式，我就回到进行那 45 秒穿越之前的某个时刻，把公式写下来。"
@@ -54954,7 +54954,7 @@ translate zh_cn strings:
     new "在穿越那 45 秒之前，我会先读那张写着公式的纸条。然后回到 45 秒前，把它写下来，好让原本的我能看到。{w}这样一来，我岂不是能花两个小时找出公式，却又不必真的耗掉那两个小时？"
 
     old "There was no point in assuming an answer because it was easy to test. I readied myself to perform the loop and started to store time with the Past Sekimeiya.{w} However, when I looked at the drawer where I wanted the note to be hidden, it was empty."
-    new "凭空假定答案没有意义，因为这件事一试便知。我做好准备，要执行这个循环，便用过去Sekimeiya开始蓄能。{w}然而，当我看向那个准备用来藏纸条的抽屉时，里面空无一物。"
+    new "凭空假定答案没有意义，因为这件事一试便知。我做好准备，要执行这个循环，便用过去Sekimeiya 开始蓄能。{w}然而，当我看向那个准备用来藏纸条的抽屉时，里面空无一物。"
 
     old "Huh, okay. ...Why did it not work?"
     new "咦，好吧。……可为什么没成功呢？"
@@ -55116,13 +55116,13 @@ translate zh_cn strings:
     new "我听见客厅里的自己走向走廊。紧接着，那个我便触碰了 Sekimeiya，回到了过去。"
 
     old "I retrieved the Past Sekimeiya and the recorder, then stepped back into the kitchen."
-    new "我取回过去Sekimeiya和录音笔，随后走回厨房。"
+    new "我取回过去Sekimeiya 和录音笔，随后走回厨房。"
 
     old "I put both Sekimeiya in the refrigerator and took out the Past Sekimeiya as I began a new recording."
     new "我把两个 Sekimeiya 都放进冰箱，又取出过去Sekimeiya，开始新一轮录音。"
 
     old "I moved to the hallway; I had appeared right outside the kitchen, so I had to be there in twenty minutes. By leaving the door open, I could make sure the Future Sekimeiya was safe in the refrigerator."
-    new "我走向走廊。我出现的位置就在厨房门外，所以二十分钟后我必须待在那里。只要把门敞着，我就能确认未来Sekimeiya在冰箱里安然无恙。"
+    new "我走向走廊。我出现的位置就在厨房门外，所以二十分钟后我必须待在那里。只要把门敞着，我就能确认未来Sekimeiya 在冰箱里安然无恙。"
 
     old "...Is there anything else? Is there any mystery that I can't explain?"
     new "……还有别的吗？还有什么我解释不了的谜团吗？"
@@ -55134,10 +55134,10 @@ translate zh_cn strings:
     new "{time=9}，塔内释放了烟雾，那场把我们困在里面的袭击就此开始。警报是谁触发的？有人知道 Sekimeiya 的力量吗？背后的细节我仍不清楚，但现在已经明朗了许多。"
 
     old "While we were asleep, someone hid the Sekimeiya in room B4 and turned on the temperature regulation.{w} Was it Naomi? In this world, she ran up to the attic with them."
-    new "我们睡着的时候，有人把 Sekimeiya 藏进了 B4房间，还打开了温度调节。{w}是 Naomi 吗？在这个世界里，是她带着它们跑上了阁楼。"
+    new "我们睡着的时候，有人把 Sekimeiya 藏进了 B4 房间，还打开了温度调节。{w}是 Naomi 吗？在这个世界里，是她带着它们跑上了阁楼。"
 
     old "There's also Katei. He wasn't in the security room, and he has to be who dropped the rusty key in hallway A.{w} Beyond the truth of the attack, the third Sekimeiya, the one that doesn't work, was the only one inside the cabinet when we woke up. When Isla touched it, nothing happened to her."
-    new "还有 Katei。他不在监控室，A走廊里那把生锈的钥匙一定是他掉的。{w}除了袭击的真相之外，还有一点：我们醒来时，展示柜里只剩下第三个 Sekimeiya，也就是那个失效的。Isla 碰了它，却什么也没有发生。"
+    new "还有 Katei。他不在监控室，A 走廊里那把生锈的钥匙一定是他掉的。{w}除了袭击的真相之外，还有一点：我们醒来时，展示柜里只剩下第三个 Sekimeiya，也就是那个失效的。Isla 碰了它，却什么也没有发生。"
 
     old "We went to the security room and contacted the outside. That's when we had the call with Suripo, who told us about the story behind Ashiya and Xyn."
     new "我们去了监控室，与外界取得联系。就是那时和 Suripo 通了话，他告诉了我们芦屋与 Xyn 之间的往事。"
@@ -55182,7 +55182,7 @@ translate zh_cn strings:
     new "电梯从六楼开到了阁楼。当然，我们并没有听见。{w}随后，那个 Naomi 又乘着它一路下到了底层。"
 
     old "It was soon after when we found Naomi's first corpse in the hallway B crystal room."
-    new "没过多久，我们就在 B走廊的水晶展室里发现了 Naomi 的第一具尸体。"
+    new "没过多久，我们就在 B 走廊的水晶展室里发现了 Naomi 的第一具尸体。"
 
     old "I don't think that was the Naomi who'd taken the elevator, though. The elevator moved after one Naomi had already appeared, and her set of keys was on the first dead body."
     new "不过，我觉得那并不是乘坐电梯的 Naomi。电梯启动时，已经有一个 Naomi 现身了，而她的那串钥匙就在第一具尸体身上。"
@@ -55254,7 +55254,7 @@ translate zh_cn strings:
     new "那个 Sekimeiya 变成了灰色，我们便把它送回活动室里它原本的展示柜，它在那里又变回了白色。{w}我们听见外面传来声响。毕竟，塔里还藏着另一个人——乘电梯下楼的 Naomi。那具尸体让我们中断了搜索，我们始终没有把每一间房都查遍。"
 
     old "But we couldn't let her escape, so we separated into two groups to look at both hallways. Katei, Erina, Isla, and I looked at hallway A, while Shiroya, Akaro, and Sai looked at hallway B. Despite that, we didn't find her."
-    new "可我们不能让她逃掉，于是分成两组，分别查看两条走廊。我和 Katei、Erina、Isla 查看 A走廊，Shiroya、Akaro 和 Sai 则去 B走廊。即便如此，我们还是没找到她。"
+    new "可我们不能让她逃掉，于是分成两组，分别查看两条走廊。我和 Katei、Erina、Isla 查看 A 走廊，Shiroya、Akaro 和 Sai 则去 B 走廊。即便如此，我们还是没找到她。"
 
     old "When we finished, Sai reiterated his distrust for Katei and refused to believe that Naomi hadn't been found in the rooms he'd investigated."
     new "搜查结束后，Sai 再次表示不信任 Katei，也不肯相信 Katei 查过的那些房间里真的找不到 Naomi。"
@@ -55266,7 +55266,7 @@ translate zh_cn strings:
     new "难道它已经被人拿走了？我们赶到活动室，展示柜里果然空了。{w} 是谁把它藏进了储藏室？这个问题始终缠着我不放。"
 
     old "I believe I now understand what happened.{w} To get the Sekimeiya out of the event room's cabinet, the key was necessary, and it was with Naomi's corpse in room B4. That means someone who investigated hallway B must have taken it to unlock the cabinet.{w} However, none of them had the chance to hide it in the storeroom without being seen by the people who'd investigated hallway A. That's why it didn't make sense."
-    new "我想，我现在明白是怎么回事了。{w} 要把 Sekimeiya 从活动室的展示柜里取出来，就必须用到钥匙；而钥匙就在 B4 房间里 Naomi 的尸体旁。也就是说，搜查 B走廊的人当中，必定有人取走钥匙打开了展示柜。{w} 但搜查 A走廊的人一直看在眼里，B走廊那几个人谁都没机会把 Sekimeiya 藏进储藏室而不被发现。所以那件事才说不通。"
+    new "我想，我现在明白是怎么回事了。{w} 要把 Sekimeiya 从活动室的展示柜里取出来，就必须用到钥匙；而钥匙就在 B4 房间里 Naomi 的尸体旁。也就是说，搜查 B 走廊的人当中，必定有人取走钥匙打开了展示柜。{w} 但搜查 A 走廊的人一直看在眼里，B 走廊那几个人谁都没机会把 Sekimeiya 藏进储藏室而不被发现。所以那件事才说不通。"
 
     old "The answer is that..."
     new "答案就是……"
@@ -55290,7 +55290,7 @@ translate zh_cn strings:
     new "Katei 说 Naomi 不愿意回来后，其他人去搜查水晶层，而我和 Shiroya 留在四楼的电梯旁等候。有人把事情的经过原原本本告诉了我们。"
 
     old "Sai guarded hallway A from the stairs while Katei guarded hallway B and the lobby.{w} As the hallway B rooms were inspected, Sai could've gone to the event room to take the gemstone and hide it in the storeroom."
-    new "Sai 守住楼梯口，负责盯 A走廊；Katei 则守着 B走廊和大厅。{w} 在 B走廊的房间被逐一检查时，Sai 本有机会去活动室取走宝石，再把它藏进储藏室。"
+    new "Sai 守住楼梯口，负责盯 A 走廊；Katei 则守着 B 走廊和大厅。{w} 在 B 走廊的房间被逐一检查时，Sai 本有机会去活动室取走宝石，再把它藏进储藏室。"
 
     old "Then, he let the others discover that it had disappeared and asked Akaro to go find us."
     new "随后，他让其他人发现东西不见了，又让 Akaro 来找我们。"
@@ -55302,16 +55302,16 @@ translate zh_cn strings:
     new "他为什么要那么做？{w} ……那时我们还没弄清 Sekimeiya 的力量。{w} 那天早上，Sai 的态度和后来截然不同。他常跟我谈起自己的想法，也看得出他很享受身边发生的事。他究竟是什么时候变的？{w} 我想，是在我们得知时间穿越之后。他变得沉默许多，让人看不透。若他在那么早的时候就藏起了 Sekimeiya，动机多半与他最初的态度有关。"
 
     old "The event room and hallway A weren't being recorded. He chose the storeroom, another place without cameras. Later on, he acted as if he'd found it there, so I don't think his intention was to keep it.{w} Did he do it for fun, or did he have a better reason? In any case, it's likely he already knew that he would point the finger at Katei, who he immediately accused."
-    new "活动室和 A走廊都没有监控。他选了同样没有摄像头的储藏室。后来他又装出是在那里发现它的样子，所以我觉得，他并不打算把它留在手里。{w} 是出于好玩，还是另有更充分的理由？无论如何，他恐怕早就知道自己会把矛头指向 Katei——毕竟他一开口便指控了 Katei。"
+    new "活动室和 A 走廊都没有监控。他选了同样没有摄像头的储藏室。后来他又装出是在那里发现它的样子，所以我觉得，他并不打算把它留在手里。{w} 是出于好玩，还是另有更充分的理由？无论如何，他恐怕早就知道自己会把矛头指向 Katei——毕竟他一开口便指控了 Katei。"
 
     old "So, going back a little, when we found the Past Sekimeiya in room B4, we thought it was the one that disappeared from the event room. After putting it in the cabinet, we split up and searched both hallways for the person who'd made a sound. During that time, the Past Sekimeiya was hidden somewhere else while the third Sekimeiya was in the storeroom."
     new "那么，稍微往前回溯一下：我们在 B4 房间发现过去Sekimeiya 时，还以为它就是活动室里消失的那个。把它放回展示柜后，我们分头去两条走廊寻找发出声响的人。就在那段时间里，过去Sekimeiya 被藏到了别处，而第三个 Sekimeiya 则在储藏室里。"
 
     old "It must've been Sai again. The only choices were the people in hallway B."
-    new "那一定又是 Sai。可选的人只有当时在 B走廊的那几个。"
+    new "那一定又是 Sai。可选的人只有当时在 B 走廊的那几个。"
 
     old "I was told Shiroya and Akaro looked through the rooms while Sai watched the hallway like I did. We had to make sure the person we were searching for was found, so the search took a while. During the time Shiroya and Akaro were inside the crystal rooms, Sai had the chance to pick up the key in room B4, take the Sekimeiya from the event room, and then hide it somewhere in hallway B.{w} After that, he slipped the cabinet key into Shiroya's purse as soon as possible."
-    new "我听说，Shiroya 和 Akaro 逐个查看房间时，Sai 像我一样守在走廊里。为了确保能找到那个人，搜查花了不少时间。在 Shiroya 和 Akaro 进入水晶展室期间，Sai 有机会去 B4 房间取走钥匙，从活动室拿走 Sekimeiya，再把它藏到 B走廊的某处。{w} 之后，他又尽快把展示柜的钥匙塞进了 Shiroya 的手袋。"
+    new "我听说，Shiroya 和 Akaro 逐个查看房间时，Sai 像我一样守在走廊里。为了确保能找到那个人，搜查花了不少时间。在 Shiroya 和 Akaro 进入水晶展室期间，Sai 有机会去 B4 房间取走钥匙，从活动室拿走 Sekimeiya，再把它藏到 B 走廊的某处。{w} 之后，他又尽快把展示柜的钥匙塞进了 Shiroya 的手袋。"
 
     old "By acting like he'd found the Sekimeiya in the storeroom, he removed any potential blame from himself.{w} I didn't really think about it, but he said we couldn't trust Katei's search and never ended up looking at all the other rooms Katei went through."
     new "他装出在储藏室里发现 Sekimeiya 的样子，让自己摆脱了可能受到的怀疑。{w} 我当时没怎么细想，但他说过不能相信 Katei 的搜查，最后也没有把 Katei 查过的其余房间逐一查看。"
@@ -55389,7 +55389,7 @@ translate zh_cn strings:
     new "匆忙之下，他决定把它藏进男洗手间。水箱里面似乎是个不错的地方。"
 
     old "When I was staring at the bathroom door, Naomi appeared from the other side of hallway C. She likely came from above.{w} She was the Naomi who'd appeared in the attic, but her actions differed from the Naomi who'd been killed. Why? Why didn't she ask to talk to Katei? What was she doing, exactly, moving around through the building?"
-    new "我正盯着洗手间的门时，Naomi 从 C走廊的另一头走了出来。她多半是从楼上下来的。{w} 她就是那个出现在阁楼里的 Naomi，可她的举动却和被杀死的那个 Naomi 不同。为什么？她为什么没有要求见 Katei？她在楼里四处走动，究竟是在做什么？"
+    new "我正盯着洗手间的门时，Naomi 从 C 走廊的另一头走了出来。她多半是从楼上下来的。{w} 她就是那个出现在阁楼里的 Naomi，可她的举动却和被杀死的那个 Naomi 不同。为什么？她为什么没有要求见 Katei？她在楼里四处走动，究竟是在做什么？"
 
     old "\"Akaro's description of Naomi's face fell short of her actual expression. She was visibly terrified, breathing heavily, moving oddly, and stopping in place every few seconds.\""
     new "「Akaro 对 Naomi 神情的描述，远不及她真实的样子。她显然惊恐万分，呼吸急促，动作怪异，每隔几秒就停在原地。」"
@@ -55428,10 +55428,10 @@ translate zh_cn strings:
     new "杀害 Naomi 后，凶手启动了它。我已经跑开了，所以并没有跟着一起穿越。"
 
     old "They traveled to the future. After all, I'm pretty sure the Past Sekimeiya was in one of hallway B's crystal rooms, which is where Shiroya and I later traveled from.{w} Maybe I should've pieced together the reason why no Sekimeiya was found in the bathroom..."
-    new "凶手穿越到了未来。毕竟，我很确定 过去Sekimeiya 就在 B走廊的某间水晶展室里，而我和 Shiroya 后来正是从那里出发穿越的。{w}或许我早该想到，为什么洗手间里找不到任何 Sekimeiya……"
+    new "凶手穿越到了未来。毕竟，我很确定 过去Sekimeiya 就在 B 走廊的某间水晶展室里，而我和 Shiroya 后来正是从那里出发穿越的。{w}或许我早该想到，为什么洗手间里找不到任何 Sekimeiya……"
 
     old "A while later, right after I couldn't find anything inside, I heard a sound coming from hallway A. It was Sai."
-    new "过了一会儿，我在里面什么也没找到，就听见 A走廊那边传来声音。是 Sai。"
+    new "过了一会儿，我在里面什么也没找到，就听见 A 走廊那边传来声音。是 Sai。"
 
     old "He had traveled from the future, and in his hip pack was a disabled Sekimeiya that he didn't know about."
     new "他是从未来穿越过来的，腰包里还放着一个关闭状态的 Sekimeiya——他自己并不知道。"
@@ -55494,7 +55494,7 @@ translate zh_cn strings:
     new "可不知为何，事情并没有就此结束。当他开始操心别的事情时，Naomi 又一次死在了他眼前。{w}Akaro 完全不知道塔里正在发生什么。他只想让计划成功，好让自己还有未来。"
 
     old "Why was the bathroom suddenly empty? Where had her body gone? ...Could he really have gone to the past? The last time, the Sekimeiya had merely changed colors when he'd touched it, but that time, he appeared in hallway C."
-    new "洗手间为何突然空了？她的尸体去了哪里？……难道他真的时间穿越到了过去？上一次他碰到 Sekimeiya 时，它只是变了颜色；可那一次，他却出现在了 C走廊。"
+    new "洗手间为何突然空了？她的尸体去了哪里？……难道他真的时间穿越到了过去？上一次他碰到 Sekimeiya 时，它只是变了颜色；可那一次，他却出现在了 C 走廊。"
 
     old "The third time he saw Naomi's face, her eyes were staring into his. It couldn't be real; he doubted the stability of his own mind.{w} When her mouth opened, the words Akaro had been dreading entered his ears. She knew he had left the event room, and she knew that he'd been concealing it."
     new "第三次看见 Naomi 的脸时，她的双眼正死死盯着他。那不可能是真的；他开始怀疑自己的神志是否还清醒。{w}当她开口时，Akaro 最害怕听到的话钻进了耳朵。她知道他离开过活动室，也知道他一直在隐瞒这件事。"
@@ -55509,7 +55509,7 @@ translate zh_cn strings:
     new "我意识到第一个 Naomi 带的一串钥匙里，有一把是阁楼钥匙，于是我们第一次去了那里。"
 
     old "Sai pointed out that Naomi's footprints didn't make sense, and we found an empty suitcase on the sofa. ...It was the same one we saw in hallway C—it had come from another world alongside Naomi."
-    new "Sai 指出 Naomi 的脚印对不上，而我们又在沙发上发现了一只空行李箱。……那正是我们在 C走廊见过的那只——它随 Naomi 一起从另一个世界而来。"
+    new "Sai 指出 Naomi 的脚印对不上，而我们又在沙发上发现了一只空行李箱。……那正是我们在 C 走廊见过的那只——它随 Naomi 一起从另一个世界而来。"
 
     old "That's likely where she was keeping the Sekimeiya. To change worlds, both had to be powered on, so they didn't travel with Naomi. That's why the suitcase was empty, and it's why it wasn't in the attic in this world."
     new "她很可能把 Sekimeiya 放在了那里。要切换世界，两个都必须处于启动状态，所以它们没有跟着 Naomi 一起过去。因此行李箱是空的，这个世界的阁楼里才会没有它。"
@@ -55518,7 +55518,7 @@ translate zh_cn strings:
     new "现在回想起来，有个人对两只行李箱的反应并不一样。{w}Katei。"
 
     old "Before we entered the attic, when Katei went to grab the bathroom key, he brought the suitcase in hallway C to the security room. But he never did that for the one in the attic."
-    new "我们进阁楼之前，Katei 去拿洗手间钥匙时，把 C走廊的那只行李箱带到了监控室。可阁楼里的那只，他却从没这样处理过。"
+    new "我们进阁楼之前，Katei 去拿洗手间钥匙时，把 C 走廊的那只行李箱带到了监控室。可阁楼里的那只，他却从没这样处理过。"
 
     old "Why...? That makes me think it's because Naomi brought it up there. That one wasn't a threat to him because he didn't know anything about it."
     new "为什么……？我猜是因为那只行李箱是 Naomi 带上去的。他对它一无所知，所以它对他不构成威胁。"
@@ -55569,7 +55569,7 @@ translate zh_cn strings:
     new "听完之后，我和 Shiroya 独自离开了阁楼。我们逐层往下时，遇到了正往上走的 Akaro。接着，在水晶层，我们发现留在活动室的 Sekimeiya 已经不见了。{w} 有人把第三个 Sekimeiya 从展示柜里取走了。……谁会想这么做？{w} 乍看之下，Akaro 似乎是唯一的人选。可我知道，当时还有另一个人在。"
 
     old "Shiroya and I found the Past Sekimeiya in a hallway B crystal room, unaware that it wasn't the same one that had just disappeared. That's most likely where Sai chose to hide it a while earlier.{w} What stands out to me is that he chose a room with functional cameras after previously leaving it in the storeroom. I wonder if he was forced to or if he had a reason, because it happened when we were searching both hallways..."
-    new "我和 Shiroya 在 B走廊的一间水晶展室里找到了过去Sekimeiya，却没意识到它并不是刚刚消失的那一个。那多半是 Sai 早些时候藏东西的地方。{w} 让我在意的是，他之前把东西放在储藏室，这次却选了一间监控还在运作的展室。我猜不透他是迫不得已，还是另有原因——毕竟他这么做的时候，我们正在同时搜索两条走廊……"
+    new "我和 Shiroya 在 B 走廊的一间水晶展室里找到了过去Sekimeiya，却没意识到它并不是刚刚消失的那一个。那多半是 Sai 早些时候藏东西的地方。{w} 让我在意的是，他之前把东西放在储藏室，这次却选了一间监控还在运作的展室。我猜不透他是迫不得已，还是另有原因——毕竟他这么做的时候，我们正在同时搜索两条走廊……"
 
     old "It had been there since the previous time the Sekimeiya had disappeared, so it's worth noting that it wasn't found when we looked for Akaro, especially since he would've left the glass open after traveling.{w} ...Recalling how that search went, though, I'm pretty sure I get why that happened."
     new "早在 Sekimeiya 上一次消失时，它就已经在那里了。因此，我们寻找 Akaro 时没有发现它，这一点值得注意——尤其是 Akaro 穿越之后，柜子的玻璃本该敞开着。{w} ……不过回想那次搜索的经过，我大致明白为什么会这样了。"
@@ -55578,7 +55578,7 @@ translate zh_cn strings:
     new "我们启动了它，回到了四十分钟前的过去。也多亏那次穿越，我们才得知重叠范围的存在。"
 
     old "After appearing in the security room, I witnessed what happened to the second Naomi. Then, I heard someone in hallway A: Sai."
-    new "我出现在监控室后，目睹了第二个 Naomi 的遭遇。接着，我听见 A走廊里有人——是 Sai。"
+    new "我出现在监控室后，目睹了第二个 Naomi 的遭遇。接着，我听见 A 走廊里有人——是 Sai。"
 
     old "He was supposed to be in the attic. It's indisputable that he traveled through time. Due to his wristwatch, I'm sure he came from the future."
     new "他本应在阁楼里。他穿越了时间，这一点毋庸置疑。从他的手表来看，我确信他来自未来。"
@@ -55668,10 +55668,10 @@ translate zh_cn strings:
     new "我们赶得够快，正好看见他站在清洁间前——他把一个 Sekimeiya 藏在了那里。{w} 当时我心里冒出一个念头……"
 
     old "\"Shiroya was looking around while I questioned Sai's ambiguous action. If he'd concealed the Sekimeiya in that room, I wasn't sure why he left upon realizing that we'd seen him. He had the opportunity to give up, but instead, he left for hallway C.\""
-    new "「我琢磨着 Sai 这番难以理解的举动，Shiroya 则在四下打量。如果他把 Sekimeiya 藏在了那间屋里，为什么一发现被我们看见就离开了？他本可以就此作罢，却偏偏朝 C走廊去了。」"
+    new "「我琢磨着 Sai 这番难以理解的举动，Shiroya 则在四下打量。如果他把 Sekimeiya 藏在了那间屋里，为什么一发现被我们看见就离开了？他本可以就此作罢，却偏偏朝 C 走廊去了。」"
 
     old "He likely wanted to travel through time, probably because he knew we were about to search the floor. But even though we'd seen him, he still had another Sekimeiya hidden somewhere else. In fact, at that point, he should've known where all three of them were, and he went toward hallway A..."
-    new "他多半是想穿越时间，大概是因为知道我们马上就要搜查这一层。可就算被我们看见了，他还有另一个 Sekimeiya 藏在别处。事实上，那时他应该已经知道它们三个都在哪里，却还是朝 A走廊去了……"
+    new "他多半是想穿越时间，大概是因为知道我们马上就要搜查这一层。可就算被我们看见了，他还有另一个 Sekimeiya 藏在别处。事实上，那时他应该已经知道它们三个都在哪里，却还是朝 A 走廊去了……"
 
     old "And out of nowhere, I teleported. Shiroya saw the Sekimeiya's glow within the cleaning cart and made both of us appear in the attic."
     new "紧接着，毫无征兆地，我被传送了。Shiroya 看见清洁车里 Sekimeiya 发出的光，于是我们俩一起出现在了阁楼。"
@@ -55764,7 +55764,7 @@ translate zh_cn strings:
     new "在穿越到未来之前，我们看见 Sai 站在清洁间门前。"
 
     old "\"I wasn't sure what Sai planned to do, but we'd seen him standing in front of the door. Shiroya and I entered while Katei continued toward hallway C in pursuit of him.\""
-    new "我不知道 Sai 打算做什么，但我们确实看见他站在门前。Shiroya 和我进了那间屋子，Katei 则继续朝 C走廊追去。"
+    new "我不知道 Sai 打算做什么，但我们确实看见他站在门前。Shiroya 和我进了那间屋子，Katei 则继续朝 C 走廊追去。"
 
     old "When we traveled to the future, Katei was actually very close to us. We went half an hour forward, so I'm sure the range picked him up."
     new "我们穿越到未来时，Katei 其实离我们很近。我们向前跳了半小时，那个范围一定把他一起卷了进去。"
@@ -55773,7 +55773,7 @@ translate zh_cn strings:
     new "半小时前，他、Shiroya 和我都在阁楼，所以我们穿越到未来后就出现在阁楼。Katei 当时在最右边那间卧室。{w}他忽然被传送到那里，神志恍惚地走出房间。我们在走廊里听到的靠近门口的动静就是他，客厅里较新的脚印也是他留下的。"
 
     old "After failing to find anyone, Erina, Akaro, and Sai gave up and moved back to the lobby.{w} There was only silence for a long time until they heard a sound from hallway A."
-    new "找了一圈毫无收获，Erina、Akaro 和 Sai 只好作罢，回到大厅。{w}此后很长一段时间只剩寂静，直到 A走廊那边传来声响。"
+    new "找了一圈毫无收获，Erina、Akaro 和 Sai 只好作罢，回到大厅。{w}此后很长一段时间只剩寂静，直到 A 走廊那边传来声响。"
 
     old "It was Katei. He had walked down after appearing in the bedroom, and Shiroya and I were about to fall asleep."
     new "是 Katei。他在卧室现身之后一路走了下来，那时我和 Shiroya 正要睡过去。"
@@ -55788,7 +55788,7 @@ translate zh_cn strings:
     new "他们又在大厅等了一阵，我和 Shiroya 才出现。我们告诉他们，之所以没被找到，是因为我们一直在阁楼睡觉。"
 
     old "This only made sense from our point of view, but Sai never denied it.{w} Why? There's no way he really didn't look at the upper levels, is there?{w} Perhaps that was the first indication he had that traveling to the future was possible, and he consciously chose not to let us know. Since he should've been in hallway C when Katei disappeared, I wonder if he turned around and realized what had happened to him too."
-    new "这话只有从我们的角度才说得通，可 Sai 始终没有反驳。{w}为什么？他总不可能真的没看卧室上层吧？{w}也许正是那时，他第一次察觉到穿越到未来的可能，于是刻意不让我们知道。Katei 消失时，他应该就在 C走廊；我猜他是不是回过头，也明白 Katei 身上发生了什么。"
+    new "这话只有从我们的角度才说得通，可 Sai 始终没有反驳。{w}为什么？他总不可能真的没看卧室上层吧？{w}也许正是那时，他第一次察觉到穿越到未来的可能，于是刻意不让我们知道。Katei 消失时，他应该就在 C 走廊；我猜他是不是回过头，也明白 Katei 身上发生了什么。"
 
     old "In any case, when we went to see Isla with our own eyes, there was a major distinction: the Sekimeiya was there, emitting a faint glow."
     new "总之，等我们亲眼去看 Isla 时，有一个很大的不同：那个 Sekimeiya 就在那里，发着幽幽的微光。"
@@ -55803,7 +55803,7 @@ translate zh_cn strings:
     new "Isla 从展示柜里消失了，可这是怎么做到的？她去了未来吗？……未来Sekimeiya 应该已经断电了，因为我们刚用过它。{w} 就算真是那样，她难道会重新出现在她刚才查看的那个展示柜里吗？{w} 可为什么？过去那里并没有她，对吧？而且她为什么会死？"
 
     old "Right, she yelled before falling in. What the hell does that mean? Did she go to the past?{w} Before, Sai had kept walking toward hallway A—perhaps he put the Future Sekimeiya where he had the past one, for whatever reason. Since the future one should've been powered off, Isla would've actually traveled back in time and not changed worlds. I can't know if the search took long enough for it to power back on, though."
-    new "对，她在掉进去之前喊了一声。那到底是什么意思？她去了过去吗？{w} 之前 Sai 一直朝 A走廊走去——也许他不知出于什么原因，把未来Sekimeiya 放到了原本放着过去Sekimeiya 的位置。既然未来Sekimeiya 应该已经断电，那 Isla 应该就是穿越回了过去，而没有触发世界切换。不过，我没法确定那次搜寻是否持续得足够久，让它重新启动。"
+    new "对，她在掉进去之前喊了一声。那到底是什么意思？她去了过去吗？{w} 之前 Sai 一直朝 A 走廊走去——也许他不知出于什么原因，把未来Sekimeiya 放到了原本放着过去Sekimeiya 的位置。既然未来Sekimeiya 应该已经断电，那 Isla 应该就是穿越回了过去，而没有触发世界切换。不过，我没法确定那次搜寻是否持续得足够久，让它重新启动。"
 
     old "But... that still doesn't make sense, does it? If she saw herself, what happened to her other body? Why the hell was it even there? And if both Sekimeiya were active, she should've changed worlds... Also, I know Sai could only put one in his hip pack, so the other would've been seen."
     new "可是……这仍然说不通，对吧？如果她看见了自己，那她的另一具身体又怎么了？那具身体究竟为什么会出现在那里？而且，如果两个 Sekimeiya 都处于启动状态，她应该已经完成世界切换了……另外，我知道 Sai 的腰包里只能装下一个，所以另一个一定会被人看见。"
@@ -55932,7 +55932,7 @@ translate zh_cn strings:
     new "那天到最后发生了什么？"
 
     old "21 days before the 15th... That was November 24th.{w} I was not in the tower at that time."
-    new "15日往前推21天……就是11月24日。{w}那时我并不在塔里。"
+    new "15 日往前推 21 天……就是 11 月 24 日。{w}那时我并不在塔里。"
 
     old "I wonder what would happen if now I travel back in time to that day and go to the tower. ...I don't think that would explain it either."
     new "如果我现在穿越回那一天，再去塔里，会怎么样呢？……我想，那也解释不通。"
@@ -55941,7 +55941,7 @@ translate zh_cn strings:
     new "不用说，那也不可能发生。若真如此，Sai 和 Erina 当时也得在那里……"
 
     old "What the hell is this? How is it possible that we traveled to January 5th?"
-    new "这到底是怎么回事？我们怎么可能穿越到1月5日？"
+    new "这到底是怎么回事？我们怎么可能穿越到 1 月 5 日？"
 
     old "Is there another way? Could anything explain this...?"
     new "还有别的可能吗？有什么能解释这一切……？"
@@ -55959,16 +55959,16 @@ translate zh_cn strings:
     new "我不得不把那天最后一段时间里发生的一切重新想一遍。{w}想着想着，一个可能性浮上心头。"
 
     old "We were definitely on December 15th. The call with Suripo should confirm that. Then, given Isla's words and the evaporated water, I'm certain that we arrived on January 5th."
-    new "我们当时无疑是在12月15日。和 Suripo 的通话应该能证明这一点。那么，结合 Isla 的话和那些蒸发的水，我可以确定，我们抵达的是1月5日。"
+    new "我们当时无疑是在 12 月 15 日。和 Suripo 的通话应该能证明这一点。那么，结合 Isla 的话和那些蒸发的水，我可以确定，我们抵达的是 1 月 5 日。"
 
     old "By simply thinking about what happened during the last stretch, an obvious problem immediately comes up: we shouldn't have been able to travel 21 days through time."
-    new "只要回想最后那段时间发生的事，一个明显的问题便立刻浮现：我们本来不可能穿越21天的时间。"
+    new "只要回想最后那段时间发生的事，一个明显的问题便立刻浮现：我们本来不可能穿越 21 天的时间。"
 
     old "A bit after {time=20:30}, we found the powered-off Sekimeiya in the water tank, and we left it in the cold cabinet."
     new "过了 {time=20:30} 不久，我们在水箱里找到了那个断电的 Sekimeiya，并把它留在了冷藏展示柜里。"
 
     old "Then, we found Shiroya in a hallway A crystal room. I don't know who she really was, but she convinced me to wait in the lobby for the shutter to open."
-    new "接着，我们在A走廊的一间水晶展室里找到了 Shiroya。我不知道她究竟是谁，但她说服我在大厅等卷帘门打开。"
+    new "接着，我们在 A 走廊的一间水晶展室里找到了 Shiroya。我不知道她究竟是谁，但她说服我在大厅等卷帘门打开。"
 
     old "Something I felt iffy about occurred then. Erina left, saying she was going to search for Sai. Later, when she came back, it sounded like she'd traveled through time."
     new "那时发生了一件让我觉得不对劲的事。Erina 说要去寻找 Sai，便离开了。后来她回来时，听起来像是穿越了时间。"
@@ -55977,7 +55977,7 @@ translate zh_cn strings:
     new "展示柜里的 Sekimeiya 不见了。我再也无法忍受。我觉得所有人都在骗我。"
 
     old "I searched hallway A by myself and found a Sekimeiya in the security room."
-    new "我一个人搜了A走廊，在监控室里找到了一个 Sekimeiya。"
+    new "我一个人搜了 A 走廊，在监控室里找到了一个 Sekimeiya。"
 
     old "What's strange is that the Sekimeiya was scalding; it didn't make sense for Erina to have recently used it.{w} That makes me think it wasn't the same Sekimeiya that had just disappeared from the cabinet."
     new "奇怪的是，那个 Sekimeiya 烫得灼手；如果 Erina 前不久刚用过它，实在说不通。{w}这让我觉得，它并不是刚从展示柜里消失的那一个。"
@@ -55992,13 +55992,13 @@ translate zh_cn strings:
     new "他知道还有东西没被找到——监控室里的那个 Sekimeiya。我们找到一个，他并不在意；他担心的是我们会找到第二个……"
 
     old "What's most important is that after I found it in the security room, I put it in the cabinet. But mere minutes later, we supposedly traveled to January 5th."
-    new "最重要的是，我在监控室里找到它后，把它放进了展示柜。可仅仅几分钟后，我们却似乎穿越到了1月5日。"
+    new "最重要的是，我在监控室里找到它后，把它放进了展示柜。可仅仅几分钟后，我们却似乎穿越到了 1 月 5 日。"
 
     old "This seems impossible. One Sekimeiya had just been taken out of the cabinet while the other one had just been left inside. There was no time to build up the necessary energy to travel 21 days through time."
-    new "这似乎不可能。一个 Sekimeiya 刚被拿出展示柜，另一个又刚被放进去。根本来不及积蓄足够能量，完成21天的时间穿越。"
+    new "这似乎不可能。一个 Sekimeiya 刚被拿出展示柜，另一个又刚被放进去。根本来不及积蓄足够能量，完成 21 天的时间穿越。"
 
     old "If the Future Sekimeiya was put in a hot place during those minutes, it could've gathered enough energy. However, that wouldn't explain the replicated location: I wasn't in the tower on November 24th.{w} So there is necessarily an answer that explains both mysteries at once."
-    new "如果 未来Sekimeiya 在那几分钟里被放到高温处，它或许能积攒足够的能量。可那解释不了被复制的地点：11月24日我并不在塔里。{w}因此，一定存在一个能同时解释这两个谜团的答案。"
+    new "如果 未来Sekimeiya 在那几分钟里被放到高温处，它或许能积攒足够的能量。可那解释不了被复制的地点：11 月 24 日我并不在塔里。{w}因此，一定存在一个能同时解释这两个谜团的答案。"
 
     old "Could it really be what I'm imagining...?{w} Before the exit unlocked, the Future Sekimeiya was activated. I believe the location where that happened is a very important detail."
     new "难道真如我所想……？{w}出口解锁前，未来Sekimeiya 被启动了。我认为，它被启动的地点是个非常关键的细节。"
@@ -56016,7 +56016,7 @@ translate zh_cn strings:
     new "Erina 回来问时间。也正是那时，我们去了活动室，看见展示柜空了。"
 
     old "\"I noticed the brief instant in which Erina's expression showed surprise. She was still in hallway B, staring at her left.\""
-    new "我注意到 Erina 脸上闪过一丝惊讶。她还站在 B走廊里，盯着自己的左边。"
+    new "我注意到 Erina 脸上闪过一丝惊讶。她还站在 B 走廊里，盯着自己的左边。"
 
     old "\"I walked up to her, but I found nothing that stood out in the hallway.\""
     new "我走到她身边，可走廊里并没有什么引人注意的东西。"
@@ -56028,7 +56028,7 @@ translate zh_cn strings:
     new "「但不止如此。Erina 之前就注意到机械室被人打开过。这让我觉得，Sai 当时就在下面，趁我们去活动室时溜了出来。{w}他知道我故意没锁展示柜。若他后来把 Sekimeiya 藏进机械室，那他多半事先就踩过点了。」"
 
     old "After that, Sai didn't waver as I looked through hallway A. He knew I would find one Sekimeiya, but not the one he'd just hidden."
-    new "「之后，我在 A走廊搜寻时，Sai 没有半点动摇。他知道我会找到一个 Sekimeiya，但不会是他刚藏起来的那个。」"
+    new "「之后，我在 A 走廊搜寻时，Sai 没有半点动摇。他知道我会找到一个 Sekimeiya，但不会是他刚藏起来的那个。」"
 
     old "Once I put the Past Sekimeiya in the cabinet, all of us, including Shiroya, went back to the lobby and kept waiting where we'd been before."
     new "「我把过去Sekimeiya 放进展示柜后，我们所有人——包括 Shiroya——都回到大厅，继续在原先的位置等待。」"
@@ -56043,7 +56043,7 @@ translate zh_cn strings:
     new "「她确实这么做了。机械室的天花板很低，所以作用范围也覆盖到了我们——我们正好坐在上面。」"
 
     old "Why did we go to January 5th, though? If that was the case, the range should've picked up everyone who'd been waiting outside the tower.{w} ...Somehow, Shiroya knew the travel would occur, and she ran away from us to avoid being involved..."
-    new "「可我们为什么会跑到1月5日？如果是这样，那范围理应把等在塔外的所有人都卷进来才对。{w}……Shiroya 不知怎么预知到会发生时间穿越，为了不被牵扯进来，才从我们身边逃开了……」"
+    new "「可我们为什么会跑到 1 月 5 日？如果是这样，那范围理应把等在塔外的所有人都卷进来才对。{w}……Shiroya 不知怎么预知到会发生时间穿越，为了不被牵扯进来，才从我们身边逃开了……」"
 
     old "But why? Why 21 days into the future?{w} On the surface, it seems like Erina activating the Sekimeiya would never result in that. However... I think I can tell what the answer is by simply running through what would've happened after she touched it."
     new "「可为什么？为什么会是二十一天之后的未来？{w}乍看之下，Erina 启动 Sekimeiya 无论如何都不会造成那样的结果。不过……只要顺着她触碰之后会发生什么推演一遍，我想我就能看出答案。」"
@@ -56076,10 +56076,10 @@ translate zh_cn strings:
     new "交替的只有两个位置：一个是 Sai 在机械室，另一个是 Erina 在机械室。而不管哪种情况，我都在大厅。{w}这就解释了为什么我没看见他们说的那道突如其来的闪光。"
 
     old "For some reason, on January 5th, the tower was empty. Katei told us once that the lights turn off every night and are manually turned on in the morning. So, if nobody was in the tower in the morning, the lights would've remained off.{w} However, before all the lights turned off permanently, every twenty minutes, Sai and Erina alternated between being in the lobby and in the mechanical room. Although it lasted an instant each time, due to the darkness in the mechanical room and the light in the lobby, they perceived a \"flashing light\"."
-    new "不知为何，1月5日那天，塔里空无一人。Katei 曾告诉我们，灯每晚都会熄灭，早上再手动打开。所以如果早上塔里没有人，灯就会一直关着。{w}然而，在所有灯彻底熄灭之前，每隔二十分钟，Sai 和 Erina 就会在大厅与机械室之间交替。尽管每次只有一瞬，但机械室一片漆黑、大厅亮着灯，于是他们看到了一道「闪光」。"
+    new "不知为何，1 月 5 日那天，塔里空无一人。Katei 曾告诉我们，灯每晚都会熄灭，早上再手动打开。所以如果早上塔里没有人，灯就会一直关着。{w}然而，在所有灯彻底熄灭之前，每隔二十分钟，Sai 和 Erina 就会在大厅与机械室之间交替。尽管每次只有一瞬，但机械室一片漆黑、大厅亮着灯，于是他们看到了一道「闪光」。"
 
     old "On January 5th, the chain stopped. I don't know why, but we broke free of it, effectively traveling 21 days into the future."
-    new "到了1月5日，这条链断了。我不知道原因，但我们确实挣脱了它，实际穿越到了二十一天后的未来。"
+    new "到了 1 月 5 日，这条链断了。我不知道原因，但我们确实挣脱了它，实际穿越到了二十一天后的未来。"
 
     old "And the final location was from when Erina was in the mechanical room, which is why it didn't feel like we changed places. And... since she would've appeared and activated the Sekimeiya instantly in the previous location, that must mean it overlapped with part of her body upon arriving. That's why she started bleeding at the end of the chain. The tip of her finger was missing."
     new "而最后出现的位置，正是 Erina 在机械室的那一刻，所以我们才没有觉得换了地方。还有……既然她会在前一个位置出现并立刻启动 Sekimeiya，那说明抵达时，Sekimeiya 与她身体的一部分发生了重叠。所以她才会在链条结束时开始流血。她少了一截指尖。"
@@ -56088,10 +56088,10 @@ translate zh_cn strings:
     new "……这一切真的发生过吗？而我们谁都没有察觉……"
 
     old "It explained things, but I still had a few doubts. Why had the tower been empty on January 5th? Why had the chain not gone on infinitely?"
-    new "这样确实解释得通，但我仍有几处疑问。1月5日那天，塔里为什么空无一人？这条链又为什么没有无限延续下去？"
+    new "这样确实解释得通，但我仍有几处疑问。1 月 5 日那天，塔里为什么空无一人？这条链又为什么没有无限延续下去？"
 
     old "So Akaro actually was in the tower on November 24th. ...His hair was longer and a different color."
-    new "那么，Akaro 确实在11月24日到过塔里。……他的头发更长，颜色也不一样。"
+    new "那么，Akaro 确实在 11 月 24 日到过塔里。……他的头发更长，颜色也不一样。"
 
     old "He traveled to the future while we were in the attic, but there's something I'm confused about."
     new "我们在阁楼的时候，他穿越到了未来，但有一点我怎么也想不通。"
@@ -56106,10 +56106,10 @@ translate zh_cn strings:
     new "她能回到那么多天以前，原因是……"
 
     old "Actually, yes. It was due to a bed sheet that the world C group had obtained in world A. When it was brought to world B, they wrapped it around the Past Sekimeiya and world switched back to world C. However, the sheet remained around the Sekimeiya in world B.{w} When it powered back on, the sheet was still very hot. That's why it took a short time to reach the needed amount of energy."
-    new "没错，那是因为 C世界那组人在 A世界拿到了一条床单。他们把床单带到 B世界，裹在 过去Sekimeiya 上，然后世界切换回 C世界。然而，那条床单留在了 B世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
+    new "没错，那是因为 C 世界那组人在 A 世界拿到了一条床单。他们把床单带到 B 世界，裹在 过去Sekimeiya 上，然后世界切换回 C 世界。然而，那条床单留在了 B 世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
 
     old "That's wrong. It was due to a bed sheet that the world C group had obtained in world A. When it was brought to world B, they wrapped it around the Past Sekimeiya and world switched back to world C. However, the sheet remained around the Sekimeiya in world B.{w} When it powered back on, the sheet was still very hot. That's why it took a short time to reach the needed amount of energy."
-    new "不对。那是因为 C世界那组人在 A世界拿到了一条床单。他们把床单带到 B世界，裹在 过去Sekimeiya 上，然后世界切换回 C世界。然而，那条床单留在了 B世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
+    new "不对。那是因为 C 世界那组人在 A 世界拿到了一条床单。他们把床单带到 B 世界，裹在 过去Sekimeiya 上，然后世界切换回 C 世界。然而，那条床单留在了 B 世界的 Sekimeiya 上。{w}当它重新启动时，床单还很烫。所以它才在很短的时间里蓄够了所需的能量。"
 
     old "When Akaro and Sai escaped from the bedroom, Sai was forced to reveal the location of the Future Sekimeiya and was immediately knocked out."
     new "Akaro 和 Sai 从卧室逃出时，Sai 被迫说出了 未来Sekimeiya 的位置，随即被打晕。"
@@ -56118,13 +56118,13 @@ translate zh_cn strings:
     new "Isla A 也在场，同样听到了。她放心不下，试着从昏迷的 Sai 那里得到回应，而卧室里只有一个人听见了这动静。她最终放弃，下楼去阻止 Akaro 破坏 Sekimeiya。"
 
     old "She found it powered off in one of the hallway B crystal rooms; Akaro was already gone. She knew the event room cabinet was equipped with temperature regulation, so she carried it there."
-    new "她发现它已停止运转，躺在 B走廊的一间水晶展室里；Akaro 早已不见踪影。她知道活动室的展示柜装有温控装置，便把它搬了过去。"
+    new "她发现它已停止运转，躺在 B 走廊的一间水晶展室里；Akaro 早已不见踪影。她知道活动室的展示柜装有温控装置，便把它搬了过去。"
 
     old "But after that, on the floor of hallway A, she found a sheet covering yet another Sekimeiya."
-    new "可在那之后，她在 A走廊的地板上发现一条床单，底下盖着另一个 Sekimeiya。"
+    new "可在那之后，她在 A 走廊的地板上发现一条床单，底下盖着另一个 Sekimeiya。"
 
     old "Confused, she felt its surface, instantly vanishing from that place with the sheet. Immediately, she found herself on November 24th."
-    new "她满心疑惑，伸手摸了摸它的表面，随即连同床单一起从原地消失了。转眼之间，她已身处11月24日。"
+    new "她满心疑惑，伸手摸了摸它的表面，随即连同床单一起从原地消失了。转眼之间，她已身处 11 月 24 日。"
 
     old "Someone else disappeared as well: Akaro A.{w} The bedroom where everyone stayed was directly above the event room, so the range reached him. From a locked bedroom, he appeared in an unlocked prison cell. That was when a policeman outside the building suddenly appeared 21 days in the past."
     new "同时消失的还有另一个人：Akaro A。{w}大家住的卧室就在活动室正上方，所以他也被卷了进去。他从上锁的卧室，出现在没上锁的牢房里。也就在那时，楼外的一名警察突然穿越到了二十一天前。"
@@ -56169,7 +56169,7 @@ translate zh_cn strings:
     new "……会是谁呢。也许，是 Sai 用了什么办法。"
 
     old "After that, Shiroya and I found a Sekimeiya on the floor of a hallway B room, B6."
-    new "在那之后，我和 Shiroya 在 B走廊的 B6房间地板上发现了一个 Sekimeiya。"
+    new "在那之后，我和 Shiroya 在 B 走廊的 B6 房间地板上发现了一个 Sekimeiya。"
 
     old "When we touched it, I'm pretty sure we went to the future..."
     new "我们一碰到它，我敢肯定，我们去了未来……"
@@ -56187,10 +56187,10 @@ translate zh_cn strings:
     new "在水晶层，我们去了大厅，因为过去的我们没去那儿。可我们听到的若不是自己，又会是谁？当时确实有人在走廊里走动。"
 
     old "\"We heard an indistinct sound coming from hallway A, made by a door.\""
-    new "A走廊那边传来一阵模糊的响动，是门发出的声音。"
+    new "A 走廊那边传来一阵模糊的响动，是门发出的声音。"
 
     old "\"We waited, and seconds later, the same sound came from hallway B. Unmistakably, a closing door had created it.\""
-    new "我们等了等，几秒后，B走廊也传来同样的声音。毫无疑问，那是关门声。"
+    new "我们等了等，几秒后，B 走廊也传来同样的声音。毫无疑问，那是关门声。"
 
     old "There aren't many people I can think of. Sai, Erina, Katei, and maybe the other Shiroya..."
     new "我能想到的人不多。Sai、Erina、Katei，也许还有另一个 Shiroya……"
@@ -56241,7 +56241,7 @@ translate zh_cn strings:
     new "Atsuki 也认出了 Ido 和 Suripo：在活动开始前那段漫长的等待里，他见过这两人。"
 
     old "The last person was Erina. She had been alive in room B4 next to Atsuki and Shiroya and appeared in the mechanical room."
-    new "最后一个人是 Erina。她原本在 Atsuki 和 Shiroya 隔壁的 B4房间里，之后出现在了机械室。"
+    new "最后一个人是 Erina。她原本在 Atsuki 和 Shiroya 隔壁的 B4 房间里，之后出现在了机械室。"
 
     old "However, she had been unconscious. Therefore, despite appearing in the past, she took a while to awaken."
     new "不过，她当时还在昏迷。所以，尽管人已经出现在过去，她还是过了好一会儿才醒来。"
@@ -56253,7 +56253,7 @@ translate zh_cn strings:
     new "正是如此。Atsuki 死了。"
 
     old "There should've been a world switch, but this is tied to the butterfly effect. After all, the Future Sekimeiya was between another Shiroya's hands, and that version of Shiroya couldn't have existed if they had gone to the past."
-    new "本来应该发生世界切换，但这与蝴蝶效应相关。毕竟，未来Sekimeiya在另一个 Shiroya 手里，而如果他们去了过去，那个 Shiroya 就不可能存在。"
+    new "本来应该发生世界切换，但这与蝴蝶效应相关。毕竟，未来Sekimeiya 在另一个 Shiroya 手里，而如果他们去了过去，那个 Shiroya 就不可能存在。"
 
     old "Shiroya could have existed, but not Atsuki. That is because he died."
     new "Shiroya 可能还存在，Atsuki 却不可能——因为他死了。"
@@ -56304,7 +56304,7 @@ translate zh_cn strings:
     new "你这话根本说不通！你就是躲在储藏室里，对不对？"
 
     old "What? No! There are cameras in hallway C. What I'm saying will be proven."
-    new "什么？没有！C走廊里有摄像头。我说的话会得到证实。"
+    new "什么？没有！C 走廊里有摄像头。我说的话会得到证实。"
 
     old "...I don't believe it. The cameras aren't recording."
     new "……我不信。摄像头根本没有在录像。"
@@ -56355,19 +56355,19 @@ translate zh_cn strings:
     new "看！我这就证明给你看，我说的都是真话！"
 
     old "When Katei selected one, a video of hallway C came up, mainly focusing on the bathrooms. Frustrated, Katei used the time bar to skip ahead."
-    new "Katei 选中其中一个，C走廊的录像随即播出，镜头主要对着洗手间一带。他有些不耐烦，拖动时间条往后快进。"
+    new "Katei 选中其中一个，C 走廊的录像随即播出，镜头主要对着洗手间一带。他有些不耐烦，拖动时间条往后快进。"
 
     old "Here! I'm about to disappear!"
     new "就这儿！我马上就要消失了！"
 
     old "Coming from hallway B, Sai stepped into C. Katei followed behind, and out of nowhere, his body vanished."
-    new "Sai 从 B走廊走进 C走廊，Katei 跟在后面，忽然之间，他整个人凭空消失了。"
+    new "Sai 从 B 走廊走进 C 走廊，Katei 跟在后面，忽然之间，他整个人凭空消失了。"
 
     old "See! That's when I appeared in the attic!"
     new "瞧见没！就是那时候，我在阁楼里出现了！"
 
     old "After he selected another camera and fast-forwarded further, Katei appeared from the second floor and entered hallway A."
-    new "他选了另一个摄像头，又往后快进了一段——Katei 从二楼出来，进了 A走廊。"
+    new "他选了另一个摄像头，又往后快进了一段——Katei 从二楼出来，进了 A 走廊。"
 
     old "Just like I said, I wasn't here when she disappeared! I have no idea what happened to her, but I didn't lie!"
     new "就像我说的，她消失的时候我根本不在这儿！她出了什么事我完全不知道，可我没撒谎！"
@@ -56487,7 +56487,7 @@ translate zh_cn strings:
     new "先前，Sai 经历了第一次世界切换。他本以为自己追的人是 Atsuki A。"
 
     old "He realized Atsuki B didn't seem to know what had occurred and that he hadn't been crying, but it was the camera's green light that stopped him, as it otherwise would've been possible for that Atsuki to be a future version of the one who'd punched him.{w} In world A, Sai had noticed the green lights were gone; the cameras hadn't been recording. When he unknowingly returned to world B, he even saw the message on the computer that matched with the lack of green lights."
-    new "他意识到，Atsuki B 似乎并不知道发生了什么，而且也没有哭过；但真正让他停下的是摄像头的绿灯——否则，那个 Atsuki 也可能是打过他的那个人的未来版本。{w}在 A世界，Sai 注意到绿灯已经熄灭，摄像头并没有在录像。后来他在不知不觉中回到 B世界时，甚至看到了电脑上的那条消息，正好与绿灯熄灭的情况吻合。"
+    new "他意识到，Atsuki B 似乎并不知道发生了什么，而且也没有哭过；但真正让他停下的是摄像头的绿灯——否则，那个 Atsuki 也可能是打过他的那个人的未来版本。{w}在 A 世界，Sai 注意到绿灯已经熄灭，摄像头并没有在录像。后来他在不知不觉中回到 B 世界时，甚至看到了电脑上的那条消息，正好与绿灯熄灭的情况吻合。"
 
     old "However, when he saw the green light again, he understood he'd been recorded chasing behind Atsuki and Shiroya with a knife. If he killed them, he would be the culprit."
     new "然而，当他再次看到绿灯时，他明白了：自己拿着刀追赶 Atsuki 和 Shiroya 的样子已经被录了下来。如果他杀了他们，他就是凶手。"
@@ -56496,13 +56496,13 @@ translate zh_cn strings:
     new "Sai 不相信那段录像会有重见天日的一天，但他不能拿自己的命去赌。因此，那道绿灯一映入眼中，他就彻底放弃了动刀的念头。"
 
     old "Sai began to think about what he'd experienced. The Sekimeiya had disappeared from room B6, where Atsuki and Shiroya had found one..."
-    new "Sai 开始回想自己的经历。Sekimeiya 是从 B6房间消失的，Atsuki 和 Shiroya 正是在那里找到了一个……"
+    new "Sai 开始回想自己的经历。Sekimeiya 是从 B6 房间消失的，Atsuki 和 Shiroya 正是在那里找到了一个……"
 
     old "They hadn't known yet that two existed: they thought the Sekimeiya had teleported to a drawer, meaning they might've missed that the Future Sekimeiya was still in that room."
     new "他们当时还不知道存在两个：他们以为 Sekimeiya 是传送到了某个抽屉里，因此很可能没有注意到未来Sekimeiya 仍留在那个房间。"
 
     old "Atsuki looked through every room in the hallway B and didn't find it after Sai had evaded detection there. He thought he could simply go twenty minutes back and obtain it before Atsuki's inspection, like he'd planned before dashing out of the event room."
-    new "Sai 在 B走廊躲过搜查后，Atsuki 把 B走廊的每个房间都找了一遍，却没有找到。Sai 以为自己只要回到二十分钟前，赶在 Atsuki 检查之前拿到它就行——这本来就是他冲出活动室之前盘算好的计划。"
+    new "Sai 在 B 走廊躲过搜查后，Atsuki 把 B 走廊的每个房间都找了一遍，却没有找到。Sai 以为自己只要回到二十分钟前，赶在 Atsuki 检查之前拿到它就行——这本来就是他冲出活动室之前盘算好的计划。"
 
     old "But... what had he experienced? Where was the Atsuki who'd been crying in the attic?"
     new "可是……他经历过的那些究竟是什么？那个在阁楼里哭泣的 Atsuki 又去了哪里？"
@@ -56517,7 +56517,7 @@ translate zh_cn strings:
     new "她最终会死……有人会杀死 Shiroya。Sai 只需要理清事件的脉络。"
 
     old "He ran away and managed to hide in hallway B. I'm not sure what he did, but when he unlocked the cabinet, we spoke to him for a while. ...He was pretty confident that Shiroya would die and that the blood in the lobby was hers."
-    new "他逃走了，设法躲进 B走廊。我不清楚他做了什么，但他打开展示柜后，我们和他说了一会儿话。……他很确信 Shiroya 会死，大厅里的血也是她的。"
+    new "他逃走了，设法躲进 B 走廊。我不清楚他做了什么，但他打开展示柜后，我们和他说了一会儿话。……他很确信 Shiroya 会死，大厅里的血也是她的。"
 
     old "...And that's when he and Shiroya disappeared from the event room."
     new "……也就在这时，他和 Shiroya 从活动室里消失了。"
@@ -56568,7 +56568,7 @@ translate zh_cn strings:
     new "我一定是有什么地方弄反了。不然，这根本说不通。"
 
     old "Hm... I assumed Erina found the note where I'd discarded it, behind the handrail in hallway B.{w} But she only said \"I found this just now.\""
-    new "嗯……我以为 Erina 是在我丢掉纸条的地方——B走廊的栏杆后面——捡到它的。{w}可她只说了「这是我刚才找到的」。"
+    new "嗯……我以为 Erina 是在我丢掉纸条的地方——B 走廊的栏杆后面——捡到它的。{w}可她只说了「这是我刚才找到的」。"
 
     old "If she found it somewhere else, it makes sense. She gave it to me and I gripped it tightly, which is why I appeared with it in the past and saw it roughly folded. Then, I left it behind the handrail, and it remained there."
     new "如果她是在别处捡到的，那就说得通了。她把纸条交给我，我紧紧攥着，所以我回到过去时才会带着它出现——那时我看到它只是被草草折过。后来我把它留在栏杆后面，它就一直在那里。"
@@ -56595,7 +56595,7 @@ translate zh_cn strings:
     new "虽然看起来是那样，但它为什么会消失，其实并不难想明白。"
 
     old "Oh, it's like I thought earlier. I had the note when I traveled to the past. From the staff room, I appeared in hallway B and then slammed the storeroom door to create a new noise. After that, I waited in the bathroom on the second floor.{w} There, I put my hand in my pocket because I wanted to flush the note away. However, it wasn't there.{w} That's why I didn't appear with it. I wanted to flush it away, so if I had, I wouldn't have held the note in the future, and I never could've appeared with it."
-    new "哦，就像我之前想的那样。我回到过去时，身上带着那张纸条。我从员工室出发，出现在 B走廊，然后用力摔上储藏室的门，制造出新的响声。之后，我在二楼的洗手间里等着。{w}在那里，我把手伸进口袋，因为我想把纸条冲掉。可是它不在。{w}所以它才没有跟着我出现。我想把它冲掉；要是我真那么做了，未来的我手上就不会有那张纸条，我也就不可能带着它出现。"
+    new "哦，就像我之前想的那样。我回到过去时，身上带着那张纸条。我从员工室出发，出现在 B 走廊，然后用力摔上储藏室的门，制造出新的响声。之后，我在二楼的洗手间里等着。{w}在那里，我把手伸进口袋，因为我想把纸条冲掉。可是它不在。{w}所以它才没有跟着我出现。我想把它冲掉；要是我真那么做了，未来的我手上就不会有那张纸条，我也就不可能带着它出现。"
 
     old "These details... I wonder how many I missed.{w} Now that I think about it, something similar happened that very same travel.{w} When I touched the Sekimeiya, I had the locker key in my hand. However, when I returned to the staff room with Shiroya, I had it in my pocket. I still appeared with it in the past, but it was in my pocket."
     new "这些细节……不知道我漏掉了多少。{w}现在回想起来，就在那一次穿越里，也发生过类似的事。{w}我碰到 Sekimeiya 时，手里拿着储物柜钥匙。可是当我和 Shiroya 回到员工室时，钥匙却在我的口袋里。我回到过去时还是带着它，只是它已经在口袋里了。"
@@ -56628,19 +56628,19 @@ translate zh_cn strings:
     new "她就是今早那个 Shiroya 吗？那个穿越到过去——"
 
     old "Her words came back to me. She had told me that she'd traveled to November 30th."
-    new "她的话又浮现在我脑海里。她曾对我说，自己穿越到了11月30日。"
+    new "她的话又浮现在我脑海里。她曾对我说，自己穿越到了 11 月 30 日。"
 
     old "Wait, what the hell...? There's a major contradiction with that."
     new "等等，这到底怎么回事……？这跟刚才说的可有天大的矛盾。"
 
     old "She said that she appeared below the gem shop... but that can't be. She wouldn't have appeared there if she'd gone from December 15th to November 30th."
-    new "她说自己出现在宝石店下方……可那不可能。如果她是从12月15日回到11月30日，根本不会出现在那个地方。"
+    new "她说自己出现在宝石店下方……可那不可能。如果她是从 12 月 15 日回到 11 月 30 日，根本不会出现在那个地方。"
 
     old "That location was exactly where she was on November 30th.{w} The only way for her to appear there is if she went fifteen days into the future.{w} ...To December 30th."
-    new "那个地方，正是她11月30日所在之处。{w} 她要出现在那里，唯一的可能就是穿越到了十五天后的未来。{w}……也就是12月30日。"
+    new "那个地方，正是她 11 月 30 日所在之处。{w} 她要出现在那里，唯一的可能就是穿越到了十五天后的未来。{w}……也就是 12 月 30 日。"
 
     old "...Could she really have gone to the future? Did that occur without her realizing it?{w} Right, I didn't think about it earlier, but the Sekimeiya that sent us repeatedly to January 5th at {time=21:00} was the one that Shiroya activated in the bathroom."
-    new "……她真的去了未来吗？难道连她自己都没有察觉？{w} 对了，我之前一直没想到——那个在{time=21:00}一次次把我们送往1月5日的 Sekimeiya，正是 Shiroya 在浴室里启动的。"
+    new "……她真的去了未来吗？难道连她自己都没有察觉？{w} 对了，我之前一直没想到——那个在{time=21:00}一次次把我们送往 1 月 5 日的 Sekimeiya，正是 Shiroya 在浴室里启动的。"
 
     old "I couldn't know what had happened, but just the location where she'd appeared spelled it out clearly."
     new "我无从知道究竟发生了什么，可她现身的地点本身就已经说明了一切。"
@@ -56649,19 +56649,19 @@ translate zh_cn strings:
     new "等等，原来是因为这个……"
 
     old "It's why the chain of travels forward stopped on January 5th! It's gotta be!"
-    new "正因如此，这一连串向前的穿越才会停在1月5日！一定是这样！"
+    new "正因如此，这一连串向前的穿越才会停在 1 月 5 日！一定是这样！"
 
     old "Shiroya traveled to the future. She went to December 30th. Then, like she told me, she entered the tower through the storeroom days later—on January 5th."
-    new "Shiroya 穿越到了未来，去的是12月30日。然后，就像她告诉我的那样，几天之后——1月5日，她从储藏室进了塔里。"
+    new "Shiroya 穿越到了未来，去的是 12 月 30 日。然后，就像她告诉我的那样，几天之后——1 月 5 日，她从储藏室进了塔里。"
 
     old "She didn't tell me exactly what she did, but I know she was in the mechanical room. She told me that she found the attic key there.{w} So she was looking for something, and without realizing it, she moved the Future Sekimeiya in the mechanical room. The next time that all of us appeared, nobody instantly activated the next travel, so we stopped on the 5th. That has to be it!"
-    new "她没细说自己做了什么，但我知道她去过机械室。她说过，阁楼的钥匙就是在那儿找到的。{w} 也就是说，她当时在找东西，却无意间挪动了机械室里的未来Sekimeiya。等我们所有人下一次现身时，没有人立刻启动下一段穿越，所以我们才停在了5日。一定是这样！"
+    new "她没细说自己做了什么，但我知道她去过机械室。她说过，阁楼的钥匙就是在那儿找到的。{w} 也就是说，她当时在找东西，却无意间挪动了机械室里的未来Sekimeiya。等我们所有人下一次现身时，没有人立刻启动下一段穿越，所以我们才停在了 5 日。一定是这样！"
 
     old "I looked at the voice recorder."
     new "我看向录音笔。"
 
     old "58:42. It's almost been an hour already."
-    new "58分42秒。已经快一个小时了。"
+    new "58 分 42 秒。已经快一个小时了。"
 
     old "I didn't have much time."
     new "剩下的时间不多了。"
@@ -56694,13 +56694,13 @@ translate zh_cn strings:
     new "……{time=21}之前的那一次，Shiroya 为什么说不想救 Miiya？那不可能是真正的 Shiroya，可我想不出其中的缘由。"
 
     old "...However, as I'd thought, doing what I'd proposed myself was simple. I only had to touch the Sekimeiya when the device displayed 65 minutes and 20 seconds.{w} As I could plan out the loop before executing it, there was a best-case scenario that I'd thought up."
-    new "……不过，正如我所料，执行自己的方案并不难。只要在装置显示65分20秒时触碰 Sekimeiya 即可。{w} 我可以在执行之前把循环安排妥当，也想好了一套最理想的情形。"
+    new "……不过，正如我所料，执行自己的方案并不难。只要在装置显示 65 分 20 秒时触碰 Sekimeiya 即可。{w} 我可以在执行之前把循环安排妥当，也想好了一套最理想的情形。"
 
     old "I would appear on November 24th. That's 21 days before now, and it'll be January 5th in 21 days. Basically, if I think about what I'll do on January 5th, I can plan my arrival on November 24th."
-    new "我会在11月24日现身。那是现在的21天前，而再过21天就是1月5日。换句话说，只要先想好1月5日该做的事，我就能安排自己在11月24日出现。"
+    new "我会在 11 月 24 日现身。那是现在的 21 天前，而再过 21 天就是 1 月 5 日。换句话说，只要先想好 1 月 5 日该做的事，我就能安排自己在 11 月 24 日出现。"
 
     old "After November 30th, once everything is done, I could touch the Sekimeiya to go to our previous world. There, I know I'll be able to use the Sekimeiya on January 5th after we break free from the chain of travels.{w} ...If I plan this out so I obtain both Sekimeiya on the 5th, I can appear with them on November 24th, which will allow me to use them immediately after the 30th."
-    new "等到11月30日之后、一切尘埃落定，我可以触碰 Sekimeiya，回到我们原先的世界。在那里，等我们挣脱穿越的连锁，我知道自己能在1月5日使用 Sekimeiya。{w}……只要我事先安排妥当，让自己在5日那天拿到两个 Sekimeiya，就能带着它们出现在11月24日，这样在30日之后便能立刻动用。"
+    new "等到 11 月 30 日之后、一切尘埃落定，我可以触碰 Sekimeiya，回到我们原先的世界。在那里，等我们挣脱穿越的连锁，我知道自己能在 1 月 5 日使用 Sekimeiya。{w}……只要我事先安排妥当，让自己在 5 日那天拿到两个 Sekimeiya，就能带着它们出现在 11 月 24 日，这样在 30 日之后便能立刻动用。"
 
     old "What I can't be sure of is that doing so will bring me to the world I was in. It could send me anywhere else."
     new "唯一无法确定的是，这么做是否真能让我回到原先所在的世界。也可能被送到别的什么地方。"
@@ -56715,10 +56715,10 @@ translate zh_cn strings:
     new "Shiroya 身在何处，我毫无头绪；但我记得自己曾告诉她，过去是可以改变的。她无疑希望 Miiya 得救，而实现这一点的机会终于真正摆在眼前。尽管已经推演出这一切，我仍旧茫然无措，只知道 Miiya 的死可以挽回。"
 
     old "If touching the Sekimeiya doesn't send me to our world, what that might mean is that on January 5th, I won't be able to have them. Then, I wouldn't appear with them on November 24th, so I suppose I'll know as soon as I travel."
-    new "若触碰 Sekimeiya 后没能回到我们的世界，那或许意味着1月5日那天我拿不到它们。这样一来，我也就不会带着它们出现在11月24日——看来，穿越的那一刻就能知道答案。"
+    new "若触碰 Sekimeiya 后没能回到我们的世界，那或许意味着 1 月 5 日那天我拿不到它们。这样一来，我也就不会带着它们出现在 11 月 24 日——看来，穿越的那一刻就能知道答案。"
 
     old "If that happens, I'll have to wait until December 15th to change worlds during the incident."
-    new "若真是如此，我就只能等到12月15日，趁那场事件发生时切换世界了。"
+    new "若真是如此，我就只能等到 12 月 15 日，趁那场事件发生时切换世界了。"
 
     old "...{w}Was it a flawed plan? I went over it again, and I didn't think so. I intended to change history. There was no option to check a note a future self of mine would leave behind to assure my success.{w} Saving Miiya was achievable. I'd dearly wished for that, hoped it was possible, been denied, and arrived at a real chance for it. It was a surreal thought, but there was no longer a reason to doubt it."
     new "……{w}这个计划有破绽吗？我又推敲了一遍，不觉得有。我本来就打算改写历史。我也无法靠未来自己留下的字条来确认这次行动能否成功。{w} 救下 Miiya 是可以做到的。我曾那样殷切地盼望、相信它有可能实现，也曾被现实否定，如今终于等到了真正的机会。这念头仿佛不真实，却再没有理由怀疑。"
@@ -56736,7 +56736,7 @@ translate zh_cn strings:
     new "我口袋里那张字条，或许是 Miiya 写的。Erina 说过，就在我们穿越到那个有她存在的世界之前几分钟，她还见过 Miiya……{w} 那张字条只暗示了一件事：Shiroya 的死。如果那个世界正是我现在身处的世界，而 Miiya 也来自那里，这会不会就是我一直没见到 Shiroya 的原因……？她根本就不在这里？"
 
     old "If I'm able to appear on November 24th with both Sekimeiya, I'll be able to freely travel back through time just in case there's any issue I can't foresee the first time around."
-    new "只要我能带着两个 Sekimeiya 出现在11月24日，就能随意穿越回过去，以防第一次行动中出现我无法预料的变故。"
+    new "只要我能带着两个 Sekimeiya 出现在 11 月 24 日，就能随意穿越回过去，以防第一次行动中出现我无法预料的变故。"
 
     old "I exhaled slowly. I was ready to act. Even though the true shape of the universe was impossible to comprehend, I knew enough to be confident in myself."
     new "我缓缓吐出一口气。我已做好准备，可以行动了。宇宙的真实面目固然无法参透，但我知道的已经足够，足以让我相信自己。"
@@ -56745,7 +56745,7 @@ translate zh_cn strings:
     new "无论如何，行动都会带来结果。无论结果是什么，那个在我周围形成的迷宫般的结构，终将给出一个答案。"
 
     old "I can do it, can't I? I can easily appear on November 24th. It has to be that day because it's proportional to January 5th.{w} I don't think anyone's still in the tower right now, so the range should only affect me."
-    new "我能做到的，不是吗？让我出现在11月24日并不难。必须是那一天，它与1月5日正好对应。{w} 现在塔里应该没有别人了，波及范围也只会影响我一个人。"
+    new "我能做到的，不是吗？让我出现在 11 月 24 日并不难。必须是那一天，它与 1 月 5 日正好对应。{w} 现在塔里应该没有别人了，波及范围也只会影响我一个人。"
 
     old "The time on the screen was 62:37. I'd taken the Past Sekimeiya out of the refrigerator as I'd pressed record, so I didn't have a lot of time to waste."
     new "屏幕上的时间是 62:37。我一边按下录音键，一边从冰箱里取出 过去Sekimeiya，剩下的时间并不多。"
@@ -57063,7 +57063,7 @@ translate zh_cn strings:
     new "……我会确保她不会死。我会让这个世界变成我们想要的样子。到最后，我不得不舍弃它，但至少我会知道，它存在过。"
 
     old "After November 30th, I'll go back in time and prevent her death. After that, I'll change worlds, hopefully arriving in the one I was in."
-    new "11月30日之后，我会回到过去，阻止她的死亡。然后我会切换世界，希望能回到我原本所在的那个世界。"
+    new "11 月 30 日之后，我会回到过去，阻止她的死亡。然后我会切换世界，希望能回到我原本所在的那个世界。"
 
     old "If that works, I won't want to change the past any further. My goal will be to find the real Shiroya, who I'm sure will be there at one point. Maybe when she disappeared with Naomi, or maybe when she was in the tower with different clothes. Once I make it there, we can leave together."
     new "如果一切顺利，我就不再改动过去了。我的目标是找到真正的 Shiroya，她必定会在某个时刻出现。也许是她和 Naomi 一同消失的时候，也许是她穿着不同的衣服待在塔里的时候。只要到达那里，我们就能一起离开。"
@@ -57078,7 +57078,7 @@ translate zh_cn strings:
     new "……会成功的。Atsuki 对此深信不疑。"
 
     old "He had to dispel his doubts and be confident he would succeed. There were five days until the 30th, but there was nothing he could do until then."
-    new "他必须打消疑虑，坚信自己会成功。距离30日还有五天，可在那之前，他什么也做不了。"
+    new "他必须打消疑虑，坚信自己会成功。距离 30 日还有五天，可在那之前，他什么也做不了。"
 
     old "He didn't leave the motel. It had all the food he needed and a bedroom to sleep in."
     new "他没有离开鹰旅馆。这里有足够的食物，也有能睡觉的房间。"
@@ -57087,7 +57087,7 @@ translate zh_cn strings:
     new "随着最后一天临近，他试着穿越了几分钟，确认 Sekimeiya 仍能正常运作，也证实自己先前掌握的一切依然成立。"
 
     old "November 30th came. Atsuki was still in that room, although it would soon be his time to act."
-    new "11月30日到了。Atsuki 仍待在那间房里，不过很快就轮到他行动了。"
+    new "11 月 30 日到了。Atsuki 仍待在那间房里，不过很快就轮到他行动了。"
 
     old "He didn't take his eyes off the clock. At {time=21}, he could hardly breathe, remembering what had once happened."
     new "他的视线一刻也没离开时钟。到了 {time=21}，回想起曾经发生过的事，他几乎无法呼吸。"
@@ -57189,7 +57189,7 @@ translate zh_cn strings:
     new "最终，他们来到了 Seeuta D'ella 公园。Miiya 和 Shiroya 就在那里，正朝他挥手。"
 
     old "It was what he'd most wanted. Those days were continuing beyond November 30th."
-    new "那正是他最期盼的事。那些日子过了11月30日，仍在继续。"
+    new "那正是他最期盼的事。那些日子过了 11 月 30 日，仍在继续。"
 
     old "But there was something more pressing within Atsuki's mind."
     new "然而，Atsuki 心里还有更迫切的事。"
@@ -57231,7 +57231,7 @@ translate zh_cn strings:
     new "那是在 Sai 从我们眼前消失前的两三分钟。也就是说，是在我们切换世界前的两三分钟。"
 
     old "To change the past, I produced a sound in hallway A. ...A sound we never heard."
-    new "为了改变过去，我在 A走廊弄出了一声响。……一个我们从未听过的声响。"
+    new "为了改变过去，我在 A 走廊弄出了一声响。……一个我们从未听过的声响。"
 
     old "When I slammed the door, I thought I'd changed the past because we hadn't heard that sound in the event room. But... the reason we didn't hear it was because we'd gone to a different world."
     new "我摔上门时，以为过去已经被我改写——因为我们在活动室里没听到那声响。可是……我们没听到，原因是我们去了另一个世界。"
@@ -57252,16 +57252,16 @@ translate zh_cn strings:
     new "我脑中只剩伤口传来的剧痛。怎么弄的，我一时想不明白，但我知道，那是身体被抛起时，手被正上方的扶手割伤的。"
 
     old "And that was the exact world we'd been in before: the Past Sekimeiya was back in the staff room, where I'd hidden it. It didn't teleport back there.{w} Akaro was gone, and Sai was once again the person we'd been with in the event room. Also, the blood I would leave on the staircase was surely already there."
-    new "而那正是我们先前待过的世界：过去Sekimeiya回到了员工室，就在我藏它的地方。它不是被传送回去的。{w}Akaro不见了，活动室里和我们在一起的又变回了Sai。还有，我之后会留在楼梯上的血迹，那时想必已经在那里了。"
+    new "而那正是我们先前待过的世界：过去Sekimeiya 回到了员工室，就在我藏它的地方。它不是被传送回去的。{w}Akaro 不见了，活动室里和我们在一起的又变回了 Sai。还有，我之后会留在楼梯上的血迹，那时想必已经在那里了。"
 
     old "\"The doors opened, so I dashed out of the elevator as fast as I could, forcing my eyes shut to suppress the pain.\""
     new "门一开，我便拼命冲出电梯，紧闭双眼强忍疼痛。"
 
     old "...{w}So, when I went back in time and produced that \"new\" sound... I didn't actually change anything. When I slammed the door, the event room was already empty.{w} And then, despite the difference I would've caused, Erina and I still got out of the elevator on the third floor."
-    new "……{w}也就是说，我穿越回过去，弄出那声「新」的响动……其实什么都没改变。我摔门的时候，活动室已经空了。{w}而后来，尽管我本该改变些什么，Erina和我还是在三楼走出了电梯。"
+    new "……{w}也就是说，我穿越回过去，弄出那声「新」的响动……其实什么都没改变。我摔门的时候，活动室已经空了。{w}而后来，尽管我本该改变些什么，Erina 和我还是在三楼走出了电梯。"
 
     old "I thought I had created an incomprehensible mess of memories, but now I understand. It seemed like only Sai remembered the effect of my change because he was the only person there when I slammed the door. ...For him, the blood in the hallways was always there, whereas for Erina and me, it wasn't before we took the elevator."
-    new "我原以为，自己把记忆搅成了一团无法理解的乱麻，现在总算明白了。似乎只有Sai记得我那番改动的影响——因为我摔门时，在场的人只有他。……对他来说，走廊里的血迹从一开始就在；可我和Erina上电梯之前，那里并没有血。"
+    new "我原以为，自己把记忆搅成了一团无法理解的乱麻，现在总算明白了。似乎只有 Sai 记得我那番改动的影响——因为我摔门时，在场的人只有他。……对他来说，走廊里的血迹从一开始就在；可我和 Erina 上电梯之前，那里并没有血。"
 
     old "\"I looked next to us, and as I thought, the other trail of blood was coming from the elevator. It was from the time I'd gone down after suffering the injury; the floor was proof of both realities at once.\""
     new "我看向身旁，果然，另一道血迹是从电梯那边延伸出来的。那是我受伤后下楼时留下的；这片地板同时印证了两个现实。"
@@ -57270,7 +57270,7 @@ translate zh_cn strings:
     new "搞什么？这么说，过去究竟能不能改变，我还是毫无头绪！"
 
     old "No... there's no way, is there? All that must mean is that it's not possible. It wasn't changed a single time. When I produced the Sekimeiya's travel formula, I made use of hypothetical worlds all different from each other, but the real one never changed..."
-    new "不……不可能吧？这一切只能说明，过去改不了。一次都没改变过。我在生成Sekimeiya的穿越公式时，用的都是彼此不同的假想世界，而真正的世界从未改变过……"
+    new "不……不可能吧？这一切只能说明，过去改不了。一次都没改变过。我在生成 Sekimeiya 的穿越公式时，用的都是彼此不同的假想世界，而真正的世界从未改变过……"
 
     old "I was out of my mind when I tried it with the storeroom door. I could travel to the past and close a door I've seen open, but if the past can't be changed, the explanation for that could be that I'd die of a sudden heart attack or something like that!"
     new "我真是疯了，才会拿储藏室的门做试验。我可以穿越回过去，关上一扇我见过开着的门；可如果过去无法改变，那解释就只可能是——我会猝死于心脏病之类的原因！"
@@ -57279,16 +57279,16 @@ translate zh_cn strings:
     new "可除此之外，没有别的办法能确认。……而这么做，风险大得惊人。"
 
     old "Now what!? Technically, I could never die after traveling to the past, or else there'd be no future location to replicate.{w} Would I die by touching the Sekimeiya, then? There's no way to verify any of this...!"
-    new "那又该怎么办！？严格说来，穿越回过去之后，我根本不可能死，否则就没有未来的位置可供复制了。{w}那么，我会因为触碰Sekimeiya而死吗？这些根本无从验证……！"
+    new "那又该怎么办！？严格说来，穿越回过去之后，我根本不可能死，否则就没有未来的位置可供复制了。{w}那么，我会因为触碰 Sekimeiya 而死吗？这些根本无从验证……！"
 
     old "I was suddenly stuck, with no way to know whether what I wanted to accomplish was achievable. At the very least, my past travels seemed to confirm that I'd be alive on January 5th and January 26th."
-    new "我一下子卡住了——我想做的事究竟能不能成，我无从得知。至少，我以往的那些穿越似乎证明，我在1月5日和1月26日都还活着。"
+    new "我一下子卡住了——我想做的事究竟能不能成，我无从得知。至少，我以往的那些穿越似乎证明，我在 1 月 5 日和 1 月 26 日都还活着。"
 
     old "Is there a way to increase or decrease the chance that it's possible to change the past? Outright confirming it seems like it's off the table."
     new "有没有办法提高或降低改变过去的可能性？直接去证实，看来是行不通了。"
 
     old "I went to the kitchen, where I had both Sekimeiya."
-    new "我去了厨房，两个Sekimeiya都收在那里。"
+    new "我去了厨房，两个 Sekimeiya 都收在那里。"
 
     old "I grabbed them and determined which one was the past one."
     new "我拿起它们，分辨出哪一个来自过去。"
@@ -57315,7 +57315,7 @@ translate zh_cn strings:
     new "我紧紧盯着它。我早就知道它会在那里。"
 
     old "Then, I waited a bit before I touched the Sekimeiya in the kitchen. When I did, I went a few minutes back in time."
-    new "接着，我稍等片刻，才去碰厨房里的Sekimeiya。一碰之下，我回到了几分钟之前。"
+    new "接着，我稍等片刻，才去碰厨房里的 Sekimeiya。一碰之下，我回到了几分钟之前。"
 
     old "I appeared in the bathroom.{w} Silently, I glanced at the bedroom."
     new "我出现在浴室里。{w}我默默朝卧室瞥了一眼。"
@@ -57384,10 +57384,10 @@ translate zh_cn strings:
     new "我的计划大半已被撕得粉碎，可最后一步仍留在我心里。我能与 Shiroya 重逢。我们可以回到自己的世界，一起离开。"
 
     old "For that, I could change worlds at that very moment, but I knew everything would repeat. So in the world I was in, on December 15th, Miiya would be in the tower. ...I had to see that with my very own eyes."
-    new "为此，我此刻就能切换世界，但我知道一切都会重演。所以，在我所处的这个世界，12月15日那天，Miiya 会出现在塔里。……我必须亲眼确认。"
+    new "为此，我此刻就能切换世界，但我知道一切都会重演。所以，在我所处的这个世界，12 月 15 日那天，Miiya 会出现在塔里。……我必须亲眼确认。"
 
     old "{time=12:43.} November 28th..."
-    new "{time=12:43.}11月28日……"
+    new "{time=12:43.}11 月 28 日……"
 
     old "I hadn't left the motel once. I mustered the will to get up and lethargically exited the room."
     new "我一次也没离开过旅馆。好不容易提起劲起身，我拖着沉重的步子出了房间。"
@@ -57405,7 +57405,7 @@ translate zh_cn strings:
     new "现在不能切换世界。我得在这里等……"
 
     old "But there are many days left until the 15th. It's November 28th, so the Sekimeiya were found just yesterda—"
-    new "可离15日还有好几天。今天是11月28日，那么 Sekimeiya 是昨天才被发现——"
+    new "可离 15 日还有好几天。今天是 11 月 28 日，那么 Sekimeiya 是昨天才被发现——"
 
     old "Wait.{w} This is wrong...{w} That can't be the case...!"
     new "等等。{w}不对……{w}不可能是这样……！"
@@ -57417,7 +57417,7 @@ translate zh_cn strings:
     new "不，不能打开。我得先把这件事想清楚。"
 
     old "I entirely failed to consider this! Katei told us the Sekimeiya were found on November 27th..."
-    new "我竟然完全没想到这一点！Katei 说过，Sekimeiya 是在11月27日被发现的……"
+    new "我竟然完全没想到这一点！Katei 说过，Sekimeiya 是在 11 月 27 日被发现的……"
 
     old "That's impossible, though! I have them right here!"
     new "可这不可能！它们明明就在我手上！"
@@ -57426,7 +57426,7 @@ translate zh_cn strings:
     new "在阁楼时，我带着 Sekimeiya 一起穿越，却无法复制它——我一现身，原本那个就消失了。每个 Sekimeiya 都只能存在一个版本！"
 
     old "So, when I appeared with them on the 24th, the ones on the mountain must've disappeared. It's already the 28th, and there's no way they were found yesterday!"
-    new "所以，24日我带着它们现身时，山上的那些一定已经消失了。现在都28日了，它们绝不可能昨天才被发现！"
+    new "所以，24 日我带着它们现身时，山上的那些一定已经消失了。现在都 28 日了，它们绝不可能昨天才被发现！"
 
     old "I stared at the shut door. The Sekimeiya had to be inside, but the past couldn't be changed. I couldn't witness its interior before thinking, as I hadn't actually seen the Sekimeiya since three days prior."
     new "我盯着紧闭的冰箱门。Sekimeiya 一定在里面，可过去无法改变。在理清头绪之前，我不能去看里面的情形——毕竟我已经三天没见过 Sekimeiya 了。"
@@ -57435,16 +57435,16 @@ translate zh_cn strings:
     new "一旦打开门，无论看见它们在还是不在，都会成为既定的事实。不确认它们到底在不在，反而更明智。"
 
     old "It doesn't make any sense. I know the incident will occur on the 15th, so the Sekimeiya had to have been found."
-    new "这说不通。我知道事件会在15日发生，所以 Sekimeiya 肯定已经被找到了。"
+    new "这说不通。我知道事件会在 15 日发生，所以 Sekimeiya 肯定已经被找到了。"
 
     old "The event was announced tomorrow, on the 29th. That can't happen if the Sekimeiya aren't found on the 27th."
-    new "活动会在明天公布，也就是29日。如果 Sekimeiya 没在27日被发现，那件事就不可能发生。"
+    new "活动会在明天公布，也就是 29 日。如果 Sekimeiya 没在 27 日被发现，那件事就不可能发生。"
 
     old "However, it would happen. It had to, or else everything would've been entirely different on the 15th."
-    new "可是它确实发生了。它非发生不可，否则15日的一切就会截然不同。"
+    new "可是它确实发生了。它非发生不可，否则 15 日的一切就会截然不同。"
 
     old "The tower had to be shut on the 15th, and I had to be there. ...That was how I could find Miiya and the real Shiroya."
-    new "15日那天，塔一定会封闭，我也一定会在场。……只有这样，我才能找到 Miiya 和真正的 Shiroya。"
+    new "15 日那天，塔一定会封闭，我也一定会在场。……只有这样，我才能找到 Miiya 和真正的 Shiroya。"
 
     old "But I had the Sekimeiya. If that had removed the ones on the mountain, the butterfly effect would surely be immense.{w} That was why I had to consider a certain question and why I hadn't opened the refrigerator. ...Was there a way for the Sekimeiya to have been found the day before?"
     new "但我手里有 Sekimeiya。如果这会让山上的那些消失，蝴蝶效应必然巨大。{w}正因如此，我才必须先想清楚一个问题，才没有打开冰箱。……有没有可能，Sekimeiya 确实在前一天就被发现了？"
@@ -57456,7 +57456,7 @@ translate zh_cn strings:
     new "有一个关键事实：我知道 Sekimeiya 是在哪里被发现的。Katei 描述的那片区域，和我非常熟悉的一个地方对得上。"
 
     old "If they're here right now... I could travel to the past and appear with them again as long as I know I'll have them in the future. Then, I could leave them on the mountain before the 27th."
-    new "如果它们此刻就在这里……只要我确定未来能拿到它们，我就能再次带着它们回到过去。这样，我就能在27日之前把它们留在山上。"
+    new "如果它们此刻就在这里……只要我确定未来能拿到它们，我就能再次带着它们回到过去。这样，我就能在 27 日之前把它们留在山上。"
 
     old "That doesn't work, though! The past would be changing. If I ever appear with them in the past, the ones in here would disappear, and I wouldn't be able to travel in the first place."
     new "可这样行不通！那等于改变过去。只要我带着它们在过去现身，这里的这些就会消失，那我从一开始就无法穿越了。"
@@ -57513,7 +57513,7 @@ translate zh_cn strings:
     new "到了那里，我得从冰箱里取出未来Sekimeiya，带到山上，让它在那天被人发现。"
 
     old "Then, after the point I travel, the Past Sekimeiya will have to be left there too. It'll be found after the 27th, but that doesn't contradict anything that we were told."
-    new "然后，在我穿越到的时间点之后，我也得把过去Sekimeiya留在那里。它会在 27 日以后被发现，这跟我们听过的说法并不矛盾。"
+    new "然后，在我穿越到的时间点之后，我也得把过去Sekimeiya 留在那里。它会在 27 日以后被发现，这跟我们听过的说法并不矛盾。"
 
     old "The temperature in the motel wasn't the same as the tower's, so the amount of time I had to store was different."
     new "旅馆里的温度和塔里不一样，所以我需要蓄能的时间也不同。"
@@ -57606,7 +57606,7 @@ translate zh_cn strings:
     new "转眼间，太阳消失了。我回到了旅馆，几秒后，才注意到周围那阵微弱的声响。"
 
     old "It was my own self sleeping. When I glanced at the clock, I saw the red numbers I'd expected: {time=7:01.} November 27th."
-    new "睡在那里的正是我自己。我瞥了一眼时钟，红色数字正如我所料：{time=7:01.}11月27日。"
+    new "睡在那里的正是我自己。我瞥了一眼时钟，红色数字正如我所料：{time=7:01.}11 月 27 日。"
 
     old "I felt the motel keys in my pocket, and my hands weren't empty. One was holding the suitcase, while the other had a replica of the clock. However, its screen was blank."
     new "我摸了摸口袋里的旅馆钥匙，两只手也都没空着。一只手提着箱子，另一只手拿着那台时钟的复制品。只是它的屏幕一片空白。"
@@ -57615,7 +57615,7 @@ translate zh_cn strings:
     new "又是这一幕……"
 
     old "I'd held them when I touched the Sekimeiya so that they wouldn't remain on the field. Only the Past Sekimeiya had been left there so that it was found later."
-    new "触碰 Sekimeiya 的时候，我把这些东西都握在手里，免得它们留在空地上。我只把过去Sekimeiya留在了那里，好让后来的人发现它。"
+    new "触碰 Sekimeiya 的时候，我把这些东西都握在手里，免得它们留在空地上。我只把过去Sekimeiya 留在了那里，好让后来的人发现它。"
 
     old "I stepped to the kitchen without making noise. When I opened the refrigerator, I saw both Sekimeiya."
     new "我悄无声息地走到厨房。打开冰箱时，两个 Sekimeiya 都在里面。"
@@ -57648,7 +57648,7 @@ translate zh_cn strings:
     new "哦，这里的灰可真多……{w}也难怪，我得在这儿待到能回旅馆为止。"
 
     old "I had to spend a full night inside. I'd done it in the past, but a story from earlier in 2011 made me feel a little unnerved at the prospect..."
-    new "我得在这里面待上整整一夜。这样的事我以前也做过，可2011年早些时候听来的一个故事，让我一想到这一夜就心里发怵……"
+    new "我得在这里面待上整整一夜。这样的事我以前也做过，可 2011 年早些时候听来的一个故事，让我一想到这一夜就心里发怵……"
 
     old "It'll be fine. It's not so cold that I'm going to freeze, and it's only one night."
     new "不会有事的。还没冷到会把我冻坏，何况只有一晚。"
@@ -57696,7 +57696,7 @@ translate zh_cn strings:
     new "至少我很快就困了。不久，窗外不再透进光亮，我的意识也随之沉了下去。"
 
     old "It was the third time I'd woken up on November 28th of 2011. I felt exhausted, and I had to walk all the way down the mountain path again."
-    new "这是我第三次在2011年11月28日醒来。我浑身疲惫，还得再沿着山路一路走下去。"
+    new "这是我第三次在 2011 年 11 月 28 日醒来。我浑身疲惫，还得再沿着山路一路走下去。"
 
     old "I should go as soon as possible, seeing as I still have some energy. ...I need to eat and use the bathroom too."
     new "趁现在还有点力气，我该尽快动身。……我还得吃饭，还得去趟洗手间。"
@@ -57720,16 +57720,16 @@ translate zh_cn strings:
     new "我终于可以回楼上了。我打开卧室门锁，踉跄着走进去。"
 
     old "...I don't have the Sekimeiya anymore. Now I can only change worlds on December 15th."
-    new "……Sekimeiya 已经不在我手上了。现在，我只能等到12月15日才能切换世界。"
+    new "……Sekimeiya 已经不在我手上了。现在，我只能等到 12 月 15 日才能切换世界。"
 
     old "I'd had them sitting in the refrigerator for so long without using them. It was undeniable that I could've obtained anything with them; Sai had once talked about winning the lottery with ease.{w} But I hadn't worried about that because of the single guarantee I possessed: on January 5th, I would have both Sekimeiya."
-    new "它们就那么一直放在冰箱里，这么久我都没用过。不可否认，有它们在，我什么都弄得到；Sai 还说过，用它们中彩票轻而易举。{w}可我并不为此担心，因为我握着一个绝对的保证：1月5日，两个 Sekimeiya 都会在我手上。"
+    new "它们就那么一直放在冰箱里，这么久我都没用过。不可否认，有它们在，我什么都弄得到；Sai 还说过，用它们中彩票轻而易举。{w}可我并不为此担心，因为我握着一个绝对的保证：1 月 5 日，两个 Sekimeiya 都会在我手上。"
 
     old "I can't rest easy for today just yet. In the afternoon, I have to make sure to be in possession of the keys, clock, and suitcase. Otherwise, they would've disappeared when I touched the Sekimeiya on Airun."
     new "今天还不能就此松懈。下午我必须确保钥匙、时钟和行李箱都在我手上。否则，我在艾伦山触碰 Sekimeiya 的时候，它们就会消失。"
 
     old "Two days passed. It was November 30th, a day that would never fade from my memory. The Sekimeiya event had been announced the previous day, so everything would happen in the same way."
-    new "两天过去了。到了11月30日——这一天，我永远不会忘记。Sekimeiya 的展出消息前一天就已公布，所以一切都会照原样发生。"
+    new "两天过去了。到了 11 月 30 日——这一天，我永远不会忘记。Sekimeiya 的展出消息前一天就已公布，所以一切都会照原样发生。"
 
     old "I didn't leave the room. By the time the evening came, I was stuck in a loop of reliving the explosion and its aftermath, shaking my head to drive those thoughts away, and having them return not long after."
     new "我没有离开房间。到了傍晚，我陷进了循环：一遍遍重温那场爆炸和之后的一切，摇头把念头赶走，没多久它们又回来了。"
@@ -57741,7 +57741,7 @@ translate zh_cn strings:
     new "我试着闭上眼，却不觉得自己能睡着。"
 
     old "{time=7:11.} December 1st.{w} I'd gotten new batteries for the clock and confirmed it was accurate. I gingerly rubbed my eyes, grateful that I'd at least been able to sleep a little."
-    new "{time=7:11.}12月1日。{w}我给时钟换了新电池，确认它走得准。我轻轻揉了揉眼睛，庆幸自己至少还睡了一会儿。"
+    new "{time=7:11.}12 月 1 日。{w}我给时钟换了新电池，确认它走得准。我轻轻揉了揉眼睛，庆幸自己至少还睡了一会儿。"
 
     old "When I fully regained my senses, I quickly got up and dashed out of the room."
     new "等我彻底清醒过来，便立刻起身，冲出房间。"
@@ -57750,7 +57750,7 @@ translate zh_cn strings:
     new "……新闻。我得看看发生了什么。"
 
     old "I had a fact to work with—Miiya would exist on December 15th. Nervous at what I'd find, I intently watched the television."
-    new "我手上有一条可以依据的事实——12月15日，Miiya 还会存在。我忐忑不安，紧盯着电视。"
+    new "我手上有一条可以依据的事实——12 月 15 日，Miiya 还会存在。我忐忑不安，紧盯着电视。"
 
     old "The news was just starting. Before I could think, I saw text scrolling horizontally."
     new "新闻刚刚开始。我还没来得及细想，就看见一行字横向滚动过去。"
@@ -57822,7 +57822,7 @@ translate zh_cn strings:
     new "我装作寻常参观的样子，进了几间水晶展室，逐一查看展示柜。里面的宝石和十五日那天毫无二致。"
 
     old "Then, as I went through hallway A, I stopped myself before the storeroom. I opened its door curiously and peeked inside."
-    new "随后，我沿着 A走廊往前走，在储藏室前停下了脚步。我好奇地推开门，朝里面张望。"
+    new "随后，我沿着 A 走廊往前走，在储藏室前停下了脚步。我好奇地推开门，朝里面张望。"
 
     old "I wanted to see if my key would unlock the door. When I'd been in the tower, it hadn't unlocked that exit from the inside. I closed the door behind me and rapidly opened the secret wall."
     new "我想确认这把钥匙能不能打开那扇门。上次在塔里时，这把钥匙从内侧打不开那扇通往外面的门。我关上身后的门，迅速推开暗墙。"
@@ -57969,13 +57969,13 @@ translate zh_cn strings:
     new "情况是一样的。虽然我看过那条新闻，但在这个世界，我从未亲眼见到任何能表明 Miiya 已死的实物证据。在我的世界里，那曾是最大的障碍，而这里并不存在。新闻报道是唯一真正的阻碍，而它是可以越过的。"
 
     old "I no longer had the Sekimeiya. I couldn't travel back to the 30th."
-    new "我已经没有 Sekimeiya 了，没法回到30号那天。"
+    new "我已经没有 Sekimeiya 了，没法回到 30 号那天。"
 
     old "However, if I could... Miiya's death could be averted without the need to change the past. It isn't yet an impossibility..."
     new "不过，如果我做得到……不必改变过去，也能避免 Miiya 的死。这还不是没有可能……"
 
     old "And I knew everything that I'd lived through would repeat, so I could be certain that on the 15th, I would have the Sekimeiya for myself."
-    new "而且我知道，我经历过的一切都会重演，所以我能确定，到了15号，Sekimeiya 会落到我手里。"
+    new "而且我知道，我经历过的一切都会重演，所以我能确定，到了 15 号，Sekimeiya 会落到我手里。"
 
     old "...Finally, it made sense, and my eyes went wide. The reason why Miiya had been in the tower... I understood everything, as it all aligned with what I had to do."
     new "……终于，一切说得通了，我睁大了眼睛。Miiya 会出现在塔里的原因……我全都明白了，一切都与我必须做的事吻合。"
@@ -57987,7 +57987,7 @@ translate zh_cn strings:
     new "遗忘地牢"
 
     old "The last days passed quickly. It was about to be December 15th once again."
-    new "最后这几天过得很快。12月15日又要到了。"
+    new "最后这几天过得很快。12 月 15 日又要到了。"
 
     old "I knew what I wanted to do, and I knew it would work."
     new "我知道自己想做什么，也知道那会成功。"
@@ -58002,13 +58002,13 @@ translate zh_cn strings:
     new "为此，我准备了两样东西。"
 
     old "In one hand, I had an empty USB drive. In the other, I had a roll of tape."
-    new "一手是空白的U盘，另一手是一卷胶带。"
+    new "一手是空白的 U 盘，另一手是一卷胶带。"
 
     old "In one hand, I had an empty USB drive. In the other, I had duct tape."
-    new "一手是空白的U盘，另一手是一卷胶带。"
+    new "一手是空白的 U 盘，另一手是一卷胶带。"
 
     old "While we'd been unconscious, someone had hidden the Sekimeiya in a hallway B crystal room. Perhaps there was more of the attack that they wanted to keep hidden."
-    new "趁我们昏迷的时候，有人把 Sekimeiya 藏进了 B走廊的一间水晶展室。也许那场袭击里，还有更多他们想隐瞒的东西。"
+    new "趁我们昏迷的时候，有人把 Sekimeiya 藏进了 B 走廊的一间水晶展室。也许那场袭击里，还有更多他们想隐瞒的东西。"
 
     old "I'd thought of a way to expose what they'd kept as a well-hidden secret."
     new "我想到了一个办法，能揭穿他们藏得极深的秘密。"
@@ -58017,7 +58017,7 @@ translate zh_cn strings:
     new "太阳升起后，我才走出旅馆。我不能太早进塔，不然会打乱我该做的事。"
 
     old "Basically all smoke residue had faded from my clothing, and I'd left the suitcase and my clothes from the 24th in the bedroom before departing. On the way, I grew nervous. ...Was it going to work?"
-    new "衣服上几乎已经闻不到烟味了。出发前，我把行李箱和24号那天穿的衣服留在了卧室里。路上，我越来越紧张。……会顺利吗？"
+    new "衣服上几乎已经闻不到烟味了。出发前，我把行李箱和 24 号那天穿的衣服留在了卧室里。路上，我越来越紧张。……会顺利吗？"
 
     old "Had I overlooked something? Was there anything crucial I was missing?"
     new "我是不是漏掉了什么？有没有什么关键的东西被我忽略了？"
@@ -58083,7 +58083,7 @@ translate zh_cn strings:
     new "我朝大厅那边一瞥，看见两个人。一个是刚离开监控室的 Katei，另一个是我从没见过的男人。他看见我从储藏室出来，却毫不在意，继续朝这边走来。"
 
     old "I couldn't afford to waste time either. Casually, I walked to hallway C."
-    new "我也没时间耽搁。我装作若无其事，走向 C走廊。"
+    new "我也没时间耽搁。我装作若无其事，走向 C 走廊。"
 
     old "I made it just in time to see the event room closing. The first group was there.{w} I had very little time; the second group would appear at any moment."
     new "我赶得及时，看见活动室的门正在合上。第一批人已经进去了。{w} 我的时间所剩无几，第二批随时都会出现。"
@@ -58092,13 +58092,13 @@ translate zh_cn strings:
     new "幸好不到一分钟我就办完了，一切顺利得如我所愿。"
 
     old "I'd wanted to record the movements through hallway B. In our world, Katei had hidden both Sekimeiya in room B4. I knew things wouldn't be identical, but I hoped the truth would be recorded nonetheless."
-    new "我想拍下 B走廊里的动静。在我们那个世界，Katei 把两件 Sekimeiya 都藏进了 B4 展室。我知道情形不会完全一样，但仍旧盼着真相能被录下来。"
+    new "我想拍下 B 走廊里的动静。在我们那个世界，Katei 把两件 Sekimeiya 都藏进了 B4 展室。我知道情形不会完全一样，但仍旧盼着真相能被录下来。"
 
     old "Near the lobby, one of the security cameras viewed the entire hallway. It was high up, but I'd foreseen that problem. Thanks to the handrail and the corner, I'd been able to reach its lens."
     new "大厅附近有一台监控摄像头能俯瞰整条走廊。它装得很高，但这个问题我早有预料。靠着扶手和墙角，我够到了它的镜头。"
 
     old "With the seconds I had left, I sprinted toward hallway C. I had to be somewhere during the attack."
-    new "趁着还剩几秒，我朝 C走廊冲去。袭击发生时，我总得待在某个地方。"
+    new "趁着还剩几秒，我朝 C 走廊冲去。袭击发生时，我总得待在某个地方。"
 
     old "The security room."
     new "监控室。"
@@ -58149,13 +58149,13 @@ translate zh_cn strings:
     new "我憋着气，无声地朝光亮处迈出一步。正好看见卷帘门落下锁死，小灯随之熄灭。"
 
     old "In hallway B, most of the smoke had already gotten stuck to the ceiling."
-    new "B走廊里，大半烟雾已经聚在天花板附近。"
+    new "B 走廊里，大半烟雾已经聚在天花板附近。"
 
     old "Aside from the second group, nobody seemed to be there yet. Protecting my face, I reached for the camera's lens and removed the piece of tape."
     new "除了第二批人，似乎还没有别人到场。我护住脸，伸手够到摄像头的镜头，把胶带撕了下来。"
 
     old "I returned to the security room as fast as I could. Someone had still been in hallway A, but I didn't think they'd noticed me. I still had my shoes in my hand."
-    new "我以最快的速度赶回监控室。A走廊里还有人，但我想对方没有注意到我。我手里还提着鞋。"
+    new "我以最快的速度赶回监控室。A 走廊里还有人，但我想对方没有注意到我。我手里还提着鞋。"
 
     old "I noticed the deadbolt was sticking out of the door. The alarm had just locked it, but since I'd left it open, I was able to step back in, and I used the inner handle to close it again."
     new "我注意到门上的插销伸在外面。警报刚才已经把门锁上了，但因为门一直开着，我才能侧身进去，然后握住内侧的把手把门重新带上。"
@@ -58200,10 +58200,10 @@ translate zh_cn strings:
     new "他应该是去储藏室了，但就算带着 Sekimeiya，也逃不掉。"
 
     old "I'd caught the two culprits behind the attack on video. Feeling the rush, I inserted the USB drive into the computer."
-    new "我拍下了袭击案中两个犯人的影像。一阵激动，我把U盘插进了电脑。"
+    new "我拍下了袭击案中两个犯人的影像。一阵激动，我把 U 盘插进了电脑。"
 
     old "Once I located the file corresponding to that camera, I saved it on the drive."
-    new "找到那台摄像头对应的文件后，我把它存进了U盘。"
+    new "找到那台摄像头对应的文件后，我把它存进了 U 盘。"
 
     old "With this, I can bring it to the other world too."
     new "有了这个，我也能把它带到另一个世界去了。"
@@ -58218,10 +58218,10 @@ translate zh_cn strings:
     new "或许还能录下别的有价值的东西，但我还是决定到此为止。"
 
     old "...After all, I soon heard someone running outside the security room. Then, that person appeared in hallway B."
-    new "……结果没过多久，我就听见监控室外有人跑过。紧接着，那个人出现在 B走廊。"
+    new "……结果没过多久，我就听见监控室外有人跑过。紧接着，那个人出现在 B 走廊。"
 
     old "It was Naomi. She ran all the way down holding Katei's suitcase, and as she disappeared, another door opened.{w} From room B4, Shiroya and I appeared—Naomi had drawn us out. Then, Shiroya stared at the camera intensely, as if she was looking directly at me. Before I could even process it, they ran behind the sound, quickly vanishing from the frame."
-    new "那是 Naomi。她提着 Katei 的手提箱一路跑下楼，就在她消失时，另一扇门开了。{w} Shiroya 和我从 B4房间走出来——是 Naomi 把我们引出来的。随后，Shiroya 死死盯着摄像头，仿佛正透过镜头看着我。还没等我理清头绪，他们便循着声响跑向后方，转眼消失在画面里。"
+    new "那是 Naomi。她提着 Katei 的手提箱一路跑下楼，就在她消失时，另一扇门开了。{w} Shiroya 和我从 B4 房间走出来——是 Naomi 把我们引出来的。随后，Shiroya 死死盯着摄像头，仿佛正透过镜头看着我。还没等我理清头绪，他们便循着声响跑向后方，转眼消失在画面里。"
 
     old "Huh, what? Did she notice something about the camera? She didn't tell me about it, but I remember having to tug her shirt so that she'd follow me."
     new "咦，什么？她察觉到摄像头有什么不对了吗？她没跟我提过这事，但我记得当时还得拽她的衣角，她才肯跟我走。"
@@ -58230,7 +58230,7 @@ translate zh_cn strings:
     new "那 Naomi 又扮演了什么角色？既然 Katei 很可能已经杀过她一次，她或许是在撑过烟雾之后截住了他。"
 
     old "I saw us going up the stairs in hallway C, so I changed the cameras. They were all assigned random numbers, but I managed to display the second floor through a camera that'd been showing a crystal room."
-    new "我看见我们正在 C走廊上楼梯，便切换了摄像头。这些摄像头的编号全是随机分配的，但我还是设法用一台原本对着水晶展室的摄像头调出了二楼画面。"
+    new "我看见我们正在 C 走廊上楼梯，便切换了摄像头。这些摄像头的编号全是随机分配的，但我还是设法用一台原本对着水晶展室的摄像头调出了二楼画面。"
 
     old "With Naomi in the lead, our past selves ran all the way up."
     new "由 Naomi 带头，过去的我们一路跑了上去。"
@@ -58272,7 +58272,7 @@ translate zh_cn strings:
     new "我躲在前台后面。等 Katei 走到 Erina 一行人身边时，又有一个人下来了。"
 
     old "My past self, who went straight to the storeroom. I was unable to find the rusty key in hallway A, so I stayed inside."
-    new "那是过去的我，径直走向储藏室。我在 A走廊没能找到生锈的钥匙，于是留在了里面。"
+    new "那是过去的我，径直走向储藏室。我在 A 走廊没能找到生锈的钥匙，于是留在了里面。"
 
     old "...What was going to happen? I'd hidden in the storeroom for hours, but I knew the way things played out would be vastly different from my world's set of events."
     new "……接下来会发生什么？我在储藏室里躲了好几个小时，但我知道事情的走向会和我那个世界截然不同。"
@@ -58305,7 +58305,7 @@ translate zh_cn strings:
     new "……我知道他们随时可能来到大厅，于是转身离开。"
 
     old "After learning that they'd been trapped, the group saw the shutter for the first time. Then, once they stepped into hallway A, they directed themselves to the dark crystal room, A5."
-    new "得知自己被困后，一行人第一次看到了卷帘门。随后，他们一踏进 A走廊，便径直朝昏暗的水晶展室 A5 走去。"
+    new "得知自己被困后，一行人第一次看到了卷帘门。随后，他们一踏进 A 走廊，便径直朝昏暗的水晶展室 A5 走去。"
 
     old "It wasn't what we'd done. ...They weren't surprised to see its stained walls."
     new "这和我们当初不同。……看到墙上那些污迹，他们并不意外。"
@@ -58497,7 +58497,7 @@ translate zh_cn strings:
     new "……这一定是 Katei 干的。我不知道他们为什么没有立刻全都赶去监控室，但他在另一个世界就是这么做的。"
 
     old "A while later, the group went to the lobby. I was able to hear that they'd moved to hallway B, but any distinct sounds quickly faded."
-    new "过了一会儿，一行人去了大厅。我听出他们转到了 B走廊，但具体的声音很快就听不清了。"
+    new "过了一会儿，一行人去了大厅。我听出他们转到了 B 走廊，但具体的声音很快就听不清了。"
 
     old "...Did they enter a room?"
     new "……他们进房间了？"
@@ -58509,7 +58509,7 @@ translate zh_cn strings:
     new "没过多久，他们就在那天第一次遇上了不合常理的事。"
 
     old "Katei's shout was cut short. Then, voices of incredulity came from hallway A."
-    new "Katei 的喊声戛然而止。紧接着，A走廊传来难以置信的惊呼。"
+    new "Katei 的喊声戛然而止。紧接着，A 走廊传来难以置信的惊呼。"
 
     old "...at the fuck?"
     new "……搞什么鬼？"
@@ -58527,7 +58527,7 @@ translate zh_cn strings:
     new "有人把实情告诉了他们。当然，这不是谁都能轻易接受的。"
 
     old "...Why did Katei say that? He just touched the Sekimeiya and appeared in hallway A. ...Why did he immediately say that he'd traveled to the past?"
-    new "……Katei 为什么会那么说？他明明只是碰了一下 Sekimeiya，就出现在 A走廊。……为什么他立刻就说自己穿越到了过去？"
+    new "……Katei 为什么会那么说？他明明只是碰了一下 Sekimeiya，就出现在 A 走廊。……为什么他立刻就说自己穿越到了过去？"
 
     old "I didn't understand. In my world, he had been completely opposed to the idea of time travel existing for a very long time."
     new "我不明白。在我的世界里，他很长一段时间都坚决否认时间穿越的存在。"
@@ -58557,7 +58557,7 @@ translate zh_cn strings:
     new "我意识到自己出了声。我本想听得更清楚，结果反倒暴露了行踪。"
 
     old "When they opened the door, I was already in hallway C. I'd been able to react fast enough."
-    new "等他们打开门，我已经在 C走廊了。我的反应还算够快。"
+    new "等他们打开门，我已经在 C 走廊了。我的反应还算够快。"
 
     old "They started coming out to find who'd been there. A little nervous, I retreated to the second floor."
     new "他们出来找刚才待在那里的人。我有些紧张，退到了二楼。"
@@ -58575,10 +58575,10 @@ translate zh_cn strings:
     new "我放轻脚步往前走，以免再次暴露。他们刚知道时间穿越这回事，我实在很想听听那边的情况。"
 
     old "...What is my other self thinking?{w} What is he thinking now that he's witnessed time travel for the first time? The events of November 30th... Did they occur as I imagine? If so, I don't have to wonder."
-    new "……另一个我在想什么？{w}第一次亲眼见到时间穿越，他现在会怎么想？11月30日发生的事……是不是和我设想的一样？如果是，那我就不用再猜了。"
+    new "……另一个我在想什么？{w}第一次亲眼见到时间穿越，他现在会怎么想？11 月 30 日发生的事……是不是和我设想的一样？如果是，那我就不用再猜了。"
 
     old "It seemed Katei was still in the security room, so I got closer to hallway B."
-    new "看来 Katei 还在监控室，我便向 B走廊靠近了一些。"
+    new "看来 Katei 还在监控室，我便向 B 走廊靠近了一些。"
 
     old "All of a sudden, the cleaning room opened. I stepped aside immediately, but I was able to see who'd been there."
     new "清洁间的门忽然开了。我立刻闪到一旁，但还是看见了里面的人。"
@@ -58635,7 +58635,7 @@ translate zh_cn strings:
     new "我点了点头，感觉周围的空气莫名发沉。眼前的情形太离奇，我几乎不敢相信自己真的就在这里。"
 
     old "I saw the Sekimeiya near the hallway B door, sitting on top of its cushion. It was clearly gray."
-    new "我看见 Sekimeiya 就在 B走廊的门边，放在垫子上，颜色分明是灰的。"
+    new "我看见 Sekimeiya 就在 B 走廊的门边，放在垫子上，颜色分明是灰的。"
 
     old "I placed my hand on it."
     new "我把手放了上去。"
@@ -58674,7 +58674,7 @@ translate zh_cn strings:
     new "我一直望着楼梯，心里想着另一个我在哪儿。我确信他早已和 Sai 一起出现在了过去，却迟迟不露面，这很反常。{w}通往大厅的门开着。他多半在更高的楼层，我打算一看到他回来就立刻离开。"
 
     old "Wait a second. Am I falling for it again?{w} Katei touched the Sekimeiya and appeared in hallway A. He had just been there, as he'd walked from the security room to the event room.{w} He appeared in a past location! He could've gone to the future."
-    new "等等。我是不是又上当了？{w}Katei 碰了 Sekimeiya，然后出现在 A走廊。他刚刚才经过那里——从监控室走到活动室。{w}他出现在了过去的地点！可他也可能是去了未来啊。"
+    new "等等。我是不是又上当了？{w}Katei 碰了 Sekimeiya，然后出现在 A 走廊。他刚刚才经过那里——从监控室走到活动室。{w}他出现在了过去的地点！可他也可能是去了未来啊。"
 
     old "I could see the cabinet in the event room from where I was. What was inside it at that moment was the Future Sekimeiya."
     new "从我站的位置能看见活动室里的展示柜。那一刻放在里面的，是未来Sekimeiya。"
@@ -58698,7 +58698,7 @@ translate zh_cn strings:
     new "不过我先前的说法依然成立。他们去了大约二十分钟后的未来，到那时就会回来。"
 
     old "...Wait, I just remembered the hallway B camera. The one that had its lens completely clean."
-    new "……等等，我想起 B走廊那台摄像头了。就是镜头上干干净净的那台。"
+    new "……等等，我想起 B 走廊那台摄像头了。就是镜头上干干净净的那台。"
 
     old "Oh, they did notice it."
     new "哦，他们确实注意到了。"
@@ -58776,7 +58776,7 @@ translate zh_cn strings:
     new "Akaro 和 Katei 都想拿到所有的 Sekimeiya，但两人显然不是一伙的。再加上 Sai，三人继续沉默地朝各自的目标行动。"
 
     old "At one point, Erina and Isla remained in one of hallway A's crystal rooms, while the other Atsuki and Miiya were likely in the attic. It was hard to decipher everyone's goal, but all I wanted was to let the minutes keep passing without interruptions."
-    new "有那么一阵，Erina 和 Isla 待在 A走廊的一间水晶展室里，另一个 Atsuki 和 Miiya 则多半在阁楼。我摸不清每个人究竟想做什么，只希望时间就这么一分一分过去，不被打断。"
+    new "有那么一阵，Erina 和 Isla 待在 A 走廊的一间水晶展室里，另一个 Atsuki 和 Miiya 则多半在阁楼。我摸不清每个人究竟想做什么，只希望时间就这么一分一分过去，不被打断。"
 
     old "It had been a while since Katei had entered one of the crystal rooms. ...I knew one of the Sekimeiya was there."
     new "Katei 进那间水晶展室已经有一阵子了。……我知道那里放着一个 Sekimeiya。"
@@ -58806,7 +58806,7 @@ translate zh_cn strings:
     new "他们在指责那些消失的人。明明该负责的是他们自己，可照他们的说法，Katei、另一个 Atsuki 和 Miiya 才是藏在暗处的元凶——那几个人似乎把自己关进了阁楼。"
 
     old "Of course, the Sekimeiya didn't remain in the cabinet for long. However, as I saw it being brought to the lobby, a sound in hallway A caught my ear."
-    new "当然，那个 Sekimeiya 没在展示柜里待多久。可是，就在我看着它被送回大厅时，A走廊里传来一个声音，引起了我的注意。"
+    new "当然，那个 Sekimeiya 没在展示柜里待多久。可是，就在我看着它被送回大厅时，A 走廊里传来一个声音，引起了我的注意。"
 
     old "The other Atsuki and Miiya were back. I saw them in the security room.{w} I didn't understand what they'd been doing. ...Why would they have locked themselves in the attic? And why had they returned?{w} Suddenly, a sound drew them to the lobby."
     new "另一个 Atsuki 和 Miiya 回来了。我看见他们进了监控室。{w}我不明白他们此前在做什么。……他们为什么要把自己关在阁楼里？又为什么回来了？{w}忽然，一个声响把他们引向了大厅。"
@@ -58905,7 +58905,7 @@ translate zh_cn strings:
     new "有……有人吗？"
 
     old "Behind it should've been one of hallway B's crystal rooms, B1."
-    new "那面墙后面，应该是B走廊的一间水晶展室，B1。"
+    new "那面墙后面，应该是 B 走廊的一间水晶展室，B1。"
 
     old "...But, again, that was the last sound I heard before silence enveloped the building once more."
     new "……然而，那同样是我听到的最后一点声响。之后，整栋建筑再度陷入沉寂。"
@@ -58926,7 +58926,7 @@ translate zh_cn strings:
     new "我真想亲眼看看，可我不能离开——我根本不知道其他人都在哪儿。"
 
     old "Hallway A sounded empty as well, but I remained in that room. A short time later, faraway sounds made it clear I wasn't alone. I continued to bide my time in the hope that everyone else would congregate and I'd be able to slip away."
-    new "A走廊那边听上去也没有人，但我仍旧守在那间屋里。没过多久，远处传来的动静让我明白，这里并不只有我一个人。我继续耐着性子等待，盼着其他人聚到一处，好让我能趁机溜走。"
+    new "A 走廊那边听上去也没有人，但我仍旧守在那间屋里。没过多久，远处传来的动静让我明白，这里并不只有我一个人。我继续耐着性子等待，盼着其他人聚到一处，好让我能趁机溜走。"
 
     old "After a few minutes had passed, a sudden gasp caused my eyes to shoot wide open. Miiya was behind the door, and I could hear myself as well."
     new "几分钟后，一声突如其来的惊呼让我猛地睁大了眼睛。Miiya 就在门后，我也听见了自己的声音。"
@@ -59070,7 +59070,7 @@ translate zh_cn strings:
     new "在 {time=13:17}，大厅还是空的。那是在他们穿越到未来之前，而他们不知怎么就知道了当时的时刻。他们刚才说，他们在机械室碰了 Sekimeiya。"
 
     old "More than twenty minutes have passed since I saw them in the security room, which was right after the Future Sekimeiya was taken out of the cabinet. Since they reappeared in hallway A, they went ten minutes to the future once the Sekimeiya had gathered power for ten minutes. Something like that."
-    new "我在监控室看到他们时，未来Sekimeiya 刚从展示柜里取出，到现在已经过了二十多分钟。既然他们重新出现在 A走廊，那就是 Sekimeiya 蓄能十分钟后，他们向未来跳了十分钟。大概是这么回事。"
+    new "我在监控室看到他们时，未来Sekimeiya 刚从展示柜里取出，到现在已经过了二十多分钟。既然他们重新出现在 A 走廊，那就是 Sekimeiya 蓄能十分钟后，他们向未来跳了十分钟。大概是这么回事。"
 
     old "Atsuki and Miiya appeared at around {time=13:37.} The key to this is Sai's wristwatch."
     new "Atsuki 和 Miiya 大约在 {time=13:37.} 现身。关键就在 Sai 的手表上。"
@@ -59082,13 +59082,13 @@ translate zh_cn strings:
     new "Sai 刚才说现在是 {time=13:23}，可他的表还是慢的。电脑没开，他也没法察觉。{w}正因为这样，Atsuki 和 Miiya 才以为又回到了过去——他们以为自己回到了 {time=13:23}，而 Suripo 刚刚遇害。"
 
     old "Sai went to the mechanical room, where he was told the Future Sekimeiya was. However, he came back claiming he hadn't found it."
-    new "Sai 去了机械室——据说未来Sekimeiya就在那里。可他回来说没找到。"
+    new "Sai 去了机械室——据说未来Sekimeiya 就在那里。可他回来说没找到。"
 
     old "...was right. They're lying."
     new "……说得没错。他们在撒谎。"
 
     old "I see. They said that the point they traveled to the past just happened. That means the Future Sekimeiya should've still been there."
-    new "原来如此。他们说自己穿越回过去的那个时间点刚刚才发生。那就是说，未来Sekimeiya当时应该还在那里。"
+    new "原来如此。他们说自己穿越回过去的那个时间点刚刚才发生。那就是说，未来Sekimeiya 当时应该还在那里。"
 
     old "In reality, it wouldn't surprise me if Suripo's killer took it several minutes ago. When the killer entered the lobby, the door to the mechanical room could easily have been left open by Miiya and the other Atsuki."
     new "实际上，就算凶手几分钟前把它拿走了，我也不意外。凶手进大厅的时候，机械室的门很可能是 Miiya 和另一个 Atsuki 没关上的。"
@@ -59115,7 +59115,7 @@ translate zh_cn strings:
     new "如果这两者都不是，那还可以用 Sekimeiya 来解释。要是这名警察在 {time=21} 之后碰过 Sekimeiya，他可能是从未来来的；Naomi 也可能穿越到遥远的过去，就此离开了这座塔。我们在阁楼找到了 Sekimeiya，如今却不知道它在哪儿。"
 
     old "The hallway A door opened, and they walked down to the far end. I got closer while being careful not to make any noise."
-    new "A走廊的门开了，他们一路走到走廊尽头。我小心不发出声响，慢慢靠近。"
+    new "A 走廊的门开了，他们一路走到走廊尽头。我小心不发出声响，慢慢靠近。"
 
     old "...possible someone's on this floor. Don't move—"
     new "……这层楼可能有人。别动——"
@@ -59145,7 +59145,7 @@ translate zh_cn strings:
     new "躲是躲不掉的。我无处可藏。"
 
     old "The Sekimeiya aren't here. I don't know where the future one is, but the past one is in hallway B."
-    new "Sekimeiya 不在这儿。未来那个在哪我不知道，不过过去那个在B走廊。"
+    new "Sekimeiya 不在这儿。未来那个在哪我不知道，不过过去那个在 B 走廊。"
 
     old "A door opened very close to the room I was hiding in."
     new "我藏身的房间附近，一扇门打开了。"
@@ -59199,7 +59199,7 @@ translate zh_cn strings:
     new "我装作什么都没找到。查完后，我走到门口，回头看了 Atsuki 一眼。他眼中那份消沉让我明白，他的精神状态比我经历那起事件时还要糟。他……我……看起来糟透了。也许他真的是写下那张纸条的 Atsuki。"
 
     old "The whole group was in hallway C."
-    new "一行人都在C走廊。"
+    new "一行人都在 C 走廊。"
 
     old "As if nothing had happened, I walked to the security room first."
     new "我先若无其事地走向监控室。"
@@ -59220,7 +59220,7 @@ translate zh_cn strings:
     new "我并不想这么做，但还是蹲下身确认他已经死了。随后，为了不惹人怀疑，我装成照常搜查这层楼的样子，走向机械室。"
 
     old "I began with hallway B. Immediately, I found a Sekimeiya in the first room, B1."
-    new "我从B走廊开始。第一个房间B1里，我立刻就发现了一个 Sekimeiya。"
+    new "我从 B 走廊开始。第一个房间 B1 里，我立刻就发现了一个 Sekimeiya。"
 
     old "I felt the hot air around it. It had been powered on for a while already."
     new "我感觉到它周围的热气。它已经启动好一阵子了。"
@@ -59340,10 +59340,10 @@ translate zh_cn strings:
     new "我一直待在那间房里，直到过去的我上楼。我特意选了二楼的一间洗手间藏身，那地方不太可能有人再去。"
 
     old "I went to hallway B. I knew Sai would be the first one to return and that he'd look through the hallway A rooms."
-    new "我去了 B走廊。我知道 Sai 会第一个回来，也知道他会逐一查看 A走廊的房间。"
+    new "我去了 B 走廊。我知道 Sai 会第一个回来，也知道他会逐一查看 A 走廊的房间。"
 
     old "It happened even sooner than I recalled. Evidently discontent with my search, he walked from room to room.{w} He didn't care about the third Sekimeiya; he'd been the one to leave it there. When he came to hallway B, I was already in a room in hallway A."
-    new "一切来得比我记忆中的更早。他显然对我先前那番搜寻并不满意，一间一间地走了过去。{w}他并不在意第三个 Sekimeiya——把它留在那里的正是他自己。等他来到 B走廊时，我已经待在 A走廊的一间房里了。"
+    new "一切来得比我记忆中的更早。他显然对我先前那番搜寻并不满意，一间一间地走了过去。{w}他并不在意第三个 Sekimeiya——把它留在那里的正是他自己。等他来到 B 走廊时，我已经待在 A 走廊的一间房里了。"
 
     old "I just had to wait.{w} Sai would find the Future Sekimeiya and bring it to the event room. Then, the others would find the Past Sekimeiya and walk to the event room."
     new "我只需要等着。{w}Sai 会找到未来Sekimeiya，把它带到活动室。随后，其他人会找到过去Sekimeiya，走进活动室。"
@@ -59430,10 +59430,10 @@ translate zh_cn strings:
     new "Katei 猛然僵住：他们会察觉到失误吗？"
 
     old "The orange light never appeared—the elevator was already there, and you might recall that was the case in world B as well."
-    new "橙色指示灯始终没有亮起——电梯早就在那一层了，你或许还记得，B世界里也是同样的情况。"
+    new "橙色指示灯始终没有亮起——电梯早就在那一层了，你或许还记得，B 世界里也是同样的情况。"
 
     old "And not only that. Atsuki from world B was spying on the group, and when they entered the attic, he was on the sixth floor. He heard the elevator, but only once—when Isla, Erina, Sai, and Akaro took it down. Since it was called from the attic and Atsuki B only heard it once, it was originally on the sixth floor."
-    new "不仅如此。B世界的 Atsuki 当时正在暗中监视众人，他们进入阁楼时，他就在六楼。他只听到过一次电梯的声响——那是 Isla、Erina、Sai 和 Akaro 乘电梯下楼的时候。既然电梯是从阁楼呼叫的，而 Atsuki B 只听到一次，说明它起初就在六楼。"
+    new "不仅如此。B 世界的 Atsuki 当时正在暗中监视众人，他们进入阁楼时，他就在六楼。他只听到过一次电梯的声响——那是 Isla、Erina、Sai 和 Akaro 乘电梯下楼的时候。既然电梯是从阁楼呼叫的，而 Atsuki B 只听到一次，说明它起初就在六楼。"
 
     old "Either way, nobody saw through his ruse, and thanks to that, Katei was able to set up a stronger illusion later on."
     new "无论如何，没人识破他的计策，也正因如此，Katei 之后才得以布下更牢固的假象。"
@@ -59454,7 +59454,7 @@ translate zh_cn strings:
     new "紧接着，众人发现电脑断了电，他的话就更显得可信——那一定发生在他们在六楼呼叫电梯之后。"
 
     old "At the same time, the Sekimeiya had disappeared from the cabinet. From their perspective, it had been brought to the attic.{w} However, Sai knew the truth. Just like in worlds A and B, he had quickly hidden the fake Sekimeiya when everyone had split up, so the one they'd retrieved from the attic was different."
-    new "与此同时，展示柜里的 Sekimeiya 不见了。大家以为它被搬到了阁楼。{w}可 Sai 知道真相。和在 A世界、B世界一样，他在众人分头行动时迅速藏起了赝品 Sekimeiya，所以他们从阁楼取回的那一个，已经换成了别的东西。"
+    new "与此同时，展示柜里的 Sekimeiya 不见了。大家以为它被搬到了阁楼。{w}可 Sai 知道真相。和在 A 世界、B 世界一样，他在众人分头行动时迅速藏起了赝品 Sekimeiya，所以他们从阁楼取回的那一个，已经换成了别的东西。"
 
     old "That was when everyone else learned about time travel. Right before their eyes, Katei went to the future."
     new "就在这时，其他人第一次得知了时间穿越。Katei 就在他们眼前去了未来。"
@@ -59463,7 +59463,7 @@ translate zh_cn strings:
     new "Atsuki 内心震动。他必须弄清 Sekimeiya 的底细。他寸步不离地守在旁边，趁水晶层接受检查时，伸手碰了它。"
 
     old "He went minutes to the future, but he wasn't alone. Sai had specifically gone to find the fake Sekimeiya he'd hidden, wondering whether it was still there, as well as whether it shared the same powers he'd witnessed. As he was returning to the event room from hallway B, he traveled with Atsuki."
-    new "他去了几分钟后的未来，但他并非独自一人。Sai 特意去找自己藏起来的赝品 Sekimeiya，想确认它是否还在原处，又是否拥有他亲眼见过的那种力量。就在他从 B走廊返回活动室时，他和 Atsuki 一起穿越了。"
+    new "他去了几分钟后的未来，但他并非独自一人。Sai 特意去找自己藏起来的赝品 Sekimeiya，想确认它是否还在原处，又是否拥有他亲眼见过的那种力量。就在他从 B 走廊返回活动室时，他和 Atsuki 一起穿越了。"
 
     old "Atsuki appeared in the attic, which was locked. The elevator had been left open on the crystal floor, so he couldn't leave through it either.{w} However, Sai appeared on the crystal floor since his group had left the attic earlier. He realized the elevator was open and allowed Atsuki to leave."
     new "Atsuki 出现在上了锁的阁楼里。电梯被留在水晶层，门还开着，所以他也无法借电梯离开。{w}而 Sai 则出现在水晶层，因为他的同伴们早些时候已经离开了阁楼。他发现电梯是开着的，便让 Atsuki 得以脱身。"
@@ -59565,7 +59565,7 @@ translate zh_cn strings:
     new "「我也有些困惑。Katei 不可能在撒谎。Sekimeiya 不在他手上，也不在地上；他更不可能当着我们的面把它藏到别处。」"
 
     old "Out of nowhere, the cabinet was covered by its curtain. However, that was nothing compared to what awaited in hallway C."
-    new "不知何时，展示柜又被遮布罩住了。然而，与 C走廊里等着他们的景象相比，这根本不算什么。"
+    new "不知何时，展示柜又被遮布罩住了。然而，与 C 走廊里等着他们的景象相比，这根本不算什么。"
 
     old "The panel to call the elevator was gone.{w} ...All of them were. They had been ripped off on every floor."
     new "呼叫电梯的面板不见了。{w} ……所有面板都不见了，每一层的都被拆掉了。"
@@ -59607,7 +59607,7 @@ translate zh_cn strings:
     new "众人乘电梯再次来到阁楼，发现那把唯一的钥匙就插在里侧的锁孔里。"
 
     old "...Over thirty minutes later, a new dead body was found near the hallway C stairs."
-    new "……三十多分钟后，C走廊的楼梯附近又发现了一具尸体。"
+    new "……三十多分钟后，C 走廊的楼梯附近又发现了一具尸体。"
 
     old "It was Erina A's."
     new "那是 Erina A 的尸体。"
@@ -59634,7 +59634,7 @@ translate zh_cn strings:
     new "Atsuki 没有撒谎，他说的每句话都是真的。"
 
     old "People they didn't know about were present in the building—the world A group. However, none of them had left room B4."
-    new "楼里还有他们不知道的人——A世界的那群人。可那些人谁也没有离开过 B4房间。"
+    new "楼里还有他们不知道的人——A 世界的那群人。可那些人谁也没有离开过 B4 房间。"
 
     old "The answer had to be the Sekimeiya. Someone would travel through time and kill Erina."
     new "答案只能是 Sekimeiya。有人会穿越时间，杀死 Erina。"
@@ -59646,19 +59646,19 @@ translate zh_cn strings:
     new "不过，你可能会觉得这个答案很奇怪。"
 
     old "You know what happened in that world. The Past Sekimeiya was in room B4 with the world A group.{w} It was in the cabinet where Akaro had put it, and it wasn't activated until he and Isla world switched to world B."
-    new "你知道那个世界发生了什么。过去Sekimeiya 和 A世界那组人一起留在了 B4 房间。{w}它就在 Akaro 放进去的那个展示柜里，直到他和 Isla 一起世界切换到了 B世界，它才被启动。"
+    new "你知道那个世界发生了什么。过去Sekimeiya 和 A 世界那组人一起留在了 B4 房间。{w}它就在 Akaro 放进去的那个展示柜里，直到他和 Isla 一起世界切换到了 B 世界，它才被启动。"
 
     old "After that, what happened to it? Shiroya B found it and was able to world switch to world B. Later on, Sai B found it was well and world switched back to world B.{w} Lastly, Atsuki A found it and also world switched to world B."
-    new "那之后它又怎样了？Shiroya B 找到了它，借此世界切换到了 B世界。后来，Sai B 也找到了它，随后世界切换回了 B世界。{w}最后，Atsuki A 找到它，同样世界切换到了 B世界。"
+    new "那之后它又怎样了？Shiroya B 找到了它，借此世界切换到了 B 世界。后来，Sai B 也找到了它，随后世界切换回了 B 世界。{w}最后，Atsuki A 找到它，同样世界切换到了 B 世界。"
 
     old "That was it. The Past Sekimeiya from world A wasn't activated ever again."
-    new "到此为止。A世界的过去Sekimeiya 再也没有被启动过。"
+    new "到此为止。A 世界的过去Sekimeiya 再也没有被启动过。"
 
     old "So then, who killed Erina? How did her killer show up before her and push her off the stairs?"
     new "那么，究竟是谁杀了 Erina？凶手又是怎样出现在她面前，把她推下楼梯的？"
 
     old "Her killer couldn't have world switched before her. After all, they would've had to appear from world C, where Atsuki was experimenting with the Sekimeiya in the attic."
-    new "凶手不可能先于她完成世界切换。毕竟，那样他们只能是从 C世界出现的——在 C世界，Atsuki 正在阁楼里试验 Sekimeiya。"
+    new "凶手不可能先于她完成世界切换。毕竟，那样他们只能是从 C 世界出现的——在 C 世界，Atsuki 正在阁楼里试验 Sekimeiya。"
 
     old "The Past Sekimeiya couldn't have been used to carry out her murder. The key to solving it was the Future Sekimeiya."
     new "这场谋杀不可能借助过去Sekimeiya 完成。解谜的关键在于未来Sekimeiya。"
@@ -59667,10 +59667,10 @@ translate zh_cn strings:
     new "那就是 Katei 在厨房冰箱里找到的那一个。他把它藏在阁楼某处，并锁上了阁楼，不想让其他人拿到它。"
 
     old "Before the world C group arrived in world A, only one person had touched the Future Sekimeiya: Sai A. However, he immediately died where he arrived. In other words, nobody from world A could've killed Erina."
-    new "在 C世界的人抵达 A世界之前，只有一个人碰过未来Sekimeiya：Sai A。可他一到就死了。换言之，A世界的人不可能杀死 Erina。"
+    new "在 C 世界的人抵达 A 世界之前，只有一个人碰过未来Sekimeiya：Sai A。可他一到就死了。换言之，A 世界的人不可能杀死 Erina。"
 
     old "Before her death, the world C group had been on the crystal floor; anyone who traveled to the future could've appeared there, bypassing Atsuki's view."
-    new "在她死之前，C世界那组人一直待在水晶展室；任何穿越到未来的人都可能出现在那里，避开 Atsuki 的视线。"
+    new "在她死之前，C 世界那组人一直待在水晶展室；任何穿越到未来的人都可能出现在那里，避开 Atsuki 的视线。"
 
     old "But that wouldn't have been all. After appearing there, they would've had to make it above him, and such a thing didn't seem simple. No Sekimeiya could've been activated on the crystal floor, and the elevator never went back up."
     new "但事情不止如此。出现在那里之后，他们还得绕到他上方，而这绝非易事。水晶展室里不可能启动任何 Sekimeiya，电梯也再没有上去过。"
@@ -59700,7 +59700,7 @@ translate zh_cn strings:
     new "「Erina 的尸体俯卧在一大片血泊中，血迹从楼梯中段一路延伸过来。无需再往下走，我也知道她已经死了。」"
 
     old "\"I kept walking down while I silently wondered why he'd been alone. On the floor of hallway C, I pressed two fingers to Erina's body and waited for any perceptible movement.\""
-    new "「我一边往下走，一边暗自纳闷他怎么会是一个人。到了 C走廊那一层，我把两根手指搭在 Erina 身上，想探探还有没有动静。」"
+    new "「我一边往下走，一边暗自纳闷他怎么会是一个人。到了 C 走廊那一层，我把两根手指搭在 Erina 身上，想探探还有没有动静。」"
 
     old "\"My heavy breathing was interrupting my words, and I didn't let my gaze stray from Erina. Being so close to her, I noticed that blood was coming out of the part of her head that hit the edge of a step.\""
     new "「我喘得厉害，话都说不连贯，视线却始终没离开 Erina。靠得这样近，我才发现她头上撞到台阶边沿的地方还在渗血。」"
@@ -59718,7 +59718,7 @@ translate zh_cn strings:
     new "她出现在自己过去待过的地方；眼前正是曾经发生过的事。这让她以为自己回到了过去。"
 
     old "She was alone above the hallway C stairs when she suddenly heard Erina's voice."
-    new "她独自待在 C走廊楼梯上方，忽然听到了 Erina 的声音。"
+    new "她独自待在 C 走廊楼梯上方，忽然听到了 Erina 的声音。"
 
     old "Erina had seen the bodies in the lobby. Shiroya had died, but she'd just been in the crystal room. Sai hadn't come back.{w} ...Naomi was dead, and earlier in the day, what had happened with the elevator buttons convinced Erina that the killer was someone they'd been unable to find."
     new "Erina 见过大厅里的尸体。Shiroya 死了，可她刚刚还在水晶展室；Sai 没有回来。{w}……Naomi 也死了。而那天早些时候，电梯按钮的事让 Erina 认定，凶手是一个他们始终找不到的人。"
@@ -59793,7 +59793,7 @@ translate zh_cn strings:
     new "……Atsuki 想到这一层了吗？他是故意不提自己没听见头顶上 Miiya 的脚步声吗？"
 
     old "In any case, they found out that Erina was still alive. She and Isla had been in room A1 since they'd taken the elevator down."
-    new "总之，他们得知 Erina 还活着。她和 Isla 乘电梯下去之后，就一直待在 A1房间。"
+    new "总之，他们得知 Erina 还活着。她和 Isla 乘电梯下去之后，就一直待在 A1 房间。"
 
     old "The next time a Sekimeiya was found, it was in one of the attic's wardrobes."
     new "下一次发现 Sekimeiya，是在阁楼的一只衣柜里。"
@@ -59814,16 +59814,16 @@ translate zh_cn strings:
     new "然而搜查毫无结果……"
 
     old "The world A group was in room B4, but they weren't found."
-    new "A世界的一组人就在 B4房间，却没被找到。"
+    new "A 世界的一组人就在 B4 房间，却没被找到。"
 
     old "Akaro, Isla, Atsuki, and Shiroya remained there. Akaro and Isla world switched to world B, but Shiroya and Atsuki stayed behind."
-    new "留在那里的是 Akaro、Isla、Atsuki 和 Shiroya。Akaro 与 Isla 世界切换到了 B世界，Shiroya 和 Atsuki 则留了下来。"
+    new "留在那里的是 Akaro、Isla、Atsuki 和 Shiroya。Akaro 与 Isla 世界切换到了 B 世界，Shiroya 和 Atsuki 则留了下来。"
 
     old "The reason they weren't seen was that everyone else world switched."
     new "他们之所以没被看见，是因为其余所有人都发生了世界切换。"
 
     old "The world C group world switched..."
-    new "C世界的一组人也发生了世界切换……"
+    new "C 世界的一组人也发生了世界切换……"
 
     old "When they were on an office floor. More specifically, on the second floor."
     new "那时他们正在办公楼层。更准确地说，是在二楼。"
@@ -59832,7 +59832,7 @@ translate zh_cn strings:
     new "Isla A 碰了展示柜里的过去Sekimeiya。Akaro 把它设成 5 °C，因此它一直在缓慢蓄能。由于未来Sekimeiya 就在二楼，两者的作用范围重叠，引发了世界切换。"
 
     old "Everyone but Shiroya B and Atsuki A world switched to world B. ...Alongside both groups, there was someone else who world switched as well."
-    new "除了 Shiroya B 和 Atsuki A，所有人都世界切换到了 B世界。……而除了这两组人，还有一个人也发生了世界切换。"
+    new "除了 Shiroya B 和 Atsuki A，所有人都世界切换到了 B 世界。……而除了这两组人，还有一个人也发生了世界切换。"
 
     old "Naomi C, who was in the lobby, world switched too."
     new "待在大厅里的 Naomi C 也发生了世界切换。"
@@ -59844,7 +59844,7 @@ translate zh_cn strings:
     new "Isla A 碰到过去Sekimeiya 时，未来Sekimeiya 正好在二楼的隔间外。"
 
     old "...Which was right above the lobby.{w} This is why Shiroya and Atsuki were the only two who didn't world switch—they were in hallway C."
-    new "……而那里就在大厅的正上方。{w} 正因如此，只有 Shiroya 和 Atsuki 两人没有发生世界切换——他们当时在 C走廊。"
+    new "……而那里就在大厅的正上方。{w} 正因如此，只有 Shiroya 和 Atsuki 两人没有发生世界切换——他们当时在 C 走廊。"
 
     old "When the world switch happened, Isla C had the Future Sekimeiya wrapped up deep inside the bed sheet. She didn't immediately notice its disappearance."
     new "世界切换发生时，未来Sekimeiya 正被 Isla C 裹在床单深处，她并没有立刻察觉它不见了。"
@@ -59853,13 +59853,13 @@ translate zh_cn strings:
     new "不过，所有人都注意到，电梯的面板重新出现了。不只是二楼，每一层都是如此。"
 
     old "Shiroya and Atsuki remained in world A with the corpses. When they went to the second floor, they saw the single Sekimeiya outside the partitions, which Shiroya was later able to use to return to world B."
-    new "Shiroya 和 Atsuki 与那些尸体一起留在了 A世界。两人上到二楼时，看见隔间外孤零零地放着一个 Sekimeiya，后来 Shiroya 正是用它回到了 B世界。"
+    new "Shiroya 和 Atsuki 与那些尸体一起留在了 A 世界。两人上到二楼时，看见隔间外孤零零地放着一个 Sekimeiya，后来 Shiroya 正是用它回到了 B 世界。"
 
     old "The moment everyone else world switched to world B, the world B group was in the attic. They had locked themselves in a bedroom."
-    new "就在其他所有人都世界切换到 B世界的那一刻，B世界那组人正在阁楼里，把自己反锁在一间卧室里。"
+    new "就在其他所有人都世界切换到 B 世界的那一刻，B 世界那组人正在阁楼里，把自己反锁在一间卧室里。"
 
     old "And when the world C group saw the Sekimeiya in the cabinet, Isla unwrapped the bed sheet and saw that hers had disappeared. The Sekimeiya behind the glass was the Past Sekimeiya, which the world B group had left locked in the cabinet before going to the attic."
-    new "而当 C世界那组人看到展示柜里的 Sekimeiya 时，Isla 解开了床单，发现自己的那个已经不见了。玻璃后面那个就是过去Sekimeiya。B世界那组人去阁楼前，把它锁在了展示柜里。"
+    new "而当 C 世界那组人看到展示柜里的 Sekimeiya 时，Isla 解开了床单，发现自己的那个已经不见了。玻璃后面那个就是过去Sekimeiya。B 世界那组人去阁楼前，把它锁在了展示柜里。"
 
     old "\"Isla rapidly unwrapped the sheet to prove that she hadn't lied.\""
     new "「Isla 飞快地解开床单，想证明自己没有说谎。」"
@@ -59880,13 +59880,13 @@ translate zh_cn strings:
     new "「Sai 又把 Sekimeiya 整个裹了起来。」"
 
     old "Inside the wrapped sheet, the Past Sekimeiya quickly gathered energy. When Sai touched it in hallway A, they world switched to world C, leaving the sheet behind. The Future Sekimeiya had been very close, and its range was considerable, as it would soon make Akaro travel weeks to the future."
-    new "裹在布里的 过去Sekimeiya 很快积蓄了能量。Sai 在 A走廊碰到它时，世界切换到了 C世界，那块布则被留在了原地。未来Sekimeiya 就在不远处，作用范围也相当广——很快，它就会把 Akaro 送到数周之后的未来。"
+    new "裹在布里的 过去Sekimeiya 很快积蓄了能量。Sai 在 A 走廊碰到它时，世界切换到了 C 世界，那块布则被留在了原地。未来Sekimeiya 就在不远处，作用范围也相当广——很快，它就会把 Akaro 送到数周之后的未来。"
 
     old "Without realizing it, they were back in their world. They had made a full loop."
     new "不知不觉间，他们已经回到了自己的世界，完成了一次完整的循环。"
 
     old "They inspected the crystal floor, but nobody was found. Akaro and Isla A had remained in world B.{w} However, there were many things they noticed: Suripo's body had reappeared, and Shiroya's had disappeared. But Naomi was still there—she had returned to her world too, and the blood that had pooled below her had vanished."
-    new "他们查过水晶层，却一个人也没找到。Akaro 和 Isla A 留在了 B世界。{w}不过，他们注意到了不少变化：Suripo 的尸体重新出现，Shiroya 的却不见了。可 Naomi 还在——她也回到了自己的世界，身下积的那摊血却已经消失了。"
+    new "他们查过水晶层，却一个人也没找到。Akaro 和 Isla A 留在了 B 世界。{w}不过，他们注意到了不少变化：Suripo 的尸体重新出现，Shiroya 的却不见了。可 Naomi 还在——她也回到了自己的世界，身下积的那摊血却已经消失了。"
 
     old "...Oh wait, look at Naomi's head."
     new "……等等，看 Naomi 的头。"
@@ -59895,16 +59895,16 @@ translate zh_cn strings:
     new "「她的伤口正往外涌出不少血。」"
 
     old "They'd all returned to world C, but during the brief time they'd been in world B, Naomi's had been the only body in the lobby. She'd been bleeding from her head, so she'd left a large spot of blood on the polished floor.{w} That blood confused many people, but the person most thoroughly deceived by it was Sai B.{w} When he world switched to world A, only Shiroya's corpse was in the lobby, and there was blood next to her. Of course, he naturally assumed that it was hers, not Naomi's.{w} However, when he returned to world B, not only had the pool shrunk, but Shiroya's corpse had disappeared—she was still alive in that world."
-    new "所有人都回到了 C世界。但他们在 B世界待的那一小段时间里，大厅里的尸体只有 Naomi 一具。血从她头部流出，在光洁的地板上留下一大片血迹。{w}那片血迹让不少人产生了误解，被它骗得最彻底的正是 Sai B。{w}当他切换到 A世界时，大厅里只有 Shiroya 的尸体，旁边还有一摊血。他自然以为那是她的血，而不是 Naomi 的。{w}可当他回到 B世界，血迹不仅缩小了，Shiroya 的尸体也不见了——在那个世界里，她还活着。"
+    new "所有人都回到了 C 世界。但他们在 B 世界待的那一小段时间里，大厅里的尸体只有 Naomi 一具。血从她头部流出，在光洁的地板上留下一大片血迹。{w}那片血迹让不少人产生了误解，被它骗得最彻底的正是 Sai B。{w}当他切换到 A 世界时，大厅里只有 Shiroya 的尸体，旁边还有一摊血。他自然以为那是她的血，而不是 Naomi 的。{w}可当他回到 B 世界，血迹不仅缩小了，Shiroya 的尸体也不见了——在那个世界里，她还活着。"
 
     old "In world C, it became clear that understanding what had happened around them might've been out of everyone's grasp. Nobody had been found, but the bizarre occurrences within the tower hadn't stopped."
-    new "在 C世界，众人渐渐明白，身边发生的一切，或许没人能真正弄懂。一个人也没找到，可塔内的怪事仍未停歇。"
+    new "在 C 世界，众人渐渐明白，身边发生的一切，或许没人能真正弄懂。一个人也没找到，可塔内的怪事仍未停歇。"
 
     old "The security room had unlocked, Erina's body had disappeared, the Sekimeiya had teleported..."
     new "监控室的门开了，Erina 的尸体不见了，Sekimeiya 也传送走了……"
 
     old "That time, Miiya had found it in room A1. It was the fake Sekimeiya, which they decided to leave in the event room for good."
-    new "那一次，Miiya 在 A1房间找到了它。那是赝品 Sekimeiya，他们决定就把它永远留在活动室。"
+    new "那一次，Miiya 在 A1 房间找到了它。那是赝品 Sekimeiya，他们决定就把它永远留在活动室。"
 
     old "After that, things finally slowed down."
     new "那之后，事情总算平息了一些。"
@@ -59925,13 +59925,13 @@ translate zh_cn strings:
     new "这有什么问题吗？"
 
     old "...Shiroya was locked behind that door. It follows that Miiya was in world B."
-    new "……Shiroya 被锁在那扇门后。照此推断，Miiya 当时在 B世界。"
+    new "……Shiroya 被锁在那扇门后。照此推断，Miiya 当时在 B 世界。"
 
     old "However, the first time a world switch happened from world C, everyone went to world A."
-    new "可是，第一次从 C世界发生切换时，所有人都去了 A世界。"
+    new "可是，第一次从 C 世界发生切换时，所有人都去了 A 世界。"
 
     old "The world switch order is A - B - C - A... Why did Miiya go from world C to world B, then?"
-    new "世界切换的顺序是 A－B－C－A……那么，Miiya 为什么会从 C世界到 B世界？"
+    new "世界切换的顺序是 A－B－C－A……那么，Miiya 为什么会从 C 世界到 B 世界？"
 
     old "If she had world switched while she slept, she would have died. By lying in bed, she pressed the mattress down. Upon changing worlds, her body would've been split in half by an uncompressed mattress."
     new "如果她在睡着时发生世界切换，她就死了。躺上床时，她把床垫压了下去。一旦换了世界，未被压下的床垫就会把她的身体从中间劈开。"
@@ -59943,16 +59943,16 @@ translate zh_cn strings:
     new "还能想起另一次逆向的世界切换吗？"
 
     old "After Sai and Akaro escaped the attic's bedroom, Sai world switched to world A while in room B6. ...From world B, he went to world A."
-    new "Sai 和 Akaro 逃出阁楼的卧室之后，Sai 在 B6房间里切换到了 A世界。……他从 B世界去了 A世界。"
+    new "Sai 和 Akaro 逃出阁楼的卧室之后，Sai 在 B6 房间里切换到了 A 世界。……他从 B 世界去了 A 世界。"
 
     old "What about a third instance?"
     new "那第三次呢？"
 
     old "Yes. When Atsuki and Erina returned to world B, they had been in world C. Once again, they went from world C to world B."
-    new "对。Atsuki 和 Erina 回到 B世界的时候，他们原本在 C世界。他们又一次从 C世界去了 B世界。"
+    new "对。Atsuki 和 Erina 回到 B 世界的时候，他们原本在 C 世界。他们又一次从 C 世界去了 B 世界。"
 
     old "When Atsuki and Erina returned to world B, they had been in world C. Once again, they went from world C to world B."
-    new "Atsuki 和 Erina 回到 B世界的时候，他们原本在 C世界。他们又一次从 C世界去了 B世界。"
+    new "Atsuki 和 Erina 回到 B 世界的时候，他们原本在 C 世界。他们又一次从 C 世界去了 B 世界。"
 
     old "Is there anything interesting that these examples share?"
     new "这些例子有什么有趣的共同点吗？"
@@ -59973,7 +59973,7 @@ translate zh_cn strings:
     new "Sai 那一次……"
 
     old "\"Puzzled, he stepped into hallway B. ...What had just happened?{w} Out of nowhere, the Sekimeiya had disappeared.{w} He wondered if he'd traveled through time. Even though he hadn't touched the Sekimeiya, something peculiar had occurred.\""
-    new "「他满腹疑惑，走进了 B走廊。……刚才究竟发生了什么？{w}Sekimeiya 忽然不见了。{w}他怀疑自己是不是经历了时间穿越。明明没有碰过 Sekimeiya，却出了怪事。」"
+    new "「他满腹疑惑，走进了 B 走廊。……刚才究竟发生了什么？{w}Sekimeiya 忽然不见了。{w}他怀疑自己是不是经历了时间穿越。明明没有碰过 Sekimeiya，却出了怪事。」"
 
     old "Sai world switched without touching the Sekimeiya, and he had both of them."
     new "Sai 没碰 Sekimeiya 就切换了世界，而且两个都在他手上。"
@@ -59994,34 +59994,34 @@ translate zh_cn strings:
     new "没错。事情就发生在它们被从前一个世界拉过来的时候。"
 
     old "When Sai world switched from world B to world A, someone world switched from world A to world B.{w} ...Shiroya."
-    new "当 Sai 从 B世界切换到 A世界时，也有人从 A世界切换到了 B世界。{w}……是 Shiroya。"
+    new "当 Sai 从 B 世界切换到 A 世界时，也有人从 A 世界切换到了 B 世界。{w}……是 Shiroya。"
 
     old "In the storeroom, she touched the Sekimeiya to return to her world."
     new "她在储藏室里触碰了 Sekimeiya，回到了自己的世界。"
 
     old "When Miiya world switched from world C to world B, someone world switched from world B to world C. In the event room, Erina, Atsuki, and Shiroya suddenly appeared in world C."
-    new "当 Miiya 从 C世界切换到 B世界时，也有人从 B世界切换到了 C世界。活动室里，Erina、Atsuki 和 Shiroya 突然出现在 C世界。"
+    new "当 Miiya 从 C 世界切换到 B 世界时，也有人从 B 世界切换到了 C 世界。活动室里，Erina、Atsuki 和 Shiroya 突然出现在 C 世界。"
 
     old "Every time a world switch was activated, it occurred in the world someone would be sent to as well. If someone was in the overlapping ranges of the next world, they would be pulled backward to the previous one. ...This swap begins to define the real meaning of the world switch."
     new "每次有世界切换被触发时，它也会发生在某人即将被送去的那个世界里。若有人身处下一世界的重叠范围内，就会被拉回前一个世界。……这种互换，逐渐揭示出世界切换的真正含义。"
 
     old "When Erina and Atsuki returned to world B in the elevator, they had been in world C."
-    new "Erina 和 Atsuki 乘电梯回到 B世界时，他们原本身在 C世界。"
+    new "Erina 和 Atsuki 乘电梯回到 B 世界时，他们原本身在 C 世界。"
 
     old "It was Atsuki A—the person behind the \"extra\" elevator sound in world C."
-    new "那正是 Atsuki A——在 C世界弄出那声「多余」电梯响动的人。"
+    new "那正是 Atsuki A——在 C 世界弄出那声「多余」电梯响动的人。"
 
     old "He'd been escaping from Sai in world A and found both Sekimeiya, which brought him to world B."
-    new "他在 A世界躲避 Sai 的追赶，找到了两个 Sekimeiya，结果被带到了 B世界。"
+    new "他在 A 世界躲避 Sai 的追赶，找到了两个 Sekimeiya，结果被带到了 B 世界。"
 
     old "He hadn't experienced the Sekimeiya's powers yet. Startled by the burn, he thought both glowing gems had merely disappeared."
     new "他还没领教过 Sekimeiya 的力量。灼痛令他吃了一惊，他以为那两颗发光的宝石只是凭空消失了。"
 
     old "In world B, he saw the Future Sekimeiya on the floor of the event room, which Erina had activated. He touched it, and as the Past Sekimeiya was still active in Ido's locker, he world switched to world C."
-    new "在 B世界，他看见活动室的地板上放着未来Sekimeiya——那是 Erina 启动过的。他伸手碰了它；由于 Ido 储物柜里的过去Sekimeiya 仍处于启动状态，他切换到了 C世界。"
+    new "在 B 世界，他看见活动室的地板上放着未来Sekimeiya——那是 Erina 启动过的。他伸手碰了它；由于 Ido 储物柜里的过去Sekimeiya 仍处于启动状态，他切换到了 C 世界。"
 
     old "...He was only there momentarily.{w} After allowing Erina and his world B self to return to world B, he took the elevator up."
-    new "……他只在那里停留了片刻。{w} 等 Erina 和 B世界的自己回到 B世界后，他便乘电梯上去了。"
+    new "……他只在那里停留了片刻。{w} 等 Erina 和 B 世界的自己回到 B 世界后，他便乘电梯上去了。"
 
     old "Out of nowhere, the elevator disappeared, and he fell all the way down onto that world's elevator, leaving him unconscious and wounded."
     new "电梯毫无征兆地消失了，他一路坠落，重重摔在那个世界的电梯上，当场昏迷，浑身是伤。"
@@ -60030,7 +60030,7 @@ translate zh_cn strings:
     new "警察就是在那儿发现他的。他是那起事件唯一的幸存者。"
 
     old "The light suddenly turned on; Miiya was pulled to world B. She heard Shiroya's voice and silently left the attic."
-    new "灯光骤然亮起；Miiya 被拉到了 B世界。她听见 Shiroya 的声音，悄悄离开了阁楼。"
+    new "灯光骤然亮起；Miiya 被拉到了 B 世界。她听见 Shiroya 的声音，悄悄离开了阁楼。"
 
     old "On the crystal floor, she found the Past Sekimeiya in Ido's locker, where Atsuki had kept it."
     new "她在水晶展室的 Ido 储物柜里找到了过去Sekimeiya——那是 Atsuki 先前放在那里的。"
@@ -60042,7 +60042,7 @@ translate zh_cn strings:
     new "经历了 Erina 那件事后，Miiya 明白用 Sekimeiya 穿越到未来是可行的。她希望自己被送到 {time=21} 的塔外。{w} 她透过储物柜的缝隙启动了它；由于 Erina 刚触发过世界切换，未来Sekimeiya 已处于关闭状态。Miiya 回到了半个多小时前，并重置了 Sekimeiya。后来，原本把它藏在那里的 Atsuki B 再次启动它时，只回到了四十分钟前。"
 
     old "Miiya appeared in hallway A and immediately fell down. An interesting location.{w} After all, forty minutes after the point she traveled, she was back in world C. She and Atsuki were running to the event room, which was what had made her fall in the past. ...The replicated location was from world C, but it was applied in the past of world B."
-    new "Miiya 出现在 A走廊，随即摔倒在地。这个地点很有意思。{w} 毕竟，在她穿越到的那个时间点的四十分钟后，她就回到了 C世界。她之所以会在过去摔倒，正是因为那时的她和 Atsuki 正跑向活动室。……那个被复制的地点来自 C世界，却被套用在了 B世界的过去。"
+    new "Miiya 出现在 A 走廊，随即摔倒在地。这个地点很有意思。{w} 毕竟，在她穿越到的那个时间点的四十分钟后，她就回到了 C 世界。她之所以会在过去摔倒，正是因为那时的她和 Atsuki 正跑向活动室。……那个被复制的地点来自 C 世界，却被套用在了 B 世界的过去。"
 
     old "At {time=18:21}, Miiya found Katei dead. Following that, she noticed the flickering green lights of the security cameras."
     new "在 {time=18:21}，Miiya 发现 Katei 已经死了。紧接着，她注意到监控摄像头的绿色指示灯在闪烁。"
@@ -60054,7 +60054,7 @@ translate zh_cn strings:
     new "「有可能」……她不确定自己是否回到了过去。{w} 她不知道自己睡了多久，也就无法判断是否去了未来。电脑上的时钟同样无法为她证实什么。"
 
     old "Then, in hallway B, she was found by Erina B, who didn't recognize her. They entered room B4 and found the Sekimeiya that Shiroya had left in a cabinet, which they brought to the event room."
-    new "随后，Erina B 在 B走廊发现了她，却没有认出她。两人进入 B4房间，在展示柜里找到了 Shiroya 留下的 Sekimeiya，并将它带到了活动室。"
+    new "随后，Erina B 在 B 走廊发现了她，却没有认出她。两人进入 B4 房间，在展示柜里找到了 Shiroya 留下的 Sekimeiya，并将它带到了活动室。"
 
     old "When Miiya heard Atsuki's yells, she ran away without noticing that she'd dropped the note she'd been trying to prevent him from seeing. Erina had just reached into Miiya's purse to grab her keys, so it had remained slightly open."
     new "听到 Atsuki 的喊声，Miiya 转身就跑，却没发现自己掉落了那张一直不想让他看到的纸条。先前 Erina 刚把手伸进 Miiya 的包里拿钥匙，包口因此还微微敞着。"
@@ -60066,13 +60066,13 @@ translate zh_cn strings:
     new "他们去了活动室，于是 Miiya 进了员工室，隔着墙壁偷听。"
 
     old "Minutes later, the same world switch that had pulled her to world B took place."
-    new "几分钟后，曾把她拉到 B世界的那场世界切换发生了。"
+    new "几分钟后，曾把她拉到 B 世界的那场世界切换发生了。"
 
     old "She was the fourth person to world switch to world C. With her ear against the wall, both ranges encompassed her too."
-    new "她是第四个完成世界切换、来到 C世界的人。当时她耳朵贴着墙壁，两个范围也都覆盖到了她。"
+    new "她是第四个完成世界切换、来到 C 世界的人。当时她耳朵贴着墙壁，两个范围也都覆盖到了她。"
 
     old "In world C, the fake Sekimeiya was still in the event room, so it seemed like it teleported into the cabinet."
-    new "在 C世界，赝品 Sekimeiya 仍在活动室里，因此看上去就像是它自己传送进了展示柜。"
+    new "在 C 世界，赝品 Sekimeiya 仍在活动室里，因此看上去就像是它自己传送进了展示柜。"
 
     old "Two hours remained until {time=21.}"
     new "距离 {time=21.} 还有两个小时。"
@@ -60144,7 +60144,7 @@ translate zh_cn strings:
     new "不过，我还是希望你说实话。她究竟是怎么进来的？"
 
     old "\"Indifferent to my confusion and rage, Sai walked to hallway C.\""
-    new "「Sai 对我的困惑和怒火毫不在意，径直走向 C走廊。」"
+    new "「Sai 对我的困惑和怒火毫不在意，径直走向 C 走廊。」"
 
     old "\"Instead of answering, he entered the storeroom.{w} Seconds later, he returned.\""
     new "「他没有回答，直接走进储藏室。{w} 几秒后，又折返回来。」"
@@ -60168,7 +60168,7 @@ translate zh_cn strings:
     new "现在，我基本确定，他的手表慢了不止二十分钟，但这并不是因为他穿越过，而是因为这个世界的 Sai 曾和另一个我一起穿越到未来，表上的时间从那时起就一直不准。{w} 后来我们回到自己的世界时，他的手表又准了，我猜他一定用电脑校准过。"
 
     old "It happened even before I expected it. Suddenly, I heard a voice in hallway A."
-    new "事情来得比我预想的还早。忽然，A走廊里传来一个声音。"
+    new "事情来得比我预想的还早。忽然，A 走廊里传来一个声音。"
 
     old "...pen again."
     new "……又开了。"
@@ -60396,7 +60396,7 @@ translate zh_cn strings:
     new "而当未来Sekimeiya 被藏进机械室时，另一个 Atsuki 和 Miiya 用它去了未来。"
 
     old "Suripo's killer brought it to a room in hallway B. When I was enacting the search, I felt the air around it, which was burning. There's no way I had touched it before then."
-    new "杀害 Suripo 的凶手把它带到了B走廊的一个房间。我搜查时，感觉到它周围的空气烫得厉害。在此之前，我不可能碰过它。"
+    new "杀害 Suripo 的凶手把它带到了 B 走廊的一个房间。我搜查时，感觉到它周围的空气烫得厉害。在此之前，我不可能碰过它。"
 
     old "...So is it not possible? Was there really no time where I could've gone to the future!?"
     new "……那么，真的办不到？我当真没有一刻能穿越到未来！？"
@@ -60408,13 +60408,13 @@ translate zh_cn strings:
     new "……{w}我茫然无措。这样下去，我究竟能做成什么？"
 
     old "Traveling to the future before the attack won't be doable, and after the 30th, Ashiya already had the Sekimeiya. The days up to the 15th are useless.{w} It was the owner of that gem shop who found the Sekimeiya. On the 30th, it's very likely they were in that box I saw...{w} But they were taken by the man who released the smoke, and he ran away with them."
-    new "赶在袭击之前穿越到未来行不通，而30号之后，Sekimeiya 已经落到芦屋手里了。15号之前的日子都没有用。{w}找到 Sekimeiya 的，是那家宝石店的店主。30号那天，它们很可能就在我看到的那只箱子里……{w}可它们被那个释放烟雾的男人抢走了，他带着它们逃了出去。"
+    new "赶在袭击之前穿越到未来行不通，而 30 号之后，Sekimeiya 已经落到芦屋手里了。15 号之前的日子都没有用。{w}找到 Sekimeiya 的，是那家宝石店的店主。30 号那天，它们很可能就在我看到的那只箱子里……{w}可它们被那个释放烟雾的男人抢走了，他带着它们逃了出去。"
 
     old "I know the smoke was released thanks to the news report I saw, so I can't obtain the Sekimeiya and save Miiya together. Not to mention that to appear in the tower on the 15th, I would also have to be there on the 15th of November.{w} I'm sure that after the man ran away with the box, he was caught. That's what Katei told us about, and it's the reason why the Sekimeiya returned to Ashiya. There's nothing I can do there."
-    new "我看到的新闻报道说烟雾被释放了，所以我没法既拿到 Sekimeiya 又救下 Miiya。何况，要在15号出现在塔里，我就得在11月15日待在那里。{w}我确信那个男人带着箱子逃走之后被抓了。Katei 跟我们讲的就是这件事，正因如此 Sekimeiya 才回到了芦屋。那边我插不上手。"
+    new "我看到的新闻报道说烟雾被释放了，所以我没法既拿到 Sekimeiya 又救下 Miiya。何况，要在 15 号出现在塔里，我就得在 11 月 15 日待在那里。{w}我确信那个男人带着箱子逃走之后被抓了。Katei 跟我们讲的就是这件事，正因如此 Sekimeiya 才回到了芦屋。那边我插不上手。"
 
     old "Just in case, I need to try it.{w} A loop where I go to November 15th and remain inside the tower. Then, on November 30th, I take that box with the Sekimeiya.{w} As fast as possible, I make sure Miiya won't die and run away. Then, I travel to the future and appear after the search that happened at {time=14.}{w} I'll tell the police about the Sekimeiya's location before I travel so that they can find them and return them to Ashiya.{w} If this can work, a mark will be under that drawer."
-    new "以防万一，我得试一试。{w}一个循环：我先去11月15日，留在塔里。然后在11月30日，拿走那只装着 Sekimeiya 的箱子。{w}我要尽快确保 Miiya 不会死，然后逃走。接着穿越到未来，出现在{time=14.}那次搜查结束之后。{w}穿越之前，我会先把 Sekimeiya 的位置告诉警方，好让他们找到后归还给芦屋。{w}如果这能行得通，那只抽屉下面就会有记号。"
+    new "以防万一，我得试一试。{w}一个循环：我先去 11 月 15 日，留在塔里。然后在 11 月 30 日，拿走那只装着 Sekimeiya 的箱子。{w}我要尽快确保 Miiya 不会死，然后逃走。接着穿越到未来，出现在{time=14.}那次搜查结束之后。{w}穿越之前，我会先把 Sekimeiya 的位置告诉警方，好让他们找到后归还给芦屋。{w}如果这能行得通，那只抽屉下面就会有记号。"
 
     old "{tip=ohnoitdidntwork}It wasn't there{/tip}. It appeared that couldn't work either."
     new "{tip=ohnoitdidntwork}那里什么也没有{/tip}。看来这条路同样走不通。"
@@ -60432,10 +60432,10 @@ translate zh_cn strings:
     new "……也许{time=14}那次搜查是没法跳过的，但换个方向绕开它呢？"
 
     old "The Atsuki from this world looked at the rooms in hallway A. Then, I took his place and looked through the rest of the crystal floor.{w} Finally, Miiya and I completed all the other floors."
-    new "这个世界的 Atsuki 查看过 A走廊的房间。之后我接替他，把水晶层剩下的地方查了一遍。{w}最后，我和 Miiya 把其余楼层都查完了。"
+    new "这个世界的 Atsuki 查看过 A 走廊的房间。之后我接替他，把水晶层剩下的地方查了一遍。{w}最后，我和 Miiya 把其余楼层都查完了。"
 
     old "What if... my future self was in one of the hallway A rooms? Technically, that's how I was able to not be found that time. I told the Atsuki from this world to stay put, and he did so because it was his own request."
-    new "万一……未来的我就在 A走廊的某个房间里呢？严格说来，那次我能不被找到，靠的就是这个。我让这个世界的 Atsuki 待在原地，他照做了，因为那正是他自己的要求。"
+    new "万一……未来的我就在 A 走廊的某个房间里呢？严格说来，那次我能不被找到，靠的就是这个。我让这个世界的 Atsuki 待在原地，他照做了，因为那正是他自己的要求。"
 
     old "Could I do the same? Could I ask him to ignore having seen me?"
     new "我能照做吗？能让他当作没见过我吗？"
@@ -60921,16 +60921,16 @@ translate zh_cn strings:
     new "时间过得很快，我必须确保该说的都能说完。"
 
     old "You will appear on November 30th where you will be on December 30th. If you think about where you'll be, that's where you'll appear."
-    new "你会在11月30日现身，地点就是你在12月30日所在之处。只要想好自己到时候会在哪儿，就会在那里出现。"
+    new "你会在 11 月 30 日现身，地点就是你在 12 月 30 日所在之处。只要想好自己到时候会在哪儿，就会在那里出现。"
 
     old "On December 30th, you have to be in that gem shop so that you appear there in November."
-    new "12月30日那天，你必须待在那家宝石店里，这样到了11月，你才会在那里现身。"
+    new "12 月 30 日那天，你必须待在那家宝石店里，这样到了 11 月，你才会在那里现身。"
 
     old "In the gem shop? I don't think that will be possible. ...It was still closed."
     new "宝石店里？我想那不太可能。……那家店当时还关着门。"
 
     old "I-In that case, right outside it.{w} It was snowing on November 30th, wasn't it?"
-    new "那、那就待在店门外好了。{w}11月30日那天在下雪，对吧？"
+    new "那、那就待在店门外好了。{w}11 月 30 日那天在下雪，对吧？"
 
     old "I bit my lip. I didn't know what would happen if she were to appear right on top of falling snow, given what had happened to me with the elevator's railing."
     new "我咬住嘴唇。我自己在电梯扶手上出过事，不知道她要是直接出现在落雪中会怎样。"
@@ -60945,7 +60945,7 @@ translate zh_cn strings:
     new "我点了点头，但心里还是没完全弄懂。……为什么偏偏必须是她失踪？如果只要照着新闻来安排就行，那为什么不能是 Miiya 平安无事、只是她的身体没被发现？……之所以非得让 Shiroya 失踪，唯一的依据就是我知道 Miiya 当时在塔里。可我总觉得，事情没那么简单。"
 
     old "Then, early on the 15th, you'll be able to enter the tower through the storeroom. You still have the rusty key, right?"
-    new "然后，15日一早，你就能从储藏室进入塔里。生锈的钥匙还在你手上吧？"
+    new "然后，15 日一早，你就能从储藏室进入塔里。生锈的钥匙还在你手上吧？"
 
     old "She showed it to me."
     new "她把钥匙拿给我看。"
@@ -60993,7 +60993,7 @@ translate zh_cn strings:
     new "你需要它？"
 
     old "No, but you will on January 26th. If I don't take it now, you won't be able to have it.{w} Because, at {time=21} today, the police will find you, and they'll take this key from you if you have it. I need to keep it."
-    new "我不需要，但1月26日的你会需要。如果我现在不把它拿走，你就拿不到它了。{w}因为今天 {time=21} 的时候，警察会找到你，钥匙要是还在你身上，就会被他们收走。我得留着它。"
+    new "我不需要，但 1 月 26 日的你会需要。如果我现在不把它拿走，你就拿不到它了。{w}因为今天 {time=21} 的时候，警察会找到你，钥匙要是还在你身上，就会被他们收走。我得留着它。"
 
     old "And they won't take it if you have it?"
     new "那要是放在你身上，他们就不会收走？"
@@ -61017,7 +61017,7 @@ translate zh_cn strings:
     new "……大概明白。等那块屏幕上显示 63:14，我只要碰一下 Sekimeiya 就行。"
 
     old "You'll appear on the 30th, next to that gem shop.{w} I have to go now, but I guess I'm about to see you again. I'm sorry that there wasn't more time to explain."
-    new "你会在30日出现在那家宝石店旁边。{w}我现在得走了，不过看来我很快就会再见到你。抱歉，没能有更多时间解释。"
+    new "你会在 30 日出现在那家宝石店旁边。{w}我现在得走了，不过看来我很快就会再见到你。抱歉，没能有更多时间解释。"
 
     old "A-All right. I'll see you."
     new "好、好的。再见。"
@@ -61035,7 +61035,7 @@ translate zh_cn strings:
     new "转身是如此艰难，但我非转不可。身体仍在发抖，我拖着步子走向楼梯，心里清楚这是我最后一次在那层楼留下足迹。"
 
     old "63 minutes. Shiroya tightly gripped the device that had once been found in Isla's purse while her heart raced from Atsuki's sudden hug."
-    new "63分钟。Shiroya 紧紧握住那件曾经在 Isla 手包里被发现的装置，Atsuki 突如其来的拥抱让她心跳不已。"
+    new "63 分钟。Shiroya 紧紧握住那件曾经在 Isla 手包里被发现的装置，Atsuki 突如其来的拥抱让她心跳不已。"
 
     old "Her other hand was reaching high above her, close to the Sekimeiya as she withstood the immense heat around it."
     new "她的另一只手高高伸起，向 Sekimeiya 探去，同时强忍着它周围灼人的高温。"
@@ -61107,7 +61107,7 @@ translate zh_cn strings:
     new "女孩望见一片令人怀念的景色，积雪却仍在不断堆积，渐渐堆成她曾经见过的模样。她又一次迈开步子，走向那间空无一人的公寓。"
 
     old "But when she realized that it would soon be December 1st, her destination changed."
-    new "但当她意识到12月1日就快到了，她改变了目的地。"
+    new "但当她意识到 12 月 1 日就快到了，她改变了目的地。"
 
     old "She had once felt a false sense of freedom walking down that path, but the kind she felt the second time was genuine; she knew where the path went."
     new "她曾在那条路上感到过一种虚假的自由；第二次踏上时，那种自由却是真的——她知道这条路通向何处。"
@@ -61245,7 +61245,7 @@ translate zh_cn strings:
     new "这是过去Sekimeiya。不久之前，过去的我刚在员工室里用它穿越，后来是 Sai 把它带到了这里。它现在的能量不多了。"
 
     old "I left the rusty key on the floor of hallway A and closed the door."
-    new "我把生锈的钥匙放在 A走廊的地上，随后关上了门。"
+    new "我把生锈的钥匙放在 A 走廊的地上，随后关上了门。"
 
     old "We need to duplicate it. Otherwise, we won't be able to have it on those days."
     new "我们得把它复制一份。否则那两个日子我们就拿不出钥匙了。"
@@ -61275,7 +61275,7 @@ translate zh_cn strings:
     new "我确认生锈的钥匙就在口袋里。"
 
     old "When I went to hallway A, I saw it on the floor too."
-    new "我走到 A走廊，也看见它躺在地上。"
+    new "我走到 A 走廊，也看见它躺在地上。"
 
     old "I didn't have to wait very long until the security room opened."
     new "没过多久，监控室的门就开了。"
@@ -61458,7 +61458,7 @@ translate zh_cn strings:
     new "放心，我不会有事的。"
 
     old "Her shadowy figure slowly faded up the stairs.{w} I recalled the time we'd found her drowsy in room A1 and the words she'd told me in hallway C... They were words I'd hated before, but they had grown to bring me happiness."
-    new "她的身影渐渐隐没在楼梯上。{w}我想起我们在 A1 房间发现她昏昏欲睡时的情形，还有她在 C走廊对我说过的那番话……那些话我从前很讨厌，后来却渐渐给我带来了幸福。"
+    new "她的身影渐渐隐没在楼梯上。{w}我想起我们在 A1 房间发现她昏昏欲睡时的情形，还有她在 C 走廊对我说过的那番话……那些话我从前很讨厌，后来却渐渐给我带来了幸福。"
 
     old "The next time I heard sounds above me, she was already with them."
     new "等我再次听见楼上的动静时，她已经和他们在一起了。"
@@ -61533,7 +61533,7 @@ translate zh_cn strings:
     new "我按捺不住即将走出去的那份期待。明明之前已经走出去过一次，感觉上却完全不像。"
 
     old "I walked to the crystal room the past me had traveled from, B5. After feeling the floor, I realized that the powered-off Past Sekimeiya was there.{w} For the time being, I went to the crystal room at my right and put both inside a temperature regulation cabinet, setting it to where I believed 0 °C was. It seemed the curtains were all still raised."
-    new "我走向过去的我穿越离开的那间水晶展室 B5。伸手一探地板，便发现断电的过去Sekimeiya就在那儿。{w}我暂且走进右边那间水晶展室，把两个都放进带温控的展示柜，把温度调到我估计是 0 °C 的位置。看来所有遮布都仍然卷着。"
+    new "我走向过去的我穿越离开的那间水晶展室 B5。伸手一探地板，便发现断电的过去Sekimeiya 就在那儿。{w}我暂且走进右边那间水晶展室，把两个都放进带温控的展示柜，把温度调到我估计是 0 °C 的位置。看来所有遮布都仍然卷着。"
 
     old "I could've gone to the attic, but the last thing I wanted was to have to explain myself to anyone. ...My sole desire was for the final few minutes to elapse."
     new "我本可以去阁楼，但我最不愿的就是向任何人解释。……我唯一的愿望，就是让最后这几分钟赶快过去。"
@@ -61572,7 +61572,7 @@ translate zh_cn strings:
     new "什么？{w}不对。那是第三个。"
 
     old "He had found it in another room in hallway B. He had plenty of energy to spare, as I heard him running to the event room and leaving it there. Fortunately, that caused him not to find the real ones."
-    new "他是在 B走廊的另一间房里找到的。他精力旺盛得很，我听见他一路跑到活动室，把那东西留在那里。也正因如此，他才没能找到真正的那两个。"
+    new "他是在 B 走廊的另一间房里找到的。他精力旺盛得很，我听见他一路跑到活动室，把那东西留在那里。也正因如此，他才没能找到真正的那两个。"
 
     old "Atsuki! I know you're here!"
     new "Atsuki！我知道你在这儿！"
@@ -61611,7 +61611,7 @@ translate zh_cn strings:
     new "……我忘了自己还得去一趟阁楼。我还以为，再也不会见到那个地方了。"
 
     old "When I'd thought up the loop to appear on November 24th, I'd imagined appearing with the Sekimeiya in a suitcase. The one in the security room was locked away, so I had to get the one on the attic's sofa."
-    new "当初构思出这个让我在11月24日现身的循环时，我想象的是自己带着装在行李箱里的 Sekimeiya 出现。监控室里的那个被锁着，所以我只能去拿阁楼沙发上的那个。"
+    new "当初构思出这个让我在 11 月 24 日现身的循环时，我想象的是自己带着装在行李箱里的 Sekimeiya 出现。监控室里的那个被锁着，所以我只能去拿阁楼沙发上的那个。"
 
     old "I left the watch behind so that it wouldn't cast any light and gradually ascended. Every floor was dark, and my steps echoed more loudly than I liked."
     new "我把手表留在原处，免得它透出光亮，然后慢慢往上走。每一层都一片漆黑，脚步声回荡得比我希望的要响。"
@@ -61629,7 +61629,7 @@ translate zh_cn strings:
     new "我提着行李箱下到大厅，坐在地上。随后把两个 Sekimeiya 放进去，双手按在它们上面。{w}我这才猛然发觉，一把钥匙从我口袋里掉了出来——我甚至还没主动掏过它……"
 
     old "...That had been my plan before I'd gone to the 24th. I'd wanted to appear with the Sekimeiya, but for that, they had to be powered off in the future. It was very hard to calculate the exact second I needed to have them, so the position I was in was a good way to cover a longer stretch of time."
-    new "……那是我去24日之前的计划。我本想带着 Sekimeiya 一起出现，可要做到这一点，它们必须先在未来被关掉。要精确算出我需要在哪一秒拿到它们实在太难，所以我所在的位置正好能覆盖更长的一段时间。"
+    new "……那是我去 24 日之前的计划。我本想带着 Sekimeiya 一起出现，可要做到这一点，它们必须先在未来被关掉。要精确算出我需要在哪一秒拿到它们实在太难，所以我所在的位置正好能覆盖更长的一段时间。"
 
     old "Every time a Sekimeiya powered on, my hands would immediately power it off, resulting in no effect whatsoever. Furthermore, they emitted no light, so nobody could see me in the dark."
     new "每当一个 Sekimeiya 启动，我的手就会立刻把它关掉，因此没有产生任何效果。而且它们不会发光，黑暗中谁也看不见我。"
@@ -61638,7 +61638,7 @@ translate zh_cn strings:
     new "不过，该算的我都算好了……只需再在那里待上十分钟。"
 
     old "They were the last ten minutes I'd spend trapped in that place. The suitcase was on my lap, and both of my hands were planted firmly on the Sekimeiya's surfaces, too far apart to overlap their minuscule ranges.{w} ...It was the end. I knew I was in the position where I'd appeared on the 24th."
-    new "那是我被困在那个地方的最后十分钟。行李箱搁在腿上，双手牢牢按在 Sekimeiya 的表面，彼此相距太远，无法让它们那微小的范围重叠。{w}……结束了。我知道自己所在的位置，正是24日我出现的地方。"
+    new "那是我被困在那个地方的最后十分钟。行李箱搁在腿上，双手牢牢按在 Sekimeiya 的表面，彼此相距太远，无法让它们那微小的范围重叠。{w}……结束了。我知道自己所在的位置，正是 24 日我出现的地方。"
 
     old "I couldn't check the time anymore; the watch was hidden behind the reception desk. Instead, I counted the seconds inside my head."
     new "我已经没法再看时间了，手表藏在接待台后面。只能在心里数着秒。"
@@ -61653,7 +61653,7 @@ translate zh_cn strings:
     new "我合上行李箱站起身，捡起掉落的那把钥匙。别的先不管，我先去把 Shiroya 的手表取了回来。"
 
     old "I opened the hallway A door. Each step I took toward the storeroom was more surreal than the last. I took out the rusty key and suddenly understood why I wouldn't have it on the 26th."
-    new "我推开A走廊的门。每向储藏室走近一步，都比前一步更像在梦里。我掏出那把生锈的钥匙，忽然明白为什么26日我身上不会有它了。"
+    new "我推开 A 走廊的门。每向储藏室走近一步，都比前一步更像在梦里。我掏出那把生锈的钥匙，忽然明白为什么 26 日我身上不会有它了。"
 
     old "I was there; I could feel the dusty couch, and the wall wasn't blocking my way."
     new "我到了那里。我摸得到那张落满灰尘的沙发，墙也没有挡住我的去路。"
